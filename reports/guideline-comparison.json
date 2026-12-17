@@ -1,0 +1,1228 @@
+{
+  "status": "documented_head_convention_differences",
+  "scope": "Read-only comparison of final HEADs and recorded construction scopes with the published guide; no HEAD, DEPREL, token or dictionary changes.",
+  "counts": {
+    "sentences": 5010,
+    "tokens": 132041,
+    "auxiliary_pairs_with_final_component_head": 4058,
+    "conjunction_groups_with_final_conjunct_head": 4474,
+    "quotation_pairs_same_internal_predicate": 1377,
+    "quotation_pairs_auxiliary_head": 349,
+    "quotative_marker_head_chains": 1374,
+    "quotative_markers_auxiliary_head": 347,
+    "quotation_pairs_nonauxiliary_head": 1028,
+    "quotative_markers_nonauxiliary_head": 1027,
+    "terminal_punctuation_final_auxiliary_verified": 745,
+    "changed_heads": 12064,
+    "changed_edges_with_punctuation_governor": 0,
+    "auxiliary_convention_changed_tokens": 7572
+  },
+  "revised_head_rule_counts": {
+    "auxiliary_internal_edge": 4058,
+    "auxiliary_external_edge": 3514,
+    "terminal_punctuation_to_final_auxiliary": 745,
+    "quotation_predicate_under_marker": 1369,
+    "quotation_marker_to_external_governor": 1372,
+    "quotation_marks_to_final_predicate": 706,
+    "punctuation_scope_source_review": 242,
+    "content_head_bypasses_punctuation": 36,
+    "joint_source_constituency_PB_dictionary_repair": 5,
+    "source_graph_error_constituency_repair": 11,
+    "mismatched_pair_original_content_scope_repair": 6
+  },
+  "guide_pages": [
+    {
+      "page": "aux",
+      "url": "https://jungyeul.github.io/k-ud-deprel/aux.html",
+      "definition": "시제·상·서법·태·증거성 등 문법 정보를 더하는 기능어를 주술어에 연결한다."
+    },
+    {
+      "page": "conj",
+      "url": "https://jungyeul.github.io/k-ud-deprel/conj.html",
+      "definition": "대등하게 연결된 성분 중 첫 번째 성분을 핵으로 삼고, 나머지 접속 성분의 핵을 여기에 연결한다."
+    },
+    {
+      "page": "mark",
+      "url": "https://jungyeul.github.io/k-ud-deprel/mark.html",
+      "definition": "종속 관계를 드러내는 기능어를 그 종속절의 술어에 연결한다."
+    },
+    {
+      "page": "punct",
+      "url": "https://jungyeul.github.io/k-ud-deprel/punct.html",
+      "definition": "문장 부호를 수식 범위나 구문 구조에 맞는 핵에 연결한다."
+    },
+    {
+      "page": "case",
+      "url": "https://jungyeul.github.io/k-ud-deprel/case.html",
+      "definition": "별도 통사 단어로 분절된 전치사·후치사·격 표지를 관련 명사류의 핵에 연결한다."
+    },
+    {
+      "page": "cop",
+      "url": "https://jungyeul.github.io/k-ud-deprel/cop.html",
+      "definition": "주어와 비동사 술어를 이어 주는 계사를 그 비동사 술어에 연결한다."
+    },
+    {
+      "page": "cc",
+      "url": "https://jungyeul.github.io/k-ud-deprel/cc.html",
+      "definition": "대등 접속을 표시하는 접속어를 그 접속어가 도입하는 접속 성분의 핵에 연결한다."
+    },
+    {
+      "page": "nsubj",
+      "url": "https://jungyeul.github.io/k-ud-deprel/nsubj.html",
+      "definition": "절에서 통사적 주어로 기능하는 명사류를 술어의 핵에 연결한다. 주어절은 csubj로 분석한다."
+    },
+    {
+      "page": "obj",
+      "url": "https://jungyeul.github.io/k-ud-deprel/obj.html",
+      "definition": "술어의 핵심 논항 가운데 통상적으로 행위 대상이나 상태 변화를 겪는 명사구를 술어에 연결한다."
+    },
+    {
+      "page": "ccomp",
+      "url": "https://jungyeul.github.io/k-ud-deprel/ccomp.html",
+      "definition": "술어의 핵심 논항인 보문의 핵을 상위 술어에 연결한다. 보문 주어가 상위절 논항에 의해 필수적으로 결정되는 경우에는 xcomp를 쓴다."
+    },
+    {
+      "page": "xcomp",
+      "url": "https://jungyeul.github.io/k-ud-deprel/xcomp.html",
+      "definition": "내포 술어의 주어가 상위절 논항에 의해 문법적으로 결정되는 핵심 보충어를 상위 술어에 연결한다."
+    },
+    {
+      "page": "root",
+      "url": "https://jungyeul.github.io/k-ud-deprel/root.html",
+      "definition": "문장 전체를 대표하는 하나의 토큰을 가상의 ROOT 노드에 연결한다."
+    },
+    {
+      "page": "flat",
+      "url": "https://jungyeul.github.io/k-ud-deprel/flat.html",
+      "definition": "내부에서 대표 핵을 판별하기 어려운 표현에서 첫 요소를 편의상 핵으로 삼아 후속 요소를 연결한다."
+    }
+  ],
+  "comparison_projection_policy": "Hypothetical local projections of guide principles, not guide gold annotations. Unillustrated final HEADs are held fixed; all projected graphs are checked for a single root and absence of cycles.",
+  "direction_conflicts": [
+    {
+      "construction": "auxiliary",
+      "guide_default": "lexical_predicate_head",
+      "current": "last_auxiliary_head",
+      "units": 4058,
+      "unit": "predicate_auxiliary_pair",
+      "affected_changed_tokens": 7572
+    },
+    {
+      "construction": "coordination",
+      "guide_default": "first_conjunct_head",
+      "current": "final_conjunct_head_with_original_internal_path",
+      "units": 4474,
+      "unit": "recorded_coordination_group",
+      "qualification": "The guide also presents head-final analyses from earlier Korean studies."
+    },
+    {
+      "construction": "enumeration_comma",
+      "guide_example": "following_conjunct_head",
+      "current": "preceding_conjunct_head_in_user_confirmed_example",
+      "source_sent_id": "302005.fid.utf8-s00004",
+      "dependent": 4,
+      "current_head": 3,
+      "guide_example_head": 5
+    },
+    {
+      "construction": "detached_quotative",
+      "guide_default": "marker_dependent_of_quoted_predicate",
+      "current": "external_governor_to_marker_to_quoted_predicate",
+      "units": 1374,
+      "unit": "licensed_quotation_chain"
+    }
+  ],
+  "scope_checks": {
+    "clausal_quotes_same_internal_predicate": "passed",
+    "external_governor_to_marker_to_quoted_predicate": "passed",
+    "finite_clause_terminal_mark_selects_final_auxiliary": "passed",
+    "new_heads_not_punctuation": "passed",
+    "single_root_no_cycles": "passed",
+    "original_annotations_preserved": true
+  },
+  "interpretation": "Scope compatibility is distinct from head-direction agreement. No overall guideline accuracy or independent linguistic gold accuracy is claimed. Counts overlap and must not be added.",
+  "examples": [
+    {
+      "id": "auxiliary",
+      "source_sent_id": "303002.fid.utf8-s00031",
+      "sent_id": "penn-train-s332",
+      "split": "train",
+      "text": "IMF 총재는 전통적으로 유럽인사가 맡아왔다.",
+      "tokens": [
+        {
+          "id": 5,
+          "form": "맡아",
+          "original_head": 0,
+          "revised_head": 6,
+          "guide_projection_head": 0
+        },
+        {
+          "id": 6,
+          "form": "왔다",
+          "original_head": 5,
+          "revised_head": 0,
+          "guide_projection_head": 5
+        }
+      ],
+      "evidence": {
+        "constituency": [
+          {
+            "source": "harmonised",
+            "domain": "VP",
+            "span": [
+              5,
+              6
+            ],
+            "quotation_branch": ""
+          },
+          {
+            "source": "original_penn",
+            "domain": "VP",
+            "span": [
+              5,
+              6
+            ],
+            "quotation_branch": ""
+          }
+        ],
+        "dictionary": [
+          {
+            "lemma": "맡다",
+            "statuses": [
+              "entry_with_frames"
+            ],
+            "candidate_count": 3,
+            "example_frame_candidates": [
+              {
+                "frame_id": "vv:맡다:1.1.1.1",
+                "pattern": "X=N0-이 Y=N1-을 V"
+              },
+              {
+                "frame_id": "vv:맡다:2.1.1.1",
+                "pattern": "X=N0-이 Npr1-을 V"
+              }
+            ]
+          },
+          {
+            "lemma": "오다",
+            "statuses": [
+              "entry_with_frames"
+            ],
+            "candidate_count": 21,
+            "example_frame_candidates": [
+              {
+                "frame_id": "vv:오다:1.1.1.1",
+                "pattern": "X=N0-이 V"
+              },
+              {
+                "frame_id": "vv:오다:1.10.1.1",
+                "pattern": "X=N0-이 Z=S2-러 Y=N1-에|에게|로|에게로 V"
+              }
+            ]
+          }
+        ],
+        "recorded_reasons": []
+      },
+      "original_argument_scopes": [
+        {
+          "domain": "NP-OBJ-1",
+          "span": [
+            1,
+            2
+          ],
+          "licensed_predicates": [
+            5
+          ]
+        },
+        {
+          "domain": "NP-ADV",
+          "span": [
+            3,
+            3
+          ],
+          "licensed_predicates": [
+            5
+          ]
+        },
+        {
+          "domain": "NP-SBJ",
+          "span": [
+            4,
+            4
+          ],
+          "licensed_predicates": [
+            5
+          ]
+        }
+      ],
+      "comparison_graph_single_root_acyclic": true
+    },
+    {
+      "id": "nominal-coordination",
+      "source_sent_id": "302005.fid.utf8-s00004",
+      "sent_id": "penn-train-s224",
+      "split": "train",
+      "text": "법무장관 및 재무, 공보장관은 유임됐다.",
+      "tokens": [
+        {
+          "id": 1,
+          "form": "법무장관",
+          "original_head": 3,
+          "revised_head": 3,
+          "guide_projection_head": 6
+        },
+        {
+          "id": 3,
+          "form": "재무",
+          "original_head": 5,
+          "revised_head": 5,
+          "guide_projection_head": 1
+        },
+        {
+          "id": 5,
+          "form": "공보장관은",
+          "original_head": 6,
+          "revised_head": 6,
+          "guide_projection_head": 1
+        }
+      ],
+      "evidence": {
+        "constituency": [],
+        "dictionary": [
+          {
+            "lemma": "유임되다",
+            "statuses": [
+              "entry_with_frames"
+            ],
+            "candidate_count": 2,
+            "example_frame_candidates": [
+              {
+                "frame_id": "vv:유임되다:1.1.1.1",
+                "pattern": "X=N0-이 V"
+              },
+              {
+                "frame_id": "vv:유임되다:1.1.2.1",
+                "pattern": "X=N0-이 Y=N1-에|로 V"
+              }
+            ]
+          }
+        ],
+        "recorded_reasons": []
+      },
+      "original_argument_scopes": [
+        {
+          "domain": "NP-SBJ",
+          "span": [
+            1,
+            5
+          ],
+          "licensed_predicates": [
+            6
+          ]
+        }
+      ],
+      "comparison_graph_single_root_acyclic": true
+    },
+    {
+      "id": "verbal-coordination",
+      "source_sent_id": "306003.fid.utf8-s00020",
+      "sent_id": "penn-train-s759",
+      "split": "train",
+      "text": "코스닥시장이 지난 주말의 약세를 극복하고 오름세로 돌아섰다.",
+      "tokens": [
+        {
+          "id": 5,
+          "form": "극복하고",
+          "original_head": 7,
+          "revised_head": 7,
+          "guide_projection_head": 0
+        },
+        {
+          "id": 7,
+          "form": "돌아섰다",
+          "original_head": 0,
+          "revised_head": 0,
+          "guide_projection_head": 5
+        }
+      ],
+      "evidence": {
+        "constituency": [],
+        "dictionary": [
+          {
+            "lemma": "극복하다",
+            "statuses": [
+              "entry_with_frames"
+            ],
+            "candidate_count": 1,
+            "example_frame_candidates": [
+              {
+                "frame_id": "vv:극복하다:1.1.1.1",
+                "pattern": "X=N0-이 Y=N1-을 V"
+              }
+            ]
+          },
+          {
+            "lemma": "돌아서다",
+            "statuses": [
+              "entry_with_frames"
+            ],
+            "candidate_count": 7,
+            "example_frame_candidates": [
+              {
+                "frame_id": "vv:돌아서다:1.1.1.1",
+                "pattern": "X=N0-이 Y=N1-에서 V"
+              },
+              {
+                "frame_id": "vv:돌아서다:1.2.1.1",
+                "pattern": "X=N0-이 Z=N2-에서 Y=N1-로 V"
+              }
+            ]
+          }
+        ],
+        "recorded_reasons": []
+      },
+      "original_argument_scopes": [
+        {
+          "domain": "NP-SBJ",
+          "span": [
+            1,
+            1
+          ],
+          "licensed_predicates": [
+            5,
+            7
+          ]
+        },
+        {
+          "domain": "NP-OBJ",
+          "span": [
+            2,
+            4
+          ],
+          "licensed_predicates": [
+            5
+          ]
+        },
+        {
+          "domain": "NP-COMP",
+          "span": [
+            6,
+            6
+          ],
+          "licensed_predicates": [
+            7
+          ]
+        }
+      ],
+      "comparison_graph_single_root_acyclic": true
+    },
+    {
+      "id": "clausal-quotation",
+      "source_sent_id": "302002.fid.utf8-s00014",
+      "sent_id": "penn-train-s68",
+      "split": "train",
+      "text": "북한당국은 농민시장과 관련, \"사회주의 계획경제의 필요악으로 인식하고 있다\"고 보고서는 설명했다.",
+      "tokens": [
+        {
+          "id": 10,
+          "form": "있다",
+          "original_head": 9,
+          "revised_head": 12,
+          "guide_projection_head": 14
+        },
+        {
+          "id": 12,
+          "form": "고",
+          "original_head": 9,
+          "revised_head": 14,
+          "guide_projection_head": 10
+        }
+      ],
+      "evidence": {
+        "constituency": [
+          {
+            "source": "harmonised",
+            "domain": "S",
+            "span": [
+              1,
+              15
+            ],
+            "quotation_branch": "S-COMP"
+          },
+          {
+            "source": "harmonised",
+            "domain": "VP",
+            "span": [
+              5,
+              12
+            ],
+            "quotation_branch": ""
+          },
+          {
+            "source": "original_penn",
+            "domain": "S",
+            "span": [
+              1,
+              15
+            ],
+            "quotation_branch": "S-COMP-1"
+          },
+          {
+            "source": "original_penn",
+            "domain": "VP",
+            "span": [
+              5,
+              12
+            ],
+            "quotation_branch": ""
+          }
+        ],
+        "dictionary": [
+          {
+            "lemma": "설명하다",
+            "statuses": [
+              "entry_with_frames"
+            ],
+            "candidate_count": 2,
+            "example_frame_candidates": [
+              {
+                "frame_id": "vv:설명하다:1.1.1.1",
+                "pattern": "X=N0-이 Z=N2-에게 Y=N1-을|에대해 V"
+              },
+              {
+                "frame_id": "vv:설명하다:1.1.2.1",
+                "pattern": "X=N0-이 Z=N2-에게 Y=S1-고 V"
+              }
+            ]
+          },
+          {
+            "lemma": "있다",
+            "statuses": [
+              "entry_with_frames"
+            ],
+            "candidate_count": 27,
+            "example_frame_candidates": [
+              {
+                "frame_id": "va:있다:1.1.1.1",
+                "pattern": "X=N0-이 A"
+              },
+              {
+                "frame_id": "va:있다:1.10.1.1",
+                "pattern": "Y=N1-에|에게|이 X=N0-이 A"
+              }
+            ]
+          }
+        ],
+        "recorded_reasons": []
+      },
+      "original_argument_scopes": [
+        {
+          "domain": "NP-SBJ",
+          "span": [
+            1,
+            1
+          ],
+          "licensed_predicates": [
+            3,
+            9
+          ]
+        },
+        {
+          "domain": "VP",
+          "span": [
+            2,
+            3
+          ],
+          "licensed_predicates": [
+            9
+          ]
+        },
+        {
+          "domain": "NP-ADV",
+          "span": [
+            6,
+            8
+          ],
+          "licensed_predicates": [
+            9
+          ]
+        },
+        {
+          "domain": "S-COMP-1",
+          "span": [
+            1,
+            12
+          ],
+          "licensed_predicates": [
+            14
+          ]
+        },
+        {
+          "domain": "NP-SBJ",
+          "span": [
+            13,
+            13
+          ],
+          "licensed_predicates": [
+            14
+          ]
+        }
+      ],
+      "comparison_graph_single_root_acyclic": true
+    },
+    {
+      "id": "nominal-content",
+      "source_sent_id": "317006.fid.utf8-s00029",
+      "sent_id": "penn-train-s3344",
+      "split": "train",
+      "text": "스티브 김은 \"새 벤처사가 금명간 설립될 것\"이라며 \"마무리 작업을 위해 곧 서울을 방문할 계획\"이라고 밝혔다.",
+      "tokens": [
+        {
+          "id": 18,
+          "form": "계획",
+          "original_head": 21,
+          "revised_head": 20,
+          "guide_projection_head": 21
+        },
+        {
+          "id": 20,
+          "form": "이라고",
+          "original_head": 18,
+          "revised_head": 21,
+          "guide_projection_head": 18
+        }
+      ],
+      "evidence": {
+        "constituency": [
+          {
+            "source": "harmonised",
+            "domain": "NP-COMP",
+            "span": [
+              11,
+              20
+            ],
+            "quotation_branch": ""
+          },
+          {
+            "source": "harmonised",
+            "domain": "VP",
+            "span": [
+              11,
+              21
+            ],
+            "quotation_branch": "NP-COMP"
+          },
+          {
+            "source": "original_penn",
+            "domain": "NP-COMP",
+            "span": [
+              11,
+              20
+            ],
+            "quotation_branch": ""
+          },
+          {
+            "source": "original_penn",
+            "domain": "VP",
+            "span": [
+              11,
+              21
+            ],
+            "quotation_branch": "NP-COMP"
+          }
+        ],
+        "dictionary": [
+          {
+            "lemma": "밝히다",
+            "statuses": [
+              "entry_with_frames"
+            ],
+            "candidate_count": 10,
+            "example_frame_candidates": [
+              {
+                "frame_id": "vv:밝히다:1.1.1.1",
+                "pattern": "X=N0-이 Y=N1-을 V"
+              },
+              {
+                "frame_id": "vv:밝히다:1.1.2.1",
+                "pattern": "X=N0-이 Z=N2-로 Y=N1-을 V"
+              }
+            ]
+          },
+          {
+            "lemma": "이다",
+            "statuses": [
+              "entry_with_frames"
+            ],
+            "candidate_count": 26,
+            "example_frame_candidates": [
+              {
+                "frame_id": "va:이다:1.1.1.1",
+                "pattern": "X=N0-이 Y=N1 A"
+              },
+              {
+                "frame_id": "va:이다:1.2.1.1",
+                "pattern": "X=N0-이 Y=N1 A"
+              }
+            ]
+          }
+        ],
+        "recorded_reasons": [
+          "원본의 명사성 투사 안에 있는 명사 술어의 내용 인용이다. 원본 범주와 내부 논항은 보존하고 외부 핵 → 분리 인용 표지 → 내부 명사 술어 핵의 HEAD 연결을 적용한다."
+        ]
+      },
+      "original_argument_scopes": [
+        {
+          "domain": "NP-SBJ",
+          "span": [
+            4,
+            5
+          ],
+          "licensed_predicates": [
+            7,
+            10
+          ]
+        },
+        {
+          "domain": "NP-ADV",
+          "span": [
+            6,
+            6
+          ],
+          "licensed_predicates": [
+            7
+          ]
+        },
+        {
+          "domain": "NP-OBJ",
+          "span": [
+            12,
+            13
+          ],
+          "licensed_predicates": [
+            14
+          ]
+        },
+        {
+          "domain": "VP",
+          "span": [
+            12,
+            14
+          ],
+          "licensed_predicates": [
+            17
+          ]
+        },
+        {
+          "domain": "ADVP",
+          "span": [
+            15,
+            15
+          ],
+          "licensed_predicates": [
+            14,
+            17
+          ]
+        },
+        {
+          "domain": "NP-OBJ",
+          "span": [
+            16,
+            16
+          ],
+          "licensed_predicates": [
+            17
+          ]
+        },
+        {
+          "domain": "NP-SBJ",
+          "span": [
+            1,
+            2
+          ],
+          "licensed_predicates": [
+            7,
+            10,
+            21
+          ]
+        },
+        {
+          "domain": "S",
+          "span": [
+            3,
+            10
+          ],
+          "licensed_predicates": [
+            21
+          ]
+        },
+        {
+          "domain": "NP-COMP",
+          "span": [
+            11,
+            20
+          ],
+          "licensed_predicates": [
+            21
+          ]
+        }
+      ],
+      "comparison_graph_single_root_acyclic": true
+    },
+    {
+      "id": "nominal-complement",
+      "source_sent_id": "307000.fid.utf8-s00013",
+      "sent_id": "penn-test-s279",
+      "split": "test",
+      "text": "이란 국가안보최고위원회는 벨기에가 \"이란 혁명과 정부의 기둥인 라프산자니를 공격하고있다\"고 \"격렬히 규탄\" 했으며 의회에서도 보수파와 온건파가 한 목소리로 이번 사건을 \"음모\"라고 규정하고 단교까지 위협하는 등 크게 반발하고 있다.",
+      "tokens": [
+        {
+          "id": 27,
+          "form": "음모",
+          "original_head": 30,
+          "revised_head": 29,
+          "guide_projection_head": 30
+        },
+        {
+          "id": 29,
+          "form": "라고",
+          "original_head": 27,
+          "revised_head": 30,
+          "guide_projection_head": 27
+        }
+      ],
+      "evidence": {
+        "constituency": [
+          {
+            "source": "harmonised",
+            "domain": "NP-COMP",
+            "span": [
+              26,
+              29
+            ],
+            "quotation_branch": ""
+          },
+          {
+            "source": "harmonised",
+            "domain": "VP",
+            "span": [],
+            "quotation_branch": "NP-COMP"
+          },
+          {
+            "source": "harmonised",
+            "domain": "VP",
+            "span": [
+              24,
+              30
+            ],
+            "quotation_branch": "NP-COMP"
+          },
+          {
+            "source": "original_penn",
+            "domain": "NP-COMP",
+            "span": [
+              26,
+              29
+            ],
+            "quotation_branch": ""
+          },
+          {
+            "source": "original_penn",
+            "domain": "VP",
+            "span": [],
+            "quotation_branch": "NP-COMP"
+          },
+          {
+            "source": "original_penn",
+            "domain": "VP",
+            "span": [
+              24,
+              30
+            ],
+            "quotation_branch": "NP-COMP"
+          }
+        ],
+        "dictionary": [
+          {
+            "lemma": "규정하다",
+            "statuses": [
+              "entry_with_frames"
+            ],
+            "candidate_count": 3,
+            "example_frame_candidates": [
+              {
+                "frame_id": "vv:규정하다:1.1.1.1",
+                "pattern": "X=N0-이 Y=N1-을|에대해 V"
+              },
+              {
+                "frame_id": "vv:규정하다:1.2.1.1",
+                "pattern": "X=N0-이 Y=N1-을|에대해 Z=N2-로 V"
+              }
+            ]
+          },
+          {
+            "lemma": "이다",
+            "statuses": [
+              "entry_with_frames"
+            ],
+            "candidate_count": 26,
+            "example_frame_candidates": [
+              {
+                "frame_id": "va:이다:1.1.1.1",
+                "pattern": "X=N0-이 Y=N1 A"
+              },
+              {
+                "frame_id": "va:이다:1.2.1.1",
+                "pattern": "X=N0-이 Y=N1 A"
+              }
+            ]
+          }
+        ],
+        "recorded_reasons": [
+          "원본의 NP-COMP가 명명·평가 내용을 외부 술어에 연결한다. 명사 보어의 범주와 내부 구조는 보존하고 외부 술어 → 분리 인용 표지 → 명사 보어 핵을 적용한다. 사전 문형 후보를 단일 어의·보어 문형의 확정으로 취급하지 않는다."
+        ]
+      },
+      "original_argument_scopes": [
+        {
+          "domain": "NP-OBJ",
+          "span": [
+            5,
+            9
+          ],
+          "licensed_predicates": [
+            10
+          ]
+        },
+        {
+          "domain": "NP-SBJ",
+          "span": [
+            1,
+            2
+          ],
+          "licensed_predicates": [
+            18
+          ]
+        },
+        {
+          "domain": "S-COMP",
+          "span": [
+            3,
+            13
+          ],
+          "licensed_predicates": [
+            18
+          ]
+        },
+        {
+          "domain": "ADVP",
+          "span": [
+            15,
+            15
+          ],
+          "licensed_predicates": [
+            18
+          ]
+        },
+        {
+          "domain": "NP-OBJ-LV",
+          "span": [
+            16,
+            16
+          ],
+          "licensed_predicates": [
+            18
+          ]
+        },
+        {
+          "domain": "NP-SBJ",
+          "span": [
+            20,
+            21
+          ],
+          "licensed_predicates": [
+            30,
+            32
+          ]
+        },
+        {
+          "domain": "NP-ADV",
+          "span": [
+            22,
+            23
+          ],
+          "licensed_predicates": [
+            30
+          ]
+        },
+        {
+          "domain": "NP-OBJ",
+          "span": [
+            24,
+            25
+          ],
+          "licensed_predicates": [
+            30
+          ]
+        },
+        {
+          "domain": "NP-COMP",
+          "span": [
+            26,
+            29
+          ],
+          "licensed_predicates": [
+            30
+          ]
+        },
+        {
+          "domain": "NP-OBJ",
+          "span": [
+            31,
+            31
+          ],
+          "licensed_predicates": [
+            32
+          ]
+        },
+        {
+          "domain": "NP-SBJ",
+          "span": [
+            19,
+            19
+          ],
+          "licensed_predicates": [
+            35
+          ]
+        },
+        {
+          "domain": "NP-ADV",
+          "span": [
+            20,
+            33
+          ],
+          "licensed_predicates": [
+            35
+          ]
+        },
+        {
+          "domain": "ADVP",
+          "span": [
+            34,
+            34
+          ],
+          "licensed_predicates": [
+            35
+          ]
+        }
+      ],
+      "comparison_graph_single_root_acyclic": true
+    },
+    {
+      "id": "name-modifier",
+      "source_sent_id": "303006.fid.utf8-s00030",
+      "sent_id": "penn-train-s512",
+      "split": "train",
+      "text": "미국 로스앤젤레스 경찰은 야후, 아마존 등 유명 인터넷 사이트의 해킹 용의자 중 하나로 지목된 `쿨리오'라는 인터넷 이름을 사용하는 10 대 해커를 신문했다고 2 일 밝혔다.",
+      "tokens": [
+        {
+          "id": 17,
+          "form": "쿨리오",
+          "original_head": 21,
+          "revised_head": 19,
+          "guide_projection_head": 21
+        },
+        {
+          "id": 19,
+          "form": "라는",
+          "original_head": 17,
+          "revised_head": 21,
+          "guide_projection_head": 17
+        }
+      ],
+      "evidence": {
+        "constituency": [
+          {
+            "source": "harmonised",
+            "domain": "NP",
+            "span": [
+              16,
+              19
+            ],
+            "quotation_branch": ""
+          },
+          {
+            "source": "harmonised",
+            "domain": "NP-OBJ",
+            "span": [
+              16,
+              21
+            ],
+            "quotation_branch": "NP"
+          },
+          {
+            "source": "original_penn",
+            "domain": "NP",
+            "span": [
+              16,
+              19
+            ],
+            "quotation_branch": ""
+          },
+          {
+            "source": "original_penn",
+            "domain": "NP-OBJ",
+            "span": [
+              16,
+              21
+            ],
+            "quotation_branch": "NP"
+          }
+        ],
+        "dictionary": [
+          {
+            "lemma": "사용하다",
+            "statuses": [
+              "entry_with_frames"
+            ],
+            "candidate_count": 1,
+            "example_frame_candidates": [
+              {
+                "frame_id": "vv:사용하다:1.1.1.1",
+                "pattern": "X=N0-이 Z=N2-에 Y=N1-을 V"
+              }
+            ]
+          }
+        ],
+        "recorded_reasons": [
+          "원본과 통합 구구조에서 이름·제목·인용 표현의 NP가 후행 명사구를 수식한다. 외부 명사 핵 → 분리 인용 표지 → 인용 표현의 원래 내부 핵을 적용하며 명사구 구조·수식 범위·괄호 삽입구와 품사는 보존한다."
+        ]
+      },
+      "original_argument_scopes": [
+        {
+          "domain": "NP-COMP",
+          "span": [
+            4,
+            14
+          ],
+          "licensed_predicates": [
+            15
+          ]
+        },
+        {
+          "domain": "NP",
+          "span": [
+            23,
+            25
+          ],
+          "licensed_predicates": [
+            15,
+            22
+          ]
+        },
+        {
+          "domain": "NP-OBJ",
+          "span": [
+            16,
+            21
+          ],
+          "licensed_predicates": [
+            22
+          ]
+        },
+        {
+          "domain": "NP-OBJ",
+          "span": [
+            4,
+            25
+          ],
+          "licensed_predicates": [
+            26
+          ]
+        },
+        {
+          "domain": "NP-SBJ",
+          "span": [
+            1,
+            3
+          ],
+          "licensed_predicates": [
+            29
+          ]
+        },
+        {
+          "domain": "S-COMP",
+          "span": [
+            4,
+            26
+          ],
+          "licensed_predicates": [
+            29
+          ]
+        },
+        {
+          "domain": "NP-ADV",
+          "span": [
+            27,
+            28
+          ],
+          "licensed_predicates": [
+            29
+          ]
+        }
+      ],
+      "comparison_graph_single_root_acyclic": true
+    },
+    {
+      "id": "enumeration-comma",
+      "source_sent_id": "302005.fid.utf8-s00004",
+      "sent_id": "penn-train-s224",
+      "split": "train",
+      "text": "법무장관 및 재무, 공보장관은 유임됐다.",
+      "tokens": [
+        {
+          "id": 4,
+          "form": ",",
+          "original_head": 3,
+          "revised_head": 3,
+          "guide_projection_head": 5
+        }
+      ],
+      "evidence": {
+        "constituency": [],
+        "dictionary": [
+          {
+            "lemma": "유임되다",
+            "statuses": [
+              "entry_with_frames"
+            ],
+            "candidate_count": 2,
+            "example_frame_candidates": [
+              {
+                "frame_id": "vv:유임되다:1.1.1.1",
+                "pattern": "X=N0-이 V"
+              },
+              {
+                "frame_id": "vv:유임되다:1.1.2.1",
+                "pattern": "X=N0-이 Y=N1-에|로 V"
+              }
+            ]
+          }
+        ],
+        "recorded_reasons": []
+      },
+      "original_argument_scopes": [
+        {
+          "domain": "NP-SBJ",
+          "span": [
+            1,
+            5
+          ],
+          "licensed_predicates": [
+            6
+          ]
+        }
+      ],
+      "comparison_graph_single_root_acyclic": true
+    }
+  ]
+}

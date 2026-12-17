@@ -56,3 +56,24 @@
 - `validation.json`: 원본 보존·구조 및 지적 사례의 검증 결과.
 
 문서 생성기는 실제 7열·11열의 차이를 `head-changes.jsonl`과 완전히 대조합니다. 그 차이를 한 번씩 분류해 [HEAD_CHANGES.md](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md), 웹 문서, SVG와 유형별 JSON을 생성합니다. 검사한 구성 수나 규칙 중간 적용 횟수는 변경 건수로 사용하지 않습니다.
+
+## 공개 지침과의 비교 문서
+
+공개 [한국어 UD 지침](https://jungyeul.github.io/k-ud-deprel/)의 HTML을 `K_UD_GUIDE_HTML` 디렉터리에 저장한 뒤 비교 검사를 실행합니다. 아래 예시는 사이트의 공개 정의를 가져옵니다. 원자료·사전과 이 HTML 디렉터리는 Git에 포함하지 않습니다.
+
+```sh
+export K_UD_GUIDE_HTML="input/k-ud-guide"
+mkdir -p "$K_UD_GUIDE_HTML"
+for relation in aux conj mark punct case cop cc nsubj obj ccomp xcomp root flat; do
+  curl --fail --location --silent --show-error \
+    "https://jungyeul.github.io/k-ud-deprel/$relation.html" \
+    --output "$K_UD_GUIDE_HTML/$relation.html"
+done
+python3 scripts/audit_guideline_heads.py \
+  --result output/penn-dependency-heads --guide "$K_UD_GUIDE_HTML"
+python3 scripts/build_site.py --result output/penn-dependency-heads
+```
+
+[비교 웹 문서](https://jungyeul.github.io/LDC2023T05-revised/guideline-comparison.html)와 [비교 GitHub 문서](https://github.com/jungyeul/LDC2023T05-revised/blob/main/GUIDELINE_COMPARISON.md)는 `reports/guideline-comparison.json`의 검사 결과와 실제 자료에서 생성됩니다. 보고서는 참조한 공개 정의와 예문의 실제 HEAD·설명용 비교 HEAD를 구별해 보존합니다. 공개 기본 정의가 달라지면 해당 차이 설명도 다시 검토해야 합니다.
+
+비교안은 코퍼스에 기록하지 않습니다. 각 그림에 사용된 비교안과 현재 그래프의 단일 루트·순환 부재를 검사하고, 현재 HEAD는 실제 11열과 대조합니다. 기존 DEPREL·DEPS는 그대로 둡니다.

@@ -26,6 +26,8 @@ Penn Korean 의존구조 **112파일·5,010문장·132,041토큰**의 원래 HEA
 - [유형별 GitHub 문서](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md)
 - [유형별 웹 문서](https://jungyeul.github.io/LDC2023T05-revised/changes.html)
 - [개요 웹 페이지](https://jungyeul.github.io/LDC2023T05-revised/)
+- [공개 UD 지침과의 비교 웹 문서](https://jungyeul.github.io/LDC2023T05-revised/guideline-comparison.html)
+- [지침 비교 GitHub 문서](https://github.com/jungyeul/LDC2023T05-revised/blob/main/GUIDELINE_COMPARISON.md)
 - [입력·출력 형식과 재현](https://github.com/jungyeul/LDC2023T05-revised/blob/main/INPUTS.md)
 - [집계 JSON](reports/head-change-summary.json)
 - [검증 JSON](reports/validation.json)
@@ -47,6 +49,8 @@ python3 scripts/validate_penn_dependency_heads.py \
   --source "$PENN_UD" --harmonised "$PENN_HARMONISED" \
   --propbank "$PENN_PROPBANK" --dictionary "$SEJONG_DICTIONARY" \
   --penn-trees "$PENN_ORIGINAL_TREES" --output output/penn-dependency-heads
+python3 scripts/audit_guideline_heads.py \
+  --result output/penn-dependency-heads --guide "$K_UD_GUIDE_HTML"
 python3 scripts/build_site.py --result output/penn-dependency-heads
 ```
 

@@ -1,15 +1,17 @@
 #!/usr/bin/env python3
 """Compare HEAD conventions with the published Korean UD guide, without relabelling.
 
-This audit separates scope checks from unresolved head-direction choices. It does
-not treat old DEPREL values as labels for revised arcs or report a gold accuracy.
+This audit documents deliberate head-direction choices separately from scope
+agreement. It does not relabel DEPREL or claim an independent gold accuracy.
 """
 import argparse
 import collections
 import json
+import sqlite3
 from html.parser import HTMLParser
 from pathlib import Path
 from corpus_io import blocks
+from build_site import evidence_for
 
 BASE = 'https://jungyeul.github.io/k-ud-deprel/'
 
@@ -31,6 +33,75 @@ class Definition(HTMLParser):
     def handle_data(self, text):
         if self.active:
             self.parts.append(text)
+
+
+def check_graph(heads, sid):
+    assert sum(x == 0 for x in heads.values()) == 1, (sid, 'root_count')
+    for i in heads:
+        seen = set()
+        while i:
+            assert i in heads and i not in seen, (sid, 'cycle_or_range')
+            seen.add(i)
+            i = heads[i]
+
+
+def comparison_examples(sentences, evidence, by_sentence, db):
+    # id, sentence, compared token IDs, hypothetical guide HEADs, actual HEADs.
+    specs = [
+        ('auxiliary', '303002.fid.utf8-s00031', [5, 6], {5: 0, 6: 5}, {5: 6, 6: 0}),
+        ('nominal-coordination', '302005.fid.utf8-s00004', [1, 3, 5], {1: 6, 3: 1, 5: 1}, {1: 3, 3: 5, 5: 6}),
+        ('verbal-coordination', '306003.fid.utf8-s00020', [5, 7], {5: 0, 7: 5}, {5: 7, 7: 0}),
+        ('clausal-quotation', '302002.fid.utf8-s00014', [10, 12], {10: 14, 12: 10}, {10: 12, 12: 14}),
+        ('nominal-content', '317006.fid.utf8-s00029', [18, 20], {18: 21, 20: 18}, {18: 20, 20: 21}),
+        ('nominal-complement', '307000.fid.utf8-s00013', [27, 29], {27: 30, 29: 27}, {27: 29, 29: 30}),
+        ('name-modifier', '303006.fid.utf8-s00030', [17, 19], {17: 21, 19: 17}, {17: 19, 19: 21}),
+        ('enumeration-comma', '302005.fid.utf8-s00004', [4], {4: 5}, {4: 3}),
+    ]
+    result = []
+    for case_id, sid, focus, projection, expected in specs:
+        h, rows = sentences[sid]
+        current = {int(r[0]): int(r[10]) for r in rows}
+        assert {i: current[i] for i in focus} == expected, ('comparison_example_changed', case_id)
+        projected = {**current, **projection}
+        check_graph(current, sid)
+        check_graph(projected, sid)
+        chosen = [e for e in by_sentence[sid] if e['token_id'] in focus]
+        ev = evidence_for(chosen, db)
+        # Unchanged coordination is evidence for a convention, not a HEAD edit.
+        roles = evidence[sid]['propbank_roles']
+        if not ev['dictionary']:
+            lookups = {}
+            for role in roles:
+                for lemma in role.get('dictionary_lemmas', []):
+                    value = lookups.setdefault(lemma, {'ids': set(), 'statuses': set()})
+                    value['ids'].update(role.get('candidate_frame_ids', []))
+                    value['statuses'].update(role.get('dictionary_status', []))
+            for lemma, value in sorted(lookups.items()):
+                frames = []
+                for frame_id in sorted(value['ids'])[:2]:
+                    row = db.execute('SELECT frame_id,pattern FROM frames WHERE frame_id=?', (frame_id,)).fetchone()
+                    if row:
+                        frames.append({'frame_id': row[0], 'pattern': row[1]})
+                ev['dictionary'].append({'lemma': lemma, 'statuses': sorted(value['statuses']),
+                                         'candidate_count': len(value['ids']), 'example_frame_candidates': frames})
+        role_scopes = []
+        for role in roles:
+            witness = role.get('constituency', {}).get('original_penn', {})
+            domain = witness.get('argument_category')
+            span = witness.get('argument_span')
+            if domain and span:
+                value = {'domain': domain, 'span': span, 'licensed_predicates': witness.get('licensed_predicates', [])}
+                if value not in role_scopes:
+                    role_scopes.append(value)
+        result.append({'id': case_id, 'source_sent_id': sid, 'sent_id': h['sent_id'],
+                       'split': h['split'], 'text': h['text'],
+                       'tokens': [{'id': i, 'form': rows[i - 1][1],
+                                   'original_head': int(rows[i - 1][6]),
+                                   'revised_head': current[i],
+                                   'guide_projection_head': projected[i]} for i in focus],
+                       'evidence': ev, 'original_argument_scopes': role_scopes,
+                       'comparison_graph_single_root_acyclic': True})
+    return result
 
 
 def main(result, guide, out):
@@ -121,21 +192,26 @@ def main(result, guide, out):
         parser.feed((guide / (name + '.html')).read_text())
         sources.append({'page': name, 'url': BASE + name + '.html',
                         'definition': ''.join(parser.parts).strip()})
-    examples = []
-    for sid, token_ids, issue in [
-        ('302002.fid.utf8-s00014', [5, 9, 10, 11, 12], 'auxiliary_and_quote_head'),
-        ('302005.fid.utf8-s00004', [1, 2, 3, 4, 5], 'coordination_and_protected_comma')]:
-        h, rows = sentences[sid]
-        examples.append({'source_sent_id': sid, 'text': h['text'], 'issue': issue,
-                         'tokens': [{'id': i, 'form': rows[i - 1][1],
-                                     'original_head': int(rows[i - 1][6]),
-                                     'revised_head': int(rows[i - 1][10])}
-                                    for i in token_ids]})
+    # Comparison projections exist only in this report and the diagrams. They
+    # are not corpus annotations and change only the illustrated convention.
+    definitions = {x['page']: x['definition'] for x in sources}
+    for key, words in {'aux': ['기능어', '주술어'],
+                       'conj': ['첫 번째', '핵'],
+                       'mark': ['기능어', '술어'],
+                       'punct': ['구문 구조', '핵']}.items():
+        assert all(w in definitions[key] for w in words), ('guide_definition_changed', key)
+    by_sentence = collections.defaultdict(list)
+    for edit in edits:
+        by_sentence[edit['sent_id']].append(edit)
+    db = sqlite3.connect('file:' + str(result / 'sejong-valency-with-penn-dependency-examples.sqlite') + '?mode=ro', uri=True)
+    examples = comparison_examples(sentences, evidence, by_sentence, db)
+    db.close()
     report = {
-        'status': 'head_policy_choice_pending',
-        'scope': 'All revised HEADs plus recorded auxiliary, coordination, quotation and terminal-punctuation scopes; no DEPREL reassignment.',
+        'status': 'documented_head_convention_differences',
+        'scope': 'Read-only comparison of final HEADs and recorded construction scopes with the published guide; no HEAD, DEPREL, token or dictionary changes.',
         'counts': dict(counts), 'revised_head_rule_counts': dict(rules),
         'guide_pages': sources,
+        'comparison_projection_policy': 'Hypothetical local projections of guide principles, not guide gold annotations. Unillustrated final HEADs are held fixed; all projected graphs are checked for a single root and absence of cycles.',
         'direction_conflicts': [
             {'construction': 'auxiliary', 'guide_default': 'lexical_predicate_head',
              'current': 'last_auxiliary_head',
@@ -163,7 +239,7 @@ def main(result, guide, out):
         'interpretation': 'Scope compatibility is distinct from head-direction agreement. No overall guideline accuracy or independent linguistic gold accuracy is claimed. Counts overlap and must not be added.',
         'examples': examples}
     out.mkdir(parents=True, exist_ok=True)
-    (out / 'guideline-alignment.json').write_text(
+    (out / 'guideline-comparison.json').write_text(
         json.dumps(report, ensure_ascii=False, indent=2) + '\n')
     print(json.dumps({'status': report['status'], 'counts': report['counts']},
                      ensure_ascii=False, indent=2))
