@@ -7,10 +7,49 @@ import json
 import re
 import sqlite3
 from pathlib import Path
+from urllib.parse import urlsplit, urlunsplit
 from corpus_io import blocks
 from revise_penn_dependency_heads import QUOTATION_PAIRS, nonquoting_apostrophes
 
 ROOT = Path(__file__).resolve().parents[1]
+
+PAGES_BASE = 'https://jungyeul.github.io/LDC2023T05-revised/'
+REPOSITORY_BASE = 'https://github.com/jungyeul/LDC2023T05-revised/blob/main/'
+
+
+def document_url(value):
+    """Use Pages for HTML and repository rendering for Markdown documents."""
+    url = urlsplit(value)
+    if url.scheme or url.netloc:
+        relative = None
+        for base in (PAGES_BASE, REPOSITORY_BASE):
+            parts = urlsplit(base)
+            if url.scheme == parts.scheme and url.netloc == parts.netloc and url.path.startswith(parts.path):
+                relative = url.path[len(parts.path):]
+                break
+        if relative is None:
+            return value
+    else:
+        relative = url.path
+    suffix = Path(relative).suffix.lower()
+    if suffix == '.html':
+        target = urlsplit(PAGES_BASE + ('' if relative == 'index.html' else relative))
+    elif suffix == '.md':
+        target = urlsplit(REPOSITORY_BASE + relative)
+    else:
+        return value
+    return urlunsplit((target.scheme, target.netloc, target.path, url.query, url.fragment))
+
+
+def html_document_links(text):
+    return re.sub(r'(\bhref=")([^"]*)(")',
+                  lambda m: m[1] + html.escape(document_url(html.unescape(m[2])), quote=True) + m[3], text)
+
+
+def markdown_document_links(text):
+    return re.sub(r'(?<!!)(\[[^\]\n]*\]\()([^\s)]+)(\))',
+                  lambda m: m[1] + document_url(m[2]) + m[3], text)
+
 GROUPS = [
     ('auxiliary', '보조용언 복합체', '본용언과 보조용언의 내부 연결 및 복합체의 외부 핵을 조정합니다. 본용언 자체의 논항은 해당 어휘적 지배 범위에 둡니다.'),
     ('quotative', '인용 표지와 내부 핵', '분리된 인용 표지가 외부 핵과 인용 내부 핵을 연결합니다. 절 인용, 명사 보어, 이름 수식의 범주는 각각 유지합니다.'),
@@ -225,8 +264,8 @@ def render_case(case, out):
 
 
 def page(out, name, title, content):
-    (out/name).write_text('''<!doctype html>
-<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'''+esc(title)+'''</title><link rel="stylesheet" href="style.css"></head><body><header><nav class="shell"><a class="brand" href="index.html">Penn Korean HEAD 변경</a><div><a href="index.html">개요</a><a href="changes.html">유형별 설명과 예문</a><a href="https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md">GitHub 문서</a><a href="https://github.com/jungyeul/LDC2023T05-revised/blob/main/INPUTS.md">자료와 재현</a></div></nav></header><main class="shell">'''+content+'''</main><footer class="shell">화살표는 핵 → 의존소입니다. 정수는 원래 토큰 번호이며 ROOT₀는 문장 루트입니다.</footer></body></html>''')
+    (out/name).write_text(html_document_links('''<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'''+esc(title)+'''</title><link rel="stylesheet" href="style.css"></head><body><header><nav class="shell"><a class="brand" href="index.html">Penn Korean HEAD 변경</a><div><a href="index.html">개요</a><a href="changes.html">유형별 설명과 예문</a><a href="HEAD_CHANGES.md">GitHub 문서</a><a href="INPUTS.md">자료와 재현</a></div></nav></header><main class="shell">'''+content+'''</main><footer class="shell">화살표는 핵 → 의존소입니다. 정수는 원래 토큰 번호이며 ROOT₀는 문장 루트입니다.</footer></body></html>'''))
 
 
 def main(result, out):
@@ -287,7 +326,7 @@ def main(result, out):
     lead=f'<div class="hero"><p class="eyebrow">PENN KOREAN · ORIGINAL AND REVISED HEAD</p><h1>무엇이 달라졌는가</h1><p>최종 11열 자료에서 원래 HEAD와 수정 HEAD가 다른 토큰을 직접 대조한 유형별 설명입니다.</p></div><div class="metrics"><div><strong>{len(sentences):,}</strong><span>전체 문장</span></div><div><strong>{report["tokens"]:,}</strong><span>전체 토큰</span></div><div><strong>{len(actual):,}</strong><span>HEAD가 바뀐 토큰</span></div><div><strong>{changed_sentence_count:,}</strong><span>변경이 있는 문장</span></div></div>'
     counting='<p>원래 HEAD는 7열, 수정 HEAD는 11열입니다. 한 토큰은 최종 변경 근거에 따라 한 유형에만 들어갑니다. 문장 수는 유형 간에 겹칠 수 있습니다. 규칙 적용 횟수나 검사한 구성 수를 변경 토큰 수와 합산하지 않습니다.</p>'
     intro='<p>원본 Penn 구구조·통합 구구조·세종사전 문형과 기존 PropBank를 대조해 HEAD를 정했습니다. 원래 HEAD와 POS·DEPREL·DEPS는 보존하며, 새 HEAD에 맞춘 DEPREL 변경은 별도 작업입니다.</p>'
-    page(out,'index.html','Penn Korean HEAD 변경',lead+intro+counting+overview_table+'<p class="button-row"><a class="button" href="changes.html">유형별 설명과 실제 예문</a><a href="https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md">GitHub Markdown 문서</a></p><section><h2>자료의 범위</h2><p>112개 원래 파일을 유지합니다. 통합 Penn에 대응하는 4,990문장과 추가 보존 20문장을 구분하며, 분할은 문장 헤더에 기록합니다.</p><h2>검증</h2><p>모든 변경 토큰을 실제 7열·11열과 대조하고, 원본 주석 보존·단일 루트·순환 부재·문장부호 범위를 확인했습니다.</p><p><a href="reports/head-change-summary.json">유형별 집계 JSON</a> · <a href="reports/validation.json">전체 검증 JSON</a> · <a href="https://github.com/jungyeul/LDC2023T05-revised/blob/main/INPUTS.md">입력·출력 형식과 재현</a></p></section>')
+    page(out,'index.html','Penn Korean HEAD 변경',lead+intro+counting+overview_table+'<p class="button-row"><a class="button" href="changes.html">유형별 설명과 실제 예문</a><a href="HEAD_CHANGES.md">GitHub Markdown 문서</a></p><section><h2>자료의 범위</h2><p>112개 원래 파일을 유지합니다. 통합 Penn에 대응하는 4,990문장과 추가 보존 20문장을 구분하며, 분할은 문장 헤더에 기록합니다.</p><h2>검증</h2><p>모든 변경 토큰을 실제 7열·11열과 대조하고, 원본 주석 보존·단일 루트·순환 부재·문장부호 범위를 확인했습니다.</p><p><a href="reports/head-change-summary.json">유형별 집계 JSON</a> · <a href="reports/validation.json">전체 검증 JSON</a> · <a href="INPUTS.md">입력·출력 형식과 재현</a></p></section>')
     html_doc='<div class="hero"><h1>HEAD 변경 유형과 실제 예문</h1><p>표와 그림은 최종 자료에서 실제 HEAD가 바뀐 토큰을 보여줍니다.</p></div>'+counting+overview_table
     html_doc+='<p class="reading">화살표는 <strong>핵 → 의존소</strong>입니다. 그림은 변경 간선과 필요한 토큰을 발췌합니다. ⋯은 생략한 토큰 구간이며 정수 번호는 원본 그대로입니다. 사전 문형은 가능한 후보로 제시하며 특정 어의의 확정과 구별합니다.</p>'
     md_doc=['# Penn Korean HEAD 변경 유형과 실제 예문','',f'원래 HEAD와 최종 수정 HEAD가 다른 **{len(actual):,}개 토큰**을 **{len(groups)}개 유형·{len(TYPES)}개 세부 유형**으로 구분합니다.','', '7열과 11열이 다른 토큰만 세고, 각 토큰은 최종 근거에 따라 한 번만 분류합니다. 문장 수는 유형 간에 겹칠 수 있습니다.','',*rows_md,'','화살표는 **핵 → 의존소**입니다. 그림은 변경 간선과 필요한 토큰을 발췌하며, 정수는 원본 토큰 번호입니다. 사전 문형 후보와 특정 어의의 확정은 구별합니다.','']
@@ -304,11 +343,14 @@ def main(result, out):
         html_doc+='</section>'
     html_doc+='<section><h2>집계와 근거 파일</h2><p><a href="reports/head-change-summary.json">전체 유형별 집계</a> · <a href="reports/head-change-examples.json">표와 그림에 사용한 실제 변경</a> · <a href="reports/validation.json">검증 결과</a></p></section>'
     page(out,'changes.html','HEAD 변경 유형과 실제 예문',html_doc)
-    (out/'HEAD_CHANGES.md').write_text('\n'.join(md_doc).rstrip()+'\n')
+    (out/'HEAD_CHANGES.md').write_text(markdown_document_links('\n'.join(md_doc).rstrip()+'\n'))
     clean_cases=[{k:v for k,v in c.items() if not k.startswith('_')} for c in cases]
     (reports/'head-change-examples.json').write_text(json.dumps(clean_cases,ensure_ascii=False,indent=2)+'\n')
-    readme=['# Penn Korean HEAD 변경','',f'Penn Korean 의존구조 **{report["files"]}파일·{len(sentences):,}문장·{report["tokens"]:,}토큰**의 원래 HEAD와 최종 수정 HEAD를 비교합니다. 실제 HEAD 차이가 있는 **{len(actual):,}개 토큰**을 유형별로 설명합니다.','', '원본 Penn 구구조·통합 구구조·세종사전 문형 및 기존 PropBank를 판정 근거로 사용합니다. 원래 HEAD는 7열에 보존하고 수정 HEAD를 11열에 기록합니다. UPOS·XPOS·DEPREL·DEPS는 원래 값을 유지합니다.','', '## 변경 유형','',*rows_md,'','한 토큰은 최종 변경 근거에 따라 한 번만 셉니다. 문장은 여러 유형에 나타날 수 있으므로 유형별 문장 수를 합산하지 않습니다.','', '## 설명과 실제 예문','', '- [유형별 GitHub 문서](HEAD_CHANGES.md)', '- [유형별 웹 문서](https://jungyeul.github.io/LDC2023T05-revised/changes.html)', '- [개요 웹 페이지](https://jungyeul.github.io/LDC2023T05-revised/)', '- [입력·출력 형식과 재현](INPUTS.md)', '- [집계 JSON](reports/head-change-summary.json)', '- [검증 JSON](reports/validation.json)','', '모든 예문의 표는 실제 7열·11열에서 만들며, 그림의 화살표는 **핵 → 의존소**입니다. 원문과 문장 ID, 원래·수정 HEAD, 원본 구구조 범위 및 사전 문형 후보를 함께 제시합니다.','', '## 재현','', 'Python 3.10 이상과 표준 라이브러리를 사용합니다. 필요한 원자료와 환경 변수는 [INPUTS.md](INPUTS.md)를 따릅니다.','', '```sh','python3 scripts/revise_penn_dependency_heads.py \\','  --source "$PENN_UD" --harmonised "$PENN_HARMONISED" \\','  --propbank "$PENN_PROPBANK" --dictionary "$SEJONG_DICTIONARY" \\','  --output output/penn-dependency-heads','python3 scripts/audit_punctuation_heads.py --result output/penn-dependency-heads','python3 scripts/audit_quotative_markers.py --result output/penn-dependency-heads','python3 scripts/validate_penn_dependency_heads.py \\','  --source "$PENN_UD" --harmonised "$PENN_HARMONISED" \\','  --propbank "$PENN_PROPBANK" --dictionary "$SEJONG_DICTIONARY" \\','  --penn-trees "$PENN_ORIGINAL_TREES" --output output/penn-dependency-heads','python3 scripts/build_site.py --result output/penn-dependency-heads','```','', '## 자료와 공개 범위','', '원래 파일명과 문장 순서를 유지합니다. 통합 Penn의 4,990문장은 기존 train/dev/test에 대응하고, 원본 UD에만 있는 20문장은 additional로 보존합니다. 헤더의 split으로 분할을 확인합니다.','', 'Git에는 변환·검증 코드, 항목별 판정 근거, 집계와 대표 예문을 둡니다. 전체 코퍼스와 사전은 별도 입력 자료입니다. [Penn Korean Universal Dependency Treebank](https://catalog.ldc.upenn.edu/LDC2023T05) 및 다른 원자료의 이용 조건을 따릅니다.','', 'GitHub Pages는 main 브랜치의 /(root)를 게시 위치로 사용할 수 있습니다. 이 문서는 최종 HEAD 차이를 설명하며, 새로운 DEPREL 주석을 제공하는 문서가 아닙니다.','']
-    (out/'README.md').write_text('\n'.join(readme))
+    readme=['# Penn Korean HEAD 변경','',f'Penn Korean 의존구조 **{report["files"]}파일·{len(sentences):,}문장·{report["tokens"]:,}토큰**의 원래 HEAD와 최종 수정 HEAD를 비교합니다. 실제 HEAD 차이가 있는 **{len(actual):,}개 토큰**을 유형별로 설명합니다.','', '원본 Penn 구구조·통합 구구조·세종사전 문형 및 기존 PropBank를 판정 근거로 사용합니다. 원래 HEAD는 7열에 보존하고 수정 HEAD를 11열에 기록합니다. UPOS·XPOS·DEPREL·DEPS는 원래 값을 유지합니다.','', '## 변경 유형','',*rows_md,'','한 토큰은 최종 변경 근거에 따라 한 번만 셉니다. 문장은 여러 유형에 나타날 수 있으므로 유형별 문장 수를 합산하지 않습니다.','', '## 설명과 실제 예문','', '- [유형별 GitHub 문서](HEAD_CHANGES.md)', '- [유형별 웹 문서](changes.html)', '- [개요 웹 페이지](index.html)', '- [입력·출력 형식과 재현](INPUTS.md)', '- [집계 JSON](reports/head-change-summary.json)', '- [검증 JSON](reports/validation.json)','', '모든 예문의 표는 실제 7열·11열에서 만들며, 그림의 화살표는 **핵 → 의존소**입니다. 원문과 문장 ID, 원래·수정 HEAD, 원본 구구조 범위 및 사전 문형 후보를 함께 제시합니다.','', '## 재현','', 'Python 3.10 이상과 표준 라이브러리를 사용합니다. 필요한 원자료와 환경 변수는 [INPUTS.md](INPUTS.md)를 따릅니다.','', '```sh','python3 scripts/revise_penn_dependency_heads.py \\','  --source "$PENN_UD" --harmonised "$PENN_HARMONISED" \\','  --propbank "$PENN_PROPBANK" --dictionary "$SEJONG_DICTIONARY" \\','  --output output/penn-dependency-heads','python3 scripts/audit_punctuation_heads.py --result output/penn-dependency-heads','python3 scripts/audit_quotative_markers.py --result output/penn-dependency-heads','python3 scripts/validate_penn_dependency_heads.py \\','  --source "$PENN_UD" --harmonised "$PENN_HARMONISED" \\','  --propbank "$PENN_PROPBANK" --dictionary "$SEJONG_DICTIONARY" \\','  --penn-trees "$PENN_ORIGINAL_TREES" --output output/penn-dependency-heads','python3 scripts/build_site.py --result output/penn-dependency-heads','```','', '## 자료와 공개 범위','', '원래 파일명과 문장 순서를 유지합니다. 통합 Penn의 4,990문장은 기존 train/dev/test에 대응하고, 원본 UD에만 있는 20문장은 additional로 보존합니다. 헤더의 split으로 분할을 확인합니다.','', 'Git에는 변환·검증 코드, 항목별 판정 근거, 집계와 대표 예문을 둡니다. 전체 코퍼스와 사전은 별도 입력 자료입니다. [Penn Korean Universal Dependency Treebank](https://catalog.ldc.upenn.edu/LDC2023T05) 및 다른 원자료의 이용 조건을 따릅니다.','', 'GitHub Pages는 main 브랜치의 /(root)를 게시 위치로 사용할 수 있습니다. 이 문서는 최종 HEAD 차이를 설명하며, 새로운 DEPREL 주석을 제공하는 문서가 아닙니다.','']
+    (out/'README.md').write_text(markdown_document_links('\n'.join(readme)))
+    if (out/'INPUTS.md').exists():
+        inputs=out/'INPUTS.md'
+        inputs.write_text(markdown_document_links(inputs.read_text()))
     print(json.dumps({'changed_tokens':len(actual),'changed_sentences':changed_sentence_count,'groups':len(groups),'subtypes':len(TYPES),'example_sentences':len({c['source_sent_id'] for c in cases}),'examples':len(cases),'diagrams':len(cases)*2,'all_final_differences_accounted_for':True},ensure_ascii=False,indent=2))
 
 

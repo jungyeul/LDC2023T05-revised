@@ -38,7 +38,7 @@
 
 ## 변환과 검증
 
-[README.md](README.md)의 명령을 순서대로 실행합니다. 변환 뒤 문장부호·인용 표지 검사를 수행하고, 원본 Penn 파일을 포함한 전체 검증을 통과한 자료로 문서를 생성합니다.
+[README.md](https://github.com/jungyeul/LDC2023T05-revised/blob/main/README.md)의 명령을 순서대로 실행합니다. 변환 뒤 문장부호·인용 표지 검사를 수행하고, 원본 Penn 파일을 포함한 전체 검증을 통과한 자료로 문서를 생성합니다.
 
 판정 근거는 `resources/`의 원본 그래프 오류, 논항, 문장부호, 명사적 내용 인용, 명명·평가 보어, 이름·제목 인용 파일에 기록합니다. 예상 원본 HEAD·토큰·범위를 확인하고 적용하므로 다른 문장에 조용히 덮어쓰지 않습니다.
 
@@ -55,4 +55,4 @@
 - `sejong-valency-with-penn-dependency-examples.sqlite`: 사전 원본을 보존하고 문장 용례를 추가한 사본.
 - `validation.json`: 원본 보존·구조 및 지적 사례의 검증 결과.
 
-문서 생성기는 실제 7열·11열의 차이를 `head-changes.jsonl`과 완전히 대조합니다. 그 차이를 한 번씩 분류해 [HEAD_CHANGES.md](HEAD_CHANGES.md), 웹 문서, SVG와 유형별 JSON을 생성합니다. 검사한 구성 수나 규칙 중간 적용 횟수는 변경 건수로 사용하지 않습니다.
+문서 생성기는 실제 7열·11열의 차이를 `head-changes.jsonl`과 완전히 대조합니다. 그 차이를 한 번씩 분류해 [HEAD_CHANGES.md](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md), 웹 문서, SVG와 유형별 JSON을 생성합니다. 검사한 구성 수나 규칙 중간 적용 횟수는 변경 건수로 사용하지 않습니다.

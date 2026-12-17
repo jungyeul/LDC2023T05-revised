@@ -6,15 +6,15 @@
 
 | 변경 유형 | 변경 토큰 | 변경 문장 |
 | --- | ---: | ---: |
-| [보조용언 복합체](HEAD_CHANGES.md#auxiliary) | 7,572 | 2,629 |
-| [인용 표지와 내부 핵](HEAD_CHANGES.md#quotative) | 2,741 | 1,003 |
-| [인용부호와 괄호](HEAD_CHANGES.md#paired) | 876 | 401 |
-| [종결 문장부호](HEAD_CHANGES.md#terminal) | 752 | 751 |
-| [쉼표의 구문 범위](HEAD_CHANGES.md#comma) | 69 | 67 |
-| [연도 생략 부호](HEAD_CHANGES.md#year) | 2 | 1 |
-| [문장부호를 거친 연결](HEAD_CHANGES.md#punctuation-head) | 36 | 28 |
-| [논항의 지배소](HEAD_CHANGES.md#argument) | 5 | 5 |
-| [원본 의존그래프의 오류](HEAD_CHANGES.md#graph) | 11 | 11 |
+| [보조용언 복합체](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#auxiliary) | 7,572 | 2,629 |
+| [인용 표지와 내부 핵](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#quotative) | 2,741 | 1,003 |
+| [인용부호와 괄호](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#paired) | 876 | 401 |
+| [종결 문장부호](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#terminal) | 752 | 751 |
+| [쉼표의 구문 범위](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#comma) | 69 | 67 |
+| [연도 생략 부호](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#year) | 2 | 1 |
+| [문장부호를 거친 연결](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#punctuation-head) | 36 | 28 |
+| [논항의 지배소](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#argument) | 5 | 5 |
+| [원본 의존그래프의 오류](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#graph) | 11 | 11 |
 | **고유 변경 토큰 합계** | **12,064** | **3,005** |
 
 화살표는 **핵 → 의존소**입니다. 그림은 변경 간선과 필요한 토큰을 발췌하며, 정수는 원본 토큰 번호입니다. 사전 문형 후보와 특정 어의의 확정은 구별합니다.

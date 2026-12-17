@@ -8,25 +8,25 @@ Penn Korean 의존구조 **112파일·5,010문장·132,041토큰**의 원래 HEA
 
 | 변경 유형 | 변경 토큰 | 변경 문장 |
 | --- | ---: | ---: |
-| [보조용언 복합체](HEAD_CHANGES.md#auxiliary) | 7,572 | 2,629 |
-| [인용 표지와 내부 핵](HEAD_CHANGES.md#quotative) | 2,741 | 1,003 |
-| [인용부호와 괄호](HEAD_CHANGES.md#paired) | 876 | 401 |
-| [종결 문장부호](HEAD_CHANGES.md#terminal) | 752 | 751 |
-| [쉼표의 구문 범위](HEAD_CHANGES.md#comma) | 69 | 67 |
-| [연도 생략 부호](HEAD_CHANGES.md#year) | 2 | 1 |
-| [문장부호를 거친 연결](HEAD_CHANGES.md#punctuation-head) | 36 | 28 |
-| [논항의 지배소](HEAD_CHANGES.md#argument) | 5 | 5 |
-| [원본 의존그래프의 오류](HEAD_CHANGES.md#graph) | 11 | 11 |
+| [보조용언 복합체](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#auxiliary) | 7,572 | 2,629 |
+| [인용 표지와 내부 핵](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#quotative) | 2,741 | 1,003 |
+| [인용부호와 괄호](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#paired) | 876 | 401 |
+| [종결 문장부호](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#terminal) | 752 | 751 |
+| [쉼표의 구문 범위](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#comma) | 69 | 67 |
+| [연도 생략 부호](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#year) | 2 | 1 |
+| [문장부호를 거친 연결](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#punctuation-head) | 36 | 28 |
+| [논항의 지배소](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#argument) | 5 | 5 |
+| [원본 의존그래프의 오류](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#graph) | 11 | 11 |
 | **고유 변경 토큰 합계** | **12,064** | **3,005** |
 
 한 토큰은 최종 변경 근거에 따라 한 번만 셉니다. 문장은 여러 유형에 나타날 수 있으므로 유형별 문장 수를 합산하지 않습니다.
 
 ## 설명과 실제 예문
 
-- [유형별 GitHub 문서](HEAD_CHANGES.md)
+- [유형별 GitHub 문서](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md)
 - [유형별 웹 문서](https://jungyeul.github.io/LDC2023T05-revised/changes.html)
 - [개요 웹 페이지](https://jungyeul.github.io/LDC2023T05-revised/)
-- [입력·출력 형식과 재현](INPUTS.md)
+- [입력·출력 형식과 재현](https://github.com/jungyeul/LDC2023T05-revised/blob/main/INPUTS.md)
 - [집계 JSON](reports/head-change-summary.json)
 - [검증 JSON](reports/validation.json)
 
@@ -34,7 +34,7 @@ Penn Korean 의존구조 **112파일·5,010문장·132,041토큰**의 원래 HEA
 
 ## 재현
 
-Python 3.10 이상과 표준 라이브러리를 사용합니다. 필요한 원자료와 환경 변수는 [INPUTS.md](INPUTS.md)를 따릅니다.
+Python 3.10 이상과 표준 라이브러리를 사용합니다. 필요한 원자료와 환경 변수는 [INPUTS.md](https://github.com/jungyeul/LDC2023T05-revised/blob/main/INPUTS.md)를 따릅니다.
 
 ```sh
 python3 scripts/revise_penn_dependency_heads.py \
