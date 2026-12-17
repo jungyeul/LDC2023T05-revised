@@ -24,8 +24,8 @@ Penn Korean 의존구조 **112파일·5,010문장·132,041토큰**의 원래 HEA
 ## 설명과 실제 예문
 
 - [유형별 GitHub 문서](HEAD_CHANGES.md)
-- [유형별 웹 문서](changes.html)
-- [개요 웹 페이지](index.html)
+- [유형별 웹 문서](https://jungyeul.github.io/LDC2023T05-revised/changes.html)
+- [개요 웹 페이지](https://jungyeul.github.io/LDC2023T05-revised/)
 - [입력·출력 형식과 재현](INPUTS.md)
 - [집계 JSON](reports/head-change-summary.json)
 - [검증 JSON](reports/validation.json)
