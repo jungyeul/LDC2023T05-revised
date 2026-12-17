@@ -1,0 +1,135 @@
+[
+  {
+    "source_sent_id": "302001.fid.utf8-s00021",
+    "token_id": 29,
+    "expected_original_head": 29,
+    "revised_head": 32,
+    "reason": "것의 자기 지배를 제거하고 인용된 명사 술어를 말했다의 문장 논항으로 연결한다."
+  },
+  {
+    "source_sent_id": "302001.fid.utf8-s00050",
+    "token_id": 35,
+    "expected_original_head": 37,
+    "revised_head": 38,
+    "reason": "다행과 분리된 이라고의 순환을 끊고 인용된 내용 핵을 말했다에 연결한다. 계사 부분의 원래 내부 연결은 보존한다."
+  },
+  {
+    "source_sent_id": "302002.fid.utf8-s00004",
+    "token_id": 19,
+    "expected_original_head": 21,
+    "revised_head": 22,
+    "reason": "중과 이라고의 순환을 끊고 검토 중이라는 인용 내용을 말했다에 연결한다."
+  },
+  {
+    "source_sent_id": "302002.fid.utf8-s00031",
+    "token_id": 24,
+    "expected_original_head": 22,
+    "revised_head": 25,
+    "reason": "사양할 수 있음의 순환을 끊고 명사화된 문장 논항을 시사한에 연결한다. 수를 포함한 내부 층은 보존한다."
+  },
+  {
+    "source_sent_id": "302003.fid.utf8-s00052",
+    "token_id": 18,
+    "expected_original_head": 17,
+    "revised_head": 19,
+    "reason": "지원키로 했다고의 상호 순환을 끊고 인용 내용의 최종 술어를 말했다에 연결한다."
+  },
+  {
+    "source_sent_id": "303001.fid.utf8-s00021",
+    "token_id": 14,
+    "expected_original_head": 16,
+    "revised_head": 44,
+    "reason": "영광과 이라면서의 순환을 끊는다. 원본 VP의 담화 부사절이며 기존 PropBank의 평가하다 AM-DIS 범위에 포함되어 평가했다에 연결한다."
+  },
+  {
+    "source_sent_id": "303002.fid.utf8-s00015",
+    "token_id": 20,
+    "expected_original_head": 20,
+    "revised_head": 21,
+    "reason": "직면할의 자기 지배를 제거하고 원본 VP의 뒤따르는 것이라는에 연결한다. 것이라는는 경고가의 수식절 핵으로 남는다."
+  },
+  {
+    "source_sent_id": "303002.fid.utf8-s00015",
+    "token_id": 40,
+    "expected_original_head": 43,
+    "revised_head": 44,
+    "reason": "관련돼와 분리된 인용 표지 고의 순환을 끊고 인용 내용의 본용언을 말했다에 연결한다."
+  },
+  {
+    "source_sent_id": "303002.fid.utf8-s00044",
+    "token_id": 15,
+    "expected_original_head": 17,
+    "revised_head": 18,
+    "reason": "사실과 이라고의 순환을 끊고 인용된 명사 술어를 지적했다에 연결한다."
+  },
+  {
+    "source_sent_id": "303004.fid.utf8-s00017",
+    "token_id": 22,
+    "expected_original_head": 21,
+    "revised_head": 26,
+    "reason": "훨씬과 이전에의 순환에서 실제 명사 핵 이전에를 상위 우려한에 연결한다. 훨씬은 이전에의 수식어로 유지한다."
+  },
+  {
+    "source_sent_id": "303007.fid.utf8-s00008",
+    "token_id": 36,
+    "expected_original_head": 0,
+    "revised_head": 38,
+    "reason": "내고와 전했다의 중복 루트를 해소한다. 원본 명사화 범위 내고 있을 뿐만에서 내고를 실제 명사 핵 뿐만에 연결한다."
+  },
+  {
+    "source_sent_id": "303007.fid.utf8-s00021",
+    "token_id": 17,
+    "expected_original_head": 18,
+    "revised_head": 19,
+    "reason": "변화와 닫는 인용부호의 순환을 끊고 NP-OBJ의 명사 핵 등을에 연결한다."
+  },
+  {
+    "source_sent_id": "303010.fid.utf8-s00030",
+    "token_id": 12,
+    "expected_original_head": 12,
+    "revised_head": 15,
+    "reason": "혁명지도자의 자기 지배를 제거하고 명사화 제한 구문의 상위 핵 뿐이다에 연결한다. 분리 계사 일은 원래 연결을 유지한다."
+  },
+  {
+    "source_sent_id": "307007.fid.utf8-s00020",
+    "token_id": 10,
+    "expected_original_head": 11,
+    "revised_head": 12,
+    "reason": "폭과 닫는 인용부호의 순환을 끊고 원본 NP-OBJ의 명사 핵 등을에 연결한다."
+  },
+  {
+    "source_sent_id": "307009.fid.utf8-s00038",
+    "token_id": 29,
+    "expected_original_head": 33,
+    "revised_head": 36,
+    "reason": "인간성융합배와 닫는 인용부호의 순환을 끊고 원본 NP-OBJ를 지배하는 유입하는에 연결한다."
+  },
+  {
+    "source_sent_id": "310001.fid.utf8-s00010",
+    "token_id": 6,
+    "expected_original_head": 10,
+    "revised_head": 13,
+    "reason": "의사회와 닫는 인용부호의 순환을 끊고 원본 NP-SBJ 안의 다음 접속 명사 세계의사회에 연결한다."
+  },
+  {
+    "source_sent_id": "316000.fid.utf8-s00037",
+    "token_id": 17,
+    "expected_original_head": 19,
+    "revised_head": 20,
+    "reason": "머니와 분리된 조사 에의 순환을 끊고 원본 NP-COMP를 지배하는 의한에 연결한다."
+  },
+  {
+    "source_sent_id": "316003.fid.utf8-s00005",
+    "token_id": 27,
+    "expected_original_head": 30,
+    "revised_head": 31,
+    "reason": "하지·않는다·분리된 는의 순환을 끊고 원본 명사화 문장의 실제 명사 핵 것에 연결한다."
+  },
+  {
+    "source_sent_id": "320008.fid.utf8-s00023",
+    "token_id": 16,
+    "expected_original_head": 15,
+    "revised_head": 23,
+    "reason": "만회한다와 해도의 순환을 끊고 조건·양보절을 상위 극복하지는에 연결한다. 원본의 선택된 S-COMP와 상위 VP를 근거로 한다."
+  }
+]

@@ -1,0 +1,319 @@
+#!/usr/bin/env python3
+"""Document only final HEAD differences, read directly from the 11-column corpus."""
+import argparse
+import collections
+import html
+import json
+import re
+import sqlite3
+from pathlib import Path
+from corpus_io import blocks
+from revise_penn_dependency_heads import QUOTATION_PAIRS, nonquoting_apostrophes
+
+ROOT = Path(__file__).resolve().parents[1]
+GROUPS = [
+    ('auxiliary', '보조용언 복합체', '본용언과 보조용언의 내부 연결 및 복합체의 외부 핵을 조정합니다. 본용언 자체의 논항은 해당 어휘적 지배 범위에 둡니다.'),
+    ('quotative', '인용 표지와 내부 핵', '분리된 인용 표지가 외부 핵과 인용 내부 핵을 연결합니다. 절 인용, 명사 보어, 이름 수식의 범주는 각각 유지합니다.'),
+    ('paired', '인용부호와 괄호', '짝 부호가 둘러싼 표현의 내부 핵과 부호의 지배 범위를 일치시킵니다.'),
+    ('terminal', '종결 문장부호', '해당 문장 또는 인용 내부 문장의 끝을 표시하는 부호를 그 범위의 핵에 연결합니다.'),
+    ('comma', '쉼표의 구문 범위', '쉼표가 닫는 명사적 성분과 절 경계를 구별해 국소 지배소를 정합니다.'),
+    ('year', '연도 생략 부호', '연도를 줄여 쓴 작은따옴표를 인용부호와 구별합니다.'),
+    ('punctuation-head', '문장부호를 거친 연결', '어휘·기능 토큰이 문장부호를 HEAD로 삼은 경우, 원본 구구조가 지지하는 표현의 핵에 직접 연결합니다.'),
+    ('argument', '논항의 지배소', '세종사전 문형 후보, Penn 원본·통합 구구조와 기존 PropBank를 대조해 논항의 지배 범위를 판정합니다.'),
+    ('graph', '원본 의존그래프의 오류', '원래 HEAD의 자기 지배와 순환을 원본 구구조에 근거해 해소합니다.'),
+]
+# Each changed token receives exactly one subtype from its final recorded reason.
+TYPES = [
+    ('aux-internal', 'auxiliary', '본용언·보조용언의 내부 연결', '본용언이 마지막 보조용언의 지배를 받도록 복합체 내부 간선을 정합니다.', '303002.fid.utf8-s00031'),
+    ('aux-external', 'auxiliary', '복합체의 외부 연결', '마지막 보조용언이 복합체 바깥의 지배소에 연결됩니다. 내부 연결 변경과 구별해 셉니다.', '302000.fid.utf8-s00003'),
+    ('quote-finite', 'quotative', '종결형 용언의 절 인용', '외부 핵 → 인용 표지 → 인용 내부 술어로 연결합니다. 내부 술어가 보조용언이면 해당 보조용언이 내부 핵입니다.', '302002.fid.utf8-s00014'),
+    ('quote-nominal-predicate', 'quotative', '명사 술어를 포함한 내용 인용', '것·계획·예정 등의 명사적 핵을 가진 내용 인용에도 같은 표지 연결을 적용합니다. 원본의 NP-COMP·NP 범주와 내부 논항은 보존합니다.', '317006.fid.utf8-s00029'),
+    ('quote-source-clause', 'quotative', '원본 절 구조로 확인되는 인용', 'native 태그의 종결형 표지만으로 확인되지 않는 경우에도 원본 절 구조와 표지의 실제 기능을 대조합니다. POS를 바꾸지 않고 외부 핵 → 표지 → 내부 핵을 적용합니다.', '309009.fid.utf8-s00047'),
+    ('quote-complement', 'quotative', '명명·평가의 명사 보어', '외부 술어 → 표지 → 명사 보어 핵으로 연결합니다. 명사 보어를 절로 바꾸거나 빈 계사를 추가하지 않습니다.', '307000.fid.utf8-s00013'),
+    ('quote-name', 'quotative', '이름·제목·인용 표현의 명사 수식', '후행 명사구 핵 → 표지 → 인용 표현의 원래 내부 핵으로 연결합니다. 괄호 설명이 뒤따르더라도 마지막 단어를 새 핵으로 삼지 않습니다.', '303006.fid.utf8-s00030'),
+    ('paired-clause', 'paired', '술어 인용의 인용부호', '두 인용부호를 같은 인용 내부 핵에 연결합니다. 인용 표지의 HEAD와 인용부호의 HEAD를 구별합니다.', '302002.fid.utf8-s00014'),
+    ('paired-scope', 'paired', '명사 인용·부분 인용·괄호의 범위', '부호가 둘러싼 표현과 원본·통합 구구조의 범위를 대조해 그 내부 핵을 선택합니다.', '302001.fid.utf8-s00023'),
+    ('terminal-auxiliary', 'terminal', '마지막 유한 보조용언과 종결부호', '보조용언 사슬로 끝나는 절의 종결부호를 마지막 유한 보조용언에 연결합니다.', '303002.fid.utf8-s00031'),
+    ('terminal-scope', 'terminal', '문장 전체와 인용 내부의 문장 경계', '내부 수식절, 문장 전체, 인용 안 독립 문장의 범위를 구별해 종결부호의 지배소를 정합니다.', '316004.fid.utf8-s00022'),
+    ('comma-constituent', 'comma', '닫히는 명사적 성분의 쉼표', '쉼표가 닫는 명사구·열거 성분의 국소 범위를 유지하며 해당 성분의 핵에 연결합니다.', None),
+    ('comma-clause', 'comma', '절 경계의 쉼표', '쉼표가 앞절을 닫는 경우 그 절의 핵에 연결합니다. 상위 보고 술어와 앞절 술어를 구별합니다.', '307007.fid.utf8-s00028'),
+    ('year-apostrophe', 'year', '연도 앞 작은따옴표', '연도 생략을 나타내는 두 작은따옴표를 인용 쌍으로 묶지 않고 각 연도에 연결합니다.', '307004.fid.utf8-s00039'),
+    ('punctuation-bypass', 'punctuation-head', '부호 대신 표현의 핵에 연결', '닫는 부호나 구분 기호를 지배소로 삼은 토큰을 그 부호가 속한 표현의 실제 핵에 연결합니다.', '302001.fid.utf8-s00025'),
+    ('argument-governor', 'argument', '선택된 논항의 지배 범위', '의미역 범위뿐 아니라 원본의 절·논항 계층과 가능한 사전 문형을 확인하여 기본 HEAD를 정합니다.', None),
+    ('graph-self', 'graph', '자기 지배 해소', '토큰이 자기 자신을 HEAD로 삼은 연결을 원본 구구조가 지지하는 외부 핵으로 바꿉니다.', None),
+    ('graph-cycle', 'graph', '순환 해소', '원래 연결의 순환을 끊되, 원본의 명사화절·수식절·명사구 내부 구조가 지지하는 범위를 유지합니다.', None),
+]
+TYPE_BY_ID = {t[0]: t for t in TYPES}
+
+
+def classify(edit):
+    b = edit['basis']; rule = b['rule']
+    if rule == 'auxiliary_internal_edge': return 'aux-internal'
+    if rule == 'auxiliary_external_edge': return 'aux-external'
+    if rule in {'quotation_predicate_under_marker', 'quotation_marker_to_external_governor'}:
+        return {'verbal_finite':'quote-finite', 'copular_nominal':'quote-nominal-predicate', 'source_supported_predication':'quote-source-clause', 'nominal_complement':'quote-complement', 'nominal_name':'quote-name'}[b['predicate_kind']]
+    if rule == 'quotation_marks_to_final_predicate': return 'paired-clause'
+    if rule == 'terminal_punctuation_to_final_auxiliary': return 'terminal-auxiliary'
+    if rule == 'punctuation_scope_source_review':
+        return {'paired_internal_scope':'paired-scope', 'comma_closed_constituent':'comma-constituent', 'comma_clause_boundary':'comma-clause', 'internal_sentence_boundary':'terminal-scope', 'sentence_final_scope':'terminal-scope', 'year_abbreviation':'year-apostrophe'}[b['kind']]
+    if rule == 'mismatched_pair_original_content_scope_repair': return 'paired-scope'
+    if rule == 'content_head_bypasses_punctuation': return 'punctuation-bypass'
+    if rule == 'joint_source_constituency_PB_dictionary_repair': return 'argument-governor'
+    if rule == 'source_graph_error_constituency_repair':
+        return 'graph-self' if edit['original_head'] == edit['token_id'] else 'graph-cycle'
+    raise ValueError(('unclassified_final_HEAD_difference', rule))
+
+
+def esc(value): return html.escape(str(value), quote=True)
+def md(value): return str(value).replace('|', '\\|').replace('\n', ' ')
+def ident(value): return re.sub(r'[^A-Za-z0-9_-]', '-', value)
+def head_label(rows, i): return 'ROOT₀' if i == 0 else rows[i-1][1] + ' (' + str(i) + ')'
+
+
+def evidence_for(edits, db):
+    lexical = {}; witnesses = set(); reasons = set()
+    def add_lemma(x):
+        lemma=x.get('lemma')
+        if lemma:
+            z=lexical.setdefault(lemma,{'ids':set(),'statuses':set()})
+            z['ids'].update(x.get('candidate_frame_ids',[]))
+            if x.get('status'):z['statuses'].add(x['status'])
+    def walk(v):
+        if isinstance(v, dict):
+            if isinstance(v.get('reason'),str):reasons.add(v['reason'])
+            for k, z in v.items():
+                if k in {'original_penn', 'harmonised'} and isinstance(z, dict):
+                    label = z.get('domain', z.get('enclosing_domain', z.get('governing_domain', z.get('selecting_domain', z.get('argument_category', '')))))
+                    span = z.get('span', z.get('enclosing_span', z.get('governing_span', z.get('selecting_span', z.get('argument_span', [])))))
+                    if label: witnesses.add((k, label, tuple(span), z.get('quotation_branch', '')))
+                walk(z)
+        elif isinstance(v, list):
+            for z in v: walk(z)
+    for edit in edits:
+        walk(edit['basis'])
+        b = edit['basis']
+        if b.get('reason'): reasons.add(b['reason'])
+        if b.get('source_review', {}).get('reason') if isinstance(b.get('source_review'), dict) else False:
+            reasons.add(b['source_review']['reason'])
+        for item in edit.get('governor_dictionary_evidence', []):
+            for x in item.get('lookups', []):
+                add_lemma(x)
+        for x in b.get('dictionary', []):
+            add_lemma(x)
+        for x in b.get('source_review', {}).get('dictionary_context', []) if isinstance(b.get('source_review'), dict) else []:
+            add_lemma(x)
+    result = []
+    for lemma, value in sorted(lexical.items()):
+        ids=value['ids'];frames = []
+        for frame_id in sorted(ids)[:2]:
+            row = db.execute('SELECT frame_id,pattern FROM frames WHERE frame_id=?', (frame_id,)).fetchone()
+            if row: frames.append({'frame_id':row[0], 'pattern':row[1]})
+        result.append({'lemma':lemma, 'statuses':sorted(value['statuses']), 'candidate_count':len(ids), 'example_frame_candidates':frames})
+    return {'constituency':[{'source':a, 'domain':b, 'span':list(c), 'quotation_branch':d} for a,b,c,d in sorted(witnesses)], 'dictionary':result, 'recorded_reasons':sorted(reasons)}
+
+
+def graph_svg(rows, edits, column, title, diagram_id):
+    focus = sorted({e['token_id'] for e in edits})
+    endpoints = set(focus) | {int(rows[i-1][k]) for i in focus for k in (6,10)}
+    low, high = min(endpoints), max(endpoints)
+    ids = sorted(endpoints)
+    width = max(420, 130 + max(0,len(ids)-1)*120)
+    margin = (width-max(0,len(ids)-1)*120)/2
+    xs = {i:margin+j*120 for j,i in enumerate(ids)}
+    arcs = []; labels = []; baseline = 128 + len(focus)*22; height = baseline+95
+    color = '#59677b' if column == 6 else '#08756e'
+    marker = 'arrow-' + diagram_id
+    for rank,i in enumerate(focus):
+        g = int(rows[i-1][column]); x = xs[i]; gx = xs[g]; rise = 42 + rank*21
+        if g == i:
+            d = f'M {x-9} {baseline} C {x-83} {baseline-125} {x+83} {baseline-125} {x+9} {baseline-3}'
+            tx, ty = x, baseline-98
+        else:
+            start = gx + (8 if x>gx else -8)
+            d = f'M {start} {baseline} Q {(gx+x)/2} {baseline-2*rise} {x} {baseline-4}'
+            tx, ty = (gx+x)/2, baseline-rise-6
+        arcs.append(f'<path class="edge" data-head="{g}" data-dependent="{i}" d="{d}" stroke="{color}" marker-end="url(#{marker})"/><text class="edge-label" x="{tx}" y="{ty}" fill="{color}">{g} → {i}</text>')
+    for pos,i in enumerate(ids):
+        word = 'ROOT' if i == 0 else rows[i-1][1]
+        pieces = [word[k:k+8] for k in range(0,len(word),8)] or ['']
+        tspans = ''.join(f'<tspan x="{xs[i]}" dy="{0 if n==0 else 18}">{esc(z)}</tspan>' for n,z in enumerate(pieces))
+        labels.append(f'<text class="token" x="{xs[i]}" y="{baseline+26}">{tspans}</text><text class="token-id" x="{xs[i]}" y="{baseline+30+18*len(pieces)}">{i}</text>')
+        if pos and ids[pos-1]+1 != i:
+            labels.append(f'<text class="gap" x="{(xs[ids[pos-1]]+xs[i])/2}" y="{baseline+25}">⋯</text>')
+    return f'<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title-{diagram_id}" viewBox="0 0 {width} {height}" width="{width}" height="{height}"><title id="title-{diagram_id}">{esc(title)}</title><style>.edge{{fill:none;stroke-width:2.4}}.edge-label{{font:600 14px sans-serif;text-anchor:middle;paint-order:stroke;stroke:#fff;stroke-width:4px}}.token{{font:600 17px sans-serif;text-anchor:middle;fill:#1e293b}}.token-id,.gap{{font:13px sans-serif;text-anchor:middle;fill:#64748b}}</style><defs><marker id="{marker}" markerWidth="7" markerHeight="7" refX="6.5" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7Z" fill="{color}"/></marker></defs>'+''.join(arcs+labels)+'</svg>'
+
+
+def paired_marks(rows):
+    pairs={**QUOTATION_PAIRS,'(':')','[':']','{':'}','-LRB-':'-RRB-'}
+    ignored=nonquoting_apostrophes(rows);stack=[];result=[]
+    for r in rows:
+        i=int(r[0]);f=r[1]
+        if i in ignored:continue
+        if stack and f==stack[-1][1]:
+            left,_=stack.pop();result.append([left,i])
+        elif f in pairs:stack.append((i,pairs[f]))
+    return result
+
+
+def dictionary_status(values):
+    labels={'entry_with_frames':'항목·문형 있음','entry_without_frames':'항목 있음·문형 없음','predicate_absent':'술어 항목 없음','grammatical_predicate_or_unrecovered_stem':'기능형태 또는 원형 미복원'}
+    return ', '.join(labels.get(x,x) for x in values)
+
+
+def case_for(seed, subtype, sentences, by_sentence, db, suffix=''):
+    sid = seed['sent_id']; h, rows = sentences[sid]; b = seed['basis']; group = TYPE_BY_ID[subtype][1]
+    edits = by_sentence[sid]
+    if group == 'auxiliary':
+        target = tuple(b['members'])
+        chosen = [e for e in edits if e['basis']['rule'].startswith('auxiliary_') and tuple(e['basis']['members']) == target]
+    elif group == 'quotative':
+        chosen = [e for e in edits if e['basis'].get('pair') == b.get('pair') and classify(e) == subtype]
+    elif group == 'paired':
+        pair = b.get('pair') or next((p for p in paired_marks(rows) if seed['token_id'] in p),None)
+        if pair: chosen = [e for e in edits if e['token_id'] in pair and classify(e) == subtype]
+        else: chosen = [seed]
+    elif subtype == 'year-apostrophe': chosen = [e for e in edits if classify(e) == subtype]
+    else: chosen = [seed]
+    chosen = sorted(chosen, key=lambda e:e['token_id'])
+    assert chosen and all(int(rows[e['token_id']-1][6]) != int(rows[e['token_id']-1][10]) for e in chosen)
+    original_cycle=[]
+    if group=='graph':
+        trail=[];positions={};j=seed['token_id']
+        while j and j not in positions:
+            positions[j]=len(trail);trail.append(j);j=int(rows[j-1][6])
+        if j: original_cycle=list(reversed(trail[positions[j]:]+[j]))
+    case_id = ident(subtype+'-'+sid+suffix)
+    return {'id':case_id, 'subtype':subtype, 'source_sent_id':sid, 'sent_id':h['sent_id'], 'source_file':h['source_file'], 'split':h['split'], 'text':h['text'],
+            'changes':[{'token_id':e['token_id'], 'form':e['form'], 'original_head':e['original_head'], 'original_governor':head_label(rows,e['original_head']), 'revised_head':e['revised_head'], 'revised_governor':head_label(rows,e['revised_head']), 'subtype':classify(e)} for e in chosen],
+            'evidence':evidence_for(chosen, db), 'original_cycle':[{'id':i,'form':rows[i-1][1]} for i in original_cycle], '_rows':rows, '_edits':chosen}
+
+
+def render_case(case, out):
+    base = 'assets/changes/'+case['id']
+    for col,name in [(6,'original'),(10,'revised')]:
+        svg = graph_svg(case['_rows'],case['_edits'],col,('원래 HEAD' if col==6 else '수정 HEAD')+' · '+case['source_sent_id'],case['id']+'-'+name)
+        (out/(base+'-'+name+'.svg')).write_text(svg)
+    case['original_diagram'] = base+'-original.svg'; case['revised_diagram'] = base+'-revised.svg'
+    header = f'<p class="sentence">{esc(case["text"])}</p><p class="meta"><code>{case["source_sent_id"]}</code> · {esc(case["sent_id"])} · {esc(case["split"])}</p>'
+    if case['original_cycle']:
+        header+='<p class="note">원래 순환 · 핵 → 의존소: <strong>'+' → '.join(esc(x['form'])+'₍'+str(x['id'])+'₎' for x in case['original_cycle'])+'</strong></p>'
+    table_rows = ''.join('<tr><th>'+esc(x['form'])+f' <small>({x["token_id"]})</small></th><td>'+esc(x['original_governor'])+'</td><td>'+esc(x['revised_governor'])+'</td></tr>' for x in case['changes'])
+    body = f'<article class="example" id="{case["id"]}">{header}<div class="table-scroll"><table><thead><tr><th>HEAD가 바뀐 토큰</th><th>원래 HEAD · 7열</th><th>수정 HEAD · 11열</th></tr></thead><tbody>{table_rows}</tbody></table></div>'
+    body += '<div class="diagram-pair">'+''.join(f'<figure><figcaption>{label}</figcaption><div class="diagram"><img src="{base}-{name}.svg" alt="{esc(label+" · "+case["source_sent_id"])}" loading="lazy"/></div></figure>' for name,label in [('original','원래 HEAD'),('revised','수정 HEAD')])+'</div>'
+    e = case['evidence']; body += '<details><summary>원본 구구조·사전 근거</summary>'
+    for w in e['constituency']:
+        label = 'Penn 원본' if w['source']=='original_penn' else '통합 구구조'
+        body += '<p>'+label+' · <code>'+esc(w['domain'])+'</code> · 토큰 '+esc(w['span'])+(' · 인용 분지 <code>'+esc(w['quotation_branch'])+'</code>' if w['quotation_branch'] else '')+'</p>'
+    for d in e['dictionary']:
+        body += '<p><strong>'+esc(d['lemma'])+'</strong> · '+esc(dictionary_status(d['statuses']))+' · 가능한 문형 '+str(d['candidate_count'])+'개</p>'
+        for f in d['example_frame_candidates']:
+            body += '<p class="meta"><code>'+esc(f['frame_id'])+'</code> · '+esc(f['pattern'])+'</p>'
+    for reason in e['recorded_reasons']: body += '<p>'+esc(reason)+'</p>'
+    body += '</details></article>'
+    lines = ['**원문** '+md(case['text']), '', '`'+case['source_sent_id']+'` · '+case['sent_id']+' · '+case['split'], '', '| HEAD가 바뀐 토큰 | 원래 HEAD · 7열 | 수정 HEAD · 11열 |', '| --- | --- | --- |']
+    for x in case['changes']: lines.append('| '+md(x['form'])+f' ({x["token_id"]}) | '+md(x['original_governor'])+' | '+md(x['revised_governor'])+' |')
+    if case['original_cycle']:
+        lines += ['', '원래 순환 · 핵 → 의존소 **'+' → '.join(x['form']+' ('+str(x['id'])+')' for x in case['original_cycle'])+'**']
+    lines += ['', '**원래 HEAD**', '', f'![원래 HEAD · {case["source_sent_id"]}]({base}-original.svg)', '', '**수정 HEAD**', '', f'![수정 HEAD · {case["source_sent_id"]}]({base}-revised.svg)', '', '<details>', '<summary>원본 구구조·사전 근거</summary>', '']
+    for w in e['constituency']: lines.append('- '+('Penn 원본' if w['source']=='original_penn' else '통합 구구조')+' `'+w['domain']+'` · 토큰 '+str(w['span'])+(' · 인용 분지 `'+w['quotation_branch']+'`' if w['quotation_branch'] else ''))
+    for d in e['dictionary']:
+        lines += ['', '**'+d['lemma']+'** · '+dictionary_status(d['statuses'])+' · 가능한 문형 '+str(d['candidate_count'])+'개']
+        for f in d['example_frame_candidates']: lines.append('- `'+f['frame_id']+'` · '+md(f['pattern']))
+    for reason in e['recorded_reasons']: lines += ['', md(reason)]
+    lines += ['', '</details>', '']
+    return body, '\n'.join(lines)
+
+
+def page(out, name, title, content):
+    (out/name).write_text('''<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'''+esc(title)+'''</title><link rel="stylesheet" href="style.css"></head><body><header><nav class="shell"><a class="brand" href="index.html">Penn Korean HEAD 변경</a><div><a href="index.html">개요</a><a href="changes.html">유형별 설명과 예문</a><a href="HEAD_CHANGES.md">GitHub 문서</a><a href="INPUTS.md">자료와 재현</a></div></nav></header><main class="shell">'''+content+'''</main><footer class="shell">화살표는 핵 → 의존소입니다. 정수는 원래 토큰 번호이며 ROOT₀는 문장 루트입니다.</footer></body></html>''')
+
+
+def main(result, out):
+    validation = json.loads((result/'validation.json').read_text()); assert validation['passed']
+    sentences = {h['source_sent_id']:(h,r) for p in (result/'data').glob('*.conllu') for h,r in blocks(p)}
+    edits = list(map(json.loads,(result/'head-changes.jsonl').open()))
+    actual = {(sid,int(r[0])):(int(r[6]),int(r[10])) for sid,(h,rows) in sentences.items() for r in rows if r[6] != r[10]}
+    recorded = {(e['sent_id'],e['token_id']):(e['original_head'],e['revised_head']) for e in edits}
+    assert len(recorded)==len(edits) and actual==recorded, 'final_HEAD_difference_log_mismatch'
+    assert len(actual)==validation['counts']['changed_heads']
+    changed_sentence_count=len({sid for sid,i in actual})
+    by_type = collections.defaultdict(list); by_sentence = collections.defaultdict(list)
+    for e in edits:
+        by_type[classify(e)].append(e); by_sentence[e['sent_id']].append(e)
+    assert set(by_type)==set(TYPE_BY_ID)
+    asset = out/'assets/changes'; asset.mkdir(parents=True,exist_ok=True)
+    for p in asset.glob('*.svg'): p.unlink()
+    db = sqlite3.connect('file:'+str(result/'sejong-valency-with-penn-dependency-examples.sqlite')+'?mode=ro',uri=True)
+    cases = []; subtype_reports = []
+    for tid,gid,label,description,preferred in TYPES:
+        pool = sorted(by_type[tid],key=lambda e:(len(sentences[e['sent_id']][1]),e['sent_id'],e['token_id']))
+        seed = next((e for e in pool if e['sent_id']==preferred),pool[0])
+        selected = [case_for(seed,tid,sentences,by_sentence,db)]
+        if tid=='quote-name':
+            for extra in ['310004.fid.utf8-s00042','309008.fid.utf8-s00053']:
+                x = next(e for e in pool if e['sent_id']==extra)
+                selected.append(case_for(x,tid,sentences,by_sentence,db))
+        if tid=='paired-scope':
+            extra=next(e for e in pool if e['sent_id']=='307005.fid.utf8-s00039')
+            selected.append(case_for(extra,tid,sentences,by_sentence,db))
+        if tid=='argument-governor':
+            selected = [case_for(e,tid,sentences,by_sentence,db) for e in pool]
+        subtype_reports.append({'id':tid,'group':gid,'label':label,'description':description,'changed_tokens':len(pool),'changed_sentences':len({e['sent_id'] for e in pool}),'example_ids':[x['id'] for x in selected]})
+        cases.extend(selected)
+    db.close()
+    assert len({x['id'] for x in cases})==len(cases)
+    reports = out/'reports'; reports.mkdir(exist_ok=True)
+    groups = []
+    for gid,label,description in GROUPS:
+        members = [x for x in subtype_reports if x['group']==gid]
+        entries = [e for x in members for e in by_type[x['id']]]
+        groups.append({'id':gid,'label':label,'description':description,'changed_tokens':len(entries),'changed_sentences':len({e['sent_id'] for e in entries}),'subtypes':members})
+    assert sum(g['changed_tokens'] for g in groups)==len(actual)
+    splits = collections.defaultdict(lambda:collections.Counter())
+    for sid,(h,rows) in sentences.items():
+        k=h['split'] if h['dataset_group']=='harmonised' else 'additional'
+        splits[k].update(sentences=1,tokens=len(rows),changed_tokens=len(by_sentence.get(sid,[])))
+    report = {'counting_unit':'A token whose original HEAD (column 7) differs from its final revised HEAD (column 11); one final linguistic subtype per changed token.', 'files':validation['counts']['files'],'sentences':len(sentences),'tokens':sum(len(r) for h,r in sentences.values()),'changed_tokens':len(actual),'changed_sentences':changed_sentence_count,'groups':groups,'by_split':dict(splits),'examples':len(cases),'preserved_fields':['original HEAD','UPOS','XPOS','DEPREL','DEPS'],'validation_passed':True}
+    (reports/'head-change-summary.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
+    (reports/'validation.json').write_text(json.dumps(validation,ensure_ascii=False,indent=2)+'\n')
+    rows_html=''; rows_md=['| 변경 유형 | 변경 토큰 | 변경 문장 |','| --- | ---: | ---: |']
+    for g in groups:
+        rows_html+=f'<tr><th><a href="changes.html#{g["id"]}">{esc(g["label"])}</a></th><td>{g["changed_tokens"]:,}</td><td>{g["changed_sentences"]:,}</td></tr>'
+        rows_md.append(f'| [{g["label"]}](HEAD_CHANGES.md#{g["id"]}) | {g["changed_tokens"]:,} | {g["changed_sentences"]:,} |')
+    rows_html+=f'<tr class="total"><th>고유 변경 토큰 합계</th><td>{len(actual):,}</td><td>{changed_sentence_count:,}</td></tr>'
+    rows_md.append(f'| **고유 변경 토큰 합계** | **{len(actual):,}** | **{changed_sentence_count:,}** |')
+    overview_table='<div class="table-scroll"><table><thead><tr><th>변경 유형</th><th>변경 토큰</th><th>변경 문장</th></tr></thead><tbody>'+rows_html+'</tbody></table></div>'
+    lead=f'<div class="hero"><p class="eyebrow">PENN KOREAN · ORIGINAL AND REVISED HEAD</p><h1>무엇이 달라졌는가</h1><p>최종 11열 자료에서 원래 HEAD와 수정 HEAD가 다른 토큰을 직접 대조한 유형별 설명입니다.</p></div><div class="metrics"><div><strong>{len(sentences):,}</strong><span>전체 문장</span></div><div><strong>{report["tokens"]:,}</strong><span>전체 토큰</span></div><div><strong>{len(actual):,}</strong><span>HEAD가 바뀐 토큰</span></div><div><strong>{changed_sentence_count:,}</strong><span>변경이 있는 문장</span></div></div>'
+    counting='<p>원래 HEAD는 7열, 수정 HEAD는 11열입니다. 한 토큰은 최종 변경 근거에 따라 한 유형에만 들어갑니다. 문장 수는 유형 간에 겹칠 수 있습니다. 규칙 적용 횟수나 검사한 구성 수를 변경 토큰 수와 합산하지 않습니다.</p>'
+    intro='<p>원본 Penn 구구조·통합 구구조·세종사전 문형과 기존 PropBank를 대조해 HEAD를 정했습니다. 원래 HEAD와 POS·DEPREL·DEPS는 보존하며, 새 HEAD에 맞춘 DEPREL 변경은 별도 작업입니다.</p>'
+    page(out,'index.html','Penn Korean HEAD 변경',lead+intro+counting+overview_table+'<p class="button-row"><a class="button" href="changes.html">유형별 설명과 실제 예문</a><a href="HEAD_CHANGES.md">GitHub Markdown 문서</a></p><section><h2>자료의 범위</h2><p>112개 원래 파일을 유지합니다. 통합 Penn에 대응하는 4,990문장과 추가 보존 20문장을 구분하며, 분할은 문장 헤더에 기록합니다.</p><h2>검증</h2><p>모든 변경 토큰을 실제 7열·11열과 대조하고, 원본 주석 보존·단일 루트·순환 부재·문장부호 범위를 확인했습니다.</p><p><a href="reports/head-change-summary.json">유형별 집계 JSON</a> · <a href="reports/validation.json">전체 검증 JSON</a> · <a href="INPUTS.md">입력·출력 형식과 재현</a></p></section>')
+    html_doc='<div class="hero"><h1>HEAD 변경 유형과 실제 예문</h1><p>표와 그림은 최종 자료에서 실제 HEAD가 바뀐 토큰을 보여줍니다.</p></div>'+counting+overview_table
+    html_doc+='<p class="reading">화살표는 <strong>핵 → 의존소</strong>입니다. 그림은 변경 간선과 필요한 토큰을 발췌합니다. ⋯은 생략한 토큰 구간이며 정수 번호는 원본 그대로입니다. 사전 문형은 가능한 후보로 제시하며 특정 어의의 확정과 구별합니다.</p>'
+    md_doc=['# Penn Korean HEAD 변경 유형과 실제 예문','',f'원래 HEAD와 최종 수정 HEAD가 다른 **{len(actual):,}개 토큰**을 **{len(groups)}개 유형·{len(TYPES)}개 세부 유형**으로 구분합니다.','', '7열과 11열이 다른 토큰만 세고, 각 토큰은 최종 근거에 따라 한 번만 분류합니다. 문장 수는 유형 간에 겹칠 수 있습니다.','',*rows_md,'','화살표는 **핵 → 의존소**입니다. 그림은 변경 간선과 필요한 토큰을 발췌하며, 정수는 원본 토큰 번호입니다. 사전 문형 후보와 특정 어의의 확정은 구별합니다.','']
+    case_by_id={x['id']:x for x in cases}
+    for n,g in enumerate(groups,1):
+        html_doc+=f'<section class="change-group" id="{g["id"]}"><p class="eyebrow">유형 {n:02d} · {g["changed_tokens"]:,}개 변경 토큰</p><h2>{esc(g["label"])}</h2><p>{esc(g["description"])}</p>'
+        md_doc += [f'<a id="{g["id"]}"></a>', '',f'## {n}. {g["label"]}', '',g['description'],'',f'**변경 토큰 {g["changed_tokens"]:,}개 · 변경 문장 {g["changed_sentences"]:,}개**','']
+        for t in g['subtypes']:
+            html_doc+=f'<div class="subtype" id="{t["id"]}"><h3>{esc(t["label"])}</h3><p class="count">변경 토큰 {t["changed_tokens"]:,}개 · 변경 문장 {t["changed_sentences"]:,}개</p><p>{esc(t["description"])}</p>'
+            md_doc += [f'### {t["label"]}','',f'변경 토큰 **{t["changed_tokens"]:,}개** · 변경 문장 {t["changed_sentences"]:,}개','',t['description'],'']
+            for cid in t['example_ids']:
+                hpart,mpart=render_case(case_by_id[cid],out);html_doc+=hpart;md_doc.append(mpart)
+            html_doc+='</div>'
+        html_doc+='</section>'
+    html_doc+='<section><h2>집계와 근거 파일</h2><p><a href="reports/head-change-summary.json">전체 유형별 집계</a> · <a href="reports/head-change-examples.json">표와 그림에 사용한 실제 변경</a> · <a href="reports/validation.json">검증 결과</a></p></section>'
+    page(out,'changes.html','HEAD 변경 유형과 실제 예문',html_doc)
+    (out/'HEAD_CHANGES.md').write_text('\n'.join(md_doc).rstrip()+'\n')
+    clean_cases=[{k:v for k,v in c.items() if not k.startswith('_')} for c in cases]
+    (reports/'head-change-examples.json').write_text(json.dumps(clean_cases,ensure_ascii=False,indent=2)+'\n')
+    readme=['# Penn Korean HEAD 변경','',f'Penn Korean 의존구조 **{report["files"]}파일·{len(sentences):,}문장·{report["tokens"]:,}토큰**의 원래 HEAD와 최종 수정 HEAD를 비교합니다. 실제 HEAD 차이가 있는 **{len(actual):,}개 토큰**을 유형별로 설명합니다.','', '원본 Penn 구구조·통합 구구조·세종사전 문형 및 기존 PropBank를 판정 근거로 사용합니다. 원래 HEAD는 7열에 보존하고 수정 HEAD를 11열에 기록합니다. UPOS·XPOS·DEPREL·DEPS는 원래 값을 유지합니다.','', '## 변경 유형','',*rows_md,'','한 토큰은 최종 변경 근거에 따라 한 번만 셉니다. 문장은 여러 유형에 나타날 수 있으므로 유형별 문장 수를 합산하지 않습니다.','', '## 설명과 실제 예문','', '- [유형별 GitHub 문서](HEAD_CHANGES.md)', '- [유형별 웹 문서](changes.html)', '- [개요 웹 페이지](index.html)', '- [입력·출력 형식과 재현](INPUTS.md)', '- [집계 JSON](reports/head-change-summary.json)', '- [검증 JSON](reports/validation.json)','', '모든 예문의 표는 실제 7열·11열에서 만들며, 그림의 화살표는 **핵 → 의존소**입니다. 원문과 문장 ID, 원래·수정 HEAD, 원본 구구조 범위 및 사전 문형 후보를 함께 제시합니다.','', '## 재현','', 'Python 3.10 이상과 표준 라이브러리를 사용합니다. 필요한 원자료와 환경 변수는 [INPUTS.md](INPUTS.md)를 따릅니다.','', '```sh','python3 scripts/revise_penn_dependency_heads.py \\','  --source "$PENN_UD" --harmonised "$PENN_HARMONISED" \\','  --propbank "$PENN_PROPBANK" --dictionary "$SEJONG_DICTIONARY" \\','  --output output/penn-dependency-heads','python3 scripts/audit_punctuation_heads.py --result output/penn-dependency-heads','python3 scripts/audit_quotative_markers.py --result output/penn-dependency-heads','python3 scripts/validate_penn_dependency_heads.py \\','  --source "$PENN_UD" --harmonised "$PENN_HARMONISED" \\','  --propbank "$PENN_PROPBANK" --dictionary "$SEJONG_DICTIONARY" \\','  --penn-trees "$PENN_ORIGINAL_TREES" --output output/penn-dependency-heads','python3 scripts/build_site.py --result output/penn-dependency-heads','```','', '## 자료와 공개 범위','', '원래 파일명과 문장 순서를 유지합니다. 통합 Penn의 4,990문장은 기존 train/dev/test에 대응하고, 원본 UD에만 있는 20문장은 additional로 보존합니다. 헤더의 split으로 분할을 확인합니다.','', 'Git에는 변환·검증 코드, 항목별 판정 근거, 집계와 대표 예문을 둡니다. 전체 코퍼스와 사전은 별도 입력 자료입니다. [Penn Korean Universal Dependency Treebank](https://catalog.ldc.upenn.edu/LDC2023T05) 및 다른 원자료의 이용 조건을 따릅니다.','', 'GitHub Pages는 main 브랜치의 /(root)를 게시 위치로 사용할 수 있습니다. 이 문서는 최종 HEAD 차이를 설명하며, 새로운 DEPREL 주석을 제공하는 문서가 아닙니다.','']
+    (out/'README.md').write_text('\n'.join(readme))
+    print(json.dumps({'changed_tokens':len(actual),'changed_sentences':changed_sentence_count,'groups':len(groups),'subtypes':len(TYPES),'example_sentences':len({c['source_sent_id'] for c in cases}),'examples':len(cases),'diagrams':len(cases)*2,'all_final_differences_accounted_for':True},ensure_ascii=False,indent=2))
+
+
+if __name__ == '__main__':
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--result',type=Path,required=True)
+    parser.add_argument('--out',type=Path,default=ROOT)
+    args=parser.parse_args();main(args.result,args.out)

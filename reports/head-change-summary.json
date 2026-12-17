@@ -1,0 +1,327 @@
+{
+  "counting_unit": "A token whose original HEAD (column 7) differs from its final revised HEAD (column 11); one final linguistic subtype per changed token.",
+  "files": 112,
+  "sentences": 5010,
+  "tokens": 132041,
+  "changed_tokens": 12064,
+  "changed_sentences": 3005,
+  "groups": [
+    {
+      "id": "auxiliary",
+      "label": "보조용언 복합체",
+      "description": "본용언과 보조용언의 내부 연결 및 복합체의 외부 핵을 조정합니다. 본용언 자체의 논항은 해당 어휘적 지배 범위에 둡니다.",
+      "changed_tokens": 7572,
+      "changed_sentences": 2629,
+      "subtypes": [
+        {
+          "id": "aux-internal",
+          "group": "auxiliary",
+          "label": "본용언·보조용언의 내부 연결",
+          "description": "본용언이 마지막 보조용언의 지배를 받도록 복합체 내부 간선을 정합니다.",
+          "changed_tokens": 4058,
+          "changed_sentences": 2629,
+          "example_ids": [
+            "aux-internal-303002-fid-utf8-s00031"
+          ]
+        },
+        {
+          "id": "aux-external",
+          "group": "auxiliary",
+          "label": "복합체의 외부 연결",
+          "description": "마지막 보조용언이 복합체 바깥의 지배소에 연결됩니다. 내부 연결 변경과 구별해 셉니다.",
+          "changed_tokens": 3514,
+          "changed_sentences": 2458,
+          "example_ids": [
+            "aux-external-302000-fid-utf8-s00003"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quotative",
+      "label": "인용 표지와 내부 핵",
+      "description": "분리된 인용 표지가 외부 핵과 인용 내부 핵을 연결합니다. 절 인용, 명사 보어, 이름 수식의 범주는 각각 유지합니다.",
+      "changed_tokens": 2741,
+      "changed_sentences": 1003,
+      "subtypes": [
+        {
+          "id": "quote-finite",
+          "group": "quotative",
+          "label": "종결형 용언의 절 인용",
+          "description": "외부 핵 → 인용 표지 → 인용 내부 술어로 연결합니다. 내부 술어가 보조용언이면 해당 보조용언이 내부 핵입니다.",
+          "changed_tokens": 1719,
+          "changed_sentences": 702,
+          "example_ids": [
+            "quote-finite-302002-fid-utf8-s00014"
+          ]
+        },
+        {
+          "id": "quote-nominal-predicate",
+          "group": "quotative",
+          "label": "명사 술어를 포함한 내용 인용",
+          "description": "것·계획·예정 등의 명사적 핵을 가진 내용 인용에도 같은 표지 연결을 적용합니다. 원본의 NP-COMP·NP 범주와 내부 논항은 보존합니다.",
+          "changed_tokens": 890,
+          "changed_sentences": 407,
+          "example_ids": [
+            "quote-nominal-predicate-317006-fid-utf8-s00029"
+          ]
+        },
+        {
+          "id": "quote-source-clause",
+          "group": "quotative",
+          "label": "원본 절 구조로 확인되는 인용",
+          "description": "native 태그의 종결형 표지만으로 확인되지 않는 경우에도 원본 절 구조와 표지의 실제 기능을 대조합니다. POS를 바꾸지 않고 외부 핵 → 표지 → 내부 핵을 적용합니다.",
+          "changed_tokens": 8,
+          "changed_sentences": 4,
+          "example_ids": [
+            "quote-source-clause-309009-fid-utf8-s00047"
+          ]
+        },
+        {
+          "id": "quote-complement",
+          "group": "quotative",
+          "label": "명명·평가의 명사 보어",
+          "description": "외부 술어 → 표지 → 명사 보어 핵으로 연결합니다. 명사 보어를 절로 바꾸거나 빈 계사를 추가하지 않습니다.",
+          "changed_tokens": 18,
+          "changed_sentences": 9,
+          "example_ids": [
+            "quote-complement-307000-fid-utf8-s00013"
+          ]
+        },
+        {
+          "id": "quote-name",
+          "group": "quotative",
+          "label": "이름·제목·인용 표현의 명사 수식",
+          "description": "후행 명사구 핵 → 표지 → 인용 표현의 원래 내부 핵으로 연결합니다. 괄호 설명이 뒤따르더라도 마지막 단어를 새 핵으로 삼지 않습니다.",
+          "changed_tokens": 106,
+          "changed_sentences": 53,
+          "example_ids": [
+            "quote-name-303006-fid-utf8-s00030",
+            "quote-name-310004-fid-utf8-s00042",
+            "quote-name-309008-fid-utf8-s00053"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paired",
+      "label": "인용부호와 괄호",
+      "description": "짝 부호가 둘러싼 표현의 내부 핵과 부호의 지배 범위를 일치시킵니다.",
+      "changed_tokens": 876,
+      "changed_sentences": 401,
+      "subtypes": [
+        {
+          "id": "paired-clause",
+          "group": "paired",
+          "label": "술어 인용의 인용부호",
+          "description": "두 인용부호를 같은 인용 내부 핵에 연결합니다. 인용 표지의 HEAD와 인용부호의 HEAD를 구별합니다.",
+          "changed_tokens": 706,
+          "changed_sentences": 323,
+          "example_ids": [
+            "paired-clause-302002-fid-utf8-s00014"
+          ]
+        },
+        {
+          "id": "paired-scope",
+          "group": "paired",
+          "label": "명사 인용·부분 인용·괄호의 범위",
+          "description": "부호가 둘러싼 표현과 원본·통합 구구조의 범위를 대조해 그 내부 핵을 선택합니다.",
+          "changed_tokens": 170,
+          "changed_sentences": 83,
+          "example_ids": [
+            "paired-scope-302001-fid-utf8-s00023",
+            "paired-scope-307005-fid-utf8-s00039"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "terminal",
+      "label": "종결 문장부호",
+      "description": "해당 문장 또는 인용 내부 문장의 끝을 표시하는 부호를 그 범위의 핵에 연결합니다.",
+      "changed_tokens": 752,
+      "changed_sentences": 751,
+      "subtypes": [
+        {
+          "id": "terminal-auxiliary",
+          "group": "terminal",
+          "label": "마지막 유한 보조용언과 종결부호",
+          "description": "보조용언 사슬로 끝나는 절의 종결부호를 마지막 유한 보조용언에 연결합니다.",
+          "changed_tokens": 745,
+          "changed_sentences": 745,
+          "example_ids": [
+            "terminal-auxiliary-303002-fid-utf8-s00031"
+          ]
+        },
+        {
+          "id": "terminal-scope",
+          "group": "terminal",
+          "label": "문장 전체와 인용 내부의 문장 경계",
+          "description": "내부 수식절, 문장 전체, 인용 안 독립 문장의 범위를 구별해 종결부호의 지배소를 정합니다.",
+          "changed_tokens": 7,
+          "changed_sentences": 6,
+          "example_ids": [
+            "terminal-scope-316004-fid-utf8-s00022"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "comma",
+      "label": "쉼표의 구문 범위",
+      "description": "쉼표가 닫는 명사적 성분과 절 경계를 구별해 국소 지배소를 정합니다.",
+      "changed_tokens": 69,
+      "changed_sentences": 67,
+      "subtypes": [
+        {
+          "id": "comma-constituent",
+          "group": "comma",
+          "label": "닫히는 명사적 성분의 쉼표",
+          "description": "쉼표가 닫는 명사구·열거 성분의 국소 범위를 유지하며 해당 성분의 핵에 연결합니다.",
+          "changed_tokens": 38,
+          "changed_sentences": 37,
+          "example_ids": [
+            "comma-constituent-307010-fid-utf8-s00021"
+          ]
+        },
+        {
+          "id": "comma-clause",
+          "group": "comma",
+          "label": "절 경계의 쉼표",
+          "description": "쉼표가 앞절을 닫는 경우 그 절의 핵에 연결합니다. 상위 보고 술어와 앞절 술어를 구별합니다.",
+          "changed_tokens": 31,
+          "changed_sentences": 30,
+          "example_ids": [
+            "comma-clause-320008-fid-utf8-s00001"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "year",
+      "label": "연도 생략 부호",
+      "description": "연도를 줄여 쓴 작은따옴표를 인용부호와 구별합니다.",
+      "changed_tokens": 2,
+      "changed_sentences": 1,
+      "subtypes": [
+        {
+          "id": "year-apostrophe",
+          "group": "year",
+          "label": "연도 앞 작은따옴표",
+          "description": "연도 생략을 나타내는 두 작은따옴표를 인용 쌍으로 묶지 않고 각 연도에 연결합니다.",
+          "changed_tokens": 2,
+          "changed_sentences": 1,
+          "example_ids": [
+            "year-apostrophe-307004-fid-utf8-s00039"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "punctuation-head",
+      "label": "문장부호를 거친 연결",
+      "description": "어휘·기능 토큰이 문장부호를 HEAD로 삼은 경우, 원본 구구조가 지지하는 표현의 핵에 직접 연결합니다.",
+      "changed_tokens": 36,
+      "changed_sentences": 28,
+      "subtypes": [
+        {
+          "id": "punctuation-bypass",
+          "group": "punctuation-head",
+          "label": "부호 대신 표현의 핵에 연결",
+          "description": "닫는 부호나 구분 기호를 지배소로 삼은 토큰을 그 부호가 속한 표현의 실제 핵에 연결합니다.",
+          "changed_tokens": 36,
+          "changed_sentences": 28,
+          "example_ids": [
+            "punctuation-bypass-302001-fid-utf8-s00025"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "argument",
+      "label": "논항의 지배소",
+      "description": "세종사전 문형 후보, Penn 원본·통합 구구조와 기존 PropBank를 대조해 논항의 지배 범위를 판정합니다.",
+      "changed_tokens": 5,
+      "changed_sentences": 5,
+      "subtypes": [
+        {
+          "id": "argument-governor",
+          "group": "argument",
+          "label": "선택된 논항의 지배 범위",
+          "description": "의미역 범위뿐 아니라 원본의 절·논항 계층과 가능한 사전 문형을 확인하여 기본 HEAD를 정합니다.",
+          "changed_tokens": 5,
+          "changed_sentences": 5,
+          "example_ids": [
+            "argument-governor-302001-fid-utf8-s00047",
+            "argument-governor-317001-fid-utf8-s00036",
+            "argument-governor-308006-fid-utf8-s00007",
+            "argument-governor-307007-fid-utf8-s00038",
+            "argument-governor-306007-fid-utf8-s00026"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "graph",
+      "label": "원본 의존그래프의 오류",
+      "description": "원래 HEAD의 자기 지배와 순환을 원본 구구조에 근거해 해소합니다.",
+      "changed_tokens": 11,
+      "changed_sentences": 11,
+      "subtypes": [
+        {
+          "id": "graph-self",
+          "group": "graph",
+          "label": "자기 지배 해소",
+          "description": "토큰이 자기 자신을 HEAD로 삼은 연결을 원본 구구조가 지지하는 외부 핵으로 바꿉니다.",
+          "changed_tokens": 2,
+          "changed_sentences": 2,
+          "example_ids": [
+            "graph-self-303010-fid-utf8-s00030"
+          ]
+        },
+        {
+          "id": "graph-cycle",
+          "group": "graph",
+          "label": "순환 해소",
+          "description": "원래 연결의 순환을 끊되, 원본의 명사화절·수식절·명사구 내부 구조가 지지하는 범위를 유지합니다.",
+          "changed_tokens": 9,
+          "changed_sentences": 9,
+          "example_ids": [
+            "graph-cycle-302003-fid-utf8-s00052"
+          ]
+        }
+      ]
+    }
+  ],
+  "by_split": {
+    "train": {
+      "sentences": 3877,
+      "tokens": 102613,
+      "changed_tokens": 9185
+    },
+    "test": {
+      "sentences": 685,
+      "tokens": 17354,
+      "changed_tokens": 1621
+    },
+    "dev": {
+      "sentences": 428,
+      "tokens": 11435,
+      "changed_tokens": 1176
+    },
+    "additional": {
+      "sentences": 20,
+      "tokens": 639,
+      "changed_tokens": 82
+    }
+  },
+  "examples": 25,
+  "preserved_fields": [
+    "original HEAD",
+    "UPOS",
+    "XPOS",
+    "DEPREL",
+    "DEPS"
+  ],
+  "validation_passed": true
+}

@@ -1,0 +1,154 @@
+[
+  {
+    "source_sent_id": "302001.fid.utf8-s00047",
+    "token_id": 1,
+    "expected_original_head": 7,
+    "proposed_head": 14,
+    "decision": "repair",
+    "reason": "공유 주어 우리나라는은 러시아와라는 명사 논항이 아닌 전체 술어 맺었다의 행위자이다. 원본 NP-SBJ와 맺다 문형, 기존 A0가 같은 연결을 지지한다."
+  },
+  {
+    "source_sent_id": "302005.fid.utf8-s00002",
+    "token_id": 8,
+    "expected_original_head": 11,
+    "proposed_head": 10,
+    "decision": "retain",
+    "reason": "무능하고 비효율적이었다는 공유 주어를 갖는 형용·명사 술어 구성이다. 마지막 어휘 성분 비효율적에 연결한 원래 주어 관계를 보존한다."
+  },
+  {
+    "source_sent_id": "303003.fid.utf8-s00044",
+    "token_id": 12,
+    "expected_original_head": 18,
+    "proposed_head": 20,
+    "decision": "retain",
+    "reason": "스페인은은 보낼의 행위자이면서 발표 주체로도 해석될 수 있다. 보고 술어의 A0만으로 내부 보낼의 주어 연결을 변경하지 않는다."
+  },
+  {
+    "source_sent_id": "303004.fid.utf8-s00050",
+    "token_id": 13,
+    "expected_original_head": 16,
+    "proposed_head": 26,
+    "decision": "retain",
+    "reason": "학생수가는 25퍼센트 이하인의 내부 주어이다. 학교수의 증감 내용을 담은 넓은 의미역 범위를 학생수가에 직접 연결하지 않는다."
+  },
+  {
+    "source_sent_id": "303007.fid.utf8-s00027",
+    "token_id": 6,
+    "expected_original_head": 11,
+    "proposed_head": 14,
+    "decision": "retain",
+    "reason": "현상은은 주도되고의 주어이다. 것으로 나타났다의 상위 보고·추론 구성이 내부 수동 술어의 논항 연결을 대체하지 않는다."
+  },
+  {
+    "source_sent_id": "306005.fid.utf8-s00030",
+    "token_id": 1,
+    "expected_original_head": 2,
+    "proposed_head": 3,
+    "decision": "retain",
+    "reason": "영종도와 서울역을은 병렬 목적어로도, 잇다의 별도 목적어·동반 논항으로도 가능하다. 사전의 두 논항 가능성만으로 원래 명사 접속을 해체하지 않는다."
+  },
+  {
+    "source_sent_id": "306007.fid.utf8-s00026",
+    "token_id": 23,
+    "expected_original_head": 25,
+    "proposed_head": 24,
+    "decision": "repair",
+    "reason": "구성으로는 미뤄의 판단 근거 논항이다. 뒤의 보조용언 볼로 직접 옮긴 연결 대신 원본 NP-COMP가 속한 미루다의 범위를 따른다."
+  },
+  {
+    "source_sent_id": "307007.fid.utf8-s00038",
+    "token_id": 17,
+    "expected_original_head": 1,
+    "proposed_head": 19,
+    "decision": "repair",
+    "reason": "대통령이는 인용된 내부 얘기한의 주어이다. 원래 문장 첫 단어 그는과의 연결은 내부 NP-SBJ·얘기하다 문형·A0에 맞지 않는다."
+  },
+  {
+    "source_sent_id": "308003.fid.utf8-s00012",
+    "token_id": 1,
+    "expected_original_head": 26,
+    "proposed_head": 12,
+    "decision": "retain",
+    "reason": "대처여사는은 표현했으며와 한사람이었다의 공유 주어이다. 마지막 명사 술어의 주어로 남긴 원래 분석을 보존한다."
+  },
+  {
+    "source_sent_id": "308004.fid.utf8-s00020",
+    "token_id": 11,
+    "expected_original_head": 12,
+    "proposed_head": 13,
+    "decision": "retain",
+    "reason": "백여명을 대상으로의 명사·조사 구성은 대상으로를 내부 핵으로 유지한다. 실시하다의 넓은 의미역에 든다는 사실만으로 내부 논항을 직접 이동하지 않는다."
+  },
+  {
+    "source_sent_id": "308006.fid.utf8-s00007",
+    "token_id": 1,
+    "expected_original_head": 12,
+    "proposed_head": 18,
+    "decision": "repair",
+    "reason": "민국당은은 여러 임명 내용을 공유하는 행위자이다. 목적어 명사 최고위원이 아니라 최종 임명했다에 연결하는 것이 원본 주절과 임명하다 문형에 맞는다."
+  },
+  {
+    "source_sent_id": "310001.fid.utf8-s00045",
+    "token_id": 5,
+    "expected_original_head": 6,
+    "proposed_head": 11,
+    "decision": "retain",
+    "reason": "활동을은 지역이나 업계를 수식하는 강화할의 목적어이다. 상위 추가하고의 의미역 범위 안에 들어 있어도 내부 목적어 관계를 유지한다."
+  },
+  {
+    "source_sent_id": "310006.fid.utf8-s00031",
+    "token_id": 2,
+    "expected_original_head": 28,
+    "proposed_head": 20,
+    "decision": "retain",
+    "reason": "광고는은 주절 명사 술어 일환이다의 주어이다. 중간의 원인·근거 표현 따라에 주어를 옮기지 않는다."
+  },
+  {
+    "source_sent_id": "317001.fid.utf8-s00036",
+    "token_id": 1,
+    "expected_original_head": 10,
+    "proposed_head": 16,
+    "decision": "repair",
+    "reason": "관광공사는은 파견할의 행위자이며 원본 NP-SBJ에 해당한다. 목적지 명사 동남아시아와의 연결을 파견하다 문형에 맞게 고친다."
+  },
+  {
+    "source_sent_id": "317004.fid.utf8-s00021",
+    "token_id": 12,
+    "expected_original_head": 33,
+    "proposed_head": 24,
+    "decision": "retain",
+    "reason": "백여명은은 받고·합의·상태인의 공유 주어이다. 마지막 상태인에 연결한 원래 분석을 앞의 받다 의미역만으로 변경하지 않는다."
+  },
+  {
+    "source_sent_id": "317010.fid.utf8-s00028",
+    "token_id": 8,
+    "expected_original_head": 37,
+    "proposed_head": 22,
+    "decision": "retain",
+    "reason": "시리즈는은 전체 명사 술어 동화다의 주어이다. 내부 내용인 판매량을 보였으며의 의미역으로 주절 주어를 이동하지 않는다."
+  },
+  {
+    "source_sent_id": "320002.fid.utf8-s00042",
+    "token_id": 24,
+    "expected_original_head": 53,
+    "proposed_head": 27,
+    "decision": "repair",
+    "reason": "인용 내용 것이라며는 첫 보고 술어 말했으며의 문장 논항이다. 다른 주어 싱 외무장관은을 가진 뒷절 그었다까지 범위를 넘겨 연결하지 않는다. 보존 확정 구구조는 변경하지 않는다."
+  },
+  {
+    "source_sent_id": "320002.fid.utf8-s00050",
+    "token_id": 5,
+    "expected_original_head": 17,
+    "proposed_head": 14,
+    "decision": "retain",
+    "reason": "메르코수르는은 두 절에 걸친 넓은 화제·주어이며 인구는 억명이다를 포함한다. 앞 절 이르다의 의미역만으로 마지막 명사 술어 연결을 변경하지 않는다."
+  },
+  {
+    "source_sent_id": "320005.fid.utf8-s00011",
+    "token_id": 4,
+    "expected_original_head": 5,
+    "proposed_head": 15,
+    "decision": "retain",
+    "reason": "다루기는 처음으로라는 전면 표현의 원래 내부 관계를 보존한다. 상위 될의 A1 해석이 기존 내부 명사·부사 관계를 직접 대체하지 않는다."
+  }
+]

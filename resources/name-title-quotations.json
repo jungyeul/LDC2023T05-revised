@@ -1,0 +1,3985 @@
+[
+  {
+    "source_sent_id": "302002.fid.utf8-s00011",
+    "marker": 19,
+    "form": "란",
+    "pair": [
+      12,
+      18
+    ],
+    "internal_predicate": 17,
+    "predicate_form": "운영실태",
+    "external_governor": 21,
+    "external_form": "연구보고서에서",
+    "expected_original_predicate_head": 21,
+    "expected_original_marker_head": 17,
+    "original_selecting_domain": "NP-ADV",
+    "original_quotation_branch": "NP",
+    "original_roots": [
+      17
+    ],
+    "last_content_token": 17,
+    "decision": "name_title_or_quoted_expression",
+    "reason": "원본과 통합 구구조에서 이름·제목·인용 표현의 NP가 후행 명사구를 수식한다. 외부 명사 핵 → 분리 인용 표지 → 인용 표현의 원래 내부 핵을 적용하며 명사구 구조·수식 범위·괄호 삽입구와 품사는 보존한다.",
+    "source_scopes": {
+      "original_penn": {
+        "selecting_domain": "NP-ADV",
+        "selecting_span": [
+          12,
+          21
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          12,
+          19
+        ],
+        "governor_branch": "NP"
+      },
+      "harmonised": {
+        "selecting_domain": "NP-ADV",
+        "selecting_span": [
+          12,
+          21
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          12,
+          19
+        ],
+        "governor_branch": "NP"
+      }
+    },
+    "context_predicates": [
+      44
+    ],
+    "dictionary_context": [
+      {
+        "token_id": 44,
+        "form": "주장했다",
+        "lemma": "주장하다",
+        "status": "entry_with_frames",
+        "candidate_frame_ids": [
+          "vv:주장하다:1.1.1.1",
+          "vv:주장하다:1.1.2.1"
+        ]
+      }
+    ],
+    "dictionary_status": "context_predicate_consulted",
+    "frame_assignment": "context_only_no_new_SRL_or_unique_sense_assignment"
+  },
+  {
+    "source_sent_id": "302003.fid.utf8-s00020",
+    "marker": 12,
+    "form": "라는",
+    "pair": [
+      8,
+      11
+    ],
+    "internal_predicate": 10,
+    "predicate_form": "브라더",
+    "external_governor": 13,
+    "external_form": "제목의",
+    "expected_original_predicate_head": 13,
+    "expected_original_marker_head": 10,
+    "original_selecting_domain": "NP",
+    "original_quotation_branch": "NP",
+    "original_roots": [
+      10
+    ],
+    "last_content_token": 10,
+    "decision": "name_title_or_quoted_expression",
+    "reason": "원본과 통합 구구조에서 이름·제목·인용 표현의 NP가 후행 명사구를 수식한다. 외부 명사 핵 → 분리 인용 표지 → 인용 표현의 원래 내부 핵을 적용하며 명사구 구조·수식 범위·괄호 삽입구와 품사는 보존한다.",
+    "source_scopes": {
+      "original_penn": {
+        "selecting_domain": "NP",
+        "selecting_span": [
+          8,
+          13
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          8,
+          12
+        ],
+        "governor_branch": "NP"
+      },
+      "harmonised": {
+        "selecting_domain": "NP",
+        "selecting_span": [
+          8,
+          13
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          8,
+          12
+        ],
+        "governor_branch": "NP"
+      }
+    },
+    "context_predicates": [
+      40
+    ],
+    "dictionary_context": [
+      {
+        "token_id": 40,
+        "form": "모으고",
+        "lemma": "모으다",
+        "status": "entry_with_frames",
+        "candidate_frame_ids": [
+          "vv:모으다:1.1.1.1",
+          "vv:모으다:1.1.2.1",
+          "vv:모으다:1.1.3.1",
+          "vv:모으다:1.2.1.1"
+        ]
+      }
+    ],
+    "dictionary_status": "context_predicate_consulted",
+    "frame_assignment": "context_only_no_new_SRL_or_unique_sense_assignment"
+  },
+  {
+    "source_sent_id": "302003.fid.utf8-s00041",
+    "marker": 15,
+    "form": "이라는",
+    "pair": [
+      5,
+      14
+    ],
+    "internal_predicate": 13,
+    "predicate_form": "영향",
+    "external_governor": 16,
+    "external_form": "연구보고서를",
+    "expected_original_predicate_head": 16,
+    "expected_original_marker_head": 13,
+    "original_selecting_domain": "NP",
+    "original_quotation_branch": "NP",
+    "original_roots": [
+      13
+    ],
+    "last_content_token": 13,
+    "decision": "name_title_or_quoted_expression",
+    "reason": "원본과 통합 구구조에서 이름·제목·인용 표현의 NP가 후행 명사구를 수식한다. 외부 명사 핵 → 분리 인용 표지 → 인용 표현의 원래 내부 핵을 적용하며 명사구 구조·수식 범위·괄호 삽입구와 품사는 보존한다.",
+    "source_scopes": {
+      "original_penn": {
+        "selecting_domain": "NP",
+        "selecting_span": [
+          5,
+          16
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          5,
+          15
+        ],
+        "governor_branch": "NP"
+      },
+      "harmonised": {
+        "selecting_domain": "NP",
+        "selecting_span": [
+          5,
+          16
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          5,
+          15
+        ],
+        "governor_branch": "NP"
+      }
+    },
+    "context_predicates": [
+      17
+    ],
+    "dictionary_context": [
+      {
+        "token_id": 17,
+        "form": "통해",
+        "lemma": "통하다",
+        "status": "entry_with_frames",
+        "candidate_frame_ids": [
+          "vv:통하다:1.1.1.1",
+          "vv:통하다:1.1.2.1",
+          "vv:통하다:1.1.3.1",
+          "vv:통하다:2.1.1.1",
+          "vv:통하다:2.2.1.1",
+          "vv:통하다:2.3.1.1",
+          "vv:통하다:2.4.1.1",
+          "vv:통하다:2.4.2.1",
+          "vv:통하다:2.5.1.1",
+          "vv:통하다:2.5.2.1",
+          "vv:통하다:3.1.1.1",
+          "vv:통하다:3.2.1.1",
+          "vv:통하다:3.3.1.1",
+          "vv:통하다:3.4.1.1"
+        ]
+      }
+    ],
+    "dictionary_status": "context_predicate_consulted",
+    "frame_assignment": "context_only_no_new_SRL_or_unique_sense_assignment"
+  },
+  {
+    "source_sent_id": "303004.fid.utf8-s00017",
+    "marker": 17,
+    "form": "이란",
+    "pair": [
+      13,
+      16
+    ],
+    "internal_predicate": 15,
+    "predicate_form": "열광",
+    "external_governor": 18,
+    "external_form": "표현을",
+    "expected_original_predicate_head": 18,
+    "expected_original_marker_head": 15,
+    "original_selecting_domain": "NP-OBJ",
+    "original_quotation_branch": "NP",
+    "original_roots": [
+      15
+    ],
+    "last_content_token": 15,
+    "decision": "name_title_or_quoted_expression",
+    "reason": "원본과 통합 구구조에서 이름·제목·인용 표현의 NP가 후행 명사구를 수식한다. 외부 명사 핵 → 분리 인용 표지 → 인용 표현의 원래 내부 핵을 적용하며 명사구 구조·수식 범위·괄호 삽입구와 품사는 보존한다.",
+    "source_scopes": {
+      "original_penn": {
+        "selecting_domain": "NP-OBJ",
+        "selecting_span": [
+          13,
+          18
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          13,
+          17
+        ],
+        "governor_branch": "NP"
+      },
+      "harmonised": {
+        "selecting_domain": "NP-OBJ",
+        "selecting_span": [
+          13,
+          18
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          13,
+          17
+        ],
+        "governor_branch": "NP"
+      }
+    },
+    "context_predicates": [
+      20
+    ],
+    "dictionary_context": [
+      {
+        "token_id": 20,
+        "form": "사용하기",
+        "lemma": "사용하다",
+        "status": "entry_with_frames",
+        "candidate_frame_ids": [
+          "vv:사용하다:1.1.1.1"
+        ]
+      }
+    ],
+    "dictionary_status": "context_predicate_consulted",
+    "frame_assignment": "context_only_no_new_SRL_or_unique_sense_assignment"
+  },
+  {
+    "source_sent_id": "303004.fid.utf8-s00018",
+    "marker": 26,
+    "form": "라는",
+    "pair": [
+      22,
+      25
+    ],
+    "internal_predicate": 24,
+    "predicate_form": "장세",
+    "external_governor": 27,
+    "external_form": "신조어까지",
+    "expected_original_predicate_head": 27,
+    "expected_original_marker_head": 24,
+    "original_selecting_domain": "NP-SBJ",
+    "original_quotation_branch": "NP",
+    "original_roots": [
+      24
+    ],
+    "last_content_token": 24,
+    "decision": "name_title_or_quoted_expression",
+    "reason": "원본과 통합 구구조에서 이름·제목·인용 표현의 NP가 후행 명사구를 수식한다. 외부 명사 핵 → 분리 인용 표지 → 인용 표현의 원래 내부 핵을 적용하며 명사구 구조·수식 범위·괄호 삽입구와 품사는 보존한다.",
+    "source_scopes": {
+      "original_penn": {
+        "selecting_domain": "NP-SBJ",
+        "selecting_span": [
+          22,
+          27
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          22,
+          26
+        ],
+        "governor_branch": "NP"
+      },
+      "harmonised": {
+        "selecting_domain": "NP-SBJ",
+        "selecting_span": [
+          22,
+          27
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          22,
+          26
+        ],
+        "governor_branch": "NP"
+      }
+    },
+    "context_predicates": [
+      28
+    ],
+    "dictionary_context": [
+      {
+        "token_id": 28,
+        "form": "등장해",
+        "lemma": "등장하다",
+        "status": "entry_with_frames",
+        "candidate_frame_ids": [
+          "vv:등장하다:1.1.1.1",
+          "vv:등장하다:1.2.1.1",
+          "vv:등장하다:1.2.2.1",
+          "vv:등장하다:1.3.1.1"
+        ]
+      }
+    ],
+    "dictionary_status": "context_predicate_consulted",
+    "frame_assignment": "context_only_no_new_SRL_or_unique_sense_assignment"
+  },
+  {
+    "source_sent_id": "303004.fid.utf8-s00022",
+    "marker": 11,
+    "form": "라는",
+    "pair": [
+      7,
+      10
+    ],
+    "internal_predicate": 9,
+    "predicate_form": "가치창조자",
+    "external_governor": 12,
+    "external_form": "의미의",
+    "expected_original_predicate_head": 12,
+    "expected_original_marker_head": 9,
+    "original_selecting_domain": "NP",
+    "original_quotation_branch": "NP",
+    "original_roots": [
+      9
+    ],
+    "last_content_token": 9,
+    "decision": "name_title_or_quoted_expression",
+    "reason": "원본과 통합 구구조에서 이름·제목·인용 표현의 NP가 후행 명사구를 수식한다. 외부 명사 핵 → 분리 인용 표지 → 인용 표현의 원래 내부 핵을 적용하며 명사구 구조·수식 범위·괄호 삽입구와 품사는 보존한다.",
+    "source_scopes": {
+      "original_penn": {
+        "selecting_domain": "NP",
+        "selecting_span": [
+          7,
+          12
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          7,
+          11
+        ],
+        "governor_branch": "NP"
+      },
+      "harmonised": {
+        "selecting_domain": "NP",
+        "selecting_span": [
+          7,
+          12
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          7,
+          11
+        ],
+        "governor_branch": "NP"
+      }
+    },
+    "context_predicates": [
+      20
+    ],
+    "dictionary_context": [
+      {
+        "token_id": 20,
+        "form": "선언하고",
+        "lemma": "선언하다",
+        "status": "entry_with_frames",
+        "candidate_frame_ids": [
+          "vv:선언하다:1.1.1.1",
+          "vv:선언하다:1.1.2.1"
+        ]
+      }
+    ],
+    "dictionary_status": "context_predicate_consulted",
+    "frame_assignment": "context_only_no_new_SRL_or_unique_sense_assignment"
+  },
+  {
+    "source_sent_id": "303006.fid.utf8-s00030",
+    "marker": 19,
+    "form": "라는",
+    "pair": [
+      16,
+      18
+    ],
+    "internal_predicate": 17,
+    "predicate_form": "쿨리오",
+    "external_governor": 21,
+    "external_form": "이름을",
+    "expected_original_predicate_head": 21,
+    "expected_original_marker_head": 17,
+    "original_selecting_domain": "NP-OBJ",
+    "original_quotation_branch": "NP",
+    "original_roots": [
+      17
+    ],
+    "last_content_token": 17,
+    "decision": "name_title_or_quoted_expression",
+    "reason": "원본과 통합 구구조에서 이름·제목·인용 표현의 NP가 후행 명사구를 수식한다. 외부 명사 핵 → 분리 인용 표지 → 인용 표현의 원래 내부 핵을 적용하며 명사구 구조·수식 범위·괄호 삽입구와 품사는 보존한다.",
+    "source_scopes": {
+      "original_penn": {
+        "selecting_domain": "NP-OBJ",
+        "selecting_span": [
+          16,
+          21
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          16,
+          19
+        ],
+        "governor_branch": "NP"
+      },
+      "harmonised": {
+        "selecting_domain": "NP-OBJ",
+        "selecting_span": [
+          16,
+          21
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          16,
+          19
+        ],
+        "governor_branch": "NP"
+      }
+    },
+    "context_predicates": [
+      22
+    ],
+    "dictionary_context": [
+      {
+        "token_id": 22,
+        "form": "사용하는",
+        "lemma": "사용하다",
+        "status": "entry_with_frames",
+        "candidate_frame_ids": [
+          "vv:사용하다:1.1.1.1"
+        ]
+      }
+    ],
+    "dictionary_status": "context_predicate_consulted",
+    "frame_assignment": "context_only_no_new_SRL_or_unique_sense_assignment"
+  },
+  {
+    "source_sent_id": "306000.fid.utf8-s00046",
+    "marker": 16,
+    "form": "라는",
+    "pair": [
+      11,
+      15
+    ],
+    "internal_predicate": 14,
+    "predicate_form": "아시아",
+    "external_governor": 17,
+    "external_form": "프로그램에",
+    "expected_original_predicate_head": 17,
+    "expected_original_marker_head": 15,
+    "original_selecting_domain": "NP",
+    "original_quotation_branch": "NP",
+    "original_roots": [
+      14
+    ],
+    "last_content_token": 14,
+    "decision": "name_title_or_quoted_expression",
+    "reason": "원본과 통합 구구조에서 이름·제목·인용 표현의 NP가 후행 명사구를 수식한다. 외부 명사 핵 → 분리 인용 표지 → 인용 표현의 원래 내부 핵을 적용하며 명사구 구조·수식 범위·괄호 삽입구와 품사는 보존한다.",
+    "source_scopes": {
+      "original_penn": {
+        "selecting_domain": "NP",
+        "selecting_span": [
+          11,
+          17
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          11,
+          16
+        ],
+        "governor_branch": "NP"
+      },
+      "harmonised": {
+        "selecting_domain": "NP",
+        "selecting_span": [
+          11,
+          17
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          11,
+          16
+        ],
+        "governor_branch": "NP"
+      }
+    },
+    "context_predicates": [
+      18
+    ],
+    "dictionary_context": [
+      {
+        "token_id": 18,
+        "form": "출연하여",
+        "lemma": "출연하다",
+        "status": "entry_with_frames",
+        "candidate_frame_ids": [
+          "vv:출연하다:1.1.1.1",
+          "vv:출연하다:2.1.1.1"
+        ]
+      }
+    ],
+    "dictionary_status": "context_predicate_consulted",
+    "frame_assignment": "context_only_no_new_SRL_or_unique_sense_assignment"
+  },
+  {
+    "source_sent_id": "306004.fid.utf8-s00050",
+    "marker": 10,
+    "form": "이라는",
+    "pair": [
+      6,
+      9
+    ],
+    "internal_predicate": 8,
+    "predicate_form": "재창출",
+    "external_governor": 12,
+    "external_form": "언사를",
+    "expected_original_predicate_head": 12,
+    "expected_original_marker_head": 8,
+    "original_selecting_domain": "NP-OBJ",
+    "original_quotation_branch": "NP",
+    "original_roots": [
+      8
+    ],
+    "last_content_token": 8,
+    "decision": "name_title_or_quoted_expression",
+    "reason": "원본과 통합 구구조에서 이름·제목·인용 표현의 NP가 후행 명사구를 수식한다. 외부 명사 핵 → 분리 인용 표지 → 인용 표현의 원래 내부 핵을 적용하며 명사구 구조·수식 범위·괄호 삽입구와 품사는 보존한다.",
+    "source_scopes": {
+      "original_penn": {
+        "selecting_domain": "NP-OBJ",
+        "selecting_span": [
+          6,
+          12
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          6,
+          10
+        ],
+        "governor_branch": "NP"
+      },
+      "harmonised": {
+        "selecting_domain": "NP-OBJ",
+        "selecting_span": [
+          6,
+          12
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          6,
+          10
+        ],
+        "governor_branch": "NP"
+      }
+    },
+    "context_predicates": [
+      13
+    ],
+    "dictionary_context": [
+      {
+        "token_id": 13,
+        "form": "남발하고",
+        "lemma": "남발하다",
+        "status": "entry_with_frames",
+        "candidate_frame_ids": [
+          "vv:남발하다:1.1.1.1",
+          "vv:남발하다:1.2.1.1"
+        ]
+      }
+    ],
+    "dictionary_status": "context_predicate_consulted",
+    "frame_assignment": "context_only_no_new_SRL_or_unique_sense_assignment"
+  },
+  {
+    "source_sent_id": "306005.fid.utf8-s00004",
+    "marker": 16,
+    "form": "이라는",
+    "pair": [
+      12,
+      15
+    ],
+    "internal_predicate": 14,
+    "predicate_form": "통일염원",
+    "external_governor": 17,
+    "external_form": "글자와",
+    "expected_original_predicate_head": 17,
+    "expected_original_marker_head": 14,
+    "original_selecting_domain": "NP",
+    "original_quotation_branch": "NP",
+    "original_roots": [
+      14
+    ],
+    "last_content_token": 14,
+    "decision": "name_title_or_quoted_expression",
+    "reason": "원본과 통합 구구조에서 이름·제목·인용 표현의 NP가 후행 명사구를 수식한다. 외부 명사 핵 → 분리 인용 표지 → 인용 표현의 원래 내부 핵을 적용하며 명사구 구조·수식 범위·괄호 삽입구와 품사는 보존한다.",
+    "source_scopes": {
+      "original_penn": {
+        "selecting_domain": "NP",
+        "selecting_span": [
+          12,
+          17
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          12,
+          16
+        ],
+        "governor_branch": "NP"
+      },
+      "harmonised": {
+        "selecting_domain": "NP",
+        "selecting_span": [
+          12,
+          17
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          12,
+          16
+        ],
+        "governor_branch": "NP"
+      }
+    },
+    "context_predicates": [
+      20
+    ],
+    "dictionary_context": [
+      {
+        "token_id": 20,
+        "form": "수놓은",
+        "lemma": "수놓다",
+        "status": "entry_with_frames",
+        "candidate_frame_ids": [
+          "vv:수놓다:1.1.1.1",
+          "vv:수놓다:1.1.2.1",
+          "vv:수놓다:1.2.1.1"
+        ]
+      }
+    ],
+    "dictionary_status": "context_predicate_consulted",
+    "frame_assignment": "context_only_no_new_SRL_or_unique_sense_assignment"
+  },
+  {
+    "source_sent_id": "306009.fid.utf8-s00002",
+    "marker": 38,
+    "form": "이라는",
+    "pair": [
+      29,
+      37
+    ],
+    "internal_predicate": 36,
+    "predicate_form": "안보정책",
+    "external_governor": 39,
+    "external_form": "제목의",
+    "expected_original_predicate_head": 39,
+    "expected_original_marker_head": 36,
+    "original_selecting_domain": "NP",
+    "original_quotation_branch": "NP",
+    "original_roots": [
+      36
+    ],
+    "last_content_token": 36,
+    "decision": "name_title_or_quoted_expression",
+    "reason": "원본과 통합 구구조에서 이름·제목·인용 표현의 NP가 후행 명사구를 수식한다. 외부 명사 핵 → 분리 인용 표지 → 인용 표현의 원래 내부 핵을 적용하며 명사구 구조·수식 범위·괄호 삽입구와 품사는 보존한다.",
+    "source_scopes": {
+      "original_penn": {
+        "selecting_domain": "NP",
+        "selecting_span": [
+          29,
+          39
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          29,
+          38
+        ],
+        "governor_branch": "NP"
+      },
+      "harmonised": {
+        "selecting_domain": "NP",
+        "selecting_span": [
+          29,
+          39
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          29,
+          38
+        ],
+        "governor_branch": "NP"
+      }
+    },
+    "context_predicates": [
+      42
+    ],
+    "dictionary_context": [
+      {
+        "token_id": 42,
+        "form": "지적했다",
+        "lemma": "지적하다",
+        "status": "entry_with_frames",
+        "candidate_frame_ids": [
+          "vv:지적하다:1.1.1.1",
+          "vv:지적하다:1.1.2.1",
+          "vv:지적하다:1.2.1.1"
+        ]
+      }
+    ],
+    "dictionary_status": "context_predicate_consulted",
+    "frame_assignment": "context_only_no_new_SRL_or_unique_sense_assignment"
+  },
+  {
+    "source_sent_id": "306010.fid.utf8-s00007",
+    "marker": 15,
+    "form": "라는",
+    "pair": [
+      11,
+      14
+    ],
+    "internal_predicate": 13,
+    "predicate_form": "금융제도",
+    "external_governor": 16,
+    "external_form": "연구보고서에서",
+    "expected_original_predicate_head": 16,
+    "expected_original_marker_head": 13,
+    "original_selecting_domain": "NP-ADV",
+    "original_quotation_branch": "NP",
+    "original_roots": [
+      13
+    ],
+    "last_content_token": 13,
+    "decision": "name_title_or_quoted_expression",
+    "reason": "원본과 통합 구구조에서 이름·제목·인용 표현의 NP가 후행 명사구를 수식한다. 외부 명사 핵 → 분리 인용 표지 → 인용 표현의 원래 내부 핵을 적용하며 명사구 구조·수식 범위·괄호 삽입구와 품사는 보존한다.",
+    "source_scopes": {
+      "original_penn": {
+        "selecting_domain": "NP-ADV",
+        "selecting_span": [
+          11,
+          16
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          11,
+          15
+        ],
+        "governor_branch": "NP"
+      },
+      "harmonised": {
+        "selecting_domain": "NP-ADV",
+        "selecting_span": [
+          11,
+          16
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          11,
+          15
+        ],
+        "governor_branch": "NP"
+      }
+    },
+    "context_predicates": [
+      32
+    ],
+    "dictionary_context": [
+      {
+        "token_id": 32,
+        "form": "밝혔다",
+        "lemma": "밝히다",
+        "status": "entry_with_frames",
+        "candidate_frame_ids": [
+          "vv:밝히다:1.1.1.1",
+          "vv:밝히다:1.1.2.1",
+          "vv:밝히다:1.2.1.1",
+          "vv:밝히다:1.3.1.1",
+          "vv:밝히다:1.4.1.1",
+          "vv:밝히다:1.5.1.1",
+          "vv:밝히다:1.6.1.1",
+          "vv:밝히다:1.7.1.1",
+          "vv:밝히다:1.7.2.1",
+          "vv:밝히다:1.8.1.1"
+        ]
+      }
+    ],
+    "dictionary_status": "context_predicate_consulted",
+    "frame_assignment": "context_only_no_new_SRL_or_unique_sense_assignment"
+  },
+  {
+    "source_sent_id": "306010.fid.utf8-s00016",
+    "marker": 17,
+    "form": "이란",
+    "pair": [
+      11,
+      16
+    ],
+    "internal_predicate": 15,
+    "predicate_form": "대응",
+    "external_governor": 19,
+    "external_form": "발표를",
+    "expected_original_predicate_head": 19,
+    "expected_original_marker_head": 16,
+    "original_selecting_domain": "NP-OBJ",
+    "original_quotation_branch": "NP",
+    "original_roots": [
+      15
+    ],
+    "last_content_token": 15,
+    "decision": "name_title_or_quoted_expression",
+    "reason": "원본과 통합 구구조에서 이름·제목·인용 표현의 NP가 후행 명사구를 수식한다. 외부 명사 핵 → 분리 인용 표지 → 인용 표현의 원래 내부 핵을 적용하며 명사구 구조·수식 범위·괄호 삽입구와 품사는 보존한다.",
+    "source_scopes": {
+      "original_penn": {
+        "selecting_domain": "NP-OBJ",
+        "selecting_span": [
+          11,
+          19
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          11,
+          17
+        ],
+        "governor_branch": "NP"
+      },
+      "harmonised": {
+        "selecting_domain": "NP-OBJ",
+        "selecting_span": [
+          11,
+          19
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          11,
+          17
+        ],
+        "governor_branch": "NP"
+      }
+    },
+    "context_predicates": [
+      20
+    ],
+    "dictionary_context": [
+      {
+        "token_id": 20,
+        "form": "통해",
+        "lemma": "통하다",
+        "status": "entry_with_frames",
+        "candidate_frame_ids": [
+          "vv:통하다:1.1.1.1",
+          "vv:통하다:1.1.2.1",
+          "vv:통하다:1.1.3.1",
+          "vv:통하다:2.1.1.1",
+          "vv:통하다:2.2.1.1",
+          "vv:통하다:2.3.1.1",
+          "vv:통하다:2.4.1.1",
+          "vv:통하다:2.4.2.1",
+          "vv:통하다:2.5.1.1",
+          "vv:통하다:2.5.2.1",
+          "vv:통하다:3.1.1.1",
+          "vv:통하다:3.2.1.1",
+          "vv:통하다:3.3.1.1",
+          "vv:통하다:3.4.1.1"
+        ]
+      }
+    ],
+    "dictionary_status": "context_predicate_consulted",
+    "frame_assignment": "context_only_no_new_SRL_or_unique_sense_assignment"
+  },
+  {
+    "source_sent_id": "306010.fid.utf8-s00042",
+    "marker": 9,
+    "form": "이란",
+    "pair": [
+      1,
+      8
+    ],
+    "internal_predicate": 7,
+    "predicate_form": "곳",
+    "external_governor": 10,
+    "external_form": "사진전을",
+    "expected_original_predicate_head": 10,
+    "expected_original_marker_head": 7,
+    "original_selecting_domain": "NP-OBJ",
+    "original_quotation_branch": "NP",
+    "original_roots": [
+      7
+    ],
+    "last_content_token": 7,
+    "decision": "name_title_or_quoted_expression",
+    "reason": "원본과 통합 구구조에서 이름·제목·인용 표현의 NP가 후행 명사구를 수식한다. 외부 명사 핵 → 분리 인용 표지 → 인용 표현의 원래 내부 핵을 적용하며 명사구 구조·수식 범위·괄호 삽입구와 품사는 보존한다.",
+    "source_scopes": {
+      "original_penn": {
+        "selecting_domain": "NP-OBJ",
+        "selecting_span": [
+          1,
+          10
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          1,
+          9
+        ],
+        "governor_branch": "NP"
+      },
+      "harmonised": {
+        "selecting_domain": "NP-OBJ",
+        "selecting_span": [
+          1,
+          10
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          1,
+          9
+        ],
+        "governor_branch": "NP"
+      }
+    },
+    "context_predicates": [
+      11
+    ],
+    "dictionary_context": [
+      {
+        "token_id": 11,
+        "form": "열",
+        "lemma": "열다",
+        "status": "entry_with_frames",
+        "candidate_frame_ids": [
+          "vv:열다:1.1.1.1",
+          "vv:열다:1.2.1.1",
+          "vv:열다:1.3.1.1",
+          "vv:열다:1.4.1.1",
+          "vv:열다:1.5.1.1",
+          "vv:열다:1.6.1.1",
+          "vv:열다:2.1.1.1",
+          "vv:열다:3.1.1.1"
+        ]
+      }
+    ],
+    "dictionary_status": "context_predicate_consulted",
+    "frame_assignment": "context_only_no_new_SRL_or_unique_sense_assignment"
+  },
+  {
+    "source_sent_id": "306010.fid.utf8-s00053",
+    "marker": 19,
+    "form": "란",
+    "pair": [
+      14,
+      18
+    ],
+    "internal_predicate": 17,
+    "predicate_form": "관계",
+    "external_governor": 20,
+    "external_form": "제목으로",
+    "expected_original_predicate_head": 20,
+    "expected_original_marker_head": 17,
+    "original_selecting_domain": "NP-ADV",
+    "original_quotation_branch": "NP",
+    "original_roots": [
+      17
+    ],
+    "last_content_token": 17,
+    "decision": "name_title_or_quoted_expression",
+    "reason": "원본과 통합 구구조에서 이름·제목·인용 표현의 NP가 후행 명사구를 수식한다. 외부 명사 핵 → 분리 인용 표지 → 인용 표현의 원래 내부 핵을 적용하며 명사구 구조·수식 범위·괄호 삽입구와 품사는 보존한다.",
+    "source_scopes": {
+      "original_penn": {
+        "selecting_domain": "NP-ADV",
+        "selecting_span": [
+          14,
+          20
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          14,
+          19
+        ],
+        "governor_branch": "NP"
+      },
+      "harmonised": {
+        "selecting_domain": "NP-ADV",
+        "selecting_span": [
+          14,
+          20
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          14,
+          19
+        ],
+        "governor_branch": "NP"
+      }
+    },
+    "context_predicates": [
+      22
+    ],
+    "dictionary_context": [
+      {
+        "token_id": 22,
+        "form": "한",
+        "lemma": "하다",
+        "status": "entry_with_frames",
+        "candidate_frame_ids": [
+          "va:하다:1.1.1.1",
+          "va:하다:1.1.2.1",
+          "va:하다:1.1.3.1",
+          "va:하다:1.2.1.1",
+          "vv:하다:1.1.1.1",
+          "vv:하다:1.1.2.1",
+          "vv:하다:1.1.3.1",
+          "vv:하다:1.1.4.1",
+          "vv:하다:1.1.5.1",
+          "vv:하다:1.1.6.1",
+          "vv:하다:2.1.1.1",
+          "vv:하다:2.2.1.1",
+          "vv:하다:2.3.1.1",
+          "vv:하다:2.4.1.1",
+          "vv:하다:2.5.1.1",
+          "vv:하다:2.6.1.1",
+          "vv:하다:2.7.1.1",
+          "vv:하다:2.8.1.1",
+          "vv:하다:2.9.1.1",
+          "vv:하다:2.10.1.1",
+          "vv:하다:2.11.1.1",
+          "vv:하다:2.12.1.1",
+          "vv:하다:2.13.1.1",
+          "vv:하다:2.14.1.1",
+          "vv:하다:2.15.1.1",
+          "vv:하다:2.16.1.1",
+          "vv:하다:2.17.1.1",
+          "vv:하다:2.18.1.1",
+          "vv:하다:2.19.1.1",
+          "vv:하다:2.20.1.1",
+          "vv:하다:2.21.1.1",
+          "vv:하다:2.22.1.1",
+          "vv:하다:2.23.1.1",
+          "vv:하다:2.24.1.1",
+          "vv:하다:2.25.1.1",
+          "vv:하다:2.26.1.1",
+          "vv:하다:2.27.1.1",
+          "vv:하다:2.28.1.1",
+          "vv:하다:2.29.1.1",
+          "vv:하다:2.30.1.1",
+          "vv:하다:2.31.1.1",
+          "vv:하다:2.32.1.1",
+          "vv:하다:2.33.1.1",
+          "vv:하다:2.33.2.1",
+          "vv:하다:2.33.3.1",
+          "vv:하다:3.1.1.1",
+          "vv:하다:3.2.1.1",
+          "vv:하다:3.2.2.1",
+          "vv:하다:4.1.1.1",
+          "vv:하다:4.2.1.1",
+          "vv:하다:4.3.1.1",
+          "vv:하다:4.4.1.1",
+          "vv:하다:4.4.2.1",
+          "vv:하다:4.5.1.1",
+          "vv:하다:4.5.2.1",
+          "vv:하다:5.1.1.1",
+          "vv:하다:5.1.2.1",
+          "vv:하다:5.1.3.1",
+          "vv:하다:5.2.1.1",
+          "vv:하다:6.1.1.1",
+          "vv:하다:6.1.2.1",
+          "vv:하다:6.1.3.1",
+          "vv:하다:6.1.4.1",
+          "vv:하다:6.1.5.1",
+          "vv:하다:6.1.6.1",
+          "vv:하다:6.1.7.1",
+          "vv:하다:6.1.8.1",
+          "vv:하다:6.1.9.1",
+          "vv:하다:6.1.10.1",
+          "vv:하다:6.1.11.1",
+          "vv:하다:6.1.12.1",
+          "vv:하다:6.1.13.1",
+          "vv:하다:6.1.14.1",
+          "vv:하다:7.1.1.1",
+          "vv:하다:7.2.1.1",
+          "vv:하다:7.3.1.1",
+          "vv:하다:7.4.1.1",
+          "vv:하다:7.5.1.1",
+          "vv:하다:7.6.1.1",
+          "vv:하다:7.7.1.1",
+          "vv:하다:7.8.1.1"
+        ]
+      }
+    ],
+    "dictionary_status": "context_predicate_consulted",
+    "frame_assignment": "context_only_no_new_SRL_or_unique_sense_assignment"
+  },
+  {
+    "source_sent_id": "307002.fid.utf8-s00002",
+    "marker": 12,
+    "form": "이라는",
+    "pair": [
+      5,
+      11
+    ],
+    "internal_predicate": 10,
+    "predicate_form": "계획",
+    "external_governor": 13,
+    "external_form": "이름으로",
+    "expected_original_predicate_head": 13,
+    "expected_original_marker_head": 10,
+    "original_selecting_domain": "NP-ADV",
+    "original_quotation_branch": "NP",
+    "original_roots": [
+      10
+    ],
+    "last_content_token": 10,
+    "decision": "name_title_or_quoted_expression",
+    "reason": "원본과 통합 구구조에서 이름·제목·인용 표현의 NP가 후행 명사구를 수식한다. 외부 명사 핵 → 분리 인용 표지 → 인용 표현의 원래 내부 핵을 적용하며 명사구 구조·수식 범위·괄호 삽입구와 품사는 보존한다.",
+    "source_scopes": {
+      "original_penn": {
+        "selecting_domain": "NP-ADV",
+        "selecting_span": [
+          5,
+          13
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          5,
+          12
+        ],
+        "governor_branch": "NP"
+      },
+      "harmonised": {
+        "selecting_domain": "NP-ADV",
+        "selecting_span": [
+          5,
+          13
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          5,
+          12
+        ],
+        "governor_branch": "NP"
+      }
+    },
+    "context_predicates": [
+      22
+    ],
+    "dictionary_context": [
+      {
+        "token_id": 22,
+        "form": "내보내는",
+        "lemma": "내보내다",
+        "status": "entry_with_frames",
+        "candidate_frame_ids": [
+          "vv:내보내다:1.1.1.1",
+          "vv:내보내다:1.2.1.1",
+          "vv:내보내다:1.3.1.1"
+        ]
+      }
+    ],
+    "dictionary_status": "context_predicate_consulted",
+    "frame_assignment": "context_only_no_new_SRL_or_unique_sense_assignment"
+  },
+  {
+    "source_sent_id": "307003.fid.utf8-s00002",
+    "marker": 19,
+    "form": "이라는",
+    "pair": [
+      10,
+      18
+    ],
+    "internal_predicate": 17,
+    "predicate_form": "방문",
+    "external_governor": 20,
+    "external_form": "제목의",
+    "expected_original_predicate_head": 20,
+    "expected_original_marker_head": 17,
+    "original_selecting_domain": "NP",
+    "original_quotation_branch": "NP",
+    "original_roots": [
+      17
+    ],
+    "last_content_token": 17,
+    "decision": "name_title_or_quoted_expression",
+    "reason": "원본과 통합 구구조에서 이름·제목·인용 표현의 NP가 후행 명사구를 수식한다. 외부 명사 핵 → 분리 인용 표지 → 인용 표현의 원래 내부 핵을 적용하며 명사구 구조·수식 범위·괄호 삽입구와 품사는 보존한다.",
+    "source_scopes": {
+      "original_penn": {
+        "selecting_domain": "NP",
+        "selecting_span": [
+          10,
+          20
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          10,
+          19
+        ],
+        "governor_branch": "NP"
+      },
+      "harmonised": {
+        "selecting_domain": "NP",
+        "selecting_span": [
+          10,
+          20
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          10,
+          19
+        ],
+        "governor_branch": "NP"
+      }
+    },
+    "context_predicates": [
+      38
+    ],
+    "dictionary_context": [
+      {
+        "token_id": 38,
+        "form": "전했다",
+        "lemma": "전하다",
+        "status": "entry_with_frames",
+        "candidate_frame_ids": [
+          "vv:전하다:1.1.1.1",
+          "vv:전하다:1.1.2.1",
+          "vv:전하다:1.2.1.1",
+          "vv:전하다:1.3.1.1",
+          "vv:전하다:1.3.2.1"
+        ]
+      }
+    ],
+    "dictionary_status": "context_predicate_consulted",
+    "frame_assignment": "context_only_no_new_SRL_or_unique_sense_assignment"
+  },
+  {
+    "source_sent_id": "307004.fid.utf8-s00061",
+    "marker": 19,
+    "form": "이란",
+    "pair": [
+      16,
+      18
+    ],
+    "internal_predicate": 17,
+    "predicate_form": "심판",
+    "external_governor": 20,
+    "external_form": "개념은",
+    "expected_original_predicate_head": 20,
+    "expected_original_marker_head": 17,
+    "original_selecting_domain": "NP-SBJ",
+    "original_quotation_branch": "NP",
+    "original_roots": [
+      17
+    ],
+    "last_content_token": 17,
+    "decision": "name_title_or_quoted_expression",
+    "reason": "원본과 통합 구구조에서 이름·제목·인용 표현의 NP가 후행 명사구를 수식한다. 외부 명사 핵 → 분리 인용 표지 → 인용 표현의 원래 내부 핵을 적용하며 명사구 구조·수식 범위·괄호 삽입구와 품사는 보존한다.",
+    "source_scopes": {
+      "original_penn": {
+        "selecting_domain": "NP-SBJ",
+        "selecting_span": [
+          16,
+          20
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          16,
+          19
+        ],
+        "governor_branch": "NP"
+      },
+      "harmonised": {
+        "selecting_domain": "NP-SBJ",
+        "selecting_span": [
+          16,
+          20
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          16,
+          19
+        ],
+        "governor_branch": "NP"
+      }
+    },
+    "context_predicates": [
+      42
+    ],
+    "dictionary_context": [
+      {
+        "token_id": 42,
+        "form": "이라고",
+        "lemma": "이다",
+        "status": "entry_with_frames",
+        "candidate_frame_ids": [
+          "va:이다:1.1.1.1",
+          "va:이다:1.2.1.1",
+          "va:이다:1.3.1.1",
+          "va:이다:1.4.1.1",
+          "va:이다:1.5.1.1",
+          "va:이다:1.6.1.1",
+          "va:이다:1.7.1.1",
+          "va:이다:1.7.2.1",
+          "va:이다:1.7.3.1",
+          "va:이다:1.7.4.1",
+          "va:이다:1.8.1.1",
+          "va:이다:1.8.2.1",
+          "va:이다:1.8.3.1",
+          "va:이다:2.1.1.1",
+          "va:이다:2.1.2.1",
+          "va:이다:2.1.3.1",
+          "va:이다:2.1.4.1",
+          "va:이다:2.1.5.1",
+          "va:이다:2.1.6.1",
+          "va:이다:2.1.7.1",
+          "va:이다:2.1.8.1",
+          "va:이다:2.1.9.1",
+          "va:이다:2.1.10.1",
+          "va:이다:2.1.11.1",
+          "vv:이다:1.1.1.1",
+          "vv:이다:2.1.1.1"
+        ]
+      }
+    ],
+    "dictionary_status": "context_predicate_consulted",
+    "frame_assignment": "context_only_no_new_SRL_or_unique_sense_assignment"
+  },
+  {
+    "source_sent_id": "307005.fid.utf8-s00016",
+    "marker": 8,
+    "form": "이란",
+    "pair": [
+      3,
+      7
+    ],
+    "internal_predicate": 6,
+    "predicate_form": "박물관",
+    "external_governor": 10,
+    "external_form": "박물관이",
+    "expected_original_predicate_head": 10,
+    "expected_original_marker_head": 6,
+    "original_selecting_domain": "NP-SBJ",
+    "original_quotation_branch": "NP",
+    "original_roots": [
+      6
+    ],
+    "last_content_token": 6,
+    "decision": "name_title_or_quoted_expression",
+    "reason": "원본과 통합 구구조에서 이름·제목·인용 표현의 NP가 후행 명사구를 수식한다. 외부 명사 핵 → 분리 인용 표지 → 인용 표현의 원래 내부 핵을 적용하며 명사구 구조·수식 범위·괄호 삽입구와 품사는 보존한다.",
+    "source_scopes": {
+      "original_penn": {
+        "selecting_domain": "NP-SBJ",
+        "selecting_span": [
+          3,
+          10
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          3,
+          8
+        ],
+        "governor_branch": "NP"
+      },
+      "harmonised": {
+        "selecting_domain": "NP-SBJ",
+        "selecting_span": [
+          3,
+          10
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          3,
+          8
+        ],
+        "governor_branch": "NP"
+      }
+    },
+    "context_predicates": [
+      11
+    ],
+    "dictionary_context": [
+      {
+        "token_id": 11,
+        "form": "개관했다",
+        "lemma": "개관하다",
+        "status": "entry_with_frames",
+        "candidate_frame_ids": [
+          "vv:개관하다:1.1.1.1",
+          "vv:개관하다:1.1.2.1",
+          "vv:개관하다:2.1.1.1",
+          "vv:개관하다:2.2.1.1"
+        ]
+      }
+    ],
+    "dictionary_status": "context_predicate_consulted",
+    "frame_assignment": "context_only_no_new_SRL_or_unique_sense_assignment"
+  },
+  {
+    "source_sent_id": "307009.fid.utf8-s00021",
+    "marker": 12,
+    "form": "이라는",
+    "pair": [
+      7,
+      11
+    ],
+    "internal_predicate": 10,
+    "predicate_form": "501",
+    "external_governor": 13,
+    "external_form": "제목의",
+    "expected_original_predicate_head": 13,
+    "expected_original_marker_head": 10,
+    "original_selecting_domain": "NP",
+    "original_quotation_branch": "NP",
+    "original_roots": [
+      10
+    ],
+    "last_content_token": 10,
+    "decision": "name_title_or_quoted_expression",
+    "reason": "원본과 통합 구구조에서 이름·제목·인용 표현의 NP가 후행 명사구를 수식한다. 외부 명사 핵 → 분리 인용 표지 → 인용 표현의 원래 내부 핵을 적용하며 명사구 구조·수식 범위·괄호 삽입구와 품사는 보존한다.",
+    "source_scopes": {
+      "original_penn": {
+        "selecting_domain": "NP",
+        "selecting_span": [
+          7,
+          13
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          7,
+          12
+        ],
+        "governor_branch": "NP"
+      },
+      "harmonised": {
+        "selecting_domain": "NP",
+        "selecting_span": [
+          7,
+          13
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          7,
+          12
+        ],
+        "governor_branch": "NP"
+      }
+    },
+    "context_predicates": [
+      44
+    ],
+    "dictionary_context": [
+      {
+        "token_id": 44,
+        "form": "상기시키면서",
+        "lemma": "상기시키다",
+        "status": "entry_with_frames",
+        "candidate_frame_ids": [
+          "vv:상기시키다:1.1.1.1",
+          "vv:상기시키다:2.1.1.1"
+        ]
+      }
+    ],
+    "dictionary_status": "context_predicate_consulted",
+    "frame_assignment": "context_only_no_new_SRL_or_unique_sense_assignment"
+  },
+  {
+    "source_sent_id": "308003.fid.utf8-s00040",
+    "marker": 22,
+    "form": "라는",
+    "pair": [
+      15,
+      21
+    ],
+    "internal_predicate": 20,
+    "predicate_form": "과거실수",
+    "external_governor": 26,
+    "external_form": "문건을",
+    "expected_original_predicate_head": 26,
+    "expected_original_marker_head": 20,
+    "original_selecting_domain": "NP-OBJ",
+    "original_quotation_branch": "NP",
+    "original_roots": [
+      20
+    ],
+    "last_content_token": 20,
+    "decision": "name_title_or_quoted_expression",
+    "reason": "원본과 통합 구구조에서 이름·제목·인용 표현의 NP가 후행 명사구를 수식한다. 외부 명사 핵 → 분리 인용 표지 → 인용 표현의 원래 내부 핵을 적용하며 명사구 구조·수식 범위·괄호 삽입구와 품사는 보존한다.",
+    "source_scopes": {
+      "original_penn": {
+        "selecting_domain": "NP-OBJ",
+        "selecting_span": [
+          3,
+          26
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          3,
+          22
+        ],
+        "governor_branch": "NP"
+      },
+      "harmonised": {
+        "selecting_domain": "NP-OBJ",
+        "selecting_span": [
+          3,
+          26
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          3,
+          22
+        ],
+        "governor_branch": "NP"
+      }
+    },
+    "context_predicates": [
+      28
+    ],
+    "dictionary_context": [
+      {
+        "token_id": 28,
+        "form": "제출하면서",
+        "lemma": "제출하다",
+        "status": "entry_with_frames",
+        "candidate_frame_ids": [
+          "vv:제출하다:1.1.1.1"
+        ]
+      }
+    ],
+    "dictionary_status": "context_predicate_consulted",
+    "frame_assignment": "context_only_no_new_SRL_or_unique_sense_assignment"
+  },
+  {
+    "source_sent_id": "308004.fid.utf8-s00015",
+    "marker": 17,
+    "form": "이라는",
+    "pair": [
+      11,
+      16
+    ],
+    "internal_predicate": 15,
+    "predicate_form": "통찰력",
+    "external_governor": 18,
+    "external_form": "제목의",
+    "expected_original_predicate_head": 18,
+    "expected_original_marker_head": 15,
+    "original_selecting_domain": "NP",
+    "original_quotation_branch": "NP",
+    "original_roots": [
+      15
+    ],
+    "last_content_token": 15,
+    "decision": "name_title_or_quoted_expression",
+    "reason": "원본과 통합 구구조에서 이름·제목·인용 표현의 NP가 후행 명사구를 수식한다. 외부 명사 핵 → 분리 인용 표지 → 인용 표현의 원래 내부 핵을 적용하며 명사구 구조·수식 범위·괄호 삽입구와 품사는 보존한다.",
+    "source_scopes": {
+      "original_penn": {
+        "selecting_domain": "NP",
+        "selecting_span": [
+          11,
+          18
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          11,
+          17
+        ],
+        "governor_branch": "NP"
+      },
+      "harmonised": {
+        "selecting_domain": "NP",
+        "selecting_span": [
+          11,
+          18
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          11,
+          17
+        ],
+        "governor_branch": "NP"
+      }
+    },
+    "context_predicates": [
+      37
+    ],
+    "dictionary_context": [
+      {
+        "token_id": 37,
+        "form": "지적했다",
+        "lemma": "지적하다",
+        "status": "entry_with_frames",
+        "candidate_frame_ids": [
+          "vv:지적하다:1.1.1.1",
+          "vv:지적하다:1.1.2.1",
+          "vv:지적하다:1.2.1.1"
+        ]
+      }
+    ],
+    "dictionary_status": "context_predicate_consulted",
+    "frame_assignment": "context_only_no_new_SRL_or_unique_sense_assignment"
+  },
+  {
+    "source_sent_id": "308004.fid.utf8-s00048",
+    "marker": 25,
+    "form": "이란",
+    "pair": [
+      22,
+      24
+    ],
+    "internal_predicate": 23,
+    "predicate_form": "친구들",
+    "external_governor": 27,
+    "external_form": "프로를",
+    "expected_original_predicate_head": 27,
+    "expected_original_marker_head": 23,
+    "original_selecting_domain": "NP-OBJ",
+    "original_quotation_branch": "NP",
+    "original_roots": [
+      23
+    ],
+    "last_content_token": 23,
+    "decision": "name_title_or_quoted_expression",
+    "reason": "원본과 통합 구구조에서 이름·제목·인용 표현의 NP가 후행 명사구를 수식한다. 외부 명사 핵 → 분리 인용 표지 → 인용 표현의 원래 내부 핵을 적용하며 명사구 구조·수식 범위·괄호 삽입구와 품사는 보존한다.",
+    "source_scopes": {
+      "original_penn": {
+        "selecting_domain": "NP-OBJ",
+        "selecting_span": [
+          22,
+          27
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          22,
+          25
+        ],
+        "governor_branch": "NP"
+      },
+      "harmonised": {
+        "selecting_domain": "NP-OBJ",
+        "selecting_span": [
+          22,
+          27
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          22,
+          25
+        ],
+        "governor_branch": "NP"
+      }
+    },
+    "context_predicates": [
+      28
+    ],
+    "dictionary_context": [
+      {
+        "token_id": 28,
+        "form": "보기를",
+        "lemma": "보다",
+        "status": "entry_with_frames",
+        "candidate_frame_ids": [
+          "vv:보다:1.1.1.1",
+          "vv:보다:1.2.1.1",
+          "vv:보다:1.2.2.1",
+          "vv:보다:1.2.3.1",
+          "vv:보다:1.3.1.1",
+          "vv:보다:1.4.1.1",
+          "vv:보다:1.5.1.1",
+          "vv:보다:1.6.1.1",
+          "vv:보다:1.7.1.1",
+          "vv:보다:1.8.1.1",
+          "vv:보다:1.9.1.1",
+          "vv:보다:1.10.1.1",
+          "vv:보다:1.11.1.1",
+          "vv:보다:1.12.1.1",
+          "vv:보다:1.13.1.1",
+          "vv:보다:1.14.1.1",
+          "vv:보다:1.15.1.1",
+          "vv:보다:1.16.1.1",
+          "vv:보다:1.17.1.1",
+          "vv:보다:1.18.1.1",
+          "vv:보다:1.19.1.1",
+          "vv:보다:1.20.1.1",
+          "vv:보다:1.21.1.1",
+          "vv:보다:1.22.1.1",
+          "vv:보다:1.22.2.1",
+          "vv:보다:1.22.3.1",
+          "vv:보다:1.22.4.1",
+          "vv:보다:1.22.5.1",
+          "vv:보다:1.22.6.1",
+          "vv:보다:2.1.1.1",
+          "vv:보다:2.1.2.1",
+          "vv:보다:2.1.3.1",
+          "vv:보다:2.1.4.1",
+          "vv:보다:2.1.5.1",
+          "vv:보다:2.1.6.1",
+          "vv:보다:3.1.1.1",
+          "vv:보다:3.1.2.1",
+          "vv:보다:3.1.3.1",
+          "vv:보다:3.1.4.1"
+        ]
+      }
+    ],
+    "dictionary_status": "context_predicate_consulted",
+    "frame_assignment": "context_only_no_new_SRL_or_unique_sense_assignment"
+  },
+  {
+    "source_sent_id": "308004.fid.utf8-s00049",
+    "marker": 13,
+    "form": "란",
+    "pair": [
+      9,
+      12
+    ],
+    "internal_predicate": 11,
+    "predicate_form": "설레브리티",
+    "external_governor": 15,
+    "external_form": "잡지에",
+    "expected_original_predicate_head": 15,
+    "expected_original_marker_head": 11,
+    "original_selecting_domain": "NP-ADV",
+    "original_quotation_branch": "NP",
+    "original_roots": [
+      11
+    ],
+    "last_content_token": 11,
+    "decision": "name_title_or_quoted_expression",
+    "reason": "원본과 통합 구구조에서 이름·제목·인용 표현의 NP가 후행 명사구를 수식한다. 외부 명사 핵 → 분리 인용 표지 → 인용 표현의 원래 내부 핵을 적용하며 명사구 구조·수식 범위·괄호 삽입구와 품사는 보존한다.",
+    "source_scopes": {
+      "original_penn": {
+        "selecting_domain": "NP-ADV",
+        "selecting_span": [
+          9,
+          15
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          9,
+          13
+        ],
+        "governor_branch": "NP"
+      },
+      "harmonised": {
+        "selecting_domain": "NP-ADV",
+        "selecting_span": [
+          9,
+          15
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          9,
+          13
+        ],
+        "governor_branch": "NP"
+      }
+    },
+    "context_predicates": [
+      22
+    ],
+    "dictionary_context": [
+      {
+        "token_id": 22,
+        "form": "묘사되어",
+        "lemma": "묘사되다",
+        "status": "entry_with_frames",
+        "candidate_frame_ids": [
+          "vv:묘사되다:1.1.1.1",
+          "vv:묘사되다:1.1.2.1"
+        ]
+      }
+    ],
+    "dictionary_status": "context_predicate_consulted",
+    "frame_assignment": "context_only_no_new_SRL_or_unique_sense_assignment"
+  },
+  {
+    "source_sent_id": "309002.fid.utf8-s00010",
+    "marker": 24,
+    "form": "라는",
+    "pair": [
+      19,
+      23
+    ],
+    "internal_predicate": 22,
+    "predicate_form": "중지",
+    "external_governor": 25,
+    "external_form": "문구가",
+    "expected_original_predicate_head": 25,
+    "expected_original_marker_head": 22,
+    "original_selecting_domain": "NP-SBJ",
+    "original_quotation_branch": "NP",
+    "original_roots": [
+      22
+    ],
+    "last_content_token": 22,
+    "decision": "name_title_or_quoted_expression",
+    "reason": "원본과 통합 구구조에서 이름·제목·인용 표현의 NP가 후행 명사구를 수식한다. 외부 명사 핵 → 분리 인용 표지 → 인용 표현의 원래 내부 핵을 적용하며 명사구 구조·수식 범위·괄호 삽입구와 품사는 보존한다.",
+    "source_scopes": {
+      "original_penn": {
+        "selecting_domain": "NP-SBJ",
+        "selecting_span": [
+          19,
+          25
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          19,
+          24
+        ],
+        "governor_branch": "NP"
+      },
+      "harmonised": {
+        "selecting_domain": "NP-SBJ",
+        "selecting_span": [
+          19,
+          25
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          19,
+          24
+        ],
+        "governor_branch": "NP"
+      }
+    },
+    "context_predicates": [
+      26
+    ],
+    "dictionary_context": [
+      {
+        "token_id": 26,
+        "form": "쓰인",
+        "lemma": "쓰이다",
+        "status": "entry_with_frames",
+        "candidate_frame_ids": [
+          "vv:쓰이다:1.1.1.1",
+          "vv:쓰이다:1.2.1.1",
+          "vv:쓰이다:1.3.1.1",
+          "vv:쓰이다:1.4.1.1",
+          "vv:쓰이다:2.1.1.1",
+          "vv:쓰이다:2.1.2.1",
+          "vv:쓰이다:2.2.1.1",
+          "vv:쓰이다:2.2.2.1",
+          "vv:쓰이다:2.3.1.1",
+          "vv:쓰이다:2.4.1.1",
+          "vv:쓰이다:2.4.2.1",
+          "vv:쓰이다:2.5.1.1",
+          "vv:쓰이다:2.5.2.1",
+          "vv:쓰이다:2.6.1.1",
+          "vv:쓰이다:2.6.2.1",
+          "vv:쓰이다:2.7.1.1",
+          "vv:쓰이다:2.8.1.1"
+        ]
+      }
+    ],
+    "dictionary_status": "context_predicate_consulted",
+    "frame_assignment": "context_only_no_new_SRL_or_unique_sense_assignment"
+  },
+  {
+    "source_sent_id": "309005.fid.utf8-s00010",
+    "marker": 14,
+    "form": "이란",
+    "pair": [
+      11,
+      13
+    ],
+    "internal_predicate": 12,
+    "predicate_form": "지역정당",
+    "external_governor": 16,
+    "external_form": "비난을",
+    "expected_original_predicate_head": 16,
+    "expected_original_marker_head": 12,
+    "original_selecting_domain": "NP-OBJ",
+    "original_quotation_branch": "NP",
+    "original_roots": [
+      12
+    ],
+    "last_content_token": 12,
+    "decision": "name_title_or_quoted_expression",
+    "reason": "원본과 통합 구구조에서 이름·제목·인용 표현의 NP가 후행 명사구를 수식한다. 외부 명사 핵 → 분리 인용 표지 → 인용 표현의 원래 내부 핵을 적용하며 명사구 구조·수식 범위·괄호 삽입구와 품사는 보존한다.",
+    "source_scopes": {
+      "original_penn": {
+        "selecting_domain": "NP-OBJ",
+        "selecting_span": [
+          11,
+          16
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          11,
+          14
+        ],
+        "governor_branch": "NP"
+      },
+      "harmonised": {
+        "selecting_domain": "NP-OBJ",
+        "selecting_span": [
+          11,
+          16
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          11,
+          14
+        ],
+        "governor_branch": "NP"
+      }
+    },
+    "context_predicates": [
+      17
+    ],
+    "dictionary_context": [
+      {
+        "token_id": 17,
+        "form": "모면하고",
+        "lemma": "모면하다",
+        "status": "entry_with_frames",
+        "candidate_frame_ids": [
+          "vv:모면하다:1.1.1.1"
+        ]
+      }
+    ],
+    "dictionary_status": "context_predicate_consulted",
+    "frame_assignment": "context_only_no_new_SRL_or_unique_sense_assignment"
+  },
+  {
+    "source_sent_id": "309005.fid.utf8-s00047",
+    "marker": 14,
+    "form": "라는",
+    "pair": [
+      7,
+      13
+    ],
+    "internal_predicate": 12,
+    "predicate_form": "문제",
+    "external_governor": 15,
+    "external_form": "주제의",
+    "expected_original_predicate_head": 15,
+    "expected_original_marker_head": 13,
+    "original_selecting_domain": "NP",
+    "original_quotation_branch": "NP",
+    "original_roots": [
+      12
+    ],
+    "last_content_token": 12,
+    "decision": "name_title_or_quoted_expression",
+    "reason": "원본과 통합 구구조에서 이름·제목·인용 표현의 NP가 후행 명사구를 수식한다. 외부 명사 핵 → 분리 인용 표지 → 인용 표현의 원래 내부 핵을 적용하며 명사구 구조·수식 범위·괄호 삽입구와 품사는 보존한다.",
+    "source_scopes": {
+      "original_penn": {
+        "selecting_domain": "NP",
+        "selecting_span": [
+          7,
+          15
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          7,
+          14
+        ],
+        "governor_branch": "NP"
+      },
+      "harmonised": {
+        "selecting_domain": "NP",
+        "selecting_span": [
+          7,
+          15
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          7,
+          14
+        ],
+        "governor_branch": "NP"
+      }
+    },
+    "context_predicates": [
+      17
+    ],
+    "dictionary_context": [
+      {
+        "token_id": 17,
+        "form": "하는",
+        "lemma": "하다",
+        "status": "entry_with_frames",
+        "candidate_frame_ids": [
+          "va:하다:1.1.1.1",
+          "va:하다:1.1.2.1",
+          "va:하다:1.1.3.1",
+          "va:하다:1.2.1.1",
+          "vv:하다:1.1.1.1",
+          "vv:하다:1.1.2.1",
+          "vv:하다:1.1.3.1",
+          "vv:하다:1.1.4.1",
+          "vv:하다:1.1.5.1",
+          "vv:하다:1.1.6.1",
+          "vv:하다:2.1.1.1",
+          "vv:하다:2.2.1.1",
+          "vv:하다:2.3.1.1",
+          "vv:하다:2.4.1.1",
+          "vv:하다:2.5.1.1",
+          "vv:하다:2.6.1.1",
+          "vv:하다:2.7.1.1",
+          "vv:하다:2.8.1.1",
+          "vv:하다:2.9.1.1",
+          "vv:하다:2.10.1.1",
+          "vv:하다:2.11.1.1",
+          "vv:하다:2.12.1.1",
+          "vv:하다:2.13.1.1",
+          "vv:하다:2.14.1.1",
+          "vv:하다:2.15.1.1",
+          "vv:하다:2.16.1.1",
+          "vv:하다:2.17.1.1",
+          "vv:하다:2.18.1.1",
+          "vv:하다:2.19.1.1",
+          "vv:하다:2.20.1.1",
+          "vv:하다:2.21.1.1",
+          "vv:하다:2.22.1.1",
+          "vv:하다:2.23.1.1",
+          "vv:하다:2.24.1.1",
+          "vv:하다:2.25.1.1",
+          "vv:하다:2.26.1.1",
+          "vv:하다:2.27.1.1",
+          "vv:하다:2.28.1.1",
+          "vv:하다:2.29.1.1",
+          "vv:하다:2.30.1.1",
+          "vv:하다:2.31.1.1",
+          "vv:하다:2.32.1.1",
+          "vv:하다:2.33.1.1",
+          "vv:하다:2.33.2.1",
+          "vv:하다:2.33.3.1",
+          "vv:하다:3.1.1.1",
+          "vv:하다:3.2.1.1",
+          "vv:하다:3.2.2.1",
+          "vv:하다:4.1.1.1",
+          "vv:하다:4.2.1.1",
+          "vv:하다:4.3.1.1",
+          "vv:하다:4.4.1.1",
+          "vv:하다:4.4.2.1",
+          "vv:하다:4.5.1.1",
+          "vv:하다:4.5.2.1",
+          "vv:하다:5.1.1.1",
+          "vv:하다:5.1.2.1",
+          "vv:하다:5.1.3.1",
+          "vv:하다:5.2.1.1",
+          "vv:하다:6.1.1.1",
+          "vv:하다:6.1.2.1",
+          "vv:하다:6.1.3.1",
+          "vv:하다:6.1.4.1",
+          "vv:하다:6.1.5.1",
+          "vv:하다:6.1.6.1",
+          "vv:하다:6.1.7.1",
+          "vv:하다:6.1.8.1",
+          "vv:하다:6.1.9.1",
+          "vv:하다:6.1.10.1",
+          "vv:하다:6.1.11.1",
+          "vv:하다:6.1.12.1",
+          "vv:하다:6.1.13.1",
+          "vv:하다:6.1.14.1",
+          "vv:하다:7.1.1.1",
+          "vv:하다:7.2.1.1",
+          "vv:하다:7.3.1.1",
+          "vv:하다:7.4.1.1",
+          "vv:하다:7.5.1.1",
+          "vv:하다:7.6.1.1",
+          "vv:하다:7.7.1.1",
+          "vv:하다:7.8.1.1"
+        ]
+      }
+    ],
+    "dictionary_status": "context_predicate_consulted",
+    "frame_assignment": "context_only_no_new_SRL_or_unique_sense_assignment"
+  },
+  {
+    "source_sent_id": "309007.fid.utf8-s00013",
+    "marker": 18,
+    "form": "라는",
+    "pair": [
+      11,
+      17
+    ],
+    "internal_predicate": 16,
+    "predicate_form": "문제",
+    "external_governor": 19,
+    "external_form": "주제로",
+    "expected_original_predicate_head": 19,
+    "expected_original_marker_head": 17,
+    "original_selecting_domain": "NP-ADV",
+    "original_quotation_branch": "NP",
+    "original_roots": [
+      16
+    ],
+    "last_content_token": 16,
+    "decision": "name_title_or_quoted_expression",
+    "reason": "원본과 통합 구구조에서 이름·제목·인용 표현의 NP가 후행 명사구를 수식한다. 외부 명사 핵 → 분리 인용 표지 → 인용 표현의 원래 내부 핵을 적용하며 명사구 구조·수식 범위·괄호 삽입구와 품사는 보존한다.",
+    "source_scopes": {
+      "original_penn": {
+        "selecting_domain": "NP-ADV",
+        "selecting_span": [
+          11,
+          19
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          11,
+          18
+        ],
+        "governor_branch": "NP"
+      },
+      "harmonised": {
+        "selecting_domain": "NP-ADV",
+        "selecting_span": [
+          11,
+          19
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          11,
+          18
+        ],
+        "governor_branch": "NP"
+      }
+    },
+    "context_predicates": [
+      20
+    ],
+    "dictionary_context": [
+      {
+        "token_id": 20,
+        "form": "진행된",
+        "lemma": "진행되다",
+        "status": "entry_with_frames",
+        "candidate_frame_ids": [
+          "vv:진행되다:1.1.1.1",
+          "vv:진행되다:1.2.1.1"
+        ]
+      }
+    ],
+    "dictionary_status": "context_predicate_consulted",
+    "frame_assignment": "context_only_no_new_SRL_or_unique_sense_assignment"
+  },
+  {
+    "source_sent_id": "309008.fid.utf8-s00053",
+    "marker": 6,
+    "form": "란",
+    "pair": [
+      1,
+      5
+    ],
+    "internal_predicate": 4,
+    "predicate_form": "AG",
+    "external_governor": 7,
+    "external_form": "이름으로",
+    "expected_original_predicate_head": 7,
+    "expected_original_marker_head": 4,
+    "original_selecting_domain": "NP-ADV",
+    "original_quotation_branch": "NP",
+    "original_roots": [
+      4
+    ],
+    "last_content_token": 4,
+    "decision": "name_title_or_quoted_expression",
+    "reason": "원본과 통합 구구조에서 이름·제목·인용 표현의 NP가 후행 명사구를 수식한다. 외부 명사 핵 → 분리 인용 표지 → 인용 표현의 원래 내부 핵을 적용하며 명사구 구조·수식 범위·괄호 삽입구와 품사는 보존한다.",
+    "source_scopes": {
+      "original_penn": {
+        "selecting_domain": "NP-ADV",
+        "selecting_span": [
+          1,
+          7
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          1,
+          6
+        ],
+        "governor_branch": "NP"
+      },
+      "harmonised": {
+        "selecting_domain": "NP-ADV",
+        "selecting_span": [
+          1,
+          7
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          1,
+          6
+        ],
+        "governor_branch": "NP"
+      }
+    },
+    "context_predicates": [
+      27
+    ],
+    "dictionary_context": [
+      {
+        "token_id": 27,
+        "form": "보유하게",
+        "lemma": "보유하다",
+        "status": "entry_with_frames",
+        "candidate_frame_ids": [
+          "vv:보유하다:1.1.1.1",
+          "vv:보유하다:1.1.2.1"
+        ]
+      }
+    ],
+    "dictionary_status": "context_predicate_consulted",
+    "frame_assignment": "context_only_no_new_SRL_or_unique_sense_assignment"
+  },
+  {
+    "source_sent_id": "309009.fid.utf8-s00024",
+    "marker": 12,
+    "form": "이라는",
+    "pair": [
+      9,
+      11
+    ],
+    "internal_predicate": 10,
+    "predicate_form": "공개질문장",
+    "external_governor": 13,
+    "external_form": "것을",
+    "expected_original_predicate_head": 13,
+    "expected_original_marker_head": 10,
+    "original_selecting_domain": "NP-OBJ",
+    "original_quotation_branch": "NP",
+    "original_roots": [
+      10
+    ],
+    "last_content_token": 10,
+    "decision": "name_title_or_quoted_expression",
+    "reason": "원본과 통합 구구조에서 이름·제목·인용 표현의 NP가 후행 명사구를 수식한다. 외부 명사 핵 → 분리 인용 표지 → 인용 표현의 원래 내부 핵을 적용하며 명사구 구조·수식 범위·괄호 삽입구와 품사는 보존한다.",
+    "source_scopes": {
+      "original_penn": {
+        "selecting_domain": "NP-OBJ",
+        "selecting_span": [
+          4,
+          13
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          4,
+          12
+        ],
+        "governor_branch": "NP"
+      },
+      "harmonised": {
+        "selecting_domain": "NP-OBJ",
+        "selecting_span": [
+          4,
+          13
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          4,
+          12
+        ],
+        "governor_branch": "NP"
+      }
+    },
+    "context_predicates": [
+      14
+    ],
+    "dictionary_context": [
+      {
+        "token_id": 14,
+        "form": "발표해",
+        "lemma": "발표하다",
+        "status": "entry_with_frames",
+        "candidate_frame_ids": [
+          "vv:발표하다:1.1.1.1",
+          "vv:발표하다:1.1.2.1"
+        ]
+      }
+    ],
+    "dictionary_status": "context_predicate_consulted",
+    "frame_assignment": "context_only_no_new_SRL_or_unique_sense_assignment"
+  },
+  {
+    "source_sent_id": "309009.fid.utf8-s00051",
+    "marker": 14,
+    "form": "이라는",
+    "pair": [
+      10,
+      13
+    ],
+    "internal_predicate": 12,
+    "predicate_form": "수용",
+    "external_governor": 15,
+    "external_form": "의미를",
+    "expected_original_predicate_head": 15,
+    "expected_original_marker_head": 12,
+    "original_selecting_domain": "NP-OBJ",
+    "original_quotation_branch": "NP",
+    "original_roots": [
+      12
+    ],
+    "last_content_token": 12,
+    "decision": "name_title_or_quoted_expression",
+    "reason": "원본과 통합 구구조에서 이름·제목·인용 표현의 NP가 후행 명사구를 수식한다. 외부 명사 핵 → 분리 인용 표지 → 인용 표현의 원래 내부 핵을 적용하며 명사구 구조·수식 범위·괄호 삽입구와 품사는 보존한다.",
+    "source_scopes": {
+      "original_penn": {
+        "selecting_domain": "NP-OBJ",
+        "selecting_span": [
+          10,
+          15
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          10,
+          14
+        ],
+        "governor_branch": "NP"
+      },
+      "harmonised": {
+        "selecting_domain": "NP-OBJ",
+        "selecting_span": [
+          10,
+          15
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          10,
+          14
+        ],
+        "governor_branch": "NP"
+      }
+    },
+    "context_predicates": [
+      16
+    ],
+    "dictionary_context": [
+      {
+        "token_id": 16,
+        "form": "담을",
+        "lemma": "담다",
+        "status": "entry_with_frames",
+        "candidate_frame_ids": [
+          "vv:담다:1.1.1.1",
+          "vv:담다:1.2.1.1",
+          "vv:담다:2.1.1.1",
+          "vv:담다:2.1.2.1",
+          "vv:담다:3.1.1.1"
+        ]
+      }
+    ],
+    "dictionary_status": "context_predicate_consulted",
+    "frame_assignment": "context_only_no_new_SRL_or_unique_sense_assignment"
+  },
+  {
+    "source_sent_id": "310000.fid.utf8-s00002",
+    "marker": 9,
+    "form": "란",
+    "pair": [
+      5,
+      8
+    ],
+    "internal_predicate": 7,
+    "predicate_form": "우크라이나",
+    "external_governor": 11,
+    "external_form": "소속이라고",
+    "expected_original_predicate_head": 11,
+    "expected_original_marker_head": 7,
+    "original_selecting_domain": "NP",
+    "original_quotation_branch": "NP",
+    "original_roots": [
+      7
+    ],
+    "last_content_token": 7,
+    "decision": "name_title_or_quoted_expression",
+    "reason": "원본과 통합 구구조에서 이름·제목·인용 표현의 NP가 후행 명사구를 수식한다. 외부 명사 핵 → 분리 인용 표지 → 인용 표현의 원래 내부 핵을 적용하며 명사구 구조·수식 범위·괄호 삽입구와 품사는 보존한다.",
+    "source_scopes": {
+      "original_penn": {
+        "selecting_domain": "NP",
+        "selecting_span": [
+          5,
+          11
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          5,
+          9
+        ],
+        "governor_branch": "NP"
+      },
+      "harmonised": {
+        "selecting_domain": "NP",
+        "selecting_span": [
+          5,
+          11
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          5,
+          9
+        ],
+        "governor_branch": "NP"
+      }
+    },
+    "context_predicates": [
+      11
+    ],
+    "dictionary_context": [
+      {
+        "token_id": 11,
+        "form": "소속이라고",
+        "lemma": "이다",
+        "status": "entry_with_frames",
+        "candidate_frame_ids": [
+          "va:이다:1.1.1.1",
+          "va:이다:1.2.1.1",
+          "va:이다:1.3.1.1",
+          "va:이다:1.4.1.1",
+          "va:이다:1.5.1.1",
+          "va:이다:1.6.1.1",
+          "va:이다:1.7.1.1",
+          "va:이다:1.7.2.1",
+          "va:이다:1.7.3.1",
+          "va:이다:1.7.4.1",
+          "va:이다:1.8.1.1",
+          "va:이다:1.8.2.1",
+          "va:이다:1.8.3.1",
+          "va:이다:2.1.1.1",
+          "va:이다:2.1.2.1",
+          "va:이다:2.1.3.1",
+          "va:이다:2.1.4.1",
+          "va:이다:2.1.5.1",
+          "va:이다:2.1.6.1",
+          "va:이다:2.1.7.1",
+          "va:이다:2.1.8.1",
+          "va:이다:2.1.9.1",
+          "va:이다:2.1.10.1",
+          "va:이다:2.1.11.1",
+          "vv:이다:1.1.1.1",
+          "vv:이다:2.1.1.1"
+        ]
+      }
+    ],
+    "dictionary_status": "context_predicate_consulted",
+    "frame_assignment": "context_only_no_new_SRL_or_unique_sense_assignment"
+  },
+  {
+    "source_sent_id": "310003.fid.utf8-s00006",
+    "marker": 6,
+    "form": "이라는",
+    "pair": [
+      3,
+      5
+    ],
+    "internal_predicate": 4,
+    "predicate_form": "합리적",
+    "external_governor": 7,
+    "external_form": "말이",
+    "expected_original_predicate_head": 7,
+    "expected_original_marker_head": 4,
+    "original_selecting_domain": "NP-SBJ",
+    "original_quotation_branch": "NP",
+    "original_roots": [
+      4
+    ],
+    "last_content_token": 4,
+    "decision": "name_title_or_quoted_expression",
+    "reason": "원본과 통합 구구조에서 이름·제목·인용 표현의 NP가 후행 명사구를 수식한다. 외부 명사 핵 → 분리 인용 표지 → 인용 표현의 원래 내부 핵을 적용하며 명사구 구조·수식 범위·괄호 삽입구와 품사는 보존한다.",
+    "source_scopes": {
+      "original_penn": {
+        "selecting_domain": "NP-SBJ",
+        "selecting_span": [
+          3,
+          7
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          3,
+          6
+        ],
+        "governor_branch": "NP"
+      },
+      "harmonised": {
+        "selecting_domain": "NP-SBJ",
+        "selecting_span": [
+          3,
+          7
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          3,
+          6
+        ],
+        "governor_branch": "NP"
+      }
+    },
+    "context_predicates": [
+      13
+    ],
+    "dictionary_context": [
+      {
+        "token_id": 13,
+        "form": "의미하는",
+        "lemma": "의미하다",
+        "status": "entry_with_frames",
+        "candidate_frame_ids": [
+          "vv:의미하다:1.1.1.1"
+        ]
+      }
+    ],
+    "dictionary_status": "context_predicate_consulted",
+    "frame_assignment": "context_only_no_new_SRL_or_unique_sense_assignment"
+  },
+  {
+    "source_sent_id": "310004.fid.utf8-s00042",
+    "marker": 7,
+    "form": "라는",
+    "pair": [
+      1,
+      6
+    ],
+    "internal_predicate": 2,
+    "predicate_form": "쿨리오",
+    "external_governor": 8,
+    "external_form": "인터넷명을",
+    "expected_original_predicate_head": 8,
+    "expected_original_marker_head": 2,
+    "original_selecting_domain": "NP-OBJ",
+    "original_quotation_branch": "NP",
+    "original_roots": [
+      2
+    ],
+    "last_content_token": 4,
+    "decision": "name_title_or_quoted_expression",
+    "reason": "원본과 통합 구구조에서 이름·제목·인용 표현의 NP가 후행 명사구를 수식한다. 외부 명사 핵 → 분리 인용 표지 → 인용 표현의 원래 내부 핵을 적용하며 명사구 구조·수식 범위·괄호 삽입구와 품사는 보존한다.",
+    "source_scopes": {
+      "original_penn": {
+        "selecting_domain": "NP-OBJ",
+        "selecting_span": [
+          1,
+          8
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          1,
+          7
+        ],
+        "governor_branch": "NP"
+      },
+      "harmonised": {
+        "selecting_domain": "NP-OBJ",
+        "selecting_span": [
+          1,
+          8
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          1,
+          7
+        ],
+        "governor_branch": "NP"
+      }
+    },
+    "context_predicates": [
+      9
+    ],
+    "dictionary_context": [
+      {
+        "token_id": 9,
+        "form": "이용하는",
+        "lemma": "이용하다",
+        "status": "entry_with_frames",
+        "candidate_frame_ids": [
+          "vv:이용하다:1.1.1.1",
+          "vv:이용하다:1.1.2.1",
+          "vv:이용하다:1.2.1.1",
+          "vv:이용하다:1.2.2.1"
+        ]
+      }
+    ],
+    "dictionary_status": "context_predicate_consulted",
+    "frame_assignment": "context_only_no_new_SRL_or_unique_sense_assignment"
+  },
+  {
+    "source_sent_id": "310005.fid.utf8-s00045",
+    "marker": 18,
+    "form": "라는",
+    "pair": [
+      14,
+      17
+    ],
+    "internal_predicate": 16,
+    "predicate_form": "챌린지",
+    "external_governor": 19,
+    "external_form": "이름으로",
+    "expected_original_predicate_head": 19,
+    "expected_original_marker_head": 16,
+    "original_selecting_domain": "NP-ADV",
+    "original_quotation_branch": "NP",
+    "original_roots": [
+      16
+    ],
+    "last_content_token": 16,
+    "decision": "name_title_or_quoted_expression",
+    "reason": "원본과 통합 구구조에서 이름·제목·인용 표현의 NP가 후행 명사구를 수식한다. 외부 명사 핵 → 분리 인용 표지 → 인용 표현의 원래 내부 핵을 적용하며 명사구 구조·수식 범위·괄호 삽입구와 품사는 보존한다.",
+    "source_scopes": {
+      "original_penn": {
+        "selecting_domain": "NP-ADV",
+        "selecting_span": [
+          14,
+          19
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          14,
+          18
+        ],
+        "governor_branch": "NP"
+      },
+      "harmonised": {
+        "selecting_domain": "NP-ADV",
+        "selecting_span": [
+          14,
+          19
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          14,
+          18
+        ],
+        "governor_branch": "NP"
+      }
+    },
+    "context_predicates": [
+      22
+    ],
+    "dictionary_context": [
+      {
+        "token_id": 22,
+        "form": "단축하기",
+        "lemma": "단축하다",
+        "status": "entry_with_frames",
+        "candidate_frame_ids": [
+          "vv:단축하다:1.1.1.1",
+          "vv:단축하다:1.1.2.1"
+        ]
+      }
+    ],
+    "dictionary_status": "context_predicate_consulted",
+    "frame_assignment": "context_only_no_new_SRL_or_unique_sense_assignment"
+  },
+  {
+    "source_sent_id": "310007.fid.utf8-s00037",
+    "marker": 33,
+    "form": "이라는",
+    "pair": [
+      27,
+      32
+    ],
+    "internal_predicate": 31,
+    "predicate_form": "윤리전",
+    "external_governor": 34,
+    "external_form": "제목으로",
+    "expected_original_predicate_head": 34,
+    "expected_original_marker_head": 31,
+    "original_selecting_domain": "NP-ADV",
+    "original_quotation_branch": "NP",
+    "original_roots": [
+      31
+    ],
+    "last_content_token": 31,
+    "decision": "name_title_or_quoted_expression",
+    "reason": "원본과 통합 구구조에서 이름·제목·인용 표현의 NP가 후행 명사구를 수식한다. 외부 명사 핵 → 분리 인용 표지 → 인용 표현의 원래 내부 핵을 적용하며 명사구 구조·수식 범위·괄호 삽입구와 품사는 보존한다.",
+    "source_scopes": {
+      "original_penn": {
+        "selecting_domain": "NP-ADV",
+        "selecting_span": [
+          27,
+          34
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          27,
+          33
+        ],
+        "governor_branch": "NP"
+      },
+      "harmonised": {
+        "selecting_domain": "NP-ADV",
+        "selecting_span": [
+          27,
+          34
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          27,
+          33
+        ],
+        "governor_branch": "NP"
+      }
+    },
+    "context_predicates": [
+      35
+    ],
+    "dictionary_context": [
+      {
+        "token_id": 35,
+        "form": "방영될",
+        "lemma": "방영되다",
+        "status": "entry_with_frames",
+        "candidate_frame_ids": [
+          "vv:방영되다:1.1.1.1"
+        ]
+      }
+    ],
+    "dictionary_status": "context_predicate_consulted",
+    "frame_assignment": "context_only_no_new_SRL_or_unique_sense_assignment"
+  },
+  {
+    "source_sent_id": "316000.fid.utf8-s00022",
+    "marker": 8,
+    "form": "라는",
+    "pair": [
+      1,
+      7
+    ],
+    "internal_predicate": 6,
+    "predicate_form": "미래",
+    "external_governor": 9,
+    "external_form": "주제로",
+    "expected_original_predicate_head": 9,
+    "expected_original_marker_head": 6,
+    "original_selecting_domain": "NP-ADV",
+    "original_quotation_branch": "NP",
+    "original_roots": [
+      6
+    ],
+    "last_content_token": 6,
+    "decision": "name_title_or_quoted_expression",
+    "reason": "원본과 통합 구구조에서 이름·제목·인용 표현의 NP가 후행 명사구를 수식한다. 외부 명사 핵 → 분리 인용 표지 → 인용 표현의 원래 내부 핵을 적용하며 명사구 구조·수식 범위·괄호 삽입구와 품사는 보존한다.",
+    "source_scopes": {
+      "original_penn": {
+        "selecting_domain": "NP-ADV",
+        "selecting_span": [
+          1,
+          9
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          1,
+          8
+        ],
+        "governor_branch": "NP"
+      },
+      "harmonised": {
+        "selecting_domain": "NP-ADV",
+        "selecting_span": [
+          1,
+          9
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          1,
+          8
+        ],
+        "governor_branch": "NP"
+      }
+    },
+    "context_predicates": [
+      10
+    ],
+    "dictionary_context": [
+      {
+        "token_id": 10,
+        "form": "열리는",
+        "lemma": "열리다",
+        "status": "entry_with_frames",
+        "candidate_frame_ids": [
+          "vv:열리다:1.1.1.1",
+          "vv:열리다:1.2.1.1",
+          "vv:열리다:1.3.1.1",
+          "vv:열리다:1.4.1.1",
+          "vv:열리다:2.1.1.1",
+          "vv:열리다:3.1.1.1"
+        ]
+      }
+    ],
+    "dictionary_status": "context_predicate_consulted",
+    "frame_assignment": "context_only_no_new_SRL_or_unique_sense_assignment"
+  },
+  {
+    "source_sent_id": "316000.fid.utf8-s00023",
+    "marker": 14,
+    "form": "이라는",
+    "pair": [
+      5,
+      13
+    ],
+    "internal_predicate": 12,
+    "predicate_form": "변증법",
+    "external_governor": 15,
+    "external_form": "주제로",
+    "expected_original_predicate_head": 15,
+    "expected_original_marker_head": 13,
+    "original_selecting_domain": "NP-ADV",
+    "original_quotation_branch": "NP",
+    "original_roots": [
+      12
+    ],
+    "last_content_token": 12,
+    "decision": "name_title_or_quoted_expression",
+    "reason": "원본과 통합 구구조에서 이름·제목·인용 표현의 NP가 후행 명사구를 수식한다. 외부 명사 핵 → 분리 인용 표지 → 인용 표현의 원래 내부 핵을 적용하며 명사구 구조·수식 범위·괄호 삽입구와 품사는 보존한다.",
+    "source_scopes": {
+      "original_penn": {
+        "selecting_domain": "NP-ADV",
+        "selecting_span": [
+          5,
+          15
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          5,
+          14
+        ],
+        "governor_branch": "NP"
+      },
+      "harmonised": {
+        "selecting_domain": "NP-ADV",
+        "selecting_span": [
+          5,
+          15
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          5,
+          14
+        ],
+        "governor_branch": "NP"
+      }
+    },
+    "context_predicates": [
+      23
+    ],
+    "dictionary_context": [
+      {
+        "token_id": 23,
+        "form": "발표하고",
+        "lemma": "발표하다",
+        "status": "entry_with_frames",
+        "candidate_frame_ids": [
+          "vv:발표하다:1.1.1.1",
+          "vv:발표하다:1.1.2.1"
+        ]
+      }
+    ],
+    "dictionary_status": "context_predicate_consulted",
+    "frame_assignment": "context_only_no_new_SRL_or_unique_sense_assignment"
+  },
+  {
+    "source_sent_id": "316002.fid.utf8-s00011",
+    "marker": 11,
+    "form": "이라는",
+    "pair": [
+      7,
+      10
+    ],
+    "internal_predicate": 9,
+    "predicate_form": "분자들",
+    "external_governor": 12,
+    "external_form": "표현은",
+    "expected_original_predicate_head": 12,
+    "expected_original_marker_head": 9,
+    "original_selecting_domain": "NP-SBJ",
+    "original_quotation_branch": "NP",
+    "original_roots": [
+      9
+    ],
+    "last_content_token": 9,
+    "decision": "name_title_or_quoted_expression",
+    "reason": "원본과 통합 구구조에서 이름·제목·인용 표현의 NP가 후행 명사구를 수식한다. 외부 명사 핵 → 분리 인용 표지 → 인용 표현의 원래 내부 핵을 적용하며 명사구 구조·수식 범위·괄호 삽입구와 품사는 보존한다.",
+    "source_scopes": {
+      "original_penn": {
+        "selecting_domain": "NP-SBJ",
+        "selecting_span": [
+          7,
+          12
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          7,
+          11
+        ],
+        "governor_branch": "NP"
+      },
+      "harmonised": {
+        "selecting_domain": "NP-SBJ",
+        "selecting_span": [
+          7,
+          12
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          7,
+          11
+        ],
+        "governor_branch": "NP"
+      }
+    },
+    "context_predicates": [
+      17
+    ],
+    "dictionary_context": [
+      {
+        "token_id": 17,
+        "form": "사용된다",
+        "lemma": "사용되다",
+        "status": "entry_with_frames",
+        "candidate_frame_ids": [
+          "vv:사용되다:1.1.1.1",
+          "vv:사용되다:1.1.2.1"
+        ]
+      }
+    ],
+    "dictionary_status": "context_predicate_consulted",
+    "frame_assignment": "context_only_no_new_SRL_or_unique_sense_assignment"
+  },
+  {
+    "source_sent_id": "316004.fid.utf8-s00014",
+    "marker": 7,
+    "form": "라는",
+    "pair": [
+      3,
+      6
+    ],
+    "internal_predicate": 5,
+    "predicate_form": "목소리",
+    "external_governor": 8,
+    "external_form": "제목으로",
+    "expected_original_predicate_head": 8,
+    "expected_original_marker_head": 5,
+    "original_selecting_domain": "NP-ADV",
+    "original_quotation_branch": "NP",
+    "original_roots": [
+      5
+    ],
+    "last_content_token": 5,
+    "decision": "name_title_or_quoted_expression",
+    "reason": "원본과 통합 구구조에서 이름·제목·인용 표현의 NP가 후행 명사구를 수식한다. 외부 명사 핵 → 분리 인용 표지 → 인용 표현의 원래 내부 핵을 적용하며 명사구 구조·수식 범위·괄호 삽입구와 품사는 보존한다.",
+    "source_scopes": {
+      "original_penn": {
+        "selecting_domain": "NP-ADV",
+        "selecting_span": [
+          3,
+          8
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          3,
+          7
+        ],
+        "governor_branch": "NP"
+      },
+      "harmonised": {
+        "selecting_domain": "NP-ADV",
+        "selecting_span": [
+          3,
+          8
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          3,
+          7
+        ],
+        "governor_branch": "NP"
+      }
+    },
+    "context_predicates": [
+      9
+    ],
+    "dictionary_context": [
+      {
+        "token_id": 9,
+        "form": "발간한",
+        "lemma": "발간하다",
+        "status": "entry_with_frames",
+        "candidate_frame_ids": [
+          "vv:발간하다:1.1.1.1"
+        ]
+      }
+    ],
+    "dictionary_status": "context_predicate_consulted",
+    "frame_assignment": "context_only_no_new_SRL_or_unique_sense_assignment"
+  },
+  {
+    "source_sent_id": "317005.fid.utf8-s00013",
+    "marker": 12,
+    "form": "라는",
+    "pair": [
+      8,
+      11
+    ],
+    "internal_predicate": 10,
+    "predicate_form": "수사",
+    "external_governor": 14,
+    "external_form": "주장에",
+    "expected_original_predicate_head": 14,
+    "expected_original_marker_head": 10,
+    "original_selecting_domain": "NP-COMP",
+    "original_quotation_branch": "NP",
+    "original_roots": [
+      10
+    ],
+    "last_content_token": 10,
+    "decision": "name_title_or_quoted_expression",
+    "reason": "원본과 통합 구구조에서 이름·제목·인용 표현의 NP가 후행 명사구를 수식한다. 외부 명사 핵 → 분리 인용 표지 → 인용 표현의 원래 내부 핵을 적용하며 명사구 구조·수식 범위·괄호 삽입구와 품사는 보존한다.",
+    "source_scopes": {
+      "original_penn": {
+        "selecting_domain": "NP-COMP",
+        "selecting_span": [
+          8,
+          14
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          8,
+          12
+        ],
+        "governor_branch": "NP"
+      },
+      "harmonised": {
+        "selecting_domain": "NP-COMP",
+        "selecting_span": [
+          8,
+          14
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          8,
+          12
+        ],
+        "governor_branch": "NP"
+      }
+    },
+    "context_predicates": [
+      15
+    ],
+    "dictionary_context": [
+      {
+        "token_id": 15,
+        "form": "대해",
+        "lemma": "대하다",
+        "status": "entry_with_frames",
+        "candidate_frame_ids": [
+          "vv:대하다:1.1.1.1",
+          "vv:대하다:1.2.1.1",
+          "vv:대하다:1.3.1.1"
+        ]
+      }
+    ],
+    "dictionary_status": "context_predicate_consulted",
+    "frame_assignment": "context_only_no_new_SRL_or_unique_sense_assignment"
+  },
+  {
+    "source_sent_id": "317008.fid.utf8-s00003",
+    "marker": 10,
+    "form": "이라는",
+    "pair": [
+      2,
+      9
+    ],
+    "internal_predicate": 8,
+    "predicate_form": "포럼",
+    "external_governor": 11,
+    "external_form": "주제로",
+    "expected_original_predicate_head": 11,
+    "expected_original_marker_head": 8,
+    "original_selecting_domain": "NP-ADV",
+    "original_quotation_branch": "NP",
+    "original_roots": [
+      8
+    ],
+    "last_content_token": 8,
+    "decision": "name_title_or_quoted_expression",
+    "reason": "원본과 통합 구구조에서 이름·제목·인용 표현의 NP가 후행 명사구를 수식한다. 외부 명사 핵 → 분리 인용 표지 → 인용 표현의 원래 내부 핵을 적용하며 명사구 구조·수식 범위·괄호 삽입구와 품사는 보존한다.",
+    "source_scopes": {
+      "original_penn": {
+        "selecting_domain": "NP-ADV",
+        "selecting_span": [
+          2,
+          11
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          2,
+          10
+        ],
+        "governor_branch": "NP"
+      },
+      "harmonised": {
+        "selecting_domain": "NP-ADV",
+        "selecting_span": [
+          2,
+          11
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          2,
+          10
+        ],
+        "governor_branch": "NP"
+      }
+    },
+    "context_predicates": [
+      20
+    ],
+    "dictionary_context": [
+      {
+        "token_id": 20,
+        "form": "열리며",
+        "lemma": "열리다",
+        "status": "entry_with_frames",
+        "candidate_frame_ids": [
+          "vv:열리다:1.1.1.1",
+          "vv:열리다:1.2.1.1",
+          "vv:열리다:1.3.1.1",
+          "vv:열리다:1.4.1.1",
+          "vv:열리다:2.1.1.1",
+          "vv:열리다:3.1.1.1"
+        ]
+      }
+    ],
+    "dictionary_status": "context_predicate_consulted",
+    "frame_assignment": "context_only_no_new_SRL_or_unique_sense_assignment"
+  },
+  {
+    "source_sent_id": "317009.fid.utf8-s00032",
+    "marker": 18,
+    "form": "이라는",
+    "pair": [
+      13,
+      17
+    ],
+    "internal_predicate": 16,
+    "predicate_form": "잘못",
+    "external_governor": 19,
+    "external_form": "평가를",
+    "expected_original_predicate_head": 19,
+    "expected_original_marker_head": 16,
+    "original_selecting_domain": "NP-OBJ",
+    "original_quotation_branch": "NP",
+    "original_roots": [
+      16
+    ],
+    "last_content_token": 16,
+    "decision": "name_title_or_quoted_expression",
+    "reason": "원본과 통합 구구조에서 이름·제목·인용 표현의 NP가 후행 명사구를 수식한다. 외부 명사 핵 → 분리 인용 표지 → 인용 표현의 원래 내부 핵을 적용하며 명사구 구조·수식 범위·괄호 삽입구와 품사는 보존한다.",
+    "source_scopes": {
+      "original_penn": {
+        "selecting_domain": "NP-OBJ",
+        "selecting_span": [
+          13,
+          19
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          13,
+          18
+        ],
+        "governor_branch": "NP"
+      },
+      "harmonised": {
+        "selecting_domain": "NP-OBJ",
+        "selecting_span": [
+          13,
+          19
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          13,
+          18
+        ],
+        "governor_branch": "NP"
+      }
+    },
+    "context_predicates": [
+      20
+    ],
+    "dictionary_context": [
+      {
+        "token_id": 20,
+        "form": "내릴",
+        "lemma": "내리다",
+        "status": "entry_with_frames",
+        "candidate_frame_ids": [
+          "vv:내리다:1.1.1.1",
+          "vv:내리다:1.2.1.1",
+          "vv:내리다:1.3.1.1",
+          "vv:내리다:1.4.1.1",
+          "vv:내리다:1.5.1.1",
+          "vv:내리다:1.6.1.1",
+          "vv:내리다:1.7.1.1",
+          "vv:내리다:1.8.1.1",
+          "vv:내리다:1.9.1.1",
+          "vv:내리다:1.10.1.1",
+          "vv:내리다:1.11.1.1",
+          "vv:내리다:1.12.1.1",
+          "vv:내리다:1.13.1.1",
+          "vv:내리다:1.14.1.1",
+          "vv:내리다:1.15.1.1",
+          "vv:내리다:1.16.1.1",
+          "vv:내리다:1.17.1.1",
+          "vv:내리다:1.18.1.1",
+          "vv:내리다:1.19.1.1",
+          "vv:내리다:1.20.1.1",
+          "vv:내리다:1.21.1.1",
+          "vv:내리다:1.22.1.1",
+          "vv:내리다:1.23.1.1",
+          "vv:내리다:1.24.1.1",
+          "vv:내리다:1.25.1.1",
+          "vv:내리다:2.1.1.1",
+          "vv:내리다:2.1.2.1",
+          "vv:내리다:2.1.3.1"
+        ]
+      }
+    ],
+    "dictionary_status": "context_predicate_consulted",
+    "frame_assignment": "context_only_no_new_SRL_or_unique_sense_assignment"
+  },
+  {
+    "source_sent_id": "317009.fid.utf8-s00055",
+    "marker": 13,
+    "form": "이라는",
+    "pair": [
+      7,
+      12
+    ],
+    "internal_predicate": 11,
+    "predicate_form": "김정일",
+    "external_governor": 14,
+    "external_form": "제하의",
+    "expected_original_predicate_head": 14,
+    "expected_original_marker_head": 11,
+    "original_selecting_domain": "NP",
+    "original_quotation_branch": "NP",
+    "original_roots": [
+      11
+    ],
+    "last_content_token": 11,
+    "decision": "name_title_or_quoted_expression",
+    "reason": "원본과 통합 구구조에서 이름·제목·인용 표현의 NP가 후행 명사구를 수식한다. 외부 명사 핵 → 분리 인용 표지 → 인용 표현의 원래 내부 핵을 적용하며 명사구 구조·수식 범위·괄호 삽입구와 품사는 보존한다.",
+    "source_scopes": {
+      "original_penn": {
+        "selecting_domain": "NP",
+        "selecting_span": [
+          7,
+          14
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          7,
+          13
+        ],
+        "governor_branch": "NP"
+      },
+      "harmonised": {
+        "selecting_domain": "NP",
+        "selecting_span": [
+          7,
+          14
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          7,
+          13
+        ],
+        "governor_branch": "NP"
+      }
+    },
+    "context_predicates": [
+      37
+    ],
+    "dictionary_context": [
+      {
+        "token_id": 37,
+        "form": "전했다",
+        "lemma": "전하다",
+        "status": "entry_with_frames",
+        "candidate_frame_ids": [
+          "vv:전하다:1.1.1.1",
+          "vv:전하다:1.1.2.1",
+          "vv:전하다:1.2.1.1",
+          "vv:전하다:1.3.1.1",
+          "vv:전하다:1.3.2.1"
+        ]
+      }
+    ],
+    "dictionary_status": "context_predicate_consulted",
+    "frame_assignment": "context_only_no_new_SRL_or_unique_sense_assignment"
+  },
+  {
+    "source_sent_id": "317010.fid.utf8-s00030",
+    "marker": 22,
+    "form": "이라는",
+    "pair": [
+      19,
+      21
+    ],
+    "internal_predicate": 20,
+    "predicate_form": "머글",
+    "external_governor": 23,
+    "external_form": "소인들이",
+    "expected_original_predicate_head": 23,
+    "expected_original_marker_head": 20,
+    "original_selecting_domain": "NP",
+    "original_quotation_branch": "NP",
+    "original_roots": [
+      20
+    ],
+    "last_content_token": 20,
+    "decision": "name_title_or_quoted_expression",
+    "reason": "원본과 통합 구구조에서 이름·제목·인용 표현의 NP가 후행 명사구를 수식한다. 외부 명사 핵 → 분리 인용 표지 → 인용 표현의 원래 내부 핵을 적용하며 명사구 구조·수식 범위·괄호 삽입구와 품사는 보존한다.",
+    "source_scopes": {
+      "original_penn": {
+        "selecting_domain": "NP",
+        "selecting_span": [
+          19,
+          23
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          19,
+          22
+        ],
+        "governor_branch": "NP"
+      },
+      "harmonised": {
+        "selecting_domain": "NP",
+        "selecting_span": [
+          19,
+          23
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          19,
+          22
+        ],
+        "governor_branch": "NP"
+      }
+    },
+    "context_predicates": [
+      24
+    ],
+    "dictionary_context": [
+      {
+        "token_id": 24,
+        "form": "등장하는데",
+        "lemma": "등장하다",
+        "status": "entry_with_frames",
+        "candidate_frame_ids": [
+          "vv:등장하다:1.1.1.1",
+          "vv:등장하다:1.2.1.1",
+          "vv:등장하다:1.2.2.1",
+          "vv:등장하다:1.3.1.1"
+        ]
+      }
+    ],
+    "dictionary_status": "context_predicate_consulted",
+    "frame_assignment": "context_only_no_new_SRL_or_unique_sense_assignment"
+  },
+  {
+    "source_sent_id": "320001.fid.utf8-s00031",
+    "marker": 8,
+    "form": "이라는",
+    "pair": [
+      5,
+      7
+    ],
+    "internal_predicate": 6,
+    "predicate_form": "대영제국",
+    "external_governor": 9,
+    "external_form": "국가의식이",
+    "expected_original_predicate_head": 9,
+    "expected_original_marker_head": 6,
+    "original_selecting_domain": "NP-SBJ",
+    "original_quotation_branch": "NP",
+    "original_roots": [
+      6
+    ],
+    "last_content_token": 6,
+    "decision": "name_title_or_quoted_expression",
+    "reason": "원본과 통합 구구조에서 이름·제목·인용 표현의 NP가 후행 명사구를 수식한다. 외부 명사 핵 → 분리 인용 표지 → 인용 표현의 원래 내부 핵을 적용하며 명사구 구조·수식 범위·괄호 삽입구와 품사는 보존한다.",
+    "source_scopes": {
+      "original_penn": {
+        "selecting_domain": "NP-SBJ",
+        "selecting_span": [
+          5,
+          9
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          5,
+          8
+        ],
+        "governor_branch": "NP"
+      },
+      "harmonised": {
+        "selecting_domain": "NP-SBJ",
+        "selecting_span": [
+          5,
+          9
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          5,
+          8
+        ],
+        "governor_branch": "NP"
+      }
+    },
+    "context_predicates": [
+      10
+    ],
+    "dictionary_context": [
+      {
+        "token_id": 10,
+        "form": "사라지고",
+        "lemma": "사라지다",
+        "status": "entry_with_frames",
+        "candidate_frame_ids": [
+          "vv:사라지다:1.1.1.1",
+          "vv:사라지다:1.1.2.1",
+          "vv:사라지다:1.1.3.1",
+          "vv:사라지다:1.1.4.1"
+        ]
+      }
+    ],
+    "dictionary_status": "context_predicate_consulted",
+    "frame_assignment": "context_only_no_new_SRL_or_unique_sense_assignment"
+  },
+  {
+    "source_sent_id": "320002.fid.utf8-s00044",
+    "marker": 34,
+    "form": "이라는",
+    "pair": [
+      25,
+      33
+    ],
+    "internal_predicate": 32,
+    "predicate_form": "죽음을",
+    "external_governor": 35,
+    "external_form": "구호를",
+    "expected_original_predicate_head": 35,
+    "expected_original_marker_head": 33,
+    "original_selecting_domain": "NP-OBJ",
+    "original_quotation_branch": "NP",
+    "original_roots": [
+      32
+    ],
+    "last_content_token": 32,
+    "decision": "name_title_or_quoted_expression",
+    "reason": "원본과 통합 구구조에서 이름·제목·인용 표현의 NP가 후행 명사구를 수식한다. 외부 명사 핵 → 분리 인용 표지 → 인용 표현의 원래 내부 핵을 적용하며 명사구 구조·수식 범위·괄호 삽입구와 품사는 보존한다.",
+    "source_scopes": {
+      "original_penn": {
+        "selecting_domain": "NP-OBJ",
+        "selecting_span": [
+          25,
+          35
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          25,
+          34
+        ],
+        "governor_branch": "NP"
+      },
+      "harmonised": {
+        "selecting_domain": "NP-OBJ",
+        "selecting_span": [
+          25,
+          35
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          25,
+          34
+        ],
+        "governor_branch": "NP"
+      }
+    },
+    "context_predicates": [
+      36
+    ],
+    "dictionary_context": [
+      {
+        "token_id": 36,
+        "form": "외치며",
+        "lemma": "외치다",
+        "status": "entry_with_frames",
+        "candidate_frame_ids": [
+          "vv:외치다:1.1.1.1",
+          "vv:외치다:1.2.1.1"
+        ]
+      }
+    ],
+    "dictionary_status": "context_predicate_consulted",
+    "frame_assignment": "context_only_no_new_SRL_or_unique_sense_assignment"
+  },
+  {
+    "source_sent_id": "320005.fid.utf8-s00017",
+    "marker": 15,
+    "form": "라는",
+    "pair": [
+      10,
+      14
+    ],
+    "internal_predicate": 13,
+    "predicate_form": "전쟁범죄",
+    "external_governor": 16,
+    "external_form": "책에서",
+    "expected_original_predicate_head": 16,
+    "expected_original_marker_head": 13,
+    "original_selecting_domain": "NP-ADV",
+    "original_quotation_branch": "NP",
+    "original_roots": [
+      13
+    ],
+    "last_content_token": 13,
+    "decision": "name_title_or_quoted_expression",
+    "reason": "원본과 통합 구구조에서 이름·제목·인용 표현의 NP가 후행 명사구를 수식한다. 외부 명사 핵 → 분리 인용 표지 → 인용 표현의 원래 내부 핵을 적용하며 명사구 구조·수식 범위·괄호 삽입구와 품사는 보존한다.",
+    "source_scopes": {
+      "original_penn": {
+        "selecting_domain": "NP-ADV",
+        "selecting_span": [
+          10,
+          16
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          10,
+          15
+        ],
+        "governor_branch": "NP"
+      },
+      "harmonised": {
+        "selecting_domain": "NP-ADV",
+        "selecting_span": [
+          10,
+          16
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          10,
+          15
+        ],
+        "governor_branch": "NP"
+      }
+    },
+    "context_predicates": [
+      39
+    ],
+    "dictionary_context": [
+      {
+        "token_id": 39,
+        "form": "떨었다",
+        "lemma": "떨다",
+        "status": "entry_with_frames",
+        "candidate_frame_ids": [
+          "vv:떨다:1.1.1.1",
+          "vv:떨다:1.1.2.1",
+          "vv:떨다:1.1.3.1",
+          "vv:떨다:1.1.4.1",
+          "vv:떨다:2.1.1.1",
+          "vv:떨다:2.1.2.1",
+          "vv:떨다:3.1.1.1",
+          "vv:떨다:3.1.2.1"
+        ]
+      }
+    ],
+    "dictionary_status": "context_predicate_consulted",
+    "frame_assignment": "context_only_no_new_SRL_or_unique_sense_assignment"
+  },
+  {
+    "source_sent_id": "320005.fid.utf8-s00020",
+    "marker": 7,
+    "form": "라는",
+    "pair": [
+      4,
+      6
+    ],
+    "internal_predicate": 5,
+    "predicate_form": "인종청소",
+    "external_governor": 8,
+    "external_form": "명분으로",
+    "expected_original_predicate_head": 8,
+    "expected_original_marker_head": 5,
+    "original_selecting_domain": "NP-ADV",
+    "original_quotation_branch": "NP",
+    "original_roots": [
+      5
+    ],
+    "last_content_token": 5,
+    "decision": "name_title_or_quoted_expression",
+    "reason": "원본과 통합 구구조에서 이름·제목·인용 표현의 NP가 후행 명사구를 수식한다. 외부 명사 핵 → 분리 인용 표지 → 인용 표현의 원래 내부 핵을 적용하며 명사구 구조·수식 범위·괄호 삽입구와 품사는 보존한다.",
+    "source_scopes": {
+      "original_penn": {
+        "selecting_domain": "NP-ADV",
+        "selecting_span": [
+          4,
+          8
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          4,
+          7
+        ],
+        "governor_branch": "NP"
+      },
+      "harmonised": {
+        "selecting_domain": "NP-ADV",
+        "selecting_span": [
+          4,
+          8
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          4,
+          7
+        ],
+        "governor_branch": "NP"
+      }
+    },
+    "context_predicates": [
+      16
+    ],
+    "dictionary_context": [
+      {
+        "token_id": 16,
+        "form": "저질러졌다",
+        "lemma": "저지르다",
+        "status": "entry_with_frames",
+        "candidate_frame_ids": [
+          "vv:저지르다:1.1.1.1"
+        ]
+      },
+      {
+        "token_id": 16,
+        "form": "저질러졌다",
+        "lemma": "저지르어지다",
+        "status": "predicate_absent",
+        "candidate_frame_ids": []
+      }
+    ],
+    "dictionary_status": "context_predicate_consulted",
+    "frame_assignment": "context_only_no_new_SRL_or_unique_sense_assignment"
+  },
+  {
+    "source_sent_id": "320005.fid.utf8-s00038",
+    "marker": 21,
+    "form": "이란",
+    "pair": [
+      16,
+      20
+    ],
+    "internal_predicate": 19,
+    "predicate_form": "남북한",
+    "external_governor": 22,
+    "external_form": "주제로",
+    "expected_original_predicate_head": 22,
+    "expected_original_marker_head": 19,
+    "original_selecting_domain": "NP-ADV",
+    "original_quotation_branch": "NP",
+    "original_roots": [
+      19
+    ],
+    "last_content_token": 19,
+    "decision": "name_title_or_quoted_expression",
+    "reason": "원본과 통합 구구조에서 이름·제목·인용 표현의 NP가 후행 명사구를 수식한다. 외부 명사 핵 → 분리 인용 표지 → 인용 표현의 원래 내부 핵을 적용하며 명사구 구조·수식 범위·괄호 삽입구와 품사는 보존한다.",
+    "source_scopes": {
+      "original_penn": {
+        "selecting_domain": "NP-ADV",
+        "selecting_span": [
+          16,
+          22
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          16,
+          21
+        ],
+        "governor_branch": "NP"
+      },
+      "harmonised": {
+        "selecting_domain": "NP-ADV",
+        "selecting_span": [
+          16,
+          22
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          16,
+          21
+        ],
+        "governor_branch": "NP"
+      }
+    },
+    "context_predicates": [
+      23
+    ],
+    "dictionary_context": [
+      {
+        "token_id": 23,
+        "form": "열린",
+        "lemma": "열리다",
+        "status": "entry_with_frames",
+        "candidate_frame_ids": [
+          "vv:열리다:1.1.1.1",
+          "vv:열리다:1.2.1.1",
+          "vv:열리다:1.3.1.1",
+          "vv:열리다:1.4.1.1",
+          "vv:열리다:2.1.1.1",
+          "vv:열리다:3.1.1.1"
+        ]
+      }
+    ],
+    "dictionary_status": "context_predicate_consulted",
+    "frame_assignment": "context_only_no_new_SRL_or_unique_sense_assignment"
+  },
+  {
+    "source_sent_id": "320005.fid.utf8-s00041",
+    "marker": 15,
+    "form": "라는",
+    "pair": [
+      8,
+      14
+    ],
+    "internal_predicate": 13,
+    "predicate_form": "가변요소",
+    "external_governor": 16,
+    "external_form": "연구논문에서",
+    "expected_original_predicate_head": 16,
+    "expected_original_marker_head": 13,
+    "original_selecting_domain": "NP-ADV",
+    "original_quotation_branch": "NP",
+    "original_roots": [
+      13
+    ],
+    "last_content_token": 13,
+    "decision": "name_title_or_quoted_expression",
+    "reason": "원본과 통합 구구조에서 이름·제목·인용 표현의 NP가 후행 명사구를 수식한다. 외부 명사 핵 → 분리 인용 표지 → 인용 표현의 원래 내부 핵을 적용하며 명사구 구조·수식 범위·괄호 삽입구와 품사는 보존한다.",
+    "source_scopes": {
+      "original_penn": {
+        "selecting_domain": "NP-ADV",
+        "selecting_span": [
+          8,
+          16
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          8,
+          15
+        ],
+        "governor_branch": "NP"
+      },
+      "harmonised": {
+        "selecting_domain": "NP-ADV",
+        "selecting_span": [
+          8,
+          16
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          8,
+          15
+        ],
+        "governor_branch": "NP"
+      }
+    },
+    "context_predicates": [
+      30
+    ],
+    "dictionary_context": [
+      {
+        "token_id": 30,
+        "form": "분석했다",
+        "lemma": "분석하다",
+        "status": "entry_with_frames",
+        "candidate_frame_ids": [
+          "vv:분석하다:1.1.1.1",
+          "vv:분석하다:1.1.2.1",
+          "vv:분석하다:1.1.3.1",
+          "vv:분석하다:1.1.4.1"
+        ]
+      }
+    ],
+    "dictionary_status": "context_predicate_consulted",
+    "frame_assignment": "context_only_no_new_SRL_or_unique_sense_assignment"
+  },
+  {
+    "source_sent_id": "320007.fid.utf8-s00009",
+    "marker": 26,
+    "form": "라는",
+    "pair": [
+      18,
+      25
+    ],
+    "internal_predicate": 24,
+    "predicate_form": "허가",
+    "external_governor": 27,
+    "external_form": "제목의",
+    "expected_original_predicate_head": 27,
+    "expected_original_marker_head": 25,
+    "original_selecting_domain": "NP",
+    "original_quotation_branch": "NP",
+    "original_roots": [
+      24
+    ],
+    "last_content_token": 24,
+    "decision": "name_title_or_quoted_expression",
+    "reason": "원본과 통합 구구조에서 이름·제목·인용 표현의 NP가 후행 명사구를 수식한다. 외부 명사 핵 → 분리 인용 표지 → 인용 표현의 원래 내부 핵을 적용하며 명사구 구조·수식 범위·괄호 삽입구와 품사는 보존한다.",
+    "source_scopes": {
+      "original_penn": {
+        "selecting_domain": "NP",
+        "selecting_span": [
+          18,
+          27
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          18,
+          26
+        ],
+        "governor_branch": "NP"
+      },
+      "harmonised": {
+        "selecting_domain": "NP",
+        "selecting_span": [
+          18,
+          27
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          18,
+          26
+        ],
+        "governor_branch": "NP"
+      }
+    },
+    "context_predicates": [
+      29
+    ],
+    "dictionary_context": [
+      {
+        "token_id": 29,
+        "form": "통해",
+        "lemma": "통하다",
+        "status": "entry_with_frames",
+        "candidate_frame_ids": [
+          "vv:통하다:1.1.1.1",
+          "vv:통하다:1.1.2.1",
+          "vv:통하다:1.1.3.1",
+          "vv:통하다:2.1.1.1",
+          "vv:통하다:2.2.1.1",
+          "vv:통하다:2.3.1.1",
+          "vv:통하다:2.4.1.1",
+          "vv:통하다:2.4.2.1",
+          "vv:통하다:2.5.1.1",
+          "vv:통하다:2.5.2.1",
+          "vv:통하다:3.1.1.1",
+          "vv:통하다:3.2.1.1",
+          "vv:통하다:3.3.1.1",
+          "vv:통하다:3.4.1.1"
+        ]
+      }
+    ],
+    "dictionary_status": "context_predicate_consulted",
+    "frame_assignment": "context_only_no_new_SRL_or_unique_sense_assignment"
+  },
+  {
+    "source_sent_id": "320009.fid.utf8-s00004",
+    "marker": 12,
+    "form": "라는",
+    "pair": [
+      9,
+      11
+    ],
+    "internal_predicate": 10,
+    "predicate_form": "유로넥스트",
+    "external_governor": 13,
+    "external_form": "이름의",
+    "expected_original_predicate_head": 13,
+    "expected_original_marker_head": 10,
+    "original_selecting_domain": "NP",
+    "original_quotation_branch": "NP",
+    "original_roots": [
+      10
+    ],
+    "last_content_token": 10,
+    "decision": "name_title_or_quoted_expression",
+    "reason": "원본과 통합 구구조에서 이름·제목·인용 표현의 NP가 후행 명사구를 수식한다. 외부 명사 핵 → 분리 인용 표지 → 인용 표현의 원래 내부 핵을 적용하며 명사구 구조·수식 범위·괄호 삽입구와 품사는 보존한다.",
+    "source_scopes": {
+      "original_penn": {
+        "selecting_domain": "NP",
+        "selecting_span": [
+          9,
+          13
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          9,
+          12
+        ],
+        "governor_branch": "NP"
+      },
+      "harmonised": {
+        "selecting_domain": "NP",
+        "selecting_span": [
+          9,
+          13
+        ],
+        "quotation_branch": "NP",
+        "quotation_span": [
+          9,
+          12
+        ],
+        "governor_branch": "NP"
+      }
+    },
+    "context_predicates": [
+      15
+    ],
+    "dictionary_context": [
+      {
+        "token_id": 15,
+        "form": "출범시키기로",
+        "lemma": "출범시키다",
+        "status": "entry_with_frames",
+        "candidate_frame_ids": [
+          "vv:출범시키다:1.1.1.1",
+          "vv:출범시키다:1.2.1.1"
+        ]
+      }
+    ],
+    "dictionary_status": "context_predicate_consulted",
+    "frame_assignment": "context_only_no_new_SRL_or_unique_sense_assignment"
+  }
+]

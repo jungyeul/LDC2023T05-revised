@@ -1,0 +1,1283 @@
+[
+  {
+    "source_sent_id": "306002.fid.utf8-s00055",
+    "marker": 9,
+    "form": "이라고",
+    "pair": [
+      4,
+      8
+    ],
+    "internal_predicate": 7,
+    "predicate_form": "비밀정보요원",
+    "external_governor": 10,
+    "external_form": "비난함으로써",
+    "expected_original_predicate_head": 10,
+    "expected_original_marker_head": 7,
+    "original_selecting_domain": "VP",
+    "original_quotation_branch": "NP-COMP",
+    "marker_with_inner": true,
+    "decision": "nominal_label_or_evaluation_complement",
+    "reason": "원본의 NP-COMP가 명명·평가 내용을 외부 술어에 연결한다. 명사 보어의 범주와 내부 구조는 보존하고 외부 술어 → 분리 인용 표지 → 명사 보어 핵을 적용한다. 사전 문형 후보를 단일 어의·보어 문형의 확정으로 취급하지 않는다.",
+    "dictionary_external": [
+      {
+        "lemma": "비난하다",
+        "status": "entry_with_frames",
+        "frames": [
+          {
+            "frame_id": "vv:비난하다:1.1.1.1",
+            "pattern": "X=N0-이 Y=N1-을|에대해 V"
+          },
+          {
+            "frame_id": "vv:비난하다:1.1.2.1",
+            "pattern": "X=N0-이 Y=N1-을|에대해 V"
+          },
+          {
+            "frame_id": "vv:비난하다:1.1.3.1",
+            "pattern": "X=N0-이 Z=N2-에게 Y=S1-고 V"
+          }
+        ]
+      }
+    ],
+    "frame_assignment": "candidate_frames_not_uniquely_assigned_source_NP_COMP_support",
+    "source_scopes": {
+      "original_penn": {
+        "domain": "VP",
+        "quotation_branch": "NP-COMP",
+        "marker_with_inner": true,
+        "governor_branch": "VV"
+      },
+      "harmonised": {
+        "domain": "VP",
+        "quotation_branch": "NP-COMP",
+        "marker_with_inner": true,
+        "governor_branch": "NOUN"
+      }
+    },
+    "relevant_frame_candidates": [
+      {
+        "frame_id": "vv:비난하다:1.1.3.1",
+        "pattern": "X=N0-이 Z=N2-에게 Y=S1-고 V"
+      }
+    ]
+  },
+  {
+    "source_sent_id": "306002.fid.utf8-s00078",
+    "marker": 35,
+    "form": "라고",
+    "pair": [
+      32,
+      34
+    ],
+    "internal_predicate": 33,
+    "predicate_form": "탈남자",
+    "external_governor": 36,
+    "external_form": "할",
+    "expected_original_predicate_head": 36,
+    "expected_original_marker_head": 33,
+    "original_selecting_domain": "VP",
+    "original_quotation_branch": "NP-COMP",
+    "marker_with_inner": true,
+    "decision": "nominal_label_or_evaluation_complement",
+    "reason": "원본의 NP-COMP가 명명·평가 내용을 외부 술어에 연결한다. 명사 보어의 범주와 내부 구조는 보존하고 외부 술어 → 분리 인용 표지 → 명사 보어 핵을 적용한다. 사전 문형 후보를 단일 어의·보어 문형의 확정으로 취급하지 않는다.",
+    "dictionary_external": [
+      {
+        "lemma": "하다",
+        "status": "entry_with_frames",
+        "frames": [
+          {
+            "frame_id": "va:하다:1.1.1.1",
+            "pattern": "A-기는|기야 Aaux"
+          },
+          {
+            "frame_id": "va:하다:1.1.2.1",
+            "pattern": "A-기도 Aaux"
+          },
+          {
+            "frame_id": "va:하다:1.1.3.1",
+            "pattern": "A-기만 Aaux"
+          },
+          {
+            "frame_id": "va:하다:1.2.1.1",
+            "pattern": "A-고 Aaux"
+          },
+          {
+            "frame_id": "vv:하다:1.1.1.1",
+            "pattern": "X=N0-이 Y=N1-처럼|대로 V"
+          },
+          {
+            "frame_id": "vv:하다:1.1.2.1",
+            "pattern": "X=N0-이 ADV V"
+          },
+          {
+            "frame_id": "vv:하다:1.1.3.1",
+            "pattern": "X=N0-이 Y=N1-에게 Z=N2-처럼|대로 V"
+          },
+          {
+            "frame_id": "vv:하다:1.1.4.1",
+            "pattern": "X=N0-이 Y=N1-에게 ADV V"
+          },
+          {
+            "frame_id": "vv:하다:1.1.5.1",
+            "pattern": "X=N0-이 Y=N1-을 Z=N2-처럼|대로 V"
+          },
+          {
+            "frame_id": "vv:하다:1.1.6.1",
+            "pattern": "X=N0-이 Y=N1-을 ADV V"
+          },
+          {
+            "frame_id": "vv:하다:2.1.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:2.2.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:2.3.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:2.4.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:2.5.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:2.6.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:2.7.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:2.8.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:2.9.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:2.10.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:2.11.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:2.12.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:2.13.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:2.14.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:2.15.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:2.16.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:2.17.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:2.18.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:2.19.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:2.20.1.1",
+            "pattern": "X=N0-이 Z=N2-에 Y=N1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:2.21.1.1",
+            "pattern": "X=N0-이 Z=N2-에 Y=N1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:2.22.1.1",
+            "pattern": "X=N0-이 Z=N2-에 Y=N1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:2.23.1.1",
+            "pattern": "X=N0-이 Z=N2-에서 Y=N1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:2.24.1.1",
+            "pattern": "X=N0-이 Z=N2-에서 Y=N1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:2.25.1.1",
+            "pattern": "X=N0-이 Z=N2-로 Y=N1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:2.26.1.1",
+            "pattern": "X=N0-이 Y=N1-을 Z=N2-로 V"
+          },
+          {
+            "frame_id": "vv:하다:2.27.1.1",
+            "pattern": "X=N0-이 Y=N1-을 Z=N2-로 V"
+          },
+          {
+            "frame_id": "vv:하다:2.28.1.1",
+            "pattern": "X=N0-이 Y=N1-을 Z=N2-로 V"
+          },
+          {
+            "frame_id": "vv:하다:2.29.1.1",
+            "pattern": "X=N0-이 Y=N1-을 Z=N2-로 V"
+          },
+          {
+            "frame_id": "vv:하다:2.30.1.1",
+            "pattern": "X=N0-이 Y=N1-을 Z=N2-로 V"
+          },
+          {
+            "frame_id": "vv:하다:2.31.1.1",
+            "pattern": "X=N0-이 Y=N1-을 Z=N2-로 V"
+          },
+          {
+            "frame_id": "vv:하다:2.32.1.1",
+            "pattern": "X=N0-이 Y=N1-을 Z=N2-라고 V"
+          },
+          {
+            "frame_id": "vv:하다:2.33.1.1",
+            "pattern": "X=N0-이 ADV V"
+          },
+          {
+            "frame_id": "vv:하다:2.33.2.1",
+            "pattern": "X=N0-이 Y=N1 V"
+          },
+          {
+            "frame_id": "vv:하다:2.33.3.1",
+            "pattern": "X=N0-이 Y=N1 V"
+          },
+          {
+            "frame_id": "vv:하다:3.1.1.1",
+            "pattern": "X=N0-이 Adv V"
+          },
+          {
+            "frame_id": "vv:하다:3.2.1.1",
+            "pattern": "X=N0-이 Z=N2-에게 Y=S1-고 V"
+          },
+          {
+            "frame_id": "vv:하다:3.2.2.1",
+            "pattern": "X=N0-이 Z=N2-에게 Y=S1-고 V"
+          },
+          {
+            "frame_id": "vv:하다:4.1.1.1",
+            "pattern": "X=N0-이 Y=S기1-로 V"
+          },
+          {
+            "frame_id": "vv:하다:4.2.1.1",
+            "pattern": "X=N0-이 Y=S1-려고|고자|을까 V"
+          },
+          {
+            "frame_id": "vv:하다:4.3.1.1",
+            "pattern": "X=N0-이 Y=S1-었으면 V"
+          },
+          {
+            "frame_id": "vv:하다:4.4.1.1",
+            "pattern": "X=N0-이 Y=S1-려니|거니 V"
+          },
+          {
+            "frame_id": "vv:하다:4.4.2.1",
+            "pattern": "X=N0-이 Y=Q1 V"
+          },
+          {
+            "frame_id": "vv:하다:4.5.1.1",
+            "pattern": "X=N0-이 Y=S1-고 Z=S2-고 V"
+          },
+          {
+            "frame_id": "vv:하다:4.5.2.1",
+            "pattern": "X=N0-이 Y=S1-다 Z=S2-다 V"
+          },
+          {
+            "frame_id": "vv:하다:5.1.1.1",
+            "pattern": "X=N0-이 Y=S1-게|도록 V"
+          },
+          {
+            "frame_id": "vv:하다:5.1.2.1",
+            "pattern": "X=N0-이 Y=N1-을 Z=S2-게|도록 V"
+          },
+          {
+            "frame_id": "vv:하다:5.1.3.1",
+            "pattern": "X=N0-이 Y=N1-에게 Z=S2-게|도록 V"
+          },
+          {
+            "frame_id": "vv:하다:5.2.1.1",
+            "pattern": "X=N0-이 Y=N1-을 Z=S2-게 V"
+          },
+          {
+            "frame_id": "vv:하다:6.1.1.1",
+            "pattern": "X=N0-이 Npr1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:6.1.2.1",
+            "pattern": "X=N0-이 Y=N2-와 (서로) Npr1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:6.1.3.1",
+            "pattern": "X+Y=N0-이 (서로) Npr1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:6.1.4.1",
+            "pattern": "X=N0-이 Y=N2-에게 Npr1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:6.1.5.1",
+            "pattern": "X=N0-이 Y=N2-에|에게|을 Npr1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:6.1.6.1",
+            "pattern": "X=N0-이 Y=N2-에 Npr1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:6.1.7.1",
+            "pattern": "X=N0-이 Y=N2-에|을 Npr1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:6.1.8.1",
+            "pattern": "X=N0-이 Y=N2-에|에서 Npr1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:6.1.9.1",
+            "pattern": "X=N0-이 Y=N2-에|에게|로|에게로 Npr1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:6.1.10.1",
+            "pattern": "X=N0-이 Z=N3-에서|에게서 Y=N2-로|에게로 Npr1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:6.1.11.1",
+            "pattern": "X=N0-이 Y=N2-에|에게 Z=S3-고 Npr1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:6.1.12.1",
+            "pattern": "X=N0-이 Y=S2-고 Npr1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:6.1.13.1",
+            "pattern": "X=N0-이 Y=S기2-로 Npr1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:6.1.14.1",
+            "pattern": "X=N0-이 Y=N2-을 Npr1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:7.1.1.1",
+            "pattern": "V-어야 Vaux"
+          },
+          {
+            "frame_id": "vv:하다:7.2.1.1",
+            "pattern": "A-어야 Vaux"
+          },
+          {
+            "frame_id": "vv:하다:7.3.1.1",
+            "pattern": "V-려고 Vaux"
+          },
+          {
+            "frame_id": "vv:하다:7.4.1.1",
+            "pattern": "V-곤 Vaux"
+          },
+          {
+            "frame_id": "vv:하다:7.5.1.1",
+            "pattern": "V-기는|기야 Vaux"
+          },
+          {
+            "frame_id": "vv:하다:7.6.1.1",
+            "pattern": "V-기도 Vaux"
+          },
+          {
+            "frame_id": "vv:하다:7.7.1.1",
+            "pattern": "V-기만 Vaux"
+          },
+          {
+            "frame_id": "vv:하다:7.8.1.1",
+            "pattern": "V-고 Vaux"
+          }
+        ]
+      }
+    ],
+    "frame_assignment": "candidate_frames_not_uniquely_assigned_source_NP_COMP_support",
+    "source_scopes": {
+      "original_penn": {
+        "domain": "VP",
+        "quotation_branch": "NP-COMP",
+        "marker_with_inner": true,
+        "governor_branch": "@46"
+      },
+      "harmonised": {
+        "domain": "VP",
+        "quotation_branch": "NP-COMP",
+        "marker_with_inner": true,
+        "governor_branch": "VERB"
+      }
+    },
+    "relevant_frame_candidates": [
+      {
+        "frame_id": "vv:하다:2.25.1.1",
+        "pattern": "X=N0-이 Z=N2-로 Y=N1-을 V"
+      },
+      {
+        "frame_id": "vv:하다:2.26.1.1",
+        "pattern": "X=N0-이 Y=N1-을 Z=N2-로 V"
+      },
+      {
+        "frame_id": "vv:하다:2.27.1.1",
+        "pattern": "X=N0-이 Y=N1-을 Z=N2-로 V"
+      },
+      {
+        "frame_id": "vv:하다:2.28.1.1",
+        "pattern": "X=N0-이 Y=N1-을 Z=N2-로 V"
+      },
+      {
+        "frame_id": "vv:하다:2.29.1.1",
+        "pattern": "X=N0-이 Y=N1-을 Z=N2-로 V"
+      },
+      {
+        "frame_id": "vv:하다:2.30.1.1",
+        "pattern": "X=N0-이 Y=N1-을 Z=N2-로 V"
+      },
+      {
+        "frame_id": "vv:하다:2.31.1.1",
+        "pattern": "X=N0-이 Y=N1-을 Z=N2-로 V"
+      },
+      {
+        "frame_id": "vv:하다:2.32.1.1",
+        "pattern": "X=N0-이 Y=N1-을 Z=N2-라고 V"
+      },
+      {
+        "frame_id": "vv:하다:3.2.1.1",
+        "pattern": "X=N0-이 Z=N2-에게 Y=S1-고 V"
+      },
+      {
+        "frame_id": "vv:하다:3.2.2.1",
+        "pattern": "X=N0-이 Z=N2-에게 Y=S1-고 V"
+      },
+      {
+        "frame_id": "vv:하다:4.5.1.1",
+        "pattern": "X=N0-이 Y=S1-고 Z=S2-고 V"
+      },
+      {
+        "frame_id": "vv:하다:6.1.12.1",
+        "pattern": "X=N0-이 Y=S2-고 Npr1-을 V"
+      }
+    ]
+  },
+  {
+    "source_sent_id": "306004.fid.utf8-s00049",
+    "marker": 16,
+    "form": "이라",
+    "pair": [
+      12,
+      15
+    ],
+    "internal_predicate": 14,
+    "predicate_form": "고향",
+    "external_governor": 17,
+    "external_form": "하고",
+    "expected_original_predicate_head": 17,
+    "expected_original_marker_head": 14,
+    "original_selecting_domain": "VP",
+    "original_quotation_branch": "NP-COMP",
+    "marker_with_inner": true,
+    "decision": "nominal_label_or_evaluation_complement",
+    "reason": "원본의 NP-COMP가 명명·평가 내용을 외부 술어에 연결한다. 명사 보어의 범주와 내부 구조는 보존하고 외부 술어 → 분리 인용 표지 → 명사 보어 핵을 적용한다. 사전 문형 후보를 단일 어의·보어 문형의 확정으로 취급하지 않는다.",
+    "dictionary_external": [
+      {
+        "lemma": "하다",
+        "status": "entry_with_frames",
+        "frames": [
+          {
+            "frame_id": "va:하다:1.1.1.1",
+            "pattern": "A-기는|기야 Aaux"
+          },
+          {
+            "frame_id": "va:하다:1.1.2.1",
+            "pattern": "A-기도 Aaux"
+          },
+          {
+            "frame_id": "va:하다:1.1.3.1",
+            "pattern": "A-기만 Aaux"
+          },
+          {
+            "frame_id": "va:하다:1.2.1.1",
+            "pattern": "A-고 Aaux"
+          },
+          {
+            "frame_id": "vv:하다:1.1.1.1",
+            "pattern": "X=N0-이 Y=N1-처럼|대로 V"
+          },
+          {
+            "frame_id": "vv:하다:1.1.2.1",
+            "pattern": "X=N0-이 ADV V"
+          },
+          {
+            "frame_id": "vv:하다:1.1.3.1",
+            "pattern": "X=N0-이 Y=N1-에게 Z=N2-처럼|대로 V"
+          },
+          {
+            "frame_id": "vv:하다:1.1.4.1",
+            "pattern": "X=N0-이 Y=N1-에게 ADV V"
+          },
+          {
+            "frame_id": "vv:하다:1.1.5.1",
+            "pattern": "X=N0-이 Y=N1-을 Z=N2-처럼|대로 V"
+          },
+          {
+            "frame_id": "vv:하다:1.1.6.1",
+            "pattern": "X=N0-이 Y=N1-을 ADV V"
+          },
+          {
+            "frame_id": "vv:하다:2.1.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:2.2.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:2.3.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:2.4.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:2.5.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:2.6.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:2.7.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:2.8.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:2.9.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:2.10.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:2.11.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:2.12.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:2.13.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:2.14.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:2.15.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:2.16.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:2.17.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:2.18.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:2.19.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:2.20.1.1",
+            "pattern": "X=N0-이 Z=N2-에 Y=N1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:2.21.1.1",
+            "pattern": "X=N0-이 Z=N2-에 Y=N1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:2.22.1.1",
+            "pattern": "X=N0-이 Z=N2-에 Y=N1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:2.23.1.1",
+            "pattern": "X=N0-이 Z=N2-에서 Y=N1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:2.24.1.1",
+            "pattern": "X=N0-이 Z=N2-에서 Y=N1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:2.25.1.1",
+            "pattern": "X=N0-이 Z=N2-로 Y=N1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:2.26.1.1",
+            "pattern": "X=N0-이 Y=N1-을 Z=N2-로 V"
+          },
+          {
+            "frame_id": "vv:하다:2.27.1.1",
+            "pattern": "X=N0-이 Y=N1-을 Z=N2-로 V"
+          },
+          {
+            "frame_id": "vv:하다:2.28.1.1",
+            "pattern": "X=N0-이 Y=N1-을 Z=N2-로 V"
+          },
+          {
+            "frame_id": "vv:하다:2.29.1.1",
+            "pattern": "X=N0-이 Y=N1-을 Z=N2-로 V"
+          },
+          {
+            "frame_id": "vv:하다:2.30.1.1",
+            "pattern": "X=N0-이 Y=N1-을 Z=N2-로 V"
+          },
+          {
+            "frame_id": "vv:하다:2.31.1.1",
+            "pattern": "X=N0-이 Y=N1-을 Z=N2-로 V"
+          },
+          {
+            "frame_id": "vv:하다:2.32.1.1",
+            "pattern": "X=N0-이 Y=N1-을 Z=N2-라고 V"
+          },
+          {
+            "frame_id": "vv:하다:2.33.1.1",
+            "pattern": "X=N0-이 ADV V"
+          },
+          {
+            "frame_id": "vv:하다:2.33.2.1",
+            "pattern": "X=N0-이 Y=N1 V"
+          },
+          {
+            "frame_id": "vv:하다:2.33.3.1",
+            "pattern": "X=N0-이 Y=N1 V"
+          },
+          {
+            "frame_id": "vv:하다:3.1.1.1",
+            "pattern": "X=N0-이 Adv V"
+          },
+          {
+            "frame_id": "vv:하다:3.2.1.1",
+            "pattern": "X=N0-이 Z=N2-에게 Y=S1-고 V"
+          },
+          {
+            "frame_id": "vv:하다:3.2.2.1",
+            "pattern": "X=N0-이 Z=N2-에게 Y=S1-고 V"
+          },
+          {
+            "frame_id": "vv:하다:4.1.1.1",
+            "pattern": "X=N0-이 Y=S기1-로 V"
+          },
+          {
+            "frame_id": "vv:하다:4.2.1.1",
+            "pattern": "X=N0-이 Y=S1-려고|고자|을까 V"
+          },
+          {
+            "frame_id": "vv:하다:4.3.1.1",
+            "pattern": "X=N0-이 Y=S1-었으면 V"
+          },
+          {
+            "frame_id": "vv:하다:4.4.1.1",
+            "pattern": "X=N0-이 Y=S1-려니|거니 V"
+          },
+          {
+            "frame_id": "vv:하다:4.4.2.1",
+            "pattern": "X=N0-이 Y=Q1 V"
+          },
+          {
+            "frame_id": "vv:하다:4.5.1.1",
+            "pattern": "X=N0-이 Y=S1-고 Z=S2-고 V"
+          },
+          {
+            "frame_id": "vv:하다:4.5.2.1",
+            "pattern": "X=N0-이 Y=S1-다 Z=S2-다 V"
+          },
+          {
+            "frame_id": "vv:하다:5.1.1.1",
+            "pattern": "X=N0-이 Y=S1-게|도록 V"
+          },
+          {
+            "frame_id": "vv:하다:5.1.2.1",
+            "pattern": "X=N0-이 Y=N1-을 Z=S2-게|도록 V"
+          },
+          {
+            "frame_id": "vv:하다:5.1.3.1",
+            "pattern": "X=N0-이 Y=N1-에게 Z=S2-게|도록 V"
+          },
+          {
+            "frame_id": "vv:하다:5.2.1.1",
+            "pattern": "X=N0-이 Y=N1-을 Z=S2-게 V"
+          },
+          {
+            "frame_id": "vv:하다:6.1.1.1",
+            "pattern": "X=N0-이 Npr1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:6.1.2.1",
+            "pattern": "X=N0-이 Y=N2-와 (서로) Npr1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:6.1.3.1",
+            "pattern": "X+Y=N0-이 (서로) Npr1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:6.1.4.1",
+            "pattern": "X=N0-이 Y=N2-에게 Npr1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:6.1.5.1",
+            "pattern": "X=N0-이 Y=N2-에|에게|을 Npr1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:6.1.6.1",
+            "pattern": "X=N0-이 Y=N2-에 Npr1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:6.1.7.1",
+            "pattern": "X=N0-이 Y=N2-에|을 Npr1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:6.1.8.1",
+            "pattern": "X=N0-이 Y=N2-에|에서 Npr1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:6.1.9.1",
+            "pattern": "X=N0-이 Y=N2-에|에게|로|에게로 Npr1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:6.1.10.1",
+            "pattern": "X=N0-이 Z=N3-에서|에게서 Y=N2-로|에게로 Npr1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:6.1.11.1",
+            "pattern": "X=N0-이 Y=N2-에|에게 Z=S3-고 Npr1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:6.1.12.1",
+            "pattern": "X=N0-이 Y=S2-고 Npr1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:6.1.13.1",
+            "pattern": "X=N0-이 Y=S기2-로 Npr1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:6.1.14.1",
+            "pattern": "X=N0-이 Y=N2-을 Npr1-을 V"
+          },
+          {
+            "frame_id": "vv:하다:7.1.1.1",
+            "pattern": "V-어야 Vaux"
+          },
+          {
+            "frame_id": "vv:하다:7.2.1.1",
+            "pattern": "A-어야 Vaux"
+          },
+          {
+            "frame_id": "vv:하다:7.3.1.1",
+            "pattern": "V-려고 Vaux"
+          },
+          {
+            "frame_id": "vv:하다:7.4.1.1",
+            "pattern": "V-곤 Vaux"
+          },
+          {
+            "frame_id": "vv:하다:7.5.1.1",
+            "pattern": "V-기는|기야 Vaux"
+          },
+          {
+            "frame_id": "vv:하다:7.6.1.1",
+            "pattern": "V-기도 Vaux"
+          },
+          {
+            "frame_id": "vv:하다:7.7.1.1",
+            "pattern": "V-기만 Vaux"
+          },
+          {
+            "frame_id": "vv:하다:7.8.1.1",
+            "pattern": "V-고 Vaux"
+          }
+        ]
+      }
+    ],
+    "frame_assignment": "candidate_frames_not_uniquely_assigned_source_NP_COMP_support",
+    "source_scopes": {
+      "original_penn": {
+        "domain": "VP",
+        "quotation_branch": "NP-COMP",
+        "marker_with_inner": true,
+        "governor_branch": "@19"
+      },
+      "harmonised": {
+        "domain": "VP",
+        "quotation_branch": "NP-COMP",
+        "marker_with_inner": true,
+        "governor_branch": "VERB"
+      }
+    },
+    "relevant_frame_candidates": [
+      {
+        "frame_id": "vv:하다:2.25.1.1",
+        "pattern": "X=N0-이 Z=N2-로 Y=N1-을 V"
+      },
+      {
+        "frame_id": "vv:하다:2.26.1.1",
+        "pattern": "X=N0-이 Y=N1-을 Z=N2-로 V"
+      },
+      {
+        "frame_id": "vv:하다:2.27.1.1",
+        "pattern": "X=N0-이 Y=N1-을 Z=N2-로 V"
+      },
+      {
+        "frame_id": "vv:하다:2.28.1.1",
+        "pattern": "X=N0-이 Y=N1-을 Z=N2-로 V"
+      },
+      {
+        "frame_id": "vv:하다:2.29.1.1",
+        "pattern": "X=N0-이 Y=N1-을 Z=N2-로 V"
+      },
+      {
+        "frame_id": "vv:하다:2.30.1.1",
+        "pattern": "X=N0-이 Y=N1-을 Z=N2-로 V"
+      },
+      {
+        "frame_id": "vv:하다:2.31.1.1",
+        "pattern": "X=N0-이 Y=N1-을 Z=N2-로 V"
+      },
+      {
+        "frame_id": "vv:하다:2.32.1.1",
+        "pattern": "X=N0-이 Y=N1-을 Z=N2-라고 V"
+      },
+      {
+        "frame_id": "vv:하다:3.2.1.1",
+        "pattern": "X=N0-이 Z=N2-에게 Y=S1-고 V"
+      },
+      {
+        "frame_id": "vv:하다:3.2.2.1",
+        "pattern": "X=N0-이 Z=N2-에게 Y=S1-고 V"
+      },
+      {
+        "frame_id": "vv:하다:4.5.1.1",
+        "pattern": "X=N0-이 Y=S1-고 Z=S2-고 V"
+      },
+      {
+        "frame_id": "vv:하다:6.1.12.1",
+        "pattern": "X=N0-이 Y=S2-고 Npr1-을 V"
+      }
+    ]
+  },
+  {
+    "source_sent_id": "307000.fid.utf8-s00013",
+    "marker": 29,
+    "form": "라고",
+    "pair": [
+      26,
+      28
+    ],
+    "internal_predicate": 27,
+    "predicate_form": "음모",
+    "external_governor": 30,
+    "external_form": "규정하고",
+    "expected_original_predicate_head": 30,
+    "expected_original_marker_head": 27,
+    "original_selecting_domain": "VP",
+    "original_quotation_branch": "NP-COMP",
+    "marker_with_inner": true,
+    "decision": "nominal_label_or_evaluation_complement",
+    "reason": "원본의 NP-COMP가 명명·평가 내용을 외부 술어에 연결한다. 명사 보어의 범주와 내부 구조는 보존하고 외부 술어 → 분리 인용 표지 → 명사 보어 핵을 적용한다. 사전 문형 후보를 단일 어의·보어 문형의 확정으로 취급하지 않는다.",
+    "dictionary_external": [
+      {
+        "lemma": "규정하다",
+        "status": "entry_with_frames",
+        "frames": [
+          {
+            "frame_id": "vv:규정하다:1.1.1.1",
+            "pattern": "X=N0-이 Y=N1-을|에대해 V"
+          },
+          {
+            "frame_id": "vv:규정하다:1.2.1.1",
+            "pattern": "X=N0-이 Y=N1-을|에대해 Z=N2-로 V"
+          },
+          {
+            "frame_id": "vv:규정하다:1.2.2.1",
+            "pattern": "X=N0-이 Y=N1-을|에대해 ADV V"
+          }
+        ]
+      }
+    ],
+    "frame_assignment": "candidate_frames_not_uniquely_assigned_source_NP_COMP_support",
+    "source_scopes": {
+      "original_penn": {
+        "domain": "VP",
+        "quotation_branch": "NP-COMP",
+        "marker_with_inner": true,
+        "governor_branch": "VV"
+      },
+      "harmonised": {
+        "domain": "VP",
+        "quotation_branch": "NP-COMP",
+        "marker_with_inner": true,
+        "governor_branch": "VERB"
+      }
+    },
+    "relevant_frame_candidates": [
+      {
+        "frame_id": "vv:규정하다:1.2.1.1",
+        "pattern": "X=N0-이 Y=N1-을|에대해 Z=N2-로 V"
+      }
+    ]
+  },
+  {
+    "source_sent_id": "309007.fid.utf8-s00061",
+    "marker": 26,
+    "form": "이라고",
+    "pair": [
+      19,
+      25
+    ],
+    "internal_predicate": 24,
+    "predicate_form": "정당",
+    "external_governor": 27,
+    "external_form": "비난하고",
+    "expected_original_predicate_head": 27,
+    "expected_original_marker_head": 24,
+    "original_selecting_domain": "VP",
+    "original_quotation_branch": "NP-COMP",
+    "marker_with_inner": true,
+    "decision": "nominal_label_or_evaluation_complement",
+    "reason": "원본의 NP-COMP가 명명·평가 내용을 외부 술어에 연결한다. 명사 보어의 범주와 내부 구조는 보존하고 외부 술어 → 분리 인용 표지 → 명사 보어 핵을 적용한다. 사전 문형 후보를 단일 어의·보어 문형의 확정으로 취급하지 않는다.",
+    "dictionary_external": [
+      {
+        "lemma": "비난하다",
+        "status": "entry_with_frames",
+        "frames": [
+          {
+            "frame_id": "vv:비난하다:1.1.1.1",
+            "pattern": "X=N0-이 Y=N1-을|에대해 V"
+          },
+          {
+            "frame_id": "vv:비난하다:1.1.2.1",
+            "pattern": "X=N0-이 Y=N1-을|에대해 V"
+          },
+          {
+            "frame_id": "vv:비난하다:1.1.3.1",
+            "pattern": "X=N0-이 Z=N2-에게 Y=S1-고 V"
+          }
+        ]
+      }
+    ],
+    "frame_assignment": "candidate_frames_not_uniquely_assigned_source_NP_COMP_support",
+    "source_scopes": {
+      "original_penn": {
+        "domain": "VP",
+        "quotation_branch": "NP-COMP",
+        "marker_with_inner": true,
+        "governor_branch": "VV"
+      },
+      "harmonised": {
+        "domain": "VP",
+        "quotation_branch": "NP-COMP",
+        "marker_with_inner": true,
+        "governor_branch": "VERB"
+      }
+    },
+    "relevant_frame_candidates": [
+      {
+        "frame_id": "vv:비난하다:1.1.3.1",
+        "pattern": "X=N0-이 Z=N2-에게 Y=S1-고 V"
+      }
+    ]
+  },
+  {
+    "source_sent_id": "310007.fid.utf8-s00017",
+    "marker": 23,
+    "form": "라고",
+    "pair": [
+      18,
+      22
+    ],
+    "internal_predicate": 21,
+    "predicate_form": "아버지",
+    "external_governor": 24,
+    "external_form": "표현했다",
+    "expected_original_predicate_head": 24,
+    "expected_original_marker_head": 21,
+    "original_selecting_domain": "VP",
+    "original_quotation_branch": "NP-COMP",
+    "marker_with_inner": true,
+    "decision": "nominal_label_or_evaluation_complement",
+    "reason": "원본의 NP-COMP가 명명·평가 내용을 외부 술어에 연결한다. 명사 보어의 범주와 내부 구조는 보존하고 외부 술어 → 분리 인용 표지 → 명사 보어 핵을 적용한다. 사전 문형 후보를 단일 어의·보어 문형의 확정으로 취급하지 않는다.",
+    "dictionary_external": [
+      {
+        "lemma": "표현하다",
+        "status": "entry_with_frames",
+        "frames": [
+          {
+            "frame_id": "vv:표현하다:1.1.1.1",
+            "pattern": "X=N0-이 Z=N2-에게|에 Y=N1-을 V"
+          },
+          {
+            "frame_id": "vv:표현하다:1.1.2.1",
+            "pattern": "X=N0-이 Y=N1-을 ADV V"
+          },
+          {
+            "frame_id": "vv:표현하다:1.1.3.1",
+            "pattern": "X=N0-이 Y=S1-다고 V"
+          },
+          {
+            "frame_id": "vv:표현하다:1.2.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V"
+          },
+          {
+            "frame_id": "vv:표현하다:1.2.2.1",
+            "pattern": "X=N0-이 Y=N1-을 Z=N2-로 V"
+          }
+        ]
+      }
+    ],
+    "frame_assignment": "candidate_frames_not_uniquely_assigned_source_NP_COMP_support",
+    "source_scopes": {
+      "original_penn": {
+        "domain": "VP",
+        "quotation_branch": "NP-COMP",
+        "marker_with_inner": true,
+        "governor_branch": "VV"
+      },
+      "harmonised": {
+        "domain": "VP",
+        "quotation_branch": "NP-COMP",
+        "marker_with_inner": true,
+        "governor_branch": "VERB"
+      }
+    },
+    "relevant_frame_candidates": [
+      {
+        "frame_id": "vv:표현하다:1.1.3.1",
+        "pattern": "X=N0-이 Y=S1-다고 V"
+      },
+      {
+        "frame_id": "vv:표현하다:1.2.2.1",
+        "pattern": "X=N0-이 Y=N1-을 Z=N2-로 V"
+      }
+    ]
+  },
+  {
+    "source_sent_id": "316009.fid.utf8-s00031",
+    "marker": 14,
+    "form": "라고",
+    "pair": [
+      8,
+      13
+    ],
+    "internal_predicate": 12,
+    "predicate_form": "수사",
+    "external_governor": 15,
+    "external_form": "반발하면서",
+    "expected_original_predicate_head": 15,
+    "expected_original_marker_head": 12,
+    "original_selecting_domain": "VP",
+    "original_quotation_branch": "NP-COMP",
+    "marker_with_inner": true,
+    "decision": "nominal_label_or_evaluation_complement",
+    "reason": "원본의 NP-COMP가 명명·평가 내용을 외부 술어에 연결한다. 명사 보어의 범주와 내부 구조는 보존하고 외부 술어 → 분리 인용 표지 → 명사 보어 핵을 적용한다. 사전 문형 후보를 단일 어의·보어 문형의 확정으로 취급하지 않는다.",
+    "dictionary_external": [
+      {
+        "lemma": "반발하다",
+        "status": "entry_with_frames",
+        "frames": [
+          {
+            "frame_id": "vv:반발하다:1.1.1.1",
+            "pattern": "X=N0-이 Y=N1-에|에게|에대해 V"
+          },
+          {
+            "frame_id": "vv:반발하다:1.1.2.1",
+            "pattern": "X=N0-이 Y=N1-와 서로 V"
+          },
+          {
+            "frame_id": "vv:반발하다:1.1.3.1",
+            "pattern": "X+Y=N0-이 서로 V"
+          },
+          {
+            "frame_id": "vv:반발하다:1.2.1.1",
+            "pattern": "X=N0-이 Y=N1-에|에게|에대해 V"
+          },
+          {
+            "frame_id": "vv:반발하다:1.2.2.1",
+            "pattern": "X=N0-이 Z=N1-에대해 Y=S2-고 V"
+          }
+        ]
+      }
+    ],
+    "frame_assignment": "candidate_frames_not_uniquely_assigned_source_NP_COMP_support",
+    "source_scopes": {
+      "original_penn": {
+        "domain": "VP",
+        "quotation_branch": "NP-COMP",
+        "marker_with_inner": true,
+        "governor_branch": "VV"
+      },
+      "harmonised": {
+        "domain": "VP",
+        "quotation_branch": "NP-COMP",
+        "marker_with_inner": true,
+        "governor_branch": "VERB"
+      }
+    },
+    "relevant_frame_candidates": [
+      {
+        "frame_id": "vv:반발하다:1.2.2.1",
+        "pattern": "X=N0-이 Z=N1-에대해 Y=S2-고 V"
+      }
+    ]
+  },
+  {
+    "source_sent_id": "316009.fid.utf8-s00042",
+    "marker": 26,
+    "form": "이라고",
+    "pair": [
+      17,
+      25
+    ],
+    "internal_predicate": 24,
+    "predicate_form": "세력",
+    "external_governor": 27,
+    "external_form": "비난했다",
+    "expected_original_predicate_head": 27,
+    "expected_original_marker_head": 24,
+    "original_selecting_domain": "VP",
+    "original_quotation_branch": "NP-COMP",
+    "marker_with_inner": true,
+    "decision": "nominal_label_or_evaluation_complement",
+    "reason": "원본의 NP-COMP가 명명·평가 내용을 외부 술어에 연결한다. 명사 보어의 범주와 내부 구조는 보존하고 외부 술어 → 분리 인용 표지 → 명사 보어 핵을 적용한다. 사전 문형 후보를 단일 어의·보어 문형의 확정으로 취급하지 않는다.",
+    "dictionary_external": [
+      {
+        "lemma": "비난하다",
+        "status": "entry_with_frames",
+        "frames": [
+          {
+            "frame_id": "vv:비난하다:1.1.1.1",
+            "pattern": "X=N0-이 Y=N1-을|에대해 V"
+          },
+          {
+            "frame_id": "vv:비난하다:1.1.2.1",
+            "pattern": "X=N0-이 Y=N1-을|에대해 V"
+          },
+          {
+            "frame_id": "vv:비난하다:1.1.3.1",
+            "pattern": "X=N0-이 Z=N2-에게 Y=S1-고 V"
+          }
+        ]
+      }
+    ],
+    "frame_assignment": "candidate_frames_not_uniquely_assigned_source_NP_COMP_support",
+    "source_scopes": {
+      "original_penn": {
+        "domain": "VP",
+        "quotation_branch": "NP-COMP",
+        "marker_with_inner": true,
+        "governor_branch": "VV"
+      },
+      "harmonised": {
+        "domain": "VP",
+        "quotation_branch": "NP-COMP",
+        "marker_with_inner": true,
+        "governor_branch": "VERB"
+      }
+    },
+    "relevant_frame_candidates": [
+      {
+        "frame_id": "vv:비난하다:1.1.3.1",
+        "pattern": "X=N0-이 Z=N2-에게 Y=S1-고 V"
+      }
+    ]
+  },
+  {
+    "source_sent_id": "316009.fid.utf8-s00046",
+    "marker": 26,
+    "form": "이라고",
+    "pair": [
+      22,
+      25
+    ],
+    "internal_predicate": 24,
+    "predicate_form": "야당",
+    "external_governor": 27,
+    "external_form": "비난했다",
+    "expected_original_predicate_head": 27,
+    "expected_original_marker_head": 24,
+    "original_selecting_domain": "VP",
+    "original_quotation_branch": "NP-COMP",
+    "marker_with_inner": true,
+    "decision": "nominal_label_or_evaluation_complement",
+    "reason": "원본의 NP-COMP가 명명·평가 내용을 외부 술어에 연결한다. 명사 보어의 범주와 내부 구조는 보존하고 외부 술어 → 분리 인용 표지 → 명사 보어 핵을 적용한다. 사전 문형 후보를 단일 어의·보어 문형의 확정으로 취급하지 않는다.",
+    "dictionary_external": [
+      {
+        "lemma": "비난하다",
+        "status": "entry_with_frames",
+        "frames": [
+          {
+            "frame_id": "vv:비난하다:1.1.1.1",
+            "pattern": "X=N0-이 Y=N1-을|에대해 V"
+          },
+          {
+            "frame_id": "vv:비난하다:1.1.2.1",
+            "pattern": "X=N0-이 Y=N1-을|에대해 V"
+          },
+          {
+            "frame_id": "vv:비난하다:1.1.3.1",
+            "pattern": "X=N0-이 Z=N2-에게 Y=S1-고 V"
+          }
+        ]
+      }
+    ],
+    "frame_assignment": "candidate_frames_not_uniquely_assigned_source_NP_COMP_support",
+    "source_scopes": {
+      "original_penn": {
+        "domain": "VP",
+        "quotation_branch": "NP-COMP",
+        "marker_with_inner": true,
+        "governor_branch": "VV"
+      },
+      "harmonised": {
+        "domain": "VP",
+        "quotation_branch": "NP-COMP",
+        "marker_with_inner": true,
+        "governor_branch": "VERB"
+      }
+    },
+    "relevant_frame_candidates": [
+      {
+        "frame_id": "vv:비난하다:1.1.3.1",
+        "pattern": "X=N0-이 Z=N2-에게 Y=S1-고 V"
+      }
+    ]
+  }
+]

@@ -1,1 +1,59 @@
-# LDC2023T05-revised
+# Penn Korean HEAD 변경
+
+Penn Korean 의존구조 **112파일·5,010문장·132,041토큰**의 원래 HEAD와 최종 수정 HEAD를 비교합니다. 실제 HEAD 차이가 있는 **12,064개 토큰**을 유형별로 설명합니다.
+
+원본 Penn 구구조·통합 구구조·세종사전 문형 및 기존 PropBank를 판정 근거로 사용합니다. 원래 HEAD는 7열에 보존하고 수정 HEAD를 11열에 기록합니다. UPOS·XPOS·DEPREL·DEPS는 원래 값을 유지합니다.
+
+## 변경 유형
+
+| 변경 유형 | 변경 토큰 | 변경 문장 |
+| --- | ---: | ---: |
+| [보조용언 복합체](HEAD_CHANGES.md#auxiliary) | 7,572 | 2,629 |
+| [인용 표지와 내부 핵](HEAD_CHANGES.md#quotative) | 2,741 | 1,003 |
+| [인용부호와 괄호](HEAD_CHANGES.md#paired) | 876 | 401 |
+| [종결 문장부호](HEAD_CHANGES.md#terminal) | 752 | 751 |
+| [쉼표의 구문 범위](HEAD_CHANGES.md#comma) | 69 | 67 |
+| [연도 생략 부호](HEAD_CHANGES.md#year) | 2 | 1 |
+| [문장부호를 거친 연결](HEAD_CHANGES.md#punctuation-head) | 36 | 28 |
+| [논항의 지배소](HEAD_CHANGES.md#argument) | 5 | 5 |
+| [원본 의존그래프의 오류](HEAD_CHANGES.md#graph) | 11 | 11 |
+| **고유 변경 토큰 합계** | **12,064** | **3,005** |
+
+한 토큰은 최종 변경 근거에 따라 한 번만 셉니다. 문장은 여러 유형에 나타날 수 있으므로 유형별 문장 수를 합산하지 않습니다.
+
+## 설명과 실제 예문
+
+- [유형별 GitHub 문서](HEAD_CHANGES.md)
+- [유형별 웹 문서](changes.html)
+- [개요 웹 페이지](index.html)
+- [입력·출력 형식과 재현](INPUTS.md)
+- [집계 JSON](reports/head-change-summary.json)
+- [검증 JSON](reports/validation.json)
+
+모든 예문의 표는 실제 7열·11열에서 만들며, 그림의 화살표는 **핵 → 의존소**입니다. 원문과 문장 ID, 원래·수정 HEAD, 원본 구구조 범위 및 사전 문형 후보를 함께 제시합니다.
+
+## 재현
+
+Python 3.10 이상과 표준 라이브러리를 사용합니다. 필요한 원자료와 환경 변수는 [INPUTS.md](INPUTS.md)를 따릅니다.
+
+```sh
+python3 scripts/revise_penn_dependency_heads.py \
+  --source "$PENN_UD" --harmonised "$PENN_HARMONISED" \
+  --propbank "$PENN_PROPBANK" --dictionary "$SEJONG_DICTIONARY" \
+  --output output/penn-dependency-heads
+python3 scripts/audit_punctuation_heads.py --result output/penn-dependency-heads
+python3 scripts/audit_quotative_markers.py --result output/penn-dependency-heads
+python3 scripts/validate_penn_dependency_heads.py \
+  --source "$PENN_UD" --harmonised "$PENN_HARMONISED" \
+  --propbank "$PENN_PROPBANK" --dictionary "$SEJONG_DICTIONARY" \
+  --penn-trees "$PENN_ORIGINAL_TREES" --output output/penn-dependency-heads
+python3 scripts/build_site.py --result output/penn-dependency-heads
+```
+
+## 자료와 공개 범위
+
+원래 파일명과 문장 순서를 유지합니다. 통합 Penn의 4,990문장은 기존 train/dev/test에 대응하고, 원본 UD에만 있는 20문장은 additional로 보존합니다. 헤더의 split으로 분할을 확인합니다.
+
+Git에는 변환·검증 코드, 항목별 판정 근거, 집계와 대표 예문을 둡니다. 전체 코퍼스와 사전은 별도 입력 자료입니다. [Penn Korean Universal Dependency Treebank](https://catalog.ldc.upenn.edu/LDC2023T05) 및 다른 원자료의 이용 조건을 따릅니다.
+
+GitHub Pages는 main 브랜치의 /(root)를 게시 위치로 사용할 수 있습니다. 이 문서는 최종 HEAD 차이를 설명하며, 새로운 DEPREL 주석을 제공하는 문서가 아닙니다.

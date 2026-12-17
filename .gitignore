@@ -1,0 +1,9 @@
+output/
+data/
+private/
+__pycache__/
+*.pyc
+.DS_Store
+*.sqlite
+*.conllu
+*.conll9
