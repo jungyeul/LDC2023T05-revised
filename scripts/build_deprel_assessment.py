@@ -1,0 +1,154 @@
+#!/usr/bin/env python3
+"""Publish the Penn-only DEPREL assessment, not the full licensed corpus."""
+import argparse,collections,json
+from pathlib import Path
+import build_site as ui
+ROOT=Path(__file__).resolve().parents[1]
+GUIDE='https://jungyeul.github.io/k-ud-deprel/'
+STATUS={'supported':'근거 일치로 부착 가능한 제안','context_review':'문맥·구조 검토 필요','policy_review':'현재 핵 방향에 맞는 표기 원칙 필요'}
+REFS={'auxiliary_functional_head':['aux','xcomp','ccomp'],'quotation_functional_head':['mark','ccomp'],
+ 'nominal_subject':['nsubj'],'clausal_subject':['csubj'],'nominal_object':['obj'],'oblique':['obl','obl:arg'],
+ 'recipient':['iobj'],'recipient_review':['obj','iobj','obl'],'clausal_complement':['ccomp'],
+ 'control_review':['ccomp','xcomp'],'nominal_predicative_complement':['xcomp','obl'],
+ 'light_verb_review':['compound:lvc','obj','obl'],
+ 'nominal_structure_review':['compound','nmod','flat','appos'],'flat_head_policy':['flat'],
+ 'fixed_expression_review':['fixed','nmod','compound'],'function_word_review':['case','cop','mark','goeswith'],
+ 'ellipsis_review':['orphan','parataxis','appos'],'scope_review':['dep']}
+
+def build(result,out):
+ reports=out/'reports';reports.mkdir(exist_ok=True)
+ if result is None:
+  summary=json.loads((reports/'deprel-assessment.json').read_text())
+  validation=json.loads((reports/'deprel-assessment-validation.json').read_text())
+  saved=json.loads((reports/'deprel-assessment-examples.json').read_text())
+  examples=saved['examples'];highlights=saved['quotation_highlights']
+ else:
+  summary=json.loads((result/'summary.json').read_text())
+  validation=json.loads((result/'validation.json').read_text())
+  source_examples=json.loads((result/'examples.json').read_text())
+  examples={k:v[:1] for k,v in source_examples.items() if v}
+  highlights=[]
+  for l in (result/'token-decisions.jsonl').open():
+   e=json.loads(l)
+   if e['source_sent_id']=='302002.fid.utf8-s00014' and e['token_id'] in [1,9,10,12,13,14,15]:
+    highlights.append({k:e[k] for k in ['source_sent_id','sent_id','token_id','form','head','head_form','original_deprel','proposed_deprel','status','rule']})
+ assert validation['passed']
+ counts=summary['counts'];rules=[r for r in summary['rules'] if r['tokens']]
+ relations={r['label']:r for r in summary['guide_inventory']}
+ write=lambda p,x:p.write_text(json.dumps(x,ensure_ascii=False,indent=2)+'\n')
+ write(reports/'deprel-assessment.json',summary);write(reports/'deprel-assessment-validation.json',validation)
+ write(reports/'deprel-assessment-examples.json',{'examples':examples,'quotation_highlights':highlights})
+ title='펜 한국어 관계표지 부착 가능성과 검토 대상'
+ intro='현재 확정한 HEAD를 우선하고, 공개 한국어 UD 지침의 관계표지를 사전·수정 PropBank·원본 및 통합 구구조와 대조한 결과입니다.'
+ body='<div class="hero"><p class="eyebrow">PENN KOREAN · DEPREL ASSESSMENT</p><h1>'+title+'</h1><p>'+intro+'</p></div>'
+ lines=['# '+title,'',intro,'']
+ lead=[
+  '대상은 펜 한국어 112파일·5,010문장·132,041토큰입니다. 통합 Penn에 대응하는 4,990문장과 추가 보존 20문장을 포함하며 원래 파일명·분할·토큰 순서를 유지합니다. 다른 트리뱅크의 관계표지는 이번 작업에 포함하지 않습니다.',
+  '현재 HEAD가 공개 지침과 다르면 이미 확정한 핵 방향·구문 범위를 우선합니다. 공개 한국어 UD 지침 사이트는 변경하지 않았습니다. 여기서 지침의 기본 정의와 연구별 수록 예문을 구별합니다.',
+  '근거 일치는 정해진 판정 조건에서 하나의 표지를 제안할 수 있다는 뜻입니다. 독립 수작업 정답률이나 완성된 gold 주석을 뜻하지 않습니다. 원래 표지를 그대로 복사하지 않고 구조·형태·사전·기존 의미역의 적용 범위를 확인했습니다.'
+ ]
+ for p in lead:body+='<p>'+p+'</p>';lines +=[p,'']
+ body+='<p><a href="'+GUIDE+'">관계표지의 공개 정의</a> · <a href="guideline-comparison.html">현재 HEAD와 공개 지침의 차이</a></p>'
+ lines += ['[공개 관계표지 정의]('+GUIDE+') · [현재 HEAD와 지침의 차이](guideline-comparison.html)','']
+ body+='<section><h2>전체 분류</h2><div class="table-scroll"><table><thead><tr><th>상태</th><th>토큰 수</th><th>비율</th></tr></thead><tbody>'
+ lines += ['## 전체 분류','','| 상태 | 토큰 수 | 비율 |','| --- | ---: | ---: |']
+ for status in STATUS:
+  n=counts[status];pct=100*n/counts['tokens']
+  body+='<tr><th>'+STATUS[status]+'</th><td>'+f'{n:,}'+'</td><td>'+f'{pct:.2f}%'+'</td></tr>'
+  lines.append('| '+STATUS[status]+f' | {n:,} | {pct:.2f}% |')
+ body+='</tbody></table></div>'
+ text=f'근거 일치 제안 중 {summary["supported_vs_original"]["label_retained"]:,}개는 기존 표지를 유지하고, {summary["supported_vs_original"]["label_changed"]:,}개는 다른 표지를 제안합니다. 모든 토큰은 위 세 상태 중 하나에만 속합니다. 문장 전체의 모든 토큰이 근거 일치인 경우는 {summary["sentence_status"]["fully_supported"]:,}문장입니다.'
+ body+='<p>'+text+'</p></section>';lines+=['',text,'']
+ principles=[
+  '사전에서 술어 원형·가능한 항목·문형·논항을 먼저 조회합니다. 어의 후보가 여러 개여도 구문 기능이 같으면 기본 관계표지를 제안할 수 있습니다. 어의의 유일한 확정과 관계표지의 부착 가능성을 구별합니다.',
+  '현행 NP-SBJ와 S-SBJ를 구별하여 nsubj와 csubj를 제안합니다. 명사화된 어절의 NOUN 표시만으로 주어절을 명사구 주어로 바꾸지 않습니다. 은/는이나 PropBank A0만으로 주어를 정하지 않습니다.',
+  'NP-OBJ는 명사구 목적어로, S-OBJ·S-COMP는 절의 내부 구조와 통제 조건을 따져 판정합니다. 독립 서술이나 자체 주어가 확인되는 선택된 절에는 ccomp를 제안하고, 내포 주어의 필수 통제가 불명확하면 ccomp/xcomp 검토 대상으로 남깁니다.',
+  '명사구의 선택된 사격 논항과 부가어에는 기본 obl을 사용할 수 있습니다. 수신자는 격조사만으로 iobj로 정하지 않습니다. 수여·소통 문형, 인간 GOL 논항, 다른 목적어·내용절 및 기존 의미역이 함께 확인되는 경우에만 iobj를 제안합니다.',
+  '원본·현행 구조가 일치하는 일반명사 결합과 고유명사·동격·격 명사구를 구별합니다. 이름이라는 사실만으로 flat, 나란히 놓였다는 이유만으로 compound를 확정하지 않습니다. 기본 표지를 제안한 경우에도 모든 세부 하위 표지가 확정되었다는 뜻은 아닙니다.',
+  '현재 HEAD는 보조용언·인용 기능핵을 대표로 삼습니다. 기능핵이 본용언·인용 내용을 지배하는 내부 간선에 aux·mark를 방향만 뒤집어 붙이지 않습니다. 이들 간선은 기존 정의로 확정할 표지가 없어 별도 원칙 결정으로 분리합니다. 외부 기능이 명확한 인용절의 표지 어절에는 그 절을 대표하는 ccomp를 제안할 수 있습니다.',
+  '마지막 접속항을 대표로 삼는 기존 접속 사슬에는 conj를 제안하되 공개 지침의 첫 접속항 기본 정의와 다른 방향임을 명시합니다. 명사 수식·계사·조사·인용 표지가 한 표면 토큰에 결합되어도 토큰을 나누거나 새 빈 노드를 만들지 않습니다.'
+ ]
+ body+='<section><h2>판정 기준</h2>';lines+=['## 판정 기준','']
+ for p in principles:body+='<p>'+p+'</p>';lines += [p,'']
+ body+='</section>'
+ for status in STATUS:
+  body+='<section class="change-group" id="'+status+'"><h2>'+STATUS[status]+'</h2>'
+  lines += ['## '+STATUS[status],'','| 유형 | 토큰 수 | 제안 표지 |','| --- | ---: | --- |']
+  body+='<div class="table-scroll"><table><thead><tr><th>유형</th><th>토큰 수</th><th>제안 표지</th></tr></thead><tbody>'
+  for r in rules:
+   if r['status']!=status:continue
+   lab=r['label'] or '미확정'
+   body+='<tr><th><a href="#'+r['id']+'">'+r['group']+'</a></th><td>'+f'{r["tokens"]:,}'+'</td><td><code>'+lab+'</code></td></tr>'
+   lines.append('| '+r['group']+f' | {r["tokens"]:,} | '+lab+' |')
+  body+='</tbody></table></div>'
+  for r in rules:
+   if r['status']!=status:continue
+   body+='<article class="example" id="'+r['id']+'"><h3>'+r['group']+'</h3><p>'+r['reason']+'</p>'
+   refs=REFS.get(r['id'],[r['label']] if r['label'] else [])
+   links=[(t,relations[t]['url']) for t in refs]
+   body+='<p>'+' · '.join('<a href="'+url+'">'+t+'</a>' for t,url in links)+'</p>'
+   lines += ['', '### '+r['group'],'',r['reason'],'',' · '.join('['+t+']('+url+')' for t,url in links),'']
+   x=examples[r['id']][0]
+   body+='<p class="sentence">'+ui.esc(x['text'])+'</p><p class="meta"><code>'+x['source_sent_id']+'</code> · '+x['sent_id']+'</p>'
+   relation=x['proposed_deprel'] if status=='supported' else '미확정'
+   body+='<p><strong>'+ui.esc(x['head_form'])+' ('+str(x['head'])+') → '+ui.esc(x['form'])+' ('+str(x['token_id'])+')</strong> · '+relation+' · 기존 표지 <code>'+x['original_deprel']+'</code></p>'
+   if x['candidates'] and status!='supported':body+='<p>검토 후보: '+', '.join('<code>'+t+'</code>' for t in x['candidates'])+'</p>'
+   if status=='policy_review' and not x['candidates']:body+='<p>현재 공개 표지 정의에서 자동으로 선택할 수 있는 후보를 확정하지 않았습니다. 현재 HEAD는 유지합니다.</p>'
+   lines += [x['text'],'','`'+x['source_sent_id']+'` · '+x['sent_id'],'',f'**{x["head_form"]} ({x["head"]}) → {x["form"]} ({x["token_id"]})** · {relation} · 기존 `{x["original_deprel"]}`','']
+   if x['candidates'] and status!='supported':lines += ['검토 후보: '+', '.join('`'+t+'`' for t in x['candidates']),'']
+   if status=='policy_review' and not x['candidates']:lines+=['기존 정의에서 자동 선택할 후보를 확정하지 않았습니다. 현재 HEAD는 유지합니다.','']
+   ev=[]
+   for source,c in x['constituency'].items():
+    if c:ev.append(('현행 구구조' if source=='harmonised' else 'Penn 원본')+' · '+('어절' if (c['function_category'] or c['branch']).startswith('@') else str(c['function_category'] or c['branch']))+' · 범위 '+str(c['function_span'] or c['span']))
+   for d in x['dictionary']:
+    ev.append(str(d['lemma'])+' · '+ui.dictionary_status([d['status']])+' · 후보 문형 '+str(len(d['candidate_frame_ids']))+'개')
+    ev.extend(f['frame_id']+' · '+f['pattern'] for f in d.get('example_frames',[]))
+   for d in x['dictionary_case_bindings'][:2]:ev.append(d['frame_id']+' · '+d['pattern']+' · '+d['role']+' · '+str(d['selection']))
+   for p in x['propbank'][:2]:ev.append('PropBank '+p['roleset']+' · '+p['role']+' · 범위 '+str(p['span'])+' · '+p['annotation_id'])
+   body+=('<details><summary>구구조·사전·기존 의미역 근거</summary>'+''.join('<p>'+ui.esc(p)+'</p>' for p in ev)+'</details>' if ev else '<p>HEAD=0을 직접 확인했습니다.</p>')+'</article>'
+   lines += ['<details>','<summary>구구조·사전·기존 의미역 근거</summary>','',*['- '+ui.md(p) for p in ev],'','</details>','']
+  body+='</section>'
+ body+='<section class="change-group"><h2>확정 HEAD와 표지 미결의 구별</h2><p>다음 문장은 HEAD가 이미 확정되어 있습니다. 아래 미확정은 연결 방향의 미결이 아니라 그 간선에 쓸 관계표지의 미결입니다.</p><div class="table-scroll"><table><thead><tr><th>의존소</th><th>현재 HEAD</th><th>제안 표지</th><th>상태</th></tr></thead><tbody>'
+ lines += ['## 확정 HEAD와 표지 미결의 구별','','아래 HEAD는 모두 확정되어 있습니다. 미확정은 관계표지에 한정합니다.','','| 의존소 | 현재 HEAD | 제안 표지 | 상태 |','| --- | --- | --- | --- |']
+ for x in highlights:
+  vals=[x['form']+' ('+str(x['token_id'])+')',x['head_form']+' ('+str(x['head'])+')',x['proposed_deprel'],STATUS[x['status']]]
+  body+='<tr>'+''.join('<td>'+ui.esc(v)+'</td>' for v in vals)+'</tr>'
+  lines.append('| '+' | '.join(vals)+' |')
+ body+='</tbody></table></div></section>'
+ output=[
+  '기존 11열 값을 그대로 보존하고 12열 DEPREL_PROPOSED를 덧붙였습니다. columns 헤더에도 새 열 이름을 명시합니다. 근거 일치 토큰에는 제안 표지를, 검토 토큰에는 _를 씁니다. 원래 8열 DEPREL과 9열 DEPS도 보존합니다. 따라서 원본과 새 제안을 언제든 대조할 수 있습니다.',
+  '파일별 제안 자료, 토큰별 판정, 전체 검토 목록, 사전 용례 연결은 별도 출력 디렉터리에 보관합니다. 사전 사본의 dependency_deprel_examples 표에 출처·split·문장 ID·논항 범위와 후보 문형을 연결했으며 원래 사전 항목과 기존 용례는 보존했습니다.',
+  '모든 토큰을 다시 읽어 원래 11열과 HEAD·토큰·분할·문장 헤더의 보존, 후보 표지의 공개 목록 포함, _와 검토 목록의 대응을 검사했습니다. 이러한 검증은 보존·내적 대응 검사이며 언어학적 정답률을 대신하지 않습니다.'
+ ]
+ candidate_counts=collections.Counter()
+ for rule in rules:
+  if rule['status']=='supported':continue
+  # Counts refer to potential relation families, not disjoint token totals.
+  for label in REFS.get(rule['id'],[]):candidate_counts[label]+=rule['tokens']
+ body+='<section class="change-group"><h2>공개 관계표지 66개의 검토 범위</h2><p>부착 가능한 제안 수와 검토 유형에서 참조한 표지를 구별합니다. 제안 수 0은 해당 구문이 코퍼스에 없다는 뜻이 아니라, 이번 판정에서 그 표지를 확정하지 않았다는 뜻입니다. 하위 표지는 근거가 있을 때만 제안하며 기본 표지 제안이 모든 세부 차이의 확정을 뜻하지 않습니다.</p><div class="table-scroll"><table><thead><tr><th>표지</th><th>제안 수</th><th>검토 유형에서 참조</th></tr></thead><tbody>'
+ lines+=['','## 공개 관계표지 66개의 검토 범위','','0은 코퍼스 부재가 아니라 이번 판정에서 해당 표지를 확정하지 않았음을 뜻합니다. 검토 유형의 참조는 최종 후보 확정과 구별합니다.','','| 표지 | 제안 수 | 검토 유형에서 참조 |','| --- | ---: | --- |']
+ for name,relation in sorted(relations.items()):
+  n=summary['supported_labels'].get(name,0);status='예' if candidate_counts[name] else '별도 확정 없음'
+  body+='<tr><th><a href="'+relation['url']+'">'+name+'</a></th><td>'+f'{n:,}'+'</td><td>'+status+'</td></tr>'
+  lines.append('| ['+name+']('+relation['url']+')'+f' | {n:,} | '+status+' |')
+ body+='</tbody></table></div></section>'
+ body+='<section><h2>출력과 검증</h2>';lines+=['','## 출력과 검증','']
+ for p in output:body+='<p>'+p+'</p>';lines +=[p,'']
+ body+='<p><a href="DEPREL_ASSESSMENT.md">GitHub 문서</a> · <a href="reports/deprel-assessment.json">유형별 집계</a> · <a href="reports/deprel-assessment-examples.json">예문 근거</a> · <a href="reports/deprel-assessment-validation.json">검증 결과</a> · <a href="INPUTS.md">자료와 재현</a></p></section>'
+ lines += ['[웹 문서](deprel-assessment.html) · [집계](reports/deprel-assessment.json) · [예문 근거](reports/deprel-assessment-examples.json) · [검증](reports/deprel-assessment-validation.json) · [자료와 재현](INPUTS.md)','']
+ ui.page(out,'deprel-assessment.html',title,body)
+ (out/'DEPREL_ASSESSMENT.md').write_text(ui.markdown_document_links('\n'.join(lines)))
+ if result is not None:
+  local=['# Penn Korean 관계표지 제안과 검토 목록','',
+   '현재 확정한 HEAD를 보존한 파일별 12열 자료입니다. 원래 DEPREL은 8열, 현재 HEAD는 11열, 제안 DEPREL은 12열입니다. 기존 11열 값과 문장 헤더를 보존하며 columns 헤더에만 DEPREL_PROPOSED를 덧붙였습니다.','',
+   '| 상태 | 토큰 수 |','| --- | ---: |']
+  for status in STATUS:local.append('| '+STATUS[status]+f' | {counts[status]:,} |')
+  local+=['','12열이 _인 토큰은 review.jsonl에 후보와 이유를 기록했습니다. 원래 8열은 그대로 두고 proposals.jsonl에는 근거 일치 제안만 모았습니다. token-decisions.jsonl은 모든 토큰의 근거를 보존합니다.','',
+   '보조용언 기능핵 내부 4,058개와 인용 기능핵 내부 1,374개는 구조가 아니라 관계표지의 원칙을 정해야 하는 경우입니다. 기존 flat 방향과 맞지 않는 729개도 별도로 분류했습니다. 문맥 검토와 이 표기 원칙 결정을 구별합니다.','',
+   '원본·통합 구구조와 세종사전을 먼저 대조하고 수정 PropBank의 기존 역할을 참고했습니다. A0/A1을 주어/목적어에 직접 대응시키거나 조사 하나로 표지를 확정하지 않았습니다. 사전 어의 후보와 구문 관계표지의 확정도도 구별합니다.','',
+   '사전 사본 sejong-valency-with-penn-deprel-examples.sqlite의 dependency_deprel_examples에 출처·split·논항 범위·후보 문형·판정 상태를 연결했습니다. 원래 사전 표와 이전 용례는 유지하며 dictionary-validation.json에서 확인할 수 있습니다.','',
+   'validation.json은 전체 보존·단일 루트·순환 부재·표지 목록·미결 목록 대응을 검사합니다. 이 검사는 독립 수작업 정답률을 뜻하지 않습니다. 원래 파일 이름과 순서를 그대로 유지하며 train/dev/test로 합치지 않습니다. 공개 한국어 UD 지침과 다른 트리뱅크는 변경하지 않았습니다.','']
+  (result/'README.md').write_text('\n'.join(local))
+ print('Built the Penn-only DEPREL assessment and explicit review documentation.')
+if __name__=='__main__':
+ p=argparse.ArgumentParser(description=__doc__);p.add_argument('--result',type=Path);p.add_argument('--out',type=Path,default=ROOT);a=p.parse_args();build(a.result,a.out)

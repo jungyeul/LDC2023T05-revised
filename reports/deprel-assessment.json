@@ -1,0 +1,1029 @@
+{
+  "status": "evidence_based_assessment_not_independent_gold",
+  "scope": "Penn Korean only; existing final HEAD has priority; public UD guide unchanged.",
+  "counts": {
+    "supported": 108060,
+    "tokens": 132041,
+    "context_review": 17820,
+    "sentences": 5010,
+    "policy_review": 6161,
+    "files": 112
+  },
+  "sentence_status": {
+    "has_review": 4818,
+    "fully_supported": 192
+  },
+  "supported_labels": {
+    "nmod": 5429,
+    "compound": 11138,
+    "nsubj": 11599,
+    "obl": 15770,
+    "obj": 9293,
+    "ccomp": 3166,
+    "nummod": 7248,
+    "root": 5010,
+    "punct": 13785,
+    "acl": 5998,
+    "iobj": 21,
+    "acl:relcl": 2965,
+    "advcl": 3502,
+    "det": 2264,
+    "conj": 5366,
+    "advmod": 3554,
+    "amod": 1001,
+    "cc": 334,
+    "csubj": 69,
+    "appos": 170,
+    "case": 377,
+    "vocative": 1
+  },
+  "supported_vs_original": {
+    "label_retained": 88160,
+    "label_changed": 19900
+  },
+  "original_labels": {
+    "nmod": 5501,
+    "compound": 21433,
+    "csubj": 8012,
+    "obl": 16892,
+    "obj": 9849,
+    "ccomp": 1990,
+    "nummod": 7341,
+    "nsubj": 4114,
+    "root": 5010,
+    "punct": 13794,
+    "acl": 11210,
+    "aux": 4061,
+    "flat": 739,
+    "advcl": 5086,
+    "amod": 1593,
+    "fixed": 589,
+    "conj": 7153,
+    "advmod": 3125,
+    "cc": 473,
+    "det": 685,
+    "goeswith": 2199,
+    "appos": 1173,
+    "orphan": 9,
+    "dep": 10
+  },
+  "rules": [
+    {
+      "id": "root",
+      "status": "supported",
+      "label": "root",
+      "group": "문장 루트",
+      "reason": "현재 HEAD=0인 문장 대표 핵이다.",
+      "tokens": 5010
+    },
+    {
+      "id": "punct",
+      "status": "supported",
+      "label": "punct",
+      "group": "문장부호",
+      "reason": "현재 구문 범위에 연결된 실제 문장부호이다.",
+      "tokens": 13785
+    },
+    {
+      "id": "auxiliary_functional_head",
+      "status": "policy_review",
+      "label": null,
+      "group": "보조용언 기능핵 내부",
+      "reason": "기능핵이 본용언을 지배한다. aux의 기능어 의존소 정의를 뒤집어 붙일 수 없으며 xcomp도 필수 주어 통제의 근거 없이 확정하지 않는다.",
+      "tokens": 4058
+    },
+    {
+      "id": "quotation_functional_head",
+      "status": "policy_review",
+      "label": null,
+      "group": "인용 기능핵 내부",
+      "reason": "표지가 내부 핵을 지배한다. mark를 내용 술어에 그대로 붙이는 것은 공개 정의와 맞지 않아 내부 간선의 표기 원칙이 필요하다.",
+      "tokens": 1374
+    },
+    {
+      "id": "nominal_subject",
+      "status": "supported",
+      "label": "nsubj",
+      "group": "명사구 주어",
+      "reason": "현행 구구조의 명사구 주어가 현재 술어에 연결된다. 은/는이나 PropBank A0만으로 판정하지 않는다.",
+      "tokens": 11599
+    },
+    {
+      "id": "clausal_subject",
+      "status": "supported",
+      "label": "csubj",
+      "group": "절 주어",
+      "reason": "현행 구구조의 주어절이다. 말단 UPOS가 NOUN이어도 절 내부 구조를 기준으로 구별한다.",
+      "tokens": 69
+    },
+    {
+      "id": "nominal_object",
+      "status": "supported",
+      "label": "obj",
+      "group": "명사구 목적어",
+      "reason": "현행 구구조의 명사구 목적어가 해당 술어에 연결된다.",
+      "tokens": 9293
+    },
+    {
+      "id": "oblique",
+      "status": "supported",
+      "label": "obl",
+      "group": "사격 명사구·명사구 부가어",
+      "reason": "술어에 붙는 명사구의 선택된 사격 논항 또는 부가어이다. 기본 obl에 논항과 부가어를 포함한다.",
+      "tokens": 15770
+    },
+    {
+      "id": "recipient",
+      "status": "supported",
+      "label": "iobj",
+      "group": "수신자",
+      "reason": "수여·소통 문형의 인간 GOL 수신자, 다른 목적어/내용절, 원본 범위와 기존 의미역이 함께 확인된다.",
+      "tokens": 21
+    },
+    {
+      "id": "recipient_review",
+      "status": "context_review",
+      "label": null,
+      "group": "수신자·도착점·경험자",
+      "reason": "에게/한테의 격만으로 obj·iobj·obl을 구별하지 않는다. 실제 수령·전달 관계와 다른 목적어 실현을 확인해야 한다.",
+      "tokens": 216
+    },
+    {
+      "id": "clausal_complement",
+      "status": "supported",
+      "label": "ccomp",
+      "group": "독립 서술의 선택된 보문",
+      "reason": "선택된 절 범위와 내부 주어 또는 종결형 서술이 확인된다.",
+      "tokens": 3166
+    },
+    {
+      "id": "control_review",
+      "status": "context_review",
+      "label": null,
+      "group": "보문과 필수 통제",
+      "reason": "보충부는 확인되지만 내포 주어의 필수 통제 여부가 확정되지 않아 ccomp와 xcomp를 구별해야 한다.",
+      "tokens": 910
+    },
+    {
+      "id": "nominal_predicative_complement",
+      "status": "context_review",
+      "label": null,
+      "group": "명사 서술 보충어",
+      "reason": "선택된 명사 보충어의 사격 논항과 이차 서술을 구별해야 한다. NP-COMP만으로 xcomp를 확정하지 않는다.",
+      "tokens": 484
+    },
+    {
+      "id": "adnominal_clause",
+      "status": "supported",
+      "label": "acl",
+      "group": "명사 수식절",
+      "reason": "명사류를 수식하는 절 범위와 관형형이 확인된다. 관계절 공지시가 확인되지 않으면 기본 acl만 제시한다.",
+      "tokens": 5998
+    },
+    {
+      "id": "relative_clause",
+      "status": "supported",
+      "label": "acl:relcl",
+      "group": "원본·의미역으로 확인한 관계절",
+      "reason": "명사 수식절과 선행 명사의 내부 논항 대응이 기존 PropBank 및 원본 범위에서 함께 확인된다.",
+      "tokens": 2965
+    },
+    {
+      "id": "adjectival_modifier",
+      "status": "supported",
+      "label": "amod",
+      "group": "형용사 수식",
+      "reason": "현행 ADJP가 명사류를 수식하고 자체 주어절을 이루지 않는다.",
+      "tokens": 1001
+    },
+    {
+      "id": "adverbial_modifier",
+      "status": "supported",
+      "label": "advmod",
+      "group": "비절 부사 수식",
+      "reason": "현행 ADVP의 비절 부사 표현이 실제 수식 대상에 붙는다.",
+      "tokens": 3554
+    },
+    {
+      "id": "adverbial_clause",
+      "status": "supported",
+      "label": "advcl",
+      "group": "부가절",
+      "reason": "선택된 논항절과 구별되는 부가절 범위가 원본·현행 구조에서 확인된다.",
+      "tokens": 3502
+    },
+    {
+      "id": "genitive_modifier",
+      "status": "supported",
+      "label": "nmod",
+      "group": "명사류의 관형 수식",
+      "reason": "의로 표시된 명사류 수식이 같은 명사구 내부의 명사류 핵에 연결된다.",
+      "tokens": 5272
+    },
+    {
+      "id": "nominal_modifier",
+      "status": "supported",
+      "label": "nmod",
+      "group": "구를 이루는 명사 수식",
+      "reason": "원본과 현행 구조가 명사류 수식구를 보존하며 술어의 논항이 아니다.",
+      "tokens": 157
+    },
+    {
+      "id": "numeral_modifier",
+      "status": "supported",
+      "label": "nummod",
+      "group": "명사의 수량 수식",
+      "reason": "수 표현이 명사류의 수량을 나타내며 현재 명사구 안의 명사류 핵에 연결된다.",
+      "tokens": 7248
+    },
+    {
+      "id": "determiner",
+      "status": "supported",
+      "label": "det",
+      "group": "명사 한정",
+      "reason": "실제 한정사가 명사구의 명사류 핵을 한정한다.",
+      "tokens": 2264
+    },
+    {
+      "id": "coordinator",
+      "status": "supported",
+      "label": "cc",
+      "group": "대등 접속어",
+      "reason": "접속어와 그것이 도입하는 접속항 및 현재 HEAD가 확인된다.",
+      "tokens": 334
+    },
+    {
+      "id": "conjunct",
+      "status": "supported",
+      "label": "conj",
+      "group": "대등접속 성분",
+      "reason": "원본·통합 구구조로 확인한 접속항 경로이다. 마지막 접속항 핵과 기존 내부 사슬을 우선한다.",
+      "tokens": 5366
+    },
+    {
+      "id": "nominal_compound",
+      "status": "supported",
+      "label": "compound",
+      "group": "일반명사 결합",
+      "reason": "기존 compound 분석과 원본·현행 명사구의 비격 일반명사 결합이 일치한다. 고유명사·동격·격 명사구는 제외한다.",
+      "tokens": 11138
+    },
+    {
+      "id": "nominal_structure_review",
+      "status": "context_review",
+      "label": null,
+      "group": "명사 결합·이름·동격",
+      "reason": "명사구 내부 연결은 확인되지만 compound·nmod·flat·appos의 어휘적·동일지시 조건을 구별해야 한다.",
+      "tokens": 11513
+    },
+    {
+      "id": "flat_head_policy",
+      "status": "policy_review",
+      "label": null,
+      "group": "무핵 표현의 대표 선정",
+      "reason": "원본 flat의 첫 요소 핵 조건이 현재 HEAD와 맞지 않는다. 현재 HEAD는 유지하고 이 구성의 표기 원칙을 정한다.",
+      "tokens": 729
+    },
+    {
+      "id": "fixed_expression_review",
+      "status": "context_review",
+      "label": null,
+      "group": "의존명사·고정 표현",
+      "reason": "수·것·뿐 등의 실제 명사 핵과 문법화된 기능 표현을 구별해야 한다. 표면 연쇄나 기존 fixed만으로 확정하지 않는다.",
+      "tokens": 588
+    },
+    {
+      "id": "separated_case",
+      "status": "supported",
+      "label": "case",
+      "group": "분리된 격·화제 표지",
+      "reason": "순수 조사 토큰이 해당 명사류에 연결된다. 인용·명명 표지와 단어 파편은 제외한다.",
+      "tokens": 377
+    },
+    {
+      "id": "separated_marker",
+      "status": "supported",
+      "label": "mark",
+      "group": "분리된 어말 표지",
+      "reason": "순수 종결·연결 어미 토큰이 내용 술어에 종속되어 공개 mark 정의와 핵 방향이 일치한다.",
+      "tokens": 0
+    },
+    {
+      "id": "separated_copula",
+      "status": "supported",
+      "label": "cop",
+      "group": "분리된 계사",
+      "reason": "계사와 종결어미만으로 된 토큰이 명사류 술어에 종속되어 공개 cop 정의와 핵 방향이 일치한다.",
+      "tokens": 0
+    },
+    {
+      "id": "vocative",
+      "status": "supported",
+      "label": "vocative",
+      "group": "호격",
+      "reason": "현행 NP-VOC의 호격 기능과 현재 외부 연결을 확인한다.",
+      "tokens": 1
+    },
+    {
+      "id": "discourse",
+      "status": "supported",
+      "label": "discourse",
+      "group": "감탄·응답 표현",
+      "reason": "INTJ 표현이 명제의 논항이 아닌 담화 성분으로 관련 발화에 연결된다.",
+      "tokens": 0
+    },
+    {
+      "id": "abbreviation_apposition",
+      "status": "supported",
+      "label": "appos",
+      "group": "괄호 약어의 동격",
+      "reason": "원본 appos와 PRN, 한 성분의 대문자 약어, 바로 앞 명칭을 HEAD로 하는 괄호 범위가 일치한다.",
+      "tokens": 170
+    },
+    {
+      "id": "light_verb_review",
+      "status": "context_review",
+      "label": null,
+      "group": "경동사와 술어명사",
+      "reason": "원본의 경동사 표시가 있다. 일반 목적어·사격 논항과 compound:lvc의 비지시적 술어명사 관계를 사전 문형·문맥으로 구별해야 한다.",
+      "tokens": 49
+    },
+    {
+      "id": "function_word_review",
+      "status": "context_review",
+      "label": null,
+      "group": "분리 기능어",
+      "reason": "분리된 조사·어미·계사의 기능과 범위를 확인해야 한다. 경계 뒤 기능어라는 이유만으로 goeswith를 사용하지 않는다.",
+      "tokens": 442
+    },
+    {
+      "id": "ellipsis_review",
+      "status": "context_review",
+      "label": null,
+      "group": "생략·단편·삽입",
+      "reason": "원본의 생략·잔여 성분·삽입 범위에 따라 orphan·parataxis·일반 관계를 구별해야 한다.",
+      "tokens": 368
+    },
+    {
+      "id": "scope_review",
+      "status": "context_review",
+      "label": null,
+      "group": "범위·기능 재검토",
+      "reason": "현재 HEAD를 유지하면서 원본·현행 구성 범위와 어휘 기능을 추가 대조해야 한다.",
+      "tokens": 3250
+    }
+  ],
+  "guide_inventory": [
+    {
+      "label": "acl:relcl",
+      "page": "acl-relcl.html",
+      "title": "acl:relcl관계절",
+      "definition": "수식받는 명사류가 관계절 내부의 명시적 또는 생략된 성분과 공지시할 때, 그 명사류의 핵에 관계절의 핵을 연결한다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/acl-relcl.html",
+      "sha256": "a0646e3d36216155b6078a74b8dc686a994199748e7afdf8cd3d0eea5c2fb2f7"
+    },
+    {
+      "label": "acl",
+      "page": "acl.html",
+      "title": "acl명사 수식절",
+      "definition": "명사류를 수식하는 절의 핵을 피수식 명사류의 핵에 연결한다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/acl.html",
+      "sha256": "13c6ec1dae24207a10d9feee49389ae0a68a74a7943f2a53a48b01c0d9c1495d"
+    },
+    {
+      "label": "advcl:relcl",
+      "page": "advcl-relcl.html",
+      "title": "advcl:relcl절을 수식하는 관계절",
+      "definition": "관계절의 선행사가 명사류가 아닌 절 전체일 때, 관계절의 핵을 선행 절의 핵에 연결한다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/advcl-relcl.html",
+      "sha256": "da3ec832a7190adb50e6c3edbfcac9ba669a19a8203a6086b0344e1aa5e96d6b"
+    },
+    {
+      "label": "advcl",
+      "page": "advcl.html",
+      "title": "advcl부사절 수식어",
+      "definition": "술어를 수식하는 비핵심 절의 핵을 상위 술어에 연결한다. 시간·이유·조건·목적·결과 등의 관계를 포함한다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/advcl.html",
+      "sha256": "96d380564d94d10a070d296044fae73d16f6961c525fafb6fdc79070dd3a11f6"
+    },
+    {
+      "label": "advmod:emph",
+      "page": "advmod-emph.html",
+      "title": "advmod:emph강조 부사 수식어",
+      "definition": "특정 성분이나 명제에 초점 또는 강조를 더하는 부사 표현에 쓰는 하위 표지이다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/advmod-emph.html",
+      "sha256": "09d161bd0a7449a594de73e2dbb7193ce1d95805552b20646925d9811d5464c8"
+    },
+    {
+      "label": "advmod:lmod",
+      "page": "advmod-lmod.html",
+      "title": "advmod:lmod장소 부사 수식어",
+      "definition": "장소나 위치를 나타내는 부사 수식어에 쓰는 하위 표지이다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/advmod-lmod.html",
+      "sha256": "a930e3747d7a8e789b19190da11eabdebaa705d9ff15e09e6ccf25b46a77c047"
+    },
+    {
+      "label": "advmod",
+      "page": "advmod.html",
+      "title": "advmod부사 수식어",
+      "definition": "술어나 다른 수식어를 꾸미는 비절 부사 표현을 그 피수식어에 연결한다. 일부 언어에서는 부사가 명사류를 수식할 때도 이 관계를 쓴다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/advmod.html",
+      "sha256": "69903e8772b50d56439a818601d404d68ba900a18547ca2e21d6e5be879b82b1"
+    },
+    {
+      "label": "amod",
+      "page": "amod.html",
+      "title": "amod형용사 수식어",
+      "definition": "명사류를 꾸미는 형용사 표현을 피수식 명사류의 핵에 연결한다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/amod.html",
+      "sha256": "7aa628ff4a4ff2587e57df21066c880dc76a0905af3534addfad077b150a59fb"
+    },
+    {
+      "label": "appos",
+      "page": "appos.html",
+      "title": "appos동격 수식어",
+      "definition": "명사류를 다시 명명하거나 설명하는 동격 명사류를 그 핵에 연결한다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/appos.html",
+      "sha256": "2777dbefa5e82145c6791997842357c3aa67fdf5d68e71f1de6c3239a452722d"
+    },
+    {
+      "label": "aux:pass",
+      "page": "aux-pass.html",
+      "title": "aux:pass피동 보조 용언",
+      "definition": "피동 구문을 이루는 보조 용언을 피동 술어에 연결한다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/aux-pass.html",
+      "sha256": "6d59f82c3c35d05dd09b6f890db50abccb1da12614f1d96e064f463c4f74ddef"
+    },
+    {
+      "label": "aux",
+      "page": "aux.html",
+      "title": "aux보조 용언",
+      "definition": "시제·상·서법·태·증거성 등 문법 정보를 더하는 기능어를 주술어에 연결한다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/aux.html",
+      "sha256": "29f3baa5121d627f0f43f26d08491b2af9ffeb52b68df39ab5a0cf617c61eb67"
+    },
+    {
+      "label": "case",
+      "page": "case.html",
+      "title": "case격 표지",
+      "definition": "별도 통사 단어로 분절된 전치사·후치사·격 표지를 관련 명사류의 핵에 연결한다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/case.html",
+      "sha256": "dc7612f9d53fe4eb1cae31a71a9e64348dfa1ff75fb156db10c9cfa52a61b767"
+    },
+    {
+      "label": "cc:preconj",
+      "page": "cc-preconj.html",
+      "title": "cc:preconj선행 짝접속어",
+      "definition": "짝을 이루는 대등 접속 표현의 첫 부분을 대등 구조의 핵에 연결한다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/cc-preconj.html",
+      "sha256": "084c1475b759ed4fd30ed590aca746ad880194fac27260bbb5bb50696846a734"
+    },
+    {
+      "label": "cc",
+      "page": "cc.html",
+      "title": "cc대등 접속어",
+      "definition": "대등 접속을 표시하는 접속어를 그 접속어가 도입하는 접속 성분의 핵에 연결한다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/cc.html",
+      "sha256": "75924aecd46babbf8da9838f6780501baddf6ab2b1d3b50eb90ceb8609929ec6"
+    },
+    {
+      "label": "ccomp",
+      "page": "ccomp.html",
+      "title": "ccomp절 보문",
+      "definition": "술어의 핵심 논항인 보문의 핵을 상위 술어에 연결한다. 보문 주어가 상위절 논항에 의해 필수적으로 결정되는 경우에는 xcomp를 쓴다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/ccomp.html",
+      "sha256": "1b1cccf6b204aa222381dc7118b81ba2ed819979535cd3bcb37790b58eec0643"
+    },
+    {
+      "label": "clf",
+      "page": "clf.html",
+      "title": "clf분류사",
+      "definition": "수량 표현에 쓰이는 분류사를 수량사에 연결한다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/clf.html",
+      "sha256": "44706ee24fb979186d07a9925ae0af8ce682b2e6d577434e195da8efbaee5cd6"
+    },
+    {
+      "label": "compound:lvc",
+      "page": "compound-lvc.html",
+      "title": "compound:lvc경동사 구문",
+      "definition": "경동사와 결합해 하나의 술어를 이루는 내용 성분을 그 구문의 동사 핵에 연결한다. 내용 성분이 구문의 핵심 어휘 의미를 제공한다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/compound-lvc.html",
+      "sha256": "b3dfc9f2a635e0204dad2c5f61a983b970ab8497d40d50f6ed3d1a720b8b08c7"
+    },
+    {
+      "label": "compound:prt",
+      "page": "compound-prt.html",
+      "title": "compound:prt구동사의 불변화사",
+      "definition": "관용화된 구동사를 이루는 불변화사를 동사에 연결한다. 독립적으로 방향 의미를 나타내는 전치사구와 구분한다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/compound-prt.html",
+      "sha256": "716ad913bf7dde779bf89d41b3d74529db983cbef3d5c70b4e34abd89e8f26e6"
+    },
+    {
+      "label": "compound:redup",
+      "page": "compound-redup.html",
+      "title": "compound:redup중첩 합성어",
+      "definition": "중첩을 통해 형성된 표현에서 중첩 성분을 구성의 핵에 연결한다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/compound-redup.html",
+      "sha256": "3187385271204bfe75c74f45732cf2482d77c0e007cbefeaa131080ed75bfa47"
+    },
+    {
+      "label": "compound:svc",
+      "page": "compound-svc.html",
+      "title": "compound:svc연쇄 동사",
+      "definition": "여러 동사가 하나의 사건을 서술하는 연쇄 동사 구문에서 의존 동사를 주요 동사에 연결한다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/compound-svc.html",
+      "sha256": "70188e01ceadb1ea16fa13e6bd0626e9b05a503dd7551ca76c7f90239b8c5890"
+    },
+    {
+      "label": "compound",
+      "page": "compound.html",
+      "title": "compound합성어 성분",
+      "definition": "여러 어휘 요소가 한 단어처럼 기능하는 구성에서 의존 성분을 합성 표현의 핵에 연결한다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/compound.html",
+      "sha256": "65c1d0b367e7da1905b46775fcbc0ff897ca9b1f99f93578ed869579d6bd1ec7"
+    },
+    {
+      "label": "conj",
+      "page": "conj.html",
+      "title": "conj대등 접속 성분",
+      "definition": "대등하게 연결된 성분 중 첫 번째 성분을 핵으로 삼고, 나머지 접속 성분의 핵을 여기에 연결한다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/conj.html",
+      "sha256": "df2f18f64c0ccc9895215c3597a1528d133ad0e0a00037e8fa91ca94c6fed295"
+    },
+    {
+      "label": "cop",
+      "page": "cop.html",
+      "title": "cop계사",
+      "definition": "주어와 비동사 술어를 이어 주는 계사를 그 비동사 술어에 연결한다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/cop.html",
+      "sha256": "ccdc9ca93f92206c6dc4b7214cbfc46958bcf2517384071f4e32de977b50ef1e"
+    },
+    {
+      "label": "csubj:outer",
+      "page": "csubj-outer.html",
+      "title": "csubj:outer바깥 절의 절 주어",
+      "definition": "술어 자체가 절로 이루어진 구문에서 바깥 절의 절 주어를 그 술어절의 핵에 연결한다. 안쪽 절의 주어와 바깥 절의 주어를 구분한다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/csubj-outer.html",
+      "sha256": "5ca157ea69c361c4f3f914d93e71a392f621be8746bf80e168da5a5c3bc5a7c9"
+    },
+    {
+      "label": "csubj:pass",
+      "page": "csubj-pass.html",
+      "title": "csubj:pass피동 구문의 절 주어",
+      "definition": "피동절에서 주어 역할을 하는 절의 핵을 피동 술어에 연결한다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/csubj-pass.html",
+      "sha256": "1f79abaf7b3a782cf99adc1c38ee6b07d058cbf95696ccb495e9b9de26037fc1"
+    },
+    {
+      "label": "csubj",
+      "page": "csubj.html",
+      "title": "csubj절 주어",
+      "definition": "주어 기능을 하는 절의 핵을 상위 술어에 연결한다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/csubj.html",
+      "sha256": "776da60c6717173bd518585034467c5b8043b94cd9f4754f1d88f4581ac6e3a5"
+    },
+    {
+      "label": "dep",
+      "page": "dep.html",
+      "title": "dep미지정 의존 관계",
+      "definition": "두 단위 간 의존 관계는 설정해야 하지만 더 구체적인 표지를 결정할 수 없을 때 쓴다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/dep.html",
+      "sha256": "88dd6ac1b6ffa6d37edf4fe473e585bfb63c2f41c093f4e4cfc6851a19bdebfb"
+    },
+    {
+      "label": "det:numgov",
+      "page": "det-numgov.html",
+      "title": "det:numgov격을 지배하는 대명사형 수량 한정사",
+      "definition": "세는 대상 명사의 격을 지배하는 대명사형 수량 한정사에 쓰는 하위 표지이다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/det-numgov.html",
+      "sha256": "f206c02d5548f763afae268c5e759da3121ee600e4408e616332c2010e144d6a"
+    },
+    {
+      "label": "det:nummod",
+      "page": "det-nummod.html",
+      "title": "det:nummod격이 일치하는 대명사형 수량 한정사",
+      "definition": "세는 대상 명사와 격이 일치하는 대명사형 수량 한정사에 쓰는 하위 표지이다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/det-nummod.html",
+      "sha256": "073b1f9bf8c4718b81473f7f1bd663680dceb7441f553fcafd35df45b111f8d0"
+    },
+    {
+      "label": "det:poss",
+      "page": "det-poss.html",
+      "title": "det:poss소유 한정사",
+      "definition": "소유를 표시하는 한정사를 관련 명사류의 핵에 연결한다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/det-poss.html",
+      "sha256": "df0fa3e800c69e3af53a2ee0d8c1701b47d52e26bd9fc5ebd1d3f1d7b381df3a"
+    },
+    {
+      "label": "det",
+      "page": "det.html",
+      "title": "det한정사",
+      "definition": "지시·한정 등을 나타내는 한정사를 관련 명사류의 핵에 연결한다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/det.html",
+      "sha256": "4c2aa452b06dd853dbcd67aa8fb17014c33870dae64eac62c3ea5138e2cc1a88"
+    },
+    {
+      "label": "discourse",
+      "page": "discourse.html",
+      "title": "discourse담화 표지",
+      "definition": "감탄사, 응답 표현 등 담화·상호작용 기능을 하는 표현을 관련 발화에 연결한다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/discourse.html",
+      "sha256": "1def1b615ed20b41474710c4ae296c652da445d450a36d844c7452a02de0793e"
+    },
+    {
+      "label": "dislocated",
+      "page": "dislocated.html",
+      "title": "dislocated전위 성분",
+      "definition": "문장 주변부에 앞서거나 뒤따르며 일반적인 핵심 문법 관계로 분석되지 않는 성분을 관련 술어에 연결한다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/dislocated.html",
+      "sha256": "7ab6d9b67b7c6c679ec2fa3a8801893ad1c4edbe72091d8038796f881d308d51"
+    },
+    {
+      "label": "expl:impers",
+      "page": "expl-impers.html",
+      "title": "expl:impers비인칭 허사",
+      "definition": "비인칭 구문을 나타내는 재귀 접어를 술어에 연결한다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/expl-impers.html",
+      "sha256": "30e58528578289f375225677db81de96790f15f67f2051870aaf7b762288bb97"
+    },
+    {
+      "label": "expl:pass",
+      "page": "expl-pass.html",
+      "title": "expl:pass재귀 피동 허사",
+      "definition": "재귀 피동 구문에서 피동 기능을 하는 재귀 접어를 술어에 연결한다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/expl-pass.html",
+      "sha256": "6f62bad8c5a0cff535004050e002accb7c5426d0d058996d411a6f7f5d5b1e7a"
+    },
+    {
+      "label": "expl:pv",
+      "page": "expl-pv.html",
+      "title": "expl:pv본유적 재귀 동사의 허사",
+      "definition": "본질적으로 재귀형을 요구하는 동사의 재귀 접어가 독립 논항을 나타내지 않을 때 쓴다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/expl-pv.html",
+      "sha256": "9727c46a6c9fe3167eeaeeb306ad31dbb7728c9ab45fce87e004ed74f4500617"
+    },
+    {
+      "label": "expl",
+      "page": "expl.html",
+      "title": "expl허사",
+      "definition": "술어의 논항 위치를 채우면서 술어의 의미역을 담당하지 않는 형식적 성분을 술어에 연결한다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/expl.html",
+      "sha256": "6779f6ffce8290b7c1002359b5894cf88099177c3df4ccb0a28cdeae742d2a54"
+    },
+    {
+      "label": "fixed",
+      "page": "fixed.html",
+      "title": "fixed고정 표현",
+      "definition": "하나의 기능어에 가깝게 문법화된 여러 단어의 표현에서, 후속 성분을 첫 단어에 연결한다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/fixed.html",
+      "sha256": "02ce0f77c0943e78e935c49393871bef81a4eb4f9cee2ff8947e8f7f42971e0c"
+    },
+    {
+      "label": "flat:foreign",
+      "page": "flat-foreign.html",
+      "title": "flat:foreign외국어 연쇄",
+      "definition": "외국어 인용 연쇄에 flat의 핵 선행 구조를 적용한다. 차용어나 외국 고유명사와 구분한다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/flat-foreign.html",
+      "sha256": "9cc8ca63c97c049560e814565551780896f41fda5f708949cf8e15a059d65dc4"
+    },
+    {
+      "label": "flat:name",
+      "page": "flat-name.html",
+      "title": "flat:name이름의 구성 성분",
+      "definition": "내부 통사 핵을 정하기 어려운 이름에서 첫 요소에 나머지 이름 성분을 연결한다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/flat-name.html",
+      "sha256": "86d3bd6b953f5d16725ca53d55bc00ed50794aab396644301fc836b97ac13db0"
+    },
+    {
+      "label": "flat",
+      "page": "flat.html",
+      "title": "flat내부 핵이 없는 표현",
+      "definition": "내부에서 대표 핵을 판별하기 어려운 표현에서 첫 요소를 편의상 핵으로 삼아 후속 요소를 연결한다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/flat.html",
+      "sha256": "9a6164a36f3155ac4e50cd2507d3c989f525bc774375e0d6e6de1819d736a48e"
+    },
+    {
+      "label": "goeswith",
+      "page": "goeswith.html",
+      "title": "goeswith잘못 분리된 단어 조각",
+      "definition": "붙여 쓸 단어가 잘못 나뉘었을 때, 첫 조각에 뒤의 조각들을 연결한다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/goeswith.html",
+      "sha256": "d1c59a48494b33e3ce699804c0f0b01c945ead4e07fa043467368329de6ee021"
+    },
+    {
+      "label": "iobj",
+      "page": "iobj.html",
+      "title": "iobj간접 목적어",
+      "definition": "술어의 핵심 명사구 논항 가운데 주어와 직접 목적어 이외의 논항을 술어에 연결한다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/iobj.html",
+      "sha256": "e7eb2eba57cc775bc2dd79a6e553e08686350735d227e1c85e794a09e2178832"
+    },
+    {
+      "label": "list",
+      "page": "list.html",
+      "title": "list목록",
+      "definition": "서로 비교 가능한 항목이 목록을 이룰 때, 선두 항목이나 항목을 묶는 표제에 후속 항목을 연결한다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/list.html",
+      "sha256": "881f8999f502322d20774f4ef1c27c21239a733e23fad87b637233461b98522a"
+    },
+    {
+      "label": "mark",
+      "page": "mark.html",
+      "title": "mark종속절 표지",
+      "definition": "종속 관계를 드러내는 기능어를 그 종속절의 술어에 연결한다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/mark.html",
+      "sha256": "167beec8b5b04ffb405623d7035abbfdedd49e01ac2509813ff9a4c874e8df6e"
+    },
+    {
+      "label": "nmod:poss",
+      "page": "nmod-poss.html",
+      "title": "nmod:poss소유 명사 수식어",
+      "definition": "소유 관계를 나타내는 명사류 수식어를 피수식 명사류에 연결한다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/nmod-poss.html",
+      "sha256": "23f993307638fceec2ab47b883b1cbbdd9967958df3c3bea1acde68ffb5a87ee"
+    },
+    {
+      "label": "nmod:tmod",
+      "page": "nmod-tmod.html",
+      "title": "nmod:tmod시간 명사 수식어",
+      "definition": "시간을 명시하면서 명사류를 수식하는 명사류에 쓰는 하위 표지이다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/nmod-tmod.html",
+      "sha256": "cbdac7ceb5e523b30f70e26d0ceb96a6e7f2ab0c6acb9cb0f4ae1fbe72dee7fe"
+    },
+    {
+      "label": "nmod",
+      "page": "nmod.html",
+      "title": "nmod명사 수식어",
+      "definition": "명사류를 꾸미는 명사류를 피수식 명사류의 핵에 연결한다. 술어에 붙는 비핵심 명사류는 obl의 대상이다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/nmod.html",
+      "sha256": "28116e1f6c77854d63b7d3047219ad02786113456674a91ff692e1958815f6d0"
+    },
+    {
+      "label": "nsubj:outer",
+      "page": "nsubj-outer.html",
+      "title": "nsubj:outer바깥 절의 명사류 주어",
+      "definition": "술어가 절로 실현되는 구문에서 바깥 절의 명사류 주어를 그 술어절의 핵에 연결한다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/nsubj-outer.html",
+      "sha256": "1d0d3b8f92569bf86a842d489c5612db831fc0af140c18a5c09179c731d07cda"
+    },
+    {
+      "label": "nsubj:pass",
+      "page": "nsubj-pass.html",
+      "title": "nsubj:pass피동 구문의 명사류 주어",
+      "definition": "피동절의 통사적 주어인 명사류를 피동 술어에 연결한다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/nsubj-pass.html",
+      "sha256": "deb620805cee29a9057c170d93c1fd185a3a080b2f6445909c11e18927090c25"
+    },
+    {
+      "label": "nsubj",
+      "page": "nsubj.html",
+      "title": "nsubj명사류 주어",
+      "definition": "절에서 통사적 주어로 기능하는 명사류를 술어의 핵에 연결한다. 주어절은 csubj로 분석한다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/nsubj.html",
+      "sha256": "8066c4e8ec602b76caef4a92ae51f120a561efd4384c3a35a7d0fda14c2ac13b"
+    },
+    {
+      "label": "nummod:gov",
+      "page": "nummod-gov.html",
+      "title": "nummod:gov격을 지배하는 수량 수식어",
+      "definition": "세는 대상 명사에 특정 격을 요구하는 수사를 표시한다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/nummod-gov.html",
+      "sha256": "87df5f8bb7367bb3b12acddc5aabba4815fdea67f55fa5f908f311d4b39a10ca"
+    },
+    {
+      "label": "nummod",
+      "page": "nummod.html",
+      "title": "nummod수량 수식어",
+      "definition": "수량이나 개수를 표시하는 수 표현을 피수식 명사류의 핵에 연결한다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/nummod.html",
+      "sha256": "38df044456caf2123fd760b10ee5f919a80a64ea9a73003ccb15aca95e93efdc"
+    },
+    {
+      "label": "obj",
+      "page": "obj.html",
+      "title": "obj직접 목적어",
+      "definition": "술어의 핵심 논항 가운데 통상적으로 행위 대상이나 상태 변화를 겪는 명사구를 술어에 연결한다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/obj.html",
+      "sha256": "67279f906068f621d02390b891d687b2ee088964e8e643739a513441144c562c"
+    },
+    {
+      "label": "obl:agent",
+      "page": "obl-agent.html",
+      "title": "obl:agent피동 구문의 사격 행위자",
+      "definition": "피동에서 핵심 주어 자리에서 물러나 사격 성분으로 실현된 행위자를 피동 술어에 연결한다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/obl-agent.html",
+      "sha256": "a3b722ba853c292e5ceb4a96a470a463851db85c37251d9d34a514289546bec5"
+    },
+    {
+      "label": "obl:arg",
+      "page": "obl-arg.html",
+      "title": "obl:arg사격 논항",
+      "definition": "부가어와 구별되는 술어의 비핵심 명사구 논항에 쓰는 하위 표지이다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/obl-arg.html",
+      "sha256": "9294f2a0942b5e75c90f786d5dbab737a6ba49a4ee707b93fc3708b8f43e9f7e"
+    },
+    {
+      "label": "obl:lmod",
+      "page": "obl-lmod.html",
+      "title": "obl:lmod장소 사격어",
+      "definition": "장소·위치를 나타내는 사격 명사류 수식어에 쓰는 하위 표지이다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/obl-lmod.html",
+      "sha256": "c528f150a1e5621719b6a91b369d52bbc4bdb6a29b0c4c63e444bc59deb59e06"
+    },
+    {
+      "label": "obl:tmod",
+      "page": "obl-tmod.html",
+      "title": "obl:tmod시간 사격어",
+      "definition": "시간을 나타내며 이차 논항이나 부가어로 술어에 붙는 명사류에 쓰는 하위 표지이다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/obl-tmod.html",
+      "sha256": "176d3117651245776c8d3626e67885b525d253cec1e582171ea2992cc7e1affb"
+    },
+    {
+      "label": "obl",
+      "page": "obl.html",
+      "title": "obl사격 명사구",
+      "definition": "술어의 비핵심 논항이나 부가어로 쓰인 명사류를 술어에 연결한다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/obl.html",
+      "sha256": "a75eeb14947923c94f7c043387cd8b8e1694ac7e2ec6a45d6e35ae2c41ccadba"
+    },
+    {
+      "label": "orphan",
+      "page": "orphan.html",
+      "title": "orphan생략 구문의 잔여 성분",
+      "definition": "술어가 생략되어 남은 성분 하나를 핵으로 올렸을 때, 다른 잔여 성분을 부자연스러운 문법 관계로 해석하는 대신 orphan으로 그 핵에 연결한다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/orphan.html",
+      "sha256": "c438959f9c418b73f57f469bf82c71725f5bd36c37f65c7e5d82d64fd8b54743"
+    },
+    {
+      "label": "parataxis",
+      "page": "parataxis.html",
+      "title": "parataxis병치·삽입",
+      "definition": "통상적인 논항이나 수식 관계 없이 나란히 놓인 절이나 삽입 표현을 관련 성분의 핵에 연결한다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/parataxis.html",
+      "sha256": "b89d3f5cc64d4e8801ce313e90435f2a373bbbbfde449b0aa91be3442de628c9"
+    },
+    {
+      "label": "punct",
+      "page": "punct.html",
+      "title": "punct문장 부호",
+      "definition": "문장 부호를 수식 범위나 구문 구조에 맞는 핵에 연결한다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/punct.html",
+      "sha256": "82e7f12e961363d8704c857ffcbd6b49ab5ad1791590b9ce11b7b95a86689d1c"
+    },
+    {
+      "label": "reparandum",
+      "page": "reparandum.html",
+      "title": "reparandum발화 수정 대상",
+      "definition": "자기 수정이 일어날 때 취소되거나 교체된 발화 조각을 수정 표현의 핵에 연결한다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/reparandum.html",
+      "sha256": "03bd467910aa55dcd4f0d24bb092cef55166a89fcf2bb96ade7e72fd950607f1"
+    },
+    {
+      "label": "root",
+      "page": "root.html",
+      "title": "root문장 최상위 핵",
+      "definition": "문장 전체를 대표하는 하나의 토큰을 가상의 ROOT 노드에 연결한다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/root.html",
+      "sha256": "94d1a79570fcfbce00e0603a7768fe73203720f9776bfb5c8cd8405b8a7f7c25"
+    },
+    {
+      "label": "vocative",
+      "page": "vocative.html",
+      "title": "vocative호격어",
+      "definition": "대화에서 직접 부르는 상대를 나타내는 표현을 관련 발화의 핵에 연결한다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/vocative.html",
+      "sha256": "a2c8c7bf7b2918c80711f8b8f53affb94daeb2e776acc17381c2f5ca4ea46f04"
+    },
+    {
+      "label": "xcomp",
+      "page": "xcomp.html",
+      "title": "xcomp개방 보문",
+      "definition": "내포 술어의 주어가 상위절 논항에 의해 문법적으로 결정되는 핵심 보충어를 상위 술어에 연결한다.",
+      "url": "https://jungyeul.github.io/k-ud-deprel/xcomp.html",
+      "sha256": "8af3df96aa3ca8b008556ca99992bf59940d39c38d533f6e88f99d7f0fc36525"
+    }
+  ],
+  "input_fingerprints": {
+    "317002.fid.conllu": "84ad630574f5db8114f14e5f78e7fa4fc8bb754577ad949432bcf8864c5e0be3",
+    "308003.fid.conllu": "9ce9d528ce6327e3d9fe1f7d3d77eb378432268a1934cce935ff39a339a00ae7",
+    "316001.fid.conllu": "71ac01829a3bc80cefe3047ef19825b45757b0a90c5f6957fedcc2aa7731cbb3",
+    "309000.fid.conllu": "9b3b22a8cace63e105e5d6ecb2bec352e6fe77240ef778ad8491308c05c36a00",
+    "303007.fid.conllu": "af08c5b1f50cee99be480cb772044a2ad17a59da6df47b7bbdc99c9e590fdd7d",
+    "302004.fid.conllu": "00bf4975f8dd80f73529793dd14562ca8742bdd17c425adae5044cebefa765ab",
+    "320005.fid.conllu": "41908ebdd0f91a4c21b0f5331ae88e912d81f0fdc8c5c9e214a913513f9f59c9",
+    "306004.fid.conllu": "0a452d45fa2c34d55b50993dd06af7b8c934d14d3b60b3b7f895788b47680aef",
+    "310007.fid.conllu": "cc8295522f990c8b2d38ab880d9d0a8e89d91043429159d47b20a9914776e00e",
+    "307007.fid.conllu": "5cb92cc4b5ff4d63f8614cb9484adcfa804fd0706626c019d623dd786efcd7fd",
+    "306009.fid.conllu": "543a1bd4c61bb819169137c2f133215159d6700a2fc12713752c7a3100eff627",
+    "316010.fid.conllu": "07913569493c08f15434c3d3baadf062cb74e155c9a5736a22514cfa39a4e81f",
+    "317013.fid.conllu": "31e63e06732e75adf49723aeebc3605b9c7137b5e4cb0395e3ab3dd50de145a3",
+    "320008.fid.conllu": "0993510ca6e708ea13ba4abd5ae4e236d3eb2224050509541c7ef2c4c54527f0",
+    "309008.fid.conllu": "128548c7a7c7a3b354342dd67cc1662bed54c9b4367536008c0514b1df85e0ae",
+    "316009.fid.conllu": "695cc895aaf900dc6a8db691d7e69c35d28c22e10bedc6c141df9c0e1bdcd025",
+    "306010.fid.conllu": "b63c743f9402a11b251ea5f6a426e67c70b91814540d8fd3bf8e891318ac8ef3",
+    "303002.fid.conllu": "5ff92befccc756f7983b4a4d4fd0710db6d92a147b39d9145384d8b7d5e68743",
+    "302001.fid.conllu": "8b5653c084075603b80119147bbbdcbb7fe2105e99b9d3cbdf31bfb81807c950",
+    "308006.fid.conllu": "f312922d39014d060215dbab3bbb42236fd18039040e9da497d6421c3dfe2d84",
+    "317007.fid.conllu": "c948549aa8ee189f2aae13c2d3604aacbebb744ca8086e2c59d987878e86ab4a",
+    "309005.fid.conllu": "4b69f41391cb022fc92867f3d01424f7ec0f9f00f03ef58aafaaa9ca2634d3cc",
+    "316004.fid.conllu": "de822e6accc1910322ac210b8e84f9728fbb0f452a7078baaa7c54b6c5803628",
+    "310002.fid.conllu": "e5cf374fc51ca6e9cb02bdb981656ffc13ba933028faf9c895c1b9b5f769d1e0",
+    "306001.fid.conllu": "c940b7fcf388bc6c91f110112098b4cb38df903db9b0ba67414dbc7d6625cfe6",
+    "307002.fid.conllu": "afc692c88895c7ae93e9450ad00a62595af43ad592526df017a53320834f01eb",
+    "320000.fid.conllu": "cf23afbea91bdd78645c83d2ec6effa66787d2dbf19b3be8ff594994eec362ca",
+    "304000.fid.conllu": "b236e63642c2909405693b0e09240b65d4d779720bcbdd130391d33f4b6ad85a",
+    "320007.fid.conllu": "871dde6142e0cbf7161946795185e825422a635ffadf597ebc468d7e1c1a9daa",
+    "306006.fid.conllu": "4c880d90ebd9175003e0a8a66ddd558caa7985406624b7c7c031ef37ebf32217",
+    "310005.fid.conllu": "6cee4b4c7da14effab6d8d9253638985b8fd9e34b6603dc99e3b0209bcea1440",
+    "307005.fid.conllu": "49404a413ee02180fa4f61826663ff3b2d40878a4a5436fddd6066500685750d",
+    "317000.fid.conllu": "711e7384c9959c727f10c124d4e2ce4fe3e86ea8211b076a3c46be07f661a25d",
+    "308001.fid.conllu": "0bb470443f33072b3157012c8ef495c16293c52c37cf5f4170b525843146c9a9",
+    "316003.fid.conllu": "84ff0868866ce2eb665c8d600339f3f00f3c43fbf70b259d6d607ebff9b3ee03",
+    "309002.fid.conllu": "c00844d1ea28b749c6ad543371c524a858ea1b92c6fe2b2beaad55224c6eaf53",
+    "303005.fid.conllu": "955485a11668f08fd36e01f02419d197290b2229383f8d4100809015491a1b9c",
+    "307008.fid.conllu": "896fe92db5765a164a3a653ab68e3b2fa6d30cff4a795eb2c308884e2d33e24a",
+    "310008.fid.conllu": "b241df651f8e210d099d18e46f5001bc53d08c6147d39522afa87d779fe0e227",
+    "308010.fid.conllu": "949d648754d5a8dcdb586dd7ea032af0d484a4b694a5e9b140483860c5daaeb6",
+    "317011.fid.conllu": "f12512e014b8ce03c2fb845dcbcc1129542c1a5d32c164b55a0950436261483b",
+    "303008.fid.conllu": "227244628b2ef25c2d73ca09baa4bdf2d0c132e52396cfcadff5703f2d21501d",
+    "303011.fid.conllu": "f62dc5899681c664232739f456de97a52b28eb8d88b478d54073302b65d524fc",
+    "308009.fid.conllu": "ffd114ed3b227d7799b3e85d3567fe3fc68c92c98a4c63dee958a29ee502a973",
+    "317008.fid.conllu": "ac2510fce3d2311d591179fd7b7d278ed07a09ad1f301e0772065d86aa7c60b6",
+    "307011.fid.conllu": "9431092c0b02f8c3f8fbeb1f651e7aba849726c48ed0c41282e0dfaef81ff1c3",
+    "310011.fid.conllu": "e9a68c8610791e8a427e2ac4609e1a6d89c895272d552a5bc67e1b9fdb1b9987",
+    "310000.fid.conllu": "afaf0d30e767ea0e0938e8afd4689e5eeae7e1fc406b7024e4b49a01939b5b06",
+    "306003.fid.conllu": "0df5eaf9570a8275de4edf4f22a3d98e9932c1c04a6fc113ab6328629341f70d",
+    "307000.fid.conllu": "ded6e8b88eb3b77caf9fb4f18972689e2d510fd752048a3a18d94fdd84b6bad1",
+    "320002.fid.conllu": "645699ba794f510908267ceba527dfd7ce79b088a6b9b7098b562c699b7a9181",
+    "303000.fid.conllu": "ec6a18cb501d3cf67820aa7c80491c64e90f32ff87c9a8f24905f19ed6dfe945",
+    "302003.fid.conllu": "fbd13dcef37c021aae1dd58425dbfff6fda41eb97230ed1ea6dd1f093f5df597",
+    "308004.fid.conllu": "49c34389bff71ef02b4bf0408d98b07caf990eff7eddba6ba02a66774b1911fc",
+    "317005.fid.conllu": "882a914d0ebf2ef0d34e98527b2d8455ee76ebcc6a0feb1f3ee36674aa27adf9",
+    "309007.fid.conllu": "45436d6477ab753433f8c693ece5c67e24a38ca6268416f0cc47fd877dc1f51d",
+    "316006.fid.conllu": "0c5fb9a00f4578bbbd43014416af1d9749e743312c327fd2fcc17c1d69c26167",
+    "307012.fid.conllu": "185867d39d0431f353ce584d191911693a933387f7b4db166242575213d284ad",
+    "306011.fid.conllu": "88cd02b49d18135ca772dc3838a289f0ac3204d11309641803e29ba673b1985f",
+    "309009.fid.conllu": "d2513f07b54212123f105e5749c1806f43e44044292888809b0685f35db6a6bd",
+    "316008.fid.conllu": "c1591fa540c6c67e10618a420e785c5a6a3b7ed8727fa77b860a2ba7aaf4ab1e",
+    "308007.fid.conllu": "3d0acf97d91ac334eec5f45ee727195d57c354ad2db6914e40b2ee037b1eb11c",
+    "317006.fid.conllu": "ba5ea48d1084c7b496e9cb41260a8ddba2b71e7a692ac59201d2fa8dadf3a4bd",
+    "309004.fid.conllu": "f9af7ea985930d4139a3be44dbeb2de6835a18a45fee35ff09d324bc2f0e5ece",
+    "316005.fid.conllu": "42bc517cc6cfa58be66ccf353b73bb9db00b8639b33fd0579d6e129a836d0556",
+    "303003.fid.conllu": "3f89446c4eb774b83b40905f8c1ffcea151e31a5470ccb62125015d25c0faad5",
+    "302000.fid.conllu": "9183968f682e4279a1c02cd936bd53ef4125b9e22a93b1fe91376919266c8ee9",
+    "320001.fid.conllu": "e8dc2d381cb879850bc334f6a24e4d8e456dc7bbfb82e2f6d692deab51ea87c8",
+    "310003.fid.conllu": "dab7fb1f90ab6bb1bf9ec8a11ada0c46f6b4e0e8cd8416d10778870241c189f6",
+    "306000.fid.conllu": "7ac583191c70d78296da293d8dc963dbd4c46b78053833829d3e77ea1737c6f3",
+    "307003.fid.conllu": "a56f0816e2f1a6a22b2ad55c7230acc4e038ee513f75c795060dd0e2560176ce",
+    "303006.fid.conllu": "910fa2d71187d690c9fff73c30fa596d8197fd71b7a795f9fb8e9e4aa1635acd",
+    "302005.fid.conllu": "67d61234d284d4c68f8d3ea9303e78a6b1a66e2af559a70d30a8c4aedb683f5e",
+    "317003.fid.conllu": "5a31928a30b6861e6c31e63069deb02fe265fde4772e7b2814d6c9342f612b05",
+    "308002.fid.conllu": "48ea1dcfbd0900e5eb0cc99e002ca6e5265b96bf393feabd9b8146bcc56b335f",
+    "316000.fid.conllu": "05bdaaa09e8ec29ac3095aa318c98f55ea85949359826e22c2d3605705c374f4",
+    "309001.fid.conllu": "64ded3b7326c1b92c1572f956c8bb6256253f800b3c925b8fe5e3f99820ee87a",
+    "306005.fid.conllu": "33c10cba31e3eb9dc501853d3985c200dea33287022ddde98637e07bfd3565bf",
+    "310006.fid.conllu": "3d4a0836c4eaf9e022c2bebfd2e068ac0d8e9a1b3647905e2bfcec016070cc3a",
+    "307006.fid.conllu": "940b7af0095a027431193f35e99b6fb50a70de18fe7799e49f1e4dc7d7a9a4eb",
+    "320004.fid.conllu": "cee256c5738af8d9ba75b68980c621011fee137d5f25b65a626732dd991ec341",
+    "320009.fid.conllu": "9690b38aa90bc2dffd5475347d1b50954b23515d8d1c102bd43670e87629bbf2",
+    "306008.fid.conllu": "2269e912cea3b398bfd1d6f03b74851d0583b93d74fd1fee86492fb24eabb0ff",
+    "303010.fid.conllu": "923f03d9f8e93cf3306ded67c22ce037a1075fb0dab92ad8b3094ba85406a423",
+    "307010.fid.conllu": "0ae3309b4e2eddacc5518db9574be7e2a4a93f453a72f50088be056a91ca5a5a",
+    "310010.fid.conllu": "a2d0a6856b4bfe228cbaa0c28bbe2c64d80dc3ad9524fe6369cbbfc5846140a4",
+    "308008.fid.conllu": "6b22e16c0fbc0608d20852743378afa4bb885f168969cd9d551c55ab65521adf",
+    "317009.fid.conllu": "6074faec38f30ecb35b928959c8c9ad37241a548aea87212df3dc16ae4cd98b0",
+    "320003.fid.conllu": "1a9b27ed8ba1efe75f628c0a81ef45fa82c7bd711ad55ac43a99ef0dbb876df7",
+    "310001.fid.conllu": "8d59607b8eeab948f3e3a02e155ef350163ca385333162c98e2123fcfc81eac9",
+    "306002.fid.conllu": "a32c7cf9ffbbae2bd0383674c38a6e341d14b1bdafebba37a12aa6ecd6d4c6ff",
+    "307001.fid.conllu": "59b86a04b7c9e25a91e0ce59665655f1edfe603283ec6f7960b1f4532e9b322a",
+    "308005.fid.conllu": "45d4aa5ab7c697cd430255b22843c78fc3f7991591e36bcb52617a481f1b1c1f",
+    "317004.fid.conllu": "617ae0c012c252c3b799c48056376d989d4e5b3f67f60e24726495706975c72d",
+    "309006.fid.conllu": "bcb6609a46ded26fb97242cd7fa72f983cc7e573ec6695c39681cd604dc3a9d3",
+    "316007.fid.conllu": "3ed5b0075d2d1e55f072225d6350893f0561148d503ac253cf00bd27358ed450",
+    "303001.fid.conllu": "6961fbc49d87df7e80fa9fb549a3b8a99ec87563fcdfd0551d8cb36ffdffb4d5",
+    "302002.fid.conllu": "8d25fcb7d532802d7dc2ca1ec3c0a7110187a802d64d102f77bf64708c72429a",
+    "306007.fid.conllu": "af8ae97ddffa6960c176e1bb517d6d460ab661ecb7e801ceb19d6f8856b8ae2a",
+    "310004.fid.conllu": "c0b8cc5644884e8c0cd6fedea590e8931f103db48cddd41db7ded27c3da739e3",
+    "307004.fid.conllu": "e3ee3e2d15e35f161a1cc2ee64bc09f45f950f50a0407b1730068ed7bfdb842d",
+    "320006.fid.conllu": "2da661ac07c0df48dd800ebd9d3937e4fe012f9edf59e449de6d35f91ac1a30c",
+    "303004.fid.conllu": "73124fa5931aededf713f3d24c661af0ea1c2496b44423961592db06a8d3fd01",
+    "317001.fid.conllu": "8eeeb95b81d12668ed2ee4cbf72e410e0a4e190ed21a99429c6fa567387427ff",
+    "308000.fid.conllu": "858653f9c016ef2b605c9dfc4aa74c2809c5bda1e759bc8850eb85f8b940c9a7",
+    "316002.fid.conllu": "6ec632275d2bf9cad5ca7588ab23b40724c55f10f1a25e40cadd6d06fe7035d1",
+    "309003.fid.conllu": "7fcbf5e1b59d70c36ac7cf532489526656333cf778864fd4f3a5038bcf775ee1",
+    "308011.fid.conllu": "eea0242cbe9ca784fa32e56d7707b3082b08b0f20c0669db776085f2cb737b08",
+    "317010.fid.conllu": "d1add39f10f6650f0722674547916bcc91fa4b6cd001fc085bf8873ca4691696",
+    "307009.fid.conllu": "04fc571dffbd8fb8a85a59cfd8017c1da5015561d5dfedaf83b34fa7a7095873",
+    "310009.fid.conllu": "36ffda09bd34395170486009115c7b70c5252b622111c305b57203a039dbad47",
+    "303009.fid.conllu": "f5b269644a5cfe89b9915ff513c67742833c65d0cfd28b251c60050e1760e0c8"
+  },
+  "input_head_validation_passed": true,
+  "output_columns": 12,
+  "original_11_columns_preserved": true,
+  "original_headers_preserved_except_columns_extension": true,
+  "HEAD_REVISED_unchanged": true,
+  "unknown_label": "_",
+  "extended_dependency_DEPS": "preserved_as_original_not_relabelled",
+  "subtype_policy": "Only supported subtypes are assigned. Base labels do not imply subtype distinctions are resolved. Passive subjects use nsubj per the guide Korean application.",
+  "dictionary_sense_policy": "Frame candidates and structural role agreement are distinct from a uniquely resolved dictionary sense."
+}

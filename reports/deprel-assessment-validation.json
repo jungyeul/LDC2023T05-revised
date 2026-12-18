@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "counts": {
+    "files": 112,
+    "tokens": 132041,
+    "sentences": 5010
+  },
+  "states": {
+    "supported": 108060,
+    "context_review": 17820,
+    "policy_review": 6161
+  },
+  "all_11_input_fields_preserved": true,
+  "original_headers_preserved_except_columns_extension": true,
+  "frozen_HEAD_single_root_acyclic": true,
+  "all_labels_in_published_inventory": true,
+  "unknowns_explicit_underscore": true,
+  "proposals_match_individual_evidence": true,
+  "policy_conflicts_not_silently_relabelled": true,
+  "user_confirmed_HEAD_cases_preserved": true,
+  "scope": "Penn Korean only; no public guide modifications; no gold accuracy claim."
+}

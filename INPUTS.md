@@ -77,3 +77,38 @@ python3 scripts/build_site.py --result output/penn-dependency-heads
 [비교 웹 문서](https://jungyeul.github.io/LDC2023T05-revised/guideline-comparison.html)와 [비교 GitHub 문서](https://github.com/jungyeul/LDC2023T05-revised/blob/main/GUIDELINE_COMPARISON.md)는 `reports/guideline-comparison.json`의 검사 결과와 실제 자료에서 생성됩니다. 보고서는 참조한 공개 정의와 예문의 실제 HEAD·설명용 비교 HEAD를 구별해 보존합니다. 공개 기본 정의가 달라지면 해당 차이 설명도 다시 검토해야 합니다.
 
 비교안은 코퍼스에 기록하지 않습니다. 각 그림에 사용된 비교안과 현재 그래프의 단일 루트·순환 부재를 검사하고, 현재 HEAD는 실제 11열과 대조합니다. 기존 DEPREL·DEPS는 그대로 둡니다.
+
+## 관계표지 분류
+
+이 단계는 펜 한국어만 다룹니다. 입력은 앞 단계에서 확정한 11열 자료입니다. 원래 11열 값을 보존하고, `columns` 헤더에 `DEPREL_PROPOSED`를 덧붙입니다. 12열에는 근거 일치 제안만 기록하고, 문맥·구조 검토 또는 표기 원칙이 필요한 토큰은 `_`로 둡니다. `split`, 원래 파일명과 모든 기존 판정 헤더를 유지합니다. HEAD나 기존 DEPREL·DEPS·PropBank 주석을 고치지 않습니다.
+
+```sh
+python3 scripts/snapshot_ud_guide.py --out "$K_UD_GUIDE_HTML"
+python3 scripts/assess_deprels.py \
+  --result output/penn-dependency-heads \
+  --harmonised "$PENN_HARMONISED" --propbank "$PENN_PROPBANK" \
+  --dictionary "$SEJONG_DICTIONARY" --guide "$K_UD_GUIDE_HTML" \
+  --out output/penn-dependency-deprel
+python3 scripts/validate_deprel_assessment.py \
+  --source output/penn-dependency-heads --out output/penn-dependency-deprel
+python3 scripts/link_deprel_dictionary.py \
+  --source output/penn-dependency-heads/sejong-valency-with-penn-dependency-examples.sqlite \
+  --result output/penn-dependency-deprel
+python3 scripts/build_deprel_assessment.py --result output/penn-dependency-deprel
+```
+
+공개 지침은 읽기만 하며 변경하지 않습니다. 66개 관계표지의 정의를 출력 디렉터리에 보존하고, 현재 확정 HEAD와 상충하면 HEAD를 우선합니다. 기존 정의로 정할 수 없는 표지를 새로 만들어 자동 부착하지 않습니다.
+
+`output/penn-dependency-deprel/`에는 다음 파일을 만듭니다.
+
+- `data/`: 기존 파일별 12열 제안 자료.
+- `token-decisions.jsonl`: 모든 토큰의 상태·후보·원본 및 통합 구구조·사전 문형 후보·기존 의미역 근거.
+- `proposals.jsonl`: 근거 일치 제안만 모은 목록.
+- `review.jsonl`, `review.csv`: 문맥·구조 검토와 표기 원칙 결정을 구별한 목록.
+- `relation-summary.csv`: 유형별 제안·검토 수와 판정 이유.
+- `summary.json`, `examples.json`, `validation.json`: 집계·대표 예문·독립 보존 검사.
+- `dictionary-example-links.jsonl`: 사전 후보와 출처 문장의 연결.
+- `sejong-valency-with-penn-deprel-examples.sqlite`: 기존 사전을 보존하고 관계표지 판정을 `dependency_deprel_examples`에 추가한 사본.
+- `dictionary-validation.json`: 기존 사전 표·용례 보존과 추가 용례의 검사.
+
+전체 코퍼스와 사전 사본은 Git에 포함하지 않습니다. [관계표지 웹 문서](https://jungyeul.github.io/LDC2023T05-revised/deprel-assessment.html)와 [GitHub 문서](https://github.com/jungyeul/LDC2023T05-revised/blob/main/DEPREL_ASSESSMENT.md)는 집계·대표 예문·정확한 재현 조건을 제공합니다. 공개 저장소에 보존한 검증 보고서에서 웹 문서만 다시 만들 때는 `python3 scripts/build_deprel_assessment.py`를 실행합니다.

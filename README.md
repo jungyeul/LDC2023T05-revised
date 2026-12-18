@@ -28,11 +28,17 @@ Penn Korean 의존구조 **112파일·5,010문장·132,041토큰**의 원래 HEA
 - [개요 웹 페이지](https://jungyeul.github.io/LDC2023T05-revised/)
 - [공개 UD 지침과의 비교 웹 문서](https://jungyeul.github.io/LDC2023T05-revised/guideline-comparison.html)
 - [지침 비교 GitHub 문서](https://github.com/jungyeul/LDC2023T05-revised/blob/main/GUIDELINE_COMPARISON.md)
+- [관계표지 부착 분류 웹 문서](https://jungyeul.github.io/LDC2023T05-revised/deprel-assessment.html)
+- [관계표지 GitHub 문서](https://github.com/jungyeul/LDC2023T05-revised/blob/main/DEPREL_ASSESSMENT.md)
 - [입력·출력 형식과 재현](https://github.com/jungyeul/LDC2023T05-revised/blob/main/INPUTS.md)
 - [집계 JSON](reports/head-change-summary.json)
 - [검증 JSON](reports/validation.json)
 
 모든 예문의 표는 실제 7열·11열에서 만들며, 그림의 화살표는 **핵 → 의존소**입니다. 원문과 문장 ID, 원래·수정 HEAD, 원본 구구조 범위 및 사전 문형 후보를 함께 제시합니다.
+
+## 펜 한국어 관계표지 분류
+
+확정 HEAD를 유지한 132,041토큰 가운데 108,060토큰은 근거 일치 제안, 17,820토큰은 문맥·구조 검토, 6,161토큰은 표기 원칙 결정으로 분류합니다. 원래 11열을 보존하고 12열 DEPREL_PROPOSED에 제안 표지 또는 미확정 표시를 둡니다. [관계표지 분류](https://github.com/jungyeul/LDC2023T05-revised/blob/main/DEPREL_ASSESSMENT.md)와 [재현 절차](https://github.com/jungyeul/LDC2023T05-revised/blob/main/INPUTS.md#관계표지-분류)를 참고하세요. 공개 한국어 UD 지침은 변경하지 않습니다.
 
 ## 재현
 
