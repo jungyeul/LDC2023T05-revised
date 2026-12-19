@@ -32,6 +32,9 @@ Penn Korean 의존구조 **112파일·5,010문장·132,041토큰**의 원래 HEA
 - [관계표지 GitHub 문서](https://github.com/jungyeul/LDC2023T05-revised/blob/main/DEPREL_ASSESSMENT.md)
 - [재판정과 남은 유형 웹 문서](https://jungyeul.github.io/LDC2023T05-revised/deprel-reassessment.html)
 - [재판정 GitHub 문서](https://github.com/jungyeul/LDC2023T05-revised/blob/main/DEPREL_REASSESSMENT.md)
+- [보조용언 재판정 웹 문서](https://jungyeul.github.io/LDC2023T05-revised/auxiliary-rejudgment.html)
+- [보조용언 재판정 GitHub 문서](https://github.com/jungyeul/LDC2023T05-revised/blob/main/AUXILIARY_REJUDGMENT.md)
+- [보조용언 판정 기준](https://github.com/jungyeul/LDC2023T05-revised/blob/main/AUXILIARY_GUIDELINES.md)
 - [입력·출력 형식과 재현](https://github.com/jungyeul/LDC2023T05-revised/blob/main/INPUTS.md)
 - [집계 JSON](reports/head-change-summary.json)
 - [검증 JSON](reports/validation.json)
@@ -40,9 +43,11 @@ Penn Korean 의존구조 **112파일·5,010문장·132,041토큰**의 원래 HEA
 
 ## 펜 한국어 관계표지 분류
 
-확정 HEAD를 유지한 132,041토큰 가운데 124,111토큰은 근거 일치 제안, 3,588토큰은 문맥·구조 검토, 4,342토큰은 표기 원칙 결정으로 분류합니다. 원래 11열을 보존하고 12열 DEPREL_PROPOSED에 제안 표지 또는 미확정 표시를 둡니다. [관계표지 분류](https://github.com/jungyeul/LDC2023T05-revised/blob/main/DEPREL_ASSESSMENT.md)와 [재현 절차](https://github.com/jungyeul/LDC2023T05-revised/blob/main/INPUTS.md#관계표지-분류)를 참고하세요. 공개 한국어 UD 지침은 변경하지 않습니다.
+확정 HEAD를 유지한 132,041토큰 가운데 124,120토큰은 근거 일치 제안, 3,773토큰은 문맥·구조 검토, 4,148토큰은 표기 원칙 결정으로 분류합니다. 원래 11열을 보존하고 12열 DEPREL_PROPOSED에 제안 표지 또는 미확정 표시를 둡니다. [관계표지 분류](https://github.com/jungyeul/LDC2023T05-revised/blob/main/DEPREL_ASSESSMENT.md)와 [재현 절차](https://github.com/jungyeul/LDC2023T05-revised/blob/main/INPUTS.md#관계표지-분류)를 참고하세요. 공개 한국어 UD 지침은 변경하지 않습니다.
 
-기존 미확정 23,765건 중 15,835건을 판정해 반영했고 7,930건이 남았습니다. [유형별 건수와 대표 예문](https://github.com/jungyeul/LDC2023T05-revised/blob/main/DEPREL_REASSESSMENT.md)을 정리했으며 모든 HEAD와 이전 확정 판정은 보존했습니다.
+초기 재판정 기록에서는 미확정 23,765건 중 15,835건을 반영하고 7,930건을 남겼습니다. [유형별 건수와 대표 예문](https://github.com/jungyeul/LDC2023T05-revised/blob/main/DEPREL_REASSESSMENT.md)을 정리했으며 모든 HEAD와 이전 확정 판정은 보존했습니다.
+
+보조용언 후보 2,968건의 최신 재판정에서 9건에 ccomp를 부착했습니다. 한 어절 내부 171건과 어절 사이 2,797건을 구별했습니다. [사전 대조·처리 결과·대표 예문](https://github.com/jungyeul/LDC2023T05-revised/blob/main/AUXILIARY_REJUDGMENT.md)을 확인하세요. 앞 단락의 23,765건 재판정 집계는 이 추가 판정 이전 단계의 기록입니다.
 
 ## 재현
 

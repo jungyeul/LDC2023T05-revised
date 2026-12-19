@@ -10,17 +10,21 @@
 
 [공개 관계표지 정의](https://jungyeul.github.io/k-ud-deprel/) · [현재 HEAD와 지침의 차이](https://jungyeul.github.io/LDC2023T05-revised/guideline-comparison.html)
 
+보조용언 후보 2,968건의 최신 재판정에서는 9건에 ccomp를 부착하고 어절 내부 171건을 별도로 구별했습니다. 현재 전체 집계는 아래 표에 반영하며, 사전 대조와 남은 사유는 최신 보조용언 문서에서 설명합니다.
+
+[보조용언 재판정 결과](https://github.com/jungyeul/LDC2023T05-revised/blob/main/AUXILIARY_REJUDGMENT.md)
+
 [기존 미확정 항목의 재판정 결과와 남은 유형별 예문](https://github.com/jungyeul/LDC2023T05-revised/blob/main/DEPREL_REASSESSMENT.md)
 
 ## 전체 분류
 
 | 상태 | 토큰 수 | 비율 |
 | --- | ---: | ---: |
-| 근거 일치로 부착 가능한 제안 | 124,111 | 93.99% |
-| 문맥·구조 검토 필요 | 3,588 | 2.72% |
-| 현재 핵 방향에 맞는 표기 원칙 필요 | 4,342 | 3.29% |
+| 근거 일치로 부착 가능한 제안 | 124,120 | 94.00% |
+| 문맥·구조 검토 필요 | 3,773 | 2.86% |
+| 현재 핵 방향에 맞는 표기 원칙 필요 | 4,148 | 3.14% |
 
-근거 일치 제안 중 90,374개는 기존 표지를 유지하고, 33,737개는 다른 표지를 제안합니다. 모든 토큰은 위 세 상태 중 하나에만 속합니다. 문장 전체의 모든 토큰이 근거 일치인 경우는 1,535문장입니다.
+근거 일치 제안 중 90,375개는 기존 표지를 유지하고, 33,745개는 다른 표지를 제안합니다. 모든 토큰은 위 세 상태 중 하나에만 속합니다. 문장 전체의 모든 토큰이 근거 일치인 경우는 1,537문장입니다.
 
 ## 판정 기준
 
@@ -200,6 +204,7 @@ NP-OBJ는 명사구 목적어로, S-OBJ·S-COMP는 절의 내부 구조와 통�
 | 명사 핵에 붙는 원본 관형절 | 904 | acl |
 | 어휘 형용사 수식 | 3 | amod |
 | 원본의 비선택 부가절 | 21 | advcl |
+| 사전으로 확인한 본동사의 선택절 | 9 | ccomp |
 
 ### 문장 루트
 
@@ -1289,6 +1294,32 @@ native 형용사·관형형과 통합 ADJP, 명사류 핵을 확인한다. 자�
 
 </details>
 
+
+### 사전으로 확인한 본동사의 선택절
+
+하다의 결정·인용 본동사 어의, 선택된 명사화·질문절과 현재 하위 주어 연결을 확인했다. 단순 보조용언 전체를 ccomp로 바꾼 것이 아니다.
+
+[ccomp](https://jungyeul.github.io/k-ud-deprel/ccomp.html)
+
+대한항공은 서울-뉴욕 노선도 115 만원에서 127 만원으로 인상하고 서울-홍콩 노선은 50 만원에서 54 만원으로 올리기로 했다.
+
+`303007.fid.utf8-s00013` · penn-train-s531
+
+**했다 (20) → 올리기로 (19)** · ccomp · 기존 `root`
+
+<details>
+<summary>구구조·사전·기존 의미역 근거</summary>
+
+- Penn 원본 · VP · 범위 [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+- 현행 구구조 · VP · 범위 [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+- 하다 · 항목·문형 있음 · 후보 문형 81개
+- va:하다:1.1.1.1 · A-기는\|기야 Aaux
+- va:하다:1.1.2.1 · A-기도 Aaux
+- vv:하다:2.25.1.1 · X=N0-이 Z=N2-로 Y=N1-을 V · INS · 자연음식물
+- vv:하다:2.26.1.1 · X=N0-이 Y=N1-을 Z=N2-로 V · FNS · 온
+
+</details>
+
 ## 문맥·구조 검토 필요
 
 | 유형 | 토큰 수 | 제안 표지 |
@@ -1300,6 +1331,9 @@ native 형용사·관형형과 통합 ADJP, 명사류 핵을 확인한다. 자�
 | 분리 기능어 | 25 | 미확정 |
 | 생략·단편·삽입 | 173 | 미확정 |
 | 범위·기능 재검토 | 1,818 | 미확정 |
+| 한 표면 어절 내부의 보존 토큰 | 171 | 미확정 |
+| 선택절의 주어·통제 대응 | 8 | 미확정 |
+| 원본 구성 범위와 어휘 대응 | 6 | 미확정 |
 
 ### 보문과 필수 통제
 
@@ -1476,26 +1510,18 @@ native 형용사·관형형과 통합 ADJP, 명사류 핵을 확인한다. 자�
 
 </details>
 
-## 현재 핵 방향에 맞는 표기 원칙 필요
 
-| 유형 | 토큰 수 | 제안 표지 |
-| --- | ---: | --- |
-| 보조용언 기능핵 내부 | 2,968 | 미확정 |
-| 인용 기능핵 내부 | 1,374 | 미확정 |
+### 한 표면 어절 내부의 보존 토큰
 
-### 보조용언 기능핵 내부
+문법 구성은 재확인했으며 현재 둘 이상의 행이 한 표면 어절에 들어간다. HEAD·행을 보존하므로 외부 어절 DEPREL로 강제하지 않고 내부 분석으로 구별한다.
 
-기능핵이 본용언을 지배한다. aux의 기능어 의존소 정의를 뒤집어 붙일 수 없으며 xcomp도 필수 주어 통제의 근거 없이 확정하지 않는다.
 
-[aux](https://jungyeul.github.io/k-ud-deprel/aux.html) · [xcomp](https://jungyeul.github.io/k-ud-deprel/xcomp.html) · [ccomp](https://jungyeul.github.io/k-ud-deprel/ccomp.html)
 
 IMF 총재는 전통적으로 유럽인사가 맡아왔다.
 
 `303002.fid.utf8-s00031` · penn-train-s332
 
 **왔다 (6) → 맡아 (5)** · 미확정 · 기존 `root`
-
-기존 정의에서 자동 선택할 후보를 확정하지 않았습니다. 현재 HEAD는 유지합니다.
 
 <details>
 <summary>구구조·사전·기존 의미역 근거</summary>
@@ -1508,6 +1534,63 @@ IMF 총재는 전통적으로 유럽인사가 맡아왔다.
 
 </details>
 
+
+### 선택절의 주어·통제 대응
+
+선택 문형은 확인했으나 현재 HEAD에서 필수 외부 통제와 자체 절 주어의 구별 또는 문형의 외적 기능을 확정할 근거가 부족하다.
+
+[ccomp](https://jungyeul.github.io/k-ud-deprel/ccomp.html) · [xcomp](https://jungyeul.github.io/k-ud-deprel/xcomp.html) · [csubj](https://jungyeul.github.io/k-ud-deprel/csubj.html)
+
+유럽의회는 그러나 영국산 제품을 초콜릿으로 명명할 수 있도록 하도록 하는 과정에서 타협안으로 몇가지 조건을 달았다.
+
+`316002.fid.utf8-s00018` · penn-train-s2721
+
+**하는 (10) → 하도록 (9)** · 미확정 · 기존 `acl`
+
+검토 후보: `ccomp`, `xcomp`
+
+<details>
+<summary>구구조·사전·기존 의미역 근거</summary>
+
+- Penn 원본 · VP · 범위 [3, 4, 5, 6, 7, 8, 9]
+- 현행 구구조 · VP · 범위 [3, 4, 5, 6, 7, 8, 9]
+- 하다 · 항목·문형 있음 · 후보 문형 81개
+- va:하다:1.1.1.1 · A-기는\|기야 Aaux
+- va:하다:1.1.2.1 · A-기도 Aaux
+
+</details>
+
+
+### 원본 구성 범위와 어휘 대응
+
+본용언·보조용언 또는 분리된 구성의 어휘 대응을 기록했다. 동결된 기본 간선에서 관계표지를 고르는 추가 원칙을 명시해야 한다.
+
+[aux](https://jungyeul.github.io/k-ud-deprel/aux.html) · [ccomp](https://jungyeul.github.io/k-ud-deprel/ccomp.html)
+
+반면 예정에 없던 돌출 사건이 발생하는가 하면 의전상의 허술함, 보좌진의 의욕과잉등은 옥에 티로 꼽혔다.
+
+`310007.fid.utf8-s00020` · penn-train-s2557
+
+**하면 (7) → 발생하는가 (6)** · 미확정 · 기존 `conj`
+
+<details>
+<summary>구구조·사전·기존 의미역 근거</summary>
+
+- Penn 원본 · VP · 범위 [6]
+- 현행 구구조 · VP · 범위 [6]
+- 하다 · 항목·문형 있음 · 후보 문형 81개
+- va:하다:1.1.1.1 · A-기는\|기야 Aaux
+- va:하다:1.1.2.1 · A-기도 Aaux
+
+</details>
+
+## 현재 핵 방향에 맞는 표기 원칙 필요
+
+| 유형 | 토큰 수 | 제안 표지 |
+| --- | ---: | --- |
+| 인용 기능핵 내부 | 1,374 | 미확정 |
+| 확인된 보조 구성의 내부 표지 | 2,193 | 미확정 |
+| 의존명사·형용사 복합 구성의 내부 표지 | 581 | 미확정 |
 
 ### 인용 기능핵 내부
 
@@ -1532,6 +1615,58 @@ IMF 총재는 전통적으로 유럽인사가 맡아왔다.
 
 </details>
 
+
+### 확인된 보조 구성의 내부 표지
+
+두 사전과 원본에서 보조 구성을 확인했다. 현재 기능핵 방향과 본용언 논항을 보존할 때 aux를 역방향으로 붙이거나 ccomp/xcomp를 강제할 수 없다.
+
+[aux](https://jungyeul.github.io/k-ud-deprel/aux.html) · [xcomp](https://jungyeul.github.io/k-ud-deprel/xcomp.html) · [ccomp](https://jungyeul.github.io/k-ud-deprel/ccomp.html)
+
+그러나 이들은 모두 혐의사실을 부인하고 있다.
+
+`320008.fid.utf8-s00044` · penn-train-s3857
+
+**있다 (6) → 부인하고 (5)** · 미확정 · 기존 `root`
+
+기존 정의에서 자동 선택할 후보를 확정하지 않았습니다. 현재 HEAD는 유지합니다.
+
+<details>
+<summary>구구조·사전·기존 의미역 근거</summary>
+
+- Penn 원본 · VP · 범위 [3, 4, 5]
+- 현행 구구조 · VP · 범위 [4, 5]
+- 있다 · 항목·문형 있음 · 후보 문형 27개
+- va:있다:1.1.1.1 · X=N0-이 A
+- va:있다:1.2.1.1 · X=N0-이 A
+
+</details>
+
+
+### 의존명사·형용사 복합 구성의 내부 표지
+
+표준국어대사전은 가능·추정의 해당 용법을 형용사로 기술한다. 실제 수·것 등의 성분과 현재 술어 HEAD를 보존하며 보조용언·관형절의 표지를 일괄 강제하지 않는다.
+
+[acl](https://jungyeul.github.io/k-ud-deprel/acl.html) · [ccomp](https://jungyeul.github.io/k-ud-deprel/ccomp.html)
+
+북한영화를 지방에서도 수시로 감상할 수 있게 됐다.
+
+`306010.fid.utf8-s00001` · penn-test-s209
+
+**있게 (6) → 감상할 (4)** · 미확정 · 기존 `root`
+
+기존 정의에서 자동 선택할 후보를 확정하지 않았습니다. 현재 HEAD는 유지합니다.
+
+<details>
+<summary>구구조·사전·기존 의미역 근거</summary>
+
+- Penn 원본 · VP · 범위 [1, 2, 3, 4]
+- 현행 구구조 · VP · 범위 [1, 2, 3, 4]
+- 있다 · 항목·문형 있음 · 후보 문형 27개
+- va:있다:1.1.1.1 · X=N0-이 A
+- va:있다:1.2.1.1 · X=N0-이 A
+
+</details>
+
 ## 확정 HEAD와 표지 미결의 구별
 
 아래 HEAD는 모두 확정되어 있습니다. 미확정은 관계표지에 한정합니다.
@@ -1552,7 +1687,7 @@ IMF 총재는 전통적으로 유럽인사가 맡아왔다.
 
 | 표지 | 제안 수 | 검토 유형에서 참조 |
 | --- | ---: | --- |
-| [acl](https://jungyeul.github.io/k-ud-deprel/acl.html) | 6,902 | 별도 확정 없음 |
+| [acl](https://jungyeul.github.io/k-ud-deprel/acl.html) | 6,902 | 예 |
 | [acl:relcl](https://jungyeul.github.io/k-ud-deprel/acl-relcl.html) | 2,965 | 별도 확정 없음 |
 | [advcl](https://jungyeul.github.io/k-ud-deprel/advcl.html) | 3,523 | 별도 확정 없음 |
 | [advcl:relcl](https://jungyeul.github.io/k-ud-deprel/advcl-relcl.html) | 0 | 별도 확정 없음 |
@@ -1566,7 +1701,7 @@ IMF 총재는 전통적으로 유럽인사가 맡아왔다.
 | [case](https://jungyeul.github.io/k-ud-deprel/case.html) | 792 | 예 |
 | [cc](https://jungyeul.github.io/k-ud-deprel/cc.html) | 334 | 별도 확정 없음 |
 | [cc:preconj](https://jungyeul.github.io/k-ud-deprel/cc-preconj.html) | 0 | 별도 확정 없음 |
-| [ccomp](https://jungyeul.github.io/k-ud-deprel/ccomp.html) | 3,711 | 예 |
+| [ccomp](https://jungyeul.github.io/k-ud-deprel/ccomp.html) | 3,720 | 예 |
 | [clf](https://jungyeul.github.io/k-ud-deprel/clf.html) | 0 | 별도 확정 없음 |
 | [compound](https://jungyeul.github.io/k-ud-deprel/compound.html) | 11,448 | 예 |
 | [compound:lvc](https://jungyeul.github.io/k-ud-deprel/compound-lvc.html) | 16 | 별도 확정 없음 |
@@ -1575,7 +1710,7 @@ IMF 총재는 전통적으로 유럽인사가 맡아왔다.
 | [compound:svc](https://jungyeul.github.io/k-ud-deprel/compound-svc.html) | 0 | 별도 확정 없음 |
 | [conj](https://jungyeul.github.io/k-ud-deprel/conj.html) | 5,367 | 별도 확정 없음 |
 | [cop](https://jungyeul.github.io/k-ud-deprel/cop.html) | 2 | 예 |
-| [csubj](https://jungyeul.github.io/k-ud-deprel/csubj.html) | 69 | 별도 확정 없음 |
+| [csubj](https://jungyeul.github.io/k-ud-deprel/csubj.html) | 69 | 예 |
 | [csubj:outer](https://jungyeul.github.io/k-ud-deprel/csubj-outer.html) | 0 | 별도 확정 없음 |
 | [csubj:pass](https://jungyeul.github.io/k-ud-deprel/csubj-pass.html) | 0 | 별도 확정 없음 |
 | [dep](https://jungyeul.github.io/k-ud-deprel/dep.html) | 0 | 예 |

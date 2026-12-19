@@ -6,9 +6,9 @@
     "sentences": 5010
   },
   "states": {
-    "supported": 124111,
-    "policy_review": 4342,
-    "context_review": 3588
+    "supported": 124120,
+    "policy_review": 4148,
+    "context_review": 3773
   },
   "all_11_input_fields_preserved": true,
   "original_headers_preserved_except_columns_extension": true,
@@ -34,6 +34,27 @@
     "previously_confirmed_byte_identical": 108276,
     "selected_dictionary_frame_patterns_verified": 780,
     "all_original_11_fields_and_HEAD_preserved": true,
-    "last_three_recipient_cases_preserved": true
-  }
+    "last_three_recipient_cases_preserved": true,
+    "stage": "historical_before_auxiliary_rejudgment"
+  },
+  "auxiliary_rejudgment": {
+    "passed": true,
+    "targets": 2968,
+    "units": {
+      "inter_eojeol": 2797,
+      "intra_eojeol": 171
+    },
+    "new_labels": 9,
+    "non_target_records_byte_identical": 129073,
+    "all_HEAD_preserved": true,
+    "native_analyses_preserved": true,
+    "existing_PropBank_roles_preserved": true,
+    "standard_dictionary_references_checked": 3009,
+    "standard_dictionary_primary_terms": 24,
+    "standard_dictionary_total_queries": 148,
+    "sejong_frame_patterns_checked": 4529,
+    "no_new_PropBank_role_or_empty_node": true,
+    "scope": "evidence/preservation audit, not independent linguistic gold accuracy"
+  },
+  "current_remaining": 7921
 }

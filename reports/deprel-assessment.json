@@ -3,15 +3,15 @@
   "scope": "Penn Korean only; existing final HEAD has priority; public UD guide unchanged.",
   "counts": {
     "tokens": 132041,
-    "supported": 124111,
-    "policy_review": 4342,
-    "context_review": 3588,
-    "sentences": 5010,
-    "files": 112
+    "supported": 124120,
+    "policy_review": 4148,
+    "context_review": 3773,
+    "files": 112,
+    "sentences": 5010
   },
   "sentence_status": {
-    "fully_supported": 1535,
-    "has_review": 3475
+    "fully_supported": 1537,
+    "has_review": 3473
   },
   "supported_labels": {
     "nmod": 15152,
@@ -20,7 +20,7 @@
     "obl": 15773,
     "flat": 1658,
     "obj": 9324,
-    "ccomp": 3711,
+    "ccomp": 3720,
     "nummod": 7336,
     "root": 5010,
     "punct": 13785,
@@ -46,8 +46,8 @@
     "vocative": 1
   },
   "supported_vs_original": {
-    "label_retained": 90374,
-    "label_changed": 33737
+    "label_retained": 90375,
+    "label_changed": 33745
   },
   "original_labels": {
     "nmod": 5501,
@@ -98,7 +98,7 @@
       "label": null,
       "group": "보조용언 기능핵 내부",
       "reason": "기능핵이 본용언을 지배한다. aux의 기능어 의존소 정의를 뒤집어 붙일 수 없으며 xcomp도 필수 주어 통제의 근거 없이 확정하지 않는다.",
-      "tokens": 2968
+      "tokens": 0
     },
     {
       "id": "quotation_functional_head",
@@ -579,6 +579,54 @@
       "group": "원본의 비선택 부가절",
       "reason": "원본의 부가 범위와 용언 연결형을 확인하며, 선택된 절이나 기존 핵심 의미역과 충돌하는 경우는 제외한다.",
       "tokens": 21
+    },
+    {
+      "id": "aux_rechecked_ccomp",
+      "status": "supported",
+      "label": "ccomp",
+      "group": "사전으로 확인한 본동사의 선택절",
+      "reason": "하다의 결정·인용 본동사 어의, 선택된 명사화·질문절과 현재 하위 주어 연결을 확인했다. 단순 보조용언 전체를 ccomp로 바꾼 것이 아니다.",
+      "tokens": 9
+    },
+    {
+      "id": "aux_intra_eojeol",
+      "status": "context_review",
+      "label": null,
+      "group": "한 표면 어절 내부의 보존 토큰",
+      "reason": "문법 구성은 재확인했으며 현재 둘 이상의 행이 한 표면 어절에 들어간다. HEAD·행을 보존하므로 외부 어절 DEPREL로 강제하지 않고 내부 분석으로 구별한다.",
+      "tokens": 171
+    },
+    {
+      "id": "aux_confirmed_policy",
+      "status": "policy_review",
+      "label": null,
+      "group": "확인된 보조 구성의 내부 표지",
+      "reason": "두 사전과 원본에서 보조 구성을 확인했다. 현재 기능핵 방향과 본용언 논항을 보존할 때 aux를 역방향으로 붙이거나 ccomp/xcomp를 강제할 수 없다.",
+      "tokens": 2193
+    },
+    {
+      "id": "aux_nominal_modal_policy",
+      "status": "policy_review",
+      "label": null,
+      "group": "의존명사·형용사 복합 구성의 내부 표지",
+      "reason": "표준국어대사전은 가능·추정의 해당 용법을 형용사로 기술한다. 실제 수·것 등의 성분과 현재 술어 HEAD를 보존하며 보조용언·관형절의 표지를 일괄 강제하지 않는다.",
+      "tokens": 581
+    },
+    {
+      "id": "aux_selected_control_review",
+      "status": "context_review",
+      "label": null,
+      "group": "선택절의 주어·통제 대응",
+      "reason": "선택 문형은 확인했으나 현재 HEAD에서 필수 외부 통제와 자체 절 주어의 구별 또는 문형의 외적 기능을 확정할 근거가 부족하다.",
+      "tokens": 8
+    },
+    {
+      "id": "aux_construction_review",
+      "status": "context_review",
+      "label": null,
+      "group": "원본 구성 범위와 어휘 대응",
+      "reason": "본용언·보조용언 또는 분리된 구성의 어휘 대응을 기록했다. 동결된 기본 간선에서 관계표지를 고르는 추가 원칙을 명시해야 한다.",
+      "tokens": 6
     }
   ],
   "guide_inventory": [
@@ -1324,5 +1372,143 @@
       "bound_suffix_or_quote_marker": 25,
       "quote_nominal_complement": 9
     }
+  },
+  "auxiliary_rejudgment": {
+    "targets": 2968,
+    "units": {
+      "inter_eojeol": 2797,
+      "intra_eojeol": 171
+    },
+    "states": {
+      "policy_review": 2774,
+      "context_review": 185,
+      "supported": 9
+    },
+    "new_labels": {
+      "_": 2959,
+      "ccomp": 9
+    },
+    "semantic_types": {
+      "ability": 433,
+      "progressive": 1158,
+      "affirmation": 50,
+      "inability_negative": 60,
+      "obligation": 165,
+      "negative": 310,
+      "retention": 12,
+      "epistemic": 21,
+      "inability": 132,
+      "change": 148,
+      "continuation_past": 125,
+      "benefactive": 64,
+      "result_state": 149,
+      "decision": 13,
+      "completion": 21,
+      "request": 18,
+      "intention": 30,
+      "desire": 3,
+      "prohibitive": 5,
+      "worth": 12,
+      "continuation": 20,
+      "attainment": 2,
+      "trial": 5,
+      "permission": 1,
+      "sufficiency": 3,
+      "quoted_question": 1,
+      "posterior_completion": 2,
+      "contrast": 2,
+      "epistemic_sip": 1,
+      "causative": 2
+    },
+    "by_lemma": {
+      "있다": {
+        "ability": 433,
+        "progressive": 1158,
+        "result_state": 149
+      },
+      "하다": {
+        "affirmation": 50,
+        "obligation": 164,
+        "decision": 13,
+        "intention": 30,
+        "quoted_question": 1,
+        "contrast": 2,
+        "causative": 2
+      },
+      "못하다": {
+        "inability_negative": 60
+      },
+      "않다": {
+        "negative": 310
+      },
+      "두다": {
+        "retention": 4
+      },
+      "놓다": {
+        "retention": 8
+      },
+      "같다": {
+        "epistemic": 16
+      },
+      "없다": {
+        "inability": 132
+      },
+      "되다": {
+        "change": 148,
+        "obligation": 1,
+        "permission": 1,
+        "sufficiency": 3
+      },
+      "오다": {
+        "continuation_past": 125
+      },
+      "주다": {
+        "benefactive": 64
+      },
+      "내다": {
+        "completion": 17
+      },
+      "달다": {
+        "request": 18
+      },
+      "싶다": {
+        "desire": 3,
+        "epistemic_sip": 1
+      },
+      "말다": {
+        "prohibitive": 5
+      },
+      "만하다": {
+        "worth": 12
+      },
+      "가다": {
+        "continuation": 13
+      },
+      "듯하다": {
+        "epistemic": 5
+      },
+      "들다": {
+        "attainment": 2
+      },
+      "버리다": {
+        "completion": 4
+      },
+      "보다": {
+        "trial": 5
+      },
+      "나가다": {
+        "continuation": 7
+      },
+      "나다": {
+        "posterior_completion": 2
+      }
+    },
+    "HEAD_changed": 0,
+    "stdict_query_terms": 148,
+    "stdict_entries": 59,
+    "all_primary_auxiliary_terms_verified": true,
+    "all_targets_have_stdict_source": true,
+    "new_PropBank_roles": 0,
+    "scope": "2,968 initial unresolved auxiliary candidates only; not a new tokenization release"
   }
 }

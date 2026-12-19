@@ -80,6 +80,8 @@ python3 scripts/build_site.py --result output/penn-dependency-heads
 
 ## 관계표지 분류
 
+처음부터 전체 과정을 재현할 때는 비어 있는 출력 디렉터리에서 아래 순서대로 실행합니다. 적용 완료 자료에는 과거 단계의 판정 파일을 덮어쓰지 말고 검증 명령을 사용합니다.
+
 이 단계는 펜 한국어만 다룹니다. 입력은 앞 단계에서 확정한 11열 자료입니다. 원래 11열 값을 보존하고, `columns` 헤더에 `DEPREL_PROPOSED`를 덧붙입니다. 12열에는 근거 일치 제안만 기록하고, 문맥·구조 검토 또는 표기 원칙이 필요한 토큰은 `_`로 둡니다. `split`, 원래 파일명과 모든 기존 판정 헤더를 유지합니다. HEAD나 기존 DEPREL·DEPS·PropBank 주석을 고치지 않습니다.
 
 ```sh
@@ -96,13 +98,28 @@ python3 scripts/reassess_unresolved_deprels.py \
   --source output/penn-dependency-heads --result output/penn-dependency-deprel \
   --harmonised "$PENN_HARMONISED" --propbank "$PENN_PROPBANK" \
   --dictionary "$SEJONG_DICTIONARY" --out output/penn-dependency-deprel
-python3 scripts/validate_deprel_assessment.py \
-  --source output/penn-dependency-heads --out output/penn-dependency-deprel
+python3 scripts/rejudge_auxiliary_deprels.py \
+  --source output/penn-dependency-heads --result output/penn-dependency-deprel \
+  --harmonised "$PENN_HARMONISED" --propbank "$PENN_PROPBANK" \
+  --dictionary "$SEJONG_DICTIONARY" --work output/penn-auxiliary-rejudgment --prepare
+python3 scripts/snapshot_stdict_entries.py \
+  --terms output/penn-auxiliary-rejudgment/all-terms.json \
+  --out output/penn-auxiliary-rejudgment/stdict
+python3 scripts/rejudge_auxiliary_deprels.py \
+  --source output/penn-dependency-heads --result output/penn-dependency-deprel \
+  --harmonised "$PENN_HARMONISED" --propbank "$PENN_PROPBANK" \
+  --dictionary "$SEJONG_DICTIONARY" --work output/penn-auxiliary-rejudgment --apply
 python3 scripts/link_deprel_dictionary.py \
   --source output/penn-dependency-heads/sejong-valency-with-penn-dependency-examples.sqlite \
   --result output/penn-dependency-deprel
+python3 scripts/validate_auxiliary_rejudgment.py \
+  --result output/penn-dependency-deprel --work output/penn-auxiliary-rejudgment \
+  --dictionary "$SEJONG_DICTIONARY"
+python3 scripts/validate_deprel_assessment.py \
+  --source output/penn-dependency-heads --out output/penn-dependency-deprel
 python3 scripts/build_deprel_assessment.py --result output/penn-dependency-deprel
 python3 scripts/build_deprel_reassessment.py --result output/penn-dependency-deprel
+python3 scripts/build_auxiliary_rejudgment.py --result output/penn-dependency-deprel
 ```
 
 공개 지침은 읽기만 하며 변경하지 않습니다. 66개 관계표지의 정의를 출력 디렉터리에 보존하고, 현재 확정 HEAD와 상충하면 HEAD를 우선합니다. 기존 정의로 정할 수 없는 표지를 새로 만들어 자동 부착하지 않습니다.
@@ -141,3 +158,21 @@ python3 scripts/build_deprel_reassessment.py --result output/penn-dependency-dep
 기존 11열·HEAD와 이전에 확정한 108,276건의 토큰 판정 기록은 그대로입니다. 세종사전 원본은 읽기만 하고, 사본의 `dependency_deprel_examples`에 이번 근거와 문장 출처를 갱신합니다. 새 PropBank 의미역은 추가하지 않습니다. 독립 검증기는 대상별 판정·실제 12열·검토 목록의 대응, 문형 ID·패턴, 비대상 판정의 바이트 보존을 검사합니다.
 
 [재판정 웹 문서](https://jungyeul.github.io/LDC2023T05-revised/deprel-reassessment.html)와 [GitHub 문서](https://github.com/jungyeul/LDC2023T05-revised/blob/main/DEPREL_REASSESSMENT.md)에 실제 예문과 남은 이유를 정리했습니다. 전체 자료 없이 보존된 집계·대표 예문으로 이 문서를 다시 만들 때는 `python3 scripts/build_deprel_reassessment.py`를 실행합니다.
+
+## 보조용언 후보 2,968건의 추가 재판정
+
+[판정 기준](https://github.com/jungyeul/LDC2023T05-revised/blob/main/AUXILIARY_GUIDELINES.md)에 따라 원래 보조용언 미확정 집합만 다시 처리합니다. `--prepare`는 원래 대상 2,968건과 원문 공백 대조, 후행 술어 표기 24종·전체 용언 후보 124개를 준비합니다. `snapshot_stdict_entries.py`는 표준국어대사전의 공개 검색·본문을 조회하며 로그인이나 API 키를 사용하지 않습니다. Python 3.10 이상과 curl이 필요합니다. 전체 원문과 캐시는 공개 저장소에 포함하지 않습니다.
+
+대상마다 실제 표준국어대사전 항목 번호·품사·문법 정보의 대응, 입력 세종사전 문형 또는 미대응, 원본 범위와 기존 의미역을 기록합니다. 조회가 실패하면 확인한 것으로 처리하지 않고 판정을 중단합니다. 정확한 표제어 검색 결과에 없는 조회 후보를 모든 사전에서 부재인 술어로 단정하지 않습니다. 표제어가 같아도 문맥 어의가 다른 경우는 전체 합성용언 분석을 채택하지 않습니다.
+
+원문 한 어절 내부 171건과 어절 사이 2,797건을 구별합니다. 전자는 행·HEAD를 보존한 내부 분석으로 기록하며 외부 어절 표지를 강제하지 않습니다. 후자 중 선택된 본동사 문형·현재 하위 주어 연결이 함께 확인되는 9건에 ccomp를 부착했습니다. 2,774건은 구성 대조 후 현재 핵 방향에 맞는 표기 원칙, 14건은 절 기능·통제·구성 범위 판정을 남겼습니다. 모든 HEAD와 원래 11열을 보존하고 비대상 129,073건의 판정 기록도 바이트 단위로 보존했습니다.
+
+- `auxiliary-rejudgment.jsonl`, `auxiliary-rejudgment.csv`: 대상 전체의 단위·의미·표지·두 사전 근거·원본·기존 의미역.
+- `auxiliary-rejudgment-summary.json`, `auxiliary-validation.json`: 집계와 독립 보존·사전 원문 대조 검사.
+- `auxiliary-initial-summary.json`: 이 추가 판정 이전의 집계.
+- `output/penn-auxiliary-rejudgment/targets-initial.jsonl`: 대상의 원래 판정 기록.
+- `output/penn-auxiliary-rejudgment/stdict/`: 실제 조회한 사전 원문·검색 결과와 구조화된 대조 자료.
+
+기존 recipient 및 reassessment 파일은 과거 단계의 기록으로 보존합니다. 전체 검증기는 보조용언 추가 판정의 보호 조건을 별도로 확인하며 현재 결과와 과거 결과를 혼동하지 않습니다. 사전 사본의 `dependency_deprel_examples`에 새 판정과 표준국어대사전 참조도 연결합니다. 원래 사전 항목·기존 예문·PropBank 주석을 변경하지 않습니다.
+
+[보조용언 재판정 웹 문서](https://jungyeul.github.io/LDC2023T05-revised/auxiliary-rejudgment.html)와 [GitHub 문서](https://github.com/jungyeul/LDC2023T05-revised/blob/main/AUXILIARY_REJUDGMENT.md)에서 처리 결과와 실제 예문을 확인할 수 있습니다. 원자료 없이 보존된 집계와 예문으로 문서만 만들려면 `python3 scripts/build_auxiliary_rejudgment.py`를 실행합니다.

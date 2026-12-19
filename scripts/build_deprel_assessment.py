@@ -10,12 +10,18 @@ REFS={'auxiliary_functional_head':['aux','xcomp','ccomp'],'quotation_functional_
  'nominal_subject':['nsubj'],'clausal_subject':['csubj'],'nominal_object':['obj'],'oblique':['obl','obl:arg'],
  'recipient':['iobj'],'recipient_review':['obj','iobj','obl'],
  'recipient_rechecked':['iobj'],'recipient_selected_oblique':['obl:arg'],'recipient_passive_agent':['obl:agent'],
+ 'aux_rechecked_ccomp':['ccomp'],'aux_intra_eojeol':[],'aux_confirmed_policy':['aux','xcomp','ccomp'],'aux_nominal_modal_policy':['acl','ccomp'],'aux_selected_control_review':['ccomp','xcomp','csubj'],'aux_construction_review':['aux','ccomp'],
  'recipient_base_oblique':['obl'],'recipient_ellipsis':['orphan'],'recipient_coordinated_arguments':['conj'],'recipient_remaining':['nsubj','obl:arg','obl:agent','conj','orphan'],'clausal_complement':['ccomp'],
  'control_review':['ccomp','xcomp'],'nominal_predicative_complement':['xcomp','obl'],
  'light_verb_review':['compound:lvc','obj','obl'],
  'nominal_structure_review':['compound','nmod','flat','appos'],'flat_head_policy':['flat'],
  'fixed_expression_review':['fixed','nmod','compound'],'function_word_review':['case','cop','mark','goeswith'],
  'ellipsis_review':['orphan','parataxis','appos'],'scope_review':['dep']}
+
+def portable_dictionary_evidence(value):
+ if isinstance(value,dict):return {k:portable_dictionary_evidence(v) for k,v in value.items() if k!='matched_grammar'}
+ if isinstance(value,list):return [portable_dictionary_evidence(v) for v in value]
+ return value
 
 def recipient_section(report):
  title='수신자·사격 후보 216건의 재판정'
@@ -84,7 +90,7 @@ def build(result,out):
  relations={r['label']:r for r in summary['guide_inventory']}
  write=lambda p,x:p.write_text(json.dumps(x,ensure_ascii=False,indent=2)+'\n')
  write(reports/'deprel-assessment.json',summary);write(reports/'deprel-assessment-validation.json',validation)
- write(reports/'deprel-assessment-examples.json',{'examples':examples,'quotation_highlights':highlights})
+ write(reports/'deprel-assessment-examples.json',portable_dictionary_evidence({'examples':examples,'quotation_highlights':highlights}))
  title='펜 한국어 관계표지 부착 가능성과 검토 대상'
  intro='현재 확정한 HEAD를 우선하고, 공개 한국어 UD 지침의 관계표지를 사전·수정 PropBank·원본 및 통합 구구조와 대조한 결과입니다.'
  body='<div class="hero"><p class="eyebrow">PENN KOREAN · DEPREL ASSESSMENT</p><h1>'+title+'</h1><p>'+intro+'</p></div>'
@@ -97,6 +103,9 @@ def build(result,out):
  for p in lead:body+='<p>'+p+'</p>';lines +=[p,'']
  body+='<p><a href="'+GUIDE+'">관계표지의 공개 정의</a> · <a href="guideline-comparison.html">현재 HEAD와 공개 지침의 차이</a></p>'
  lines += ['[공개 관계표지 정의]('+GUIDE+') · [현재 HEAD와 지침의 차이](guideline-comparison.html)','']
+ if summary.get('auxiliary_rejudgment'):
+  note='보조용언 후보 2,968건의 최신 재판정에서는 9건에 ccomp를 부착하고 어절 내부 171건을 별도로 구별했습니다. 현재 전체 집계는 아래 표에 반영하며, 사전 대조와 남은 사유는 최신 보조용언 문서에서 설명합니다.'
+  body+='<p>'+note+' <a href="auxiliary-rejudgment.html">보조용언 재판정 결과</a></p>';lines +=[note,'','[보조용언 재판정 결과](AUXILIARY_REJUDGMENT.md)','']
  body+='<p><a href="deprel-reassessment.html">기존 미확정 항목의 재판정 결과와 현재 남은 유형별 예문</a>을 별도로 정리했습니다.</p>'
  lines+=['[기존 미확정 항목의 재판정 결과와 남은 유형별 예문](DEPREL_REASSESSMENT.md)','']
  body+='<section><h2>전체 분류</h2><div class="table-scroll"><table><thead><tr><th>상태</th><th>토큰 수</th><th>비율</th></tr></thead><tbody>'

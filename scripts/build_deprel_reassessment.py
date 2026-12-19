@@ -27,6 +27,9 @@ def build(result,out):
  title='관계표지 재판정과 남은 항목';intro=f"기존 미확정 {r['initial_unresolved']:,}건을 세종사전·Penn 원본·수정 PropBank와 대조해 {r['resolved']:,}건에 표지를 부착했고 {r['remaining']:,}건을 남겼습니다."
  body='<div class="hero"><p class="eyebrow">PENN KOREAN · DEPREL REASSESSMENT</p><h1>'+title+'</h1><p>'+intro+'</p></div>'
  lines=['# '+title,'',intro,'']
+ if (reports/'auxiliary-rejudgment.json').exists():
+  note='이 문서는 보조용언 추가 재판정 이전 단계의 23,765건 처리 기록입니다. 이후 보조용언 2,968건을 재판정하여 9건을 추가 반영했으므로 현재 전체 미확정은 7,921건입니다. 최신 단위 구분·사전 대조는 보조용언 재판정 문서를 참조하세요.'
+  body+='<p>'+note+' <a href="auxiliary-rejudgment.html">최신 보조용언 결과</a></p>';lines +=[note,'','[최신 보조용언 결과](AUXILIARY_REJUDGMENT.md)','']
  texts=[
  f"현재 HEAD와 기존 11열을 모두 보존했습니다. 이전에 확정한 {r['validation']['unchanged_confirmed_records']:,}건의 판정 기록도 바이트 단위로 동일합니다. 원래 DEPREL은 8열, 제안은 12열 DEPREL_PROPOSED에 두며 원본 파일명·분할·토큰·PropBank·빈 범주는 변경하지 않았습니다.",
  '술어 원형과 본용언·보조용언을 복원한 뒤 사전의 가능한 항목·어의·문형을 먼저 조회했습니다. 계사 이다와 어휘 동음이의어를 구별하고, 명사+경동사의 어휘 술어도 조회했습니다. 판정 근거가 특정 사전 어의의 유일한 확정을 뜻하지는 않습니다.',

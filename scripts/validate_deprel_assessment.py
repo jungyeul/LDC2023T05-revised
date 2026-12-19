@@ -32,6 +32,9 @@ def validate(source,out):
  assert {p.name for p in (out/'data').glob('*.conllu')}=={p.name for p in (source/'data').glob('*.conllu')}
  broad_path=out/'reassessment-summary.json'
  broad=json.loads(broad_path.read_text()) if broad_path.exists() else None
+ aux_path=out/'auxiliary-rejudgment-summary.json'
+ aux=json.loads(aux_path.read_text()) if aux_path.exists() else None
+ aux_keys={(e['source_sent_id'],e['token_id']) for e in map(json.loads,(out/'auxiliary-rejudgment.jsonl').open())} if aux else set()
  if broad:
   plan={(a['source_sent_id'],a['token_id']):a for a in map(json.loads,(out/'reassessment.jsonl').open())}
   broad_seen=set();previous_confirmed=hashlib.sha256();newly_supported=0;selected_frames={}
@@ -52,10 +55,12 @@ def validate(source,out):
   if broad:
    if key in plan:
     a=plan[key];broad_seen.add(key);assert e['unresolved_reassessment']==a
-    assert (e['head'],e['form'],e['proposed_deprel'])==(a['head'],a['form'],a['proposed_deprel'])
+    historical_label=e['initial_auxiliary_assessment']['proposed_deprel'] if key in aux_keys else e['proposed_deprel']
+    assert (e['head'],e['form'],historical_label)==(a['head'],a['form'],a['proposed_deprel'])
     assert e['initial_deprel_review']['proposed_deprel']=='_'
     if a['resolution_rule']:
      assert e['status']=='supported' and e['rule']==a['resolution_rule'];newly_supported+=1
+    elif key in aux_keys:assert e['initial_auxiliary_assessment']['status']==a['initial_status'] and e['initial_auxiliary_assessment']['proposed_deprel']=='_'
     else:assert e['status']==a['initial_status'] and e['proposed_deprel']=='_'
     for f in a['selected_frame_evidence']:selected_frames[f['frame_id']]=f['pattern']
    else:
@@ -102,7 +107,7 @@ def validate(source,out):
   for fid,pattern in selected_frames.items():assert db.execute('SELECT pattern FROM frames WHERE frame_id=?',(fid,)).fetchone()==(pattern,)
   db.close()
   csvrows=list(csv.DictReader((out/'reassessment.csv').open(encoding='utf-8-sig')))
-  assert len(csvrows)==len(plan) and all(None not in r and r['proposed_deprel']==index[r['source_sent_id'],int(r['token_id'])][0] and int(r['head'])==index[r['source_sent_id'],int(r['token_id'])][1] for r in csvrows)
+  assert len(csvrows)==len(plan) and all(None not in r and r['proposed_deprel']==(plan[r['source_sent_id'],int(r['token_id'])]['proposed_deprel'] if (r['source_sent_id'],int(r['token_id'])) in aux_keys else index[r['source_sent_id'],int(r['token_id'])][0]) and int(r['head'])==index[r['source_sent_id'],int(r['token_id'])][1] for r in csvrows)
  assert len(seen)==stats['tokens'] and dict(proposed)==summary['supported_labels']
  assert all(rule_counts[k]==v['tokens'] for k,v in rule_specs.items())
  assert all(states[k]==summary['counts'][k] for k in states)
@@ -119,6 +124,11 @@ def validate(source,out):
  if rejudgment:result['recipient_rejudgment']={'targets':216,'supported':rejudgment['supported'],'remaining':rejudgment['remaining'],'three_final_cases_checked':True,'target_guards_verified':True,'non_target_byte_check_in_original_stage':True}
  if before and not broad:result['final_three_only']={'other_132038_decision_records_byte_identical':True,'HEAD_and_first_11_fields_preserved':True,'changed_proposal_fields':3}
  if broad:result['unresolved_reassessment']={'reviewed':len(plan),'newly_supported':newly_supported,'remaining':broad['remaining'],'previously_confirmed_byte_identical':broad['validation']['unchanged_confirmed_records'],'selected_dictionary_frame_patterns_verified':len(selected_frames),'all_original_11_fields_and_HEAD_preserved':True,'last_three_recipient_cases_preserved':True}
+ if aux:
+  result['unresolved_reassessment']['stage']='historical_before_auxiliary_rejudgment'
+  av=json.loads((out/'auxiliary-validation.json').read_text());assert av['passed']
+  result['auxiliary_rejudgment']=av
+  result['current_remaining']=states['context_review']+states['policy_review']
  (out/'validation.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n');print(json.dumps(result,ensure_ascii=False,indent=2));return result
 if __name__=='__main__':
  p=argparse.ArgumentParser(description=__doc__);p.add_argument('--source',type=Path,required=True);p.add_argument('--out',type=Path,required=True);a=p.parse_args();validate(a.source,a.out)

@@ -9042,7 +9042,8 @@
     "previously_confirmed_byte_identical": 108276,
     "selected_dictionary_frame_patterns_verified": 780,
     "all_original_11_fields_and_HEAD_preserved": true,
-    "last_three_recipient_cases_preserved": true
+    "last_three_recipient_cases_preserved": true,
+    "stage": "historical_before_auxiliary_rejudgment"
   },
   "dictionary_validation": {
     "examples_added": 78313,
@@ -9063,6 +9064,7 @@
     "includes_review_examples": true,
     "source_dictionary_unchanged": true,
     "links_match_final_token_decisions": 78313,
-    "reassessed_examples_with_source_scope": 23757
+    "reassessed_examples_with_source_scope": 23757,
+    "auxiliary_examples_match_final_audit": 2968
   }
 }
