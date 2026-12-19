@@ -176,3 +176,23 @@ python3 scripts/build_auxiliary_rejudgment.py --result output/penn-dependency-de
 기존 recipient 및 reassessment 파일은 과거 단계의 기록으로 보존합니다. 전체 검증기는 보조용언 추가 판정의 보호 조건을 별도로 확인하며 현재 결과와 과거 결과를 혼동하지 않습니다. 사전 사본의 `dependency_deprel_examples`에 새 판정과 표준국어대사전 참조도 연결합니다. 원래 사전 항목·기존 예문·PropBank 주석을 변경하지 않습니다.
 
 [보조용언 재판정 웹 문서](https://jungyeul.github.io/LDC2023T05-revised/auxiliary-rejudgment.html)와 [GitHub 문서](https://github.com/jungyeul/LDC2023T05-revised/blob/main/AUXILIARY_REJUDGMENT.md)에서 처리 결과와 실제 예문을 확인할 수 있습니다. 원자료 없이 보존된 집계와 예문으로 문서만 만들려면 `python3 scripts/build_auxiliary_rejudgment.py`를 실행합니다.
+
+
+## 보조용언 관계표지 논의안
+
+표기 원칙으로 남은 2,774건만을 대상으로 논의용 표지를 생성합니다. 현재 12열 자료, HEAD, 판정 목록, 사전 사본은 변경하지 않습니다. 기존 재판정의 사전 근거를 실제 항목·어의·문형과 다시 대조하고 현재 주어 연결을 따로 셉니다.
+
+```sh
+python3 scripts/propose_auxiliary_policy.py \
+  --result output/penn-dependency-deprel \
+  --head-result output/penn-dependency-heads \
+  --dictionary "$SEJONG_DICTIONARY" \
+  --stdict output/penn-auxiliary-rejudgment/stdict/entries.json \
+  --out output/penn-auxiliary-policy-proposals
+```
+
+출력 `proposals.csv`와 `proposals.jsonl`에는 전체 2,774건의 원래 미정 사유·현재 HEAD·권고 표지·정의 확장 여부·사전 근거·대안·적용 상태를 기록합니다. `dictionary-proposal-links.jsonl`은 같은 용례를 출처·split·논항 범위와 사전 후보에 연결한 별도 제안 목록입니다. 기존 사전 용례를 덮어쓰지 않습니다. `validation.json`은 전체 대상 포함과 기존 산출물의 보존을 검사합니다.
+
+권고하는 ccomp 해석은 기능핵이 취하는 서술 보충부까지 포함하는 논의안이며 표준 UD의 단순 적용이 아닙니다. 실제 자료의 미정 표지는 `_`로 유지합니다. 전체 건별 자료는 Git에 포함하지 않으며, 공개 집계와 구성별 대표 예문만 보존합니다.
+
+공개 보고서만으로 [논의안 웹 문서](https://jungyeul.github.io/LDC2023T05-revised/auxiliary-policy-proposals.html)와 [GitHub 문서](https://github.com/jungyeul/LDC2023T05-revised/blob/main/AUXILIARY_POLICY_PROPOSALS.md)를 다시 만들 때는 `python3 scripts/propose_auxiliary_policy.py`를 실행합니다.

@@ -203,3 +203,10 @@ UD의 기본 `aux`는 내용 술어에 종속된 보조 성분을 표시한다. 
 ## 10. 기준 적용 후의 재판정 결과
 
 위 2,968건은 이 기준을 적용하기 전의 대상 집합이다. 이후 한 어절 내부 171건과 어절 사이 2,797건을 구별해 두 사전과 원본을 다시 대조했다. 선택된 본동사 문형·현재 하위 주어 연결이 함께 확인된 9건에 ccomp를 부착했다. 나머지는 내부 분석 171건, 현재 HEAD에 대응할 표기 원칙 2,774건, 절 기능·통제·구성 범위 14건으로 구별했다. 토큰·HEAD·native 분석은 그대로이다. 자세한 근거는 [보조용언 재판정 결과](https://github.com/jungyeul/LDC2023T05-revised/blob/main/AUXILIARY_REJUDGMENT.md)에 있다.
+
+
+## 11. 현재 HEAD에 대응하는 관계표지 논의안
+
+표기 원칙으로 남은 2,774건에는 ccomp를 ‘기능핵이 취하는 서술 보충부’까지 확장하는 안을 별도로 정리했습니다. 의미·구성 24유형과 두 사전의 근거, 만하다의 절 주어 분석 등 주요 대안을 보존합니다. 이 해석은 확정된 지침이 아니며 현재 HEAD·12열 표지·기존 판정을 변경하지 않았습니다.
+
+[구성별 제안과 논의 항목](https://github.com/jungyeul/LDC2023T05-revised/blob/main/AUXILIARY_POLICY_PROPOSALS.md) · [웹 문서](https://jungyeul.github.io/LDC2023T05-revised/auxiliary-policy-proposals.html)

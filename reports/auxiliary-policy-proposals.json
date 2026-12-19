@@ -1,0 +1,3110 @@
+{
+  "title": "보조용언 2,774건의 관계표지 논의안",
+  "status": "discussion_only_not_applied",
+  "interpretation": "기능핵이 취하는 서술 보충부",
+  "counts": {
+    "total": 2774,
+    "ordinary_auxiliary": 2193,
+    "nominal_modal": 581
+  },
+  "validation": {
+    "passed": true,
+    "proposal_records": 2774,
+    "unique_target_coverage": 2774,
+    "proposal_label_counts": {
+      "ccomp": 2774
+    },
+    "corpus_files_byte_identical": 112,
+    "all_existing_result_files_byte_identical": 138,
+    "existing_dictionary_copy_byte_identical": true,
+    "all_existing_labels_and_HEADs_preserved": true,
+    "standard_dictionary_references_checked": 2812,
+    "selected_sejong_frames_checked": 4169,
+    "current_subject_present": 2200,
+    "current_subject_not_present": 574,
+    "historical_subject_flag_differs": 23,
+    "new_PropBank_roles": 0,
+    "independent_gold_accuracy": null,
+    "applied": false
+  },
+  "sources": {
+    "aux": "https://universaldependencies.org/u/dep/aux_.html",
+    "ccomp": "https://universaldependencies.org/u/dep/ccomp.html",
+    "xcomp": "https://universaldependencies.org/u/dep/xcomp.html",
+    "compound": "https://universaldependencies.org/u/dep/compound.html",
+    "korean": "https://jungyeul.github.io/k-ud-deprel/"
+  },
+  "groups": [
+    {
+      "id": "aspect",
+      "name": "상·상태·시도",
+      "count": 1392,
+      "proposed_label": "ccomp",
+      "reason": "후행 기능핵이 선행 사태의 진행·지속·완료·시도에 작용한다. 별개의 대등 사건이나 자유 부가절로 일괄 분석하지 않는다."
+    },
+    {
+      "id": "change",
+      "name": "상태·사태 실현",
+      "count": 134,
+      "proposed_label": "ccomp",
+      "reason": "-게 되다의 실현·변화 기능과 그 대상 서술을 구별한다. 현재 논항은 하위 술어에 보존한다."
+    },
+    {
+      "id": "polarity",
+      "name": "부정·불능·금지",
+      "count": 373,
+      "proposed_label": "ccomp",
+      "reason": "부정·불능·금지가 적용되는 서술을 기능핵의 보충부로 기술한다. 본용언을 부정 부사로 재분류하지 않는다."
+    },
+    {
+      "id": "modality",
+      "name": "가능·당위·허용·충분·가치",
+      "count": 743,
+      "proposed_label": "ccomp",
+      "reason": "가능·당위·허용·평가가 적용되는 사태를 구성 전체의 서술 보충부로 기술한다. 수의 개별 HEAD나 품사를 변경하지 않는다."
+    },
+    {
+      "id": "epistemic",
+      "name": "추측",
+      "count": 18,
+      "proposed_label": "ccomp",
+      "reason": "것 같다·듯하다가 평가하는 명제적 서술을 보충부로 기록한다. 현재 명사 성분을 우회하는 연결임을 별도 표시한다."
+    },
+    {
+      "id": "volition",
+      "name": "의도·희망",
+      "count": 31,
+      "proposed_label": "ccomp",
+      "reason": "의도·희망의 내용이 되는 서술을 연결한다. 의미상 행위자 공유만으로 현재 그래프에 외부 통제 논항이 있다고 가정하지 않는다."
+    },
+    {
+      "id": "benefactive",
+      "name": "수혜·수혜 요청",
+      "count": 33,
+      "proposed_label": "ccomp",
+      "reason": "수혜나 요청이 적용되는 행위를 연결한다. 수혜자·요청자 역할은 현재 논항 간선 및 기존 PropBank와 별도로 보존한다."
+    },
+    {
+      "id": "affirmation",
+      "name": "긍정·강조",
+      "count": 50,
+      "proposed_label": "ccomp",
+      "reason": "-기도/-기는 하다가 초점화하는 선행 서술을 보충부로 기록한다. 강조의 의미 때문에 내용 술어에 advmod를 붙이지 않는다."
+    }
+  ],
+  "types": [
+    {
+      "type": "progressive",
+      "name": "진행·상태 지속",
+      "count": 1153,
+      "label": "ccomp",
+      "example": {
+        "source_sent_id": "302000.fid.utf8-s00003",
+        "sent_id": "penn-test-s3",
+        "split": "test",
+        "token_id": 7,
+        "form": "갖고",
+        "head": 8,
+        "head_form": "있다고",
+        "semantic_type": "progressive",
+        "semantic_name": "진행·상태 지속",
+        "group_name": "상·상태·시도",
+        "reason": "후행 기능핵이 선행 사태의 진행·지속·완료·시도에 작용한다. 별개의 대등 사건이나 자유 부가절로 일괄 분석하지 않는다.",
+        "current_subjects_in_lower_predicate_chain": [
+          {
+            "token_id": 2,
+            "form": "르노가",
+            "head": 7,
+            "deprel": "nsubj"
+          }
+        ],
+        "historical_subject_flag": true,
+        "selected_sejong_frames": [
+          {
+            "frame_id": "va:있다:3.1.1.1",
+            "pattern": "V-고 Aaux"
+          },
+          {
+            "frame_id": "va:있다:3.2.1.1",
+            "pattern": "V-고 Aaux"
+          }
+        ],
+        "additional_discussion_frames": [],
+        "constituency": {
+          "original_penn": {
+            "branch": "VP",
+            "branch_category": "VP",
+            "span": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          },
+          "harmonised": {
+            "branch": "VP",
+            "branch_category": "VP",
+            "span": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "ADJP",
+            "parent_category": "ADJP",
+            "parent_span": [
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          }
+        },
+        "discussion_conditions": [
+          "기능핵 HEAD와 내용 술어의 기존 논항 연결을 보존",
+          "aux·xcomp의 기존 정의를 역전하거나 완화한 확정 주석으로 취급하지 않음"
+        ],
+        "text": "그는 르노가 3 월말까지 인수제의 시한을 갖고 있다고 덧붙였다.",
+        "stdict_references": [
+          {
+            "word_no": 275069,
+            "headword": "있다 1",
+            "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=275069&searchKeywordTo=3",
+            "sense_index_in_snapshot": 22,
+            "sense_example_id": 444370,
+            "pos": "[Ⅲ] 「보조 동사」",
+            "semantic_function": "진행·상태 지속"
+          }
+        ]
+      }
+    },
+    {
+      "type": "ability",
+      "name": "가능성",
+      "count": 433,
+      "label": "ccomp",
+      "example": {
+        "source_sent_id": "302000.fid.utf8-s00002",
+        "sent_id": "penn-test-s2",
+        "split": "test",
+        "token_id": 30,
+        "form": "이뤄질",
+        "head": 32,
+        "head_form": "있다고",
+        "semantic_type": "ability",
+        "semantic_name": "가능성",
+        "group_name": "가능·당위·허용·충분·가치",
+        "reason": "가능·당위·허용·평가가 적용되는 사태를 구성 전체의 서술 보충부로 기술한다. 수의 개별 HEAD나 품사를 변경하지 않는다.",
+        "current_subjects_in_lower_predicate_chain": [
+          {
+            "token_id": 23,
+            "form": "제의가",
+            "head": 30,
+            "deprel": "nsubj"
+          }
+        ],
+        "historical_subject_flag": true,
+        "selected_sejong_frames": [],
+        "additional_discussion_frames": [],
+        "constituency": {
+          "original_penn": {
+            "branch": "VP",
+            "branch_category": "VP",
+            "span": [
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          },
+          "harmonised": {
+            "branch": "VP",
+            "branch_category": "VP",
+            "span": [
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          }
+        },
+        "discussion_conditions": [
+          "기능핵 HEAD와 내용 술어의 기존 논항 연결을 보존",
+          "aux·xcomp의 기존 정의를 역전하거나 완화한 확정 주석으로 취급하지 않음",
+          "수/것을 포함한 복합 구성의 선택 관계를 현재 기능핵에 투영하는 정의 확장이 필요"
+        ],
+        "text": "르노사의 삼성차 인수문제를 맡고 있는 장-마르크 르푸는 이날 기자들에게 르노가 삼성차 인수를 공식 제의하기 위한 사업계획서를 마무리중에 있다면서 이러한 인수 제의가 다음주 김대중 대통령의 프랑스 방문 중 이뤄질 수 있다고 밝혔다.",
+        "stdict_references": [
+          {
+            "word_no": 275069,
+            "headword": "있다 1",
+            "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=275069&searchKeywordTo=3",
+            "sense_index_in_snapshot": 8,
+            "sense_example_id": 338639,
+            "pos": "[Ⅱ] 「형용사」",
+            "semantic_function": "가능성"
+          }
+        ]
+      }
+    },
+    {
+      "type": "negative",
+      "name": "부정",
+      "count": 308,
+      "label": "ccomp",
+      "example": {
+        "source_sent_id": "302000.fid.utf8-s00021",
+        "sent_id": "penn-test-s21",
+        "split": "test",
+        "token_id": 12,
+        "form": "허용하지",
+        "head": 13,
+        "head_form": "않기",
+        "semantic_type": "negative",
+        "semantic_name": "부정",
+        "group_name": "부정·불능·금지",
+        "reason": "부정·불능·금지가 적용되는 서술을 기능핵의 보충부로 기술한다. 본용언을 부정 부사로 재분류하지 않는다.",
+        "current_subjects_in_lower_predicate_chain": [
+          {
+            "token_id": 2,
+            "form": "이스라엘은",
+            "head": 12,
+            "deprel": "nsubj"
+          }
+        ],
+        "historical_subject_flag": true,
+        "selected_sejong_frames": [
+          {
+            "frame_id": "va:않다:1.1.1.1",
+            "pattern": "A-지 Aaux"
+          },
+          {
+            "frame_id": "vv:않다:1.1.1.1",
+            "pattern": "V-지 Vaux"
+          }
+        ],
+        "additional_discussion_frames": [],
+        "constituency": {
+          "original_penn": {
+            "branch": "VP",
+            "branch_category": "VP",
+            "span": [
+              10,
+              11,
+              12
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              10,
+              11,
+              12,
+              13
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          },
+          "harmonised": {
+            "branch": "VP",
+            "branch_category": "VP",
+            "span": [
+              10,
+              11,
+              12
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              10,
+              11,
+              12,
+              13
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          }
+        },
+        "discussion_conditions": [
+          "기능핵 HEAD와 내용 술어의 기존 논항 연결을 보존",
+          "aux·xcomp의 기존 정의를 역전하거나 완화한 확정 주석으로 취급하지 않음"
+        ],
+        "text": "더욱이 이스라엘은 해외에 거주하는 수십만명의 이스라엘인에게 투표권을 부여하고 있으나 부재자 투표는 허용하지 않기 때문에 유권자 절반이상의 찬성을 얻기가 매우 어려운 실정이다.",
+        "stdict_references": [
+          {
+            "word_no": 216867,
+            "headword": "않다",
+            "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=216867&searchKeywordTo=3",
+            "sense_index_in_snapshot": 1,
+            "sense_example_id": 354909,
+            "pos": "[Ⅱ] 「보조 동사」",
+            "semantic_function": "부정"
+          }
+        ]
+      }
+    },
+    {
+      "type": "obligation",
+      "name": "의무·필요",
+      "count": 162,
+      "label": "ccomp",
+      "example": {
+        "source_sent_id": "302000.fid.utf8-s00020",
+        "sent_id": "penn-test-s20",
+        "split": "test",
+        "token_id": 15,
+        "form": "넘어야",
+        "head": 16,
+        "head_form": "하고",
+        "semantic_type": "obligation",
+        "semantic_name": "의무·필요",
+        "group_name": "가능·당위·허용·충분·가치",
+        "reason": "가능·당위·허용·평가가 적용되는 사태를 구성 전체의 서술 보충부로 기술한다. 수의 개별 HEAD나 품사를 변경하지 않는다.",
+        "current_subjects_in_lower_predicate_chain": [
+          {
+            "token_id": 12,
+            "form": "투표율이",
+            "head": 15,
+            "deprel": "nsubj"
+          }
+        ],
+        "historical_subject_flag": true,
+        "selected_sejong_frames": [
+          {
+            "frame_id": "vv:하다:7.1.1.1",
+            "pattern": "V-어야 Vaux"
+          },
+          {
+            "frame_id": "vv:하다:7.2.1.1",
+            "pattern": "A-어야 Vaux"
+          }
+        ],
+        "additional_discussion_frames": [],
+        "constituency": {
+          "original_penn": {
+            "branch": "VP",
+            "branch_category": "VP",
+            "span": [
+              13,
+              14,
+              15
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              13,
+              14,
+              15,
+              16
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          },
+          "harmonised": {
+            "branch": "VP",
+            "branch_category": "VP",
+            "span": [
+              13,
+              14,
+              15
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              13,
+              14,
+              15,
+              16
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          }
+        },
+        "discussion_conditions": [
+          "기능핵 HEAD와 내용 술어의 기존 논항 연결을 보존",
+          "aux·xcomp의 기존 정의를 역전하거나 완화한 확정 주석으로 취급하지 않음"
+        ],
+        "text": "이 법안이 최종통과될 경우, 시리아와의 평화협상 승인 국민투표가 가결되려면 투표율이 80 퍼센트를 넘어야 하고 투표자의 60 퍼센트이상이 찬성해야 한다.",
+        "stdict_references": [
+          {
+            "word_no": 363685,
+            "headword": "하다 1",
+            "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=363685&searchKeywordTo=3",
+            "sense_index_in_snapshot": 36,
+            "sense_example_id": 521466,
+            "pos": "[Ⅱ] 「보조 동사」",
+            "semantic_function": "의무·필요"
+          }
+        ]
+      }
+    },
+    {
+      "type": "change",
+      "name": "상태·사태 실현",
+      "count": 134,
+      "label": "ccomp",
+      "example": {
+        "source_sent_id": "302002.fid.utf8-s00013",
+        "sent_id": "penn-train-s67",
+        "split": "train",
+        "token_id": 16,
+        "form": "갖게",
+        "head": 17,
+        "head_form": "되면",
+        "semantic_type": "change",
+        "semantic_name": "상태·사태 실현",
+        "group_name": "상태·사태 실현",
+        "reason": "-게 되다의 실현·변화 기능과 그 대상 서술을 구별한다. 현재 논항은 하위 술어에 보존한다.",
+        "current_subjects_in_lower_predicate_chain": [
+          {
+            "token_id": 5,
+            "form": "당총비서가",
+            "head": 16,
+            "deprel": "nsubj"
+          }
+        ],
+        "historical_subject_flag": true,
+        "selected_sejong_frames": [
+          {
+            "frame_id": "vv:되다:7.1.1.1",
+            "pattern": "V-게 Vaux"
+          },
+          {
+            "frame_id": "vv:되다:7.1.2.1",
+            "pattern": "A-게 Vaux"
+          }
+        ],
+        "additional_discussion_frames": [],
+        "constituency": {
+          "original_penn": {
+            "branch": "VP",
+            "branch_category": "VP",
+            "span": [
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          },
+          "harmonised": {
+            "branch": "VP",
+            "branch_category": "VP",
+            "span": [
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          }
+        },
+        "discussion_conditions": [
+          "기능핵 HEAD와 내용 술어의 기존 논항 연결을 보존",
+          "aux·xcomp의 기존 정의를 역전하거나 완화한 확정 주석으로 취급하지 않음"
+        ],
+        "text": "보고서는 특히 \"김정일 당총비서가 중국처럼 '사회주의도 시장경제를 실시할 수 있다'라는 인식을 갖게 되면 북한 유일의 시장 메커니즘 기능을 수행하는 농민시장은 북한 유통체계의 중심적 기구로 발전하게 될 것\"이라고 전망했다.",
+        "stdict_references": [
+          {
+            "word_no": 90723,
+            "headword": "되다 1",
+            "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=90723&searchKeywordTo=3",
+            "sense_index_in_snapshot": 21,
+            "sense_example_id": 31542,
+            "pos": "[Ⅱ] 「보조 동사」",
+            "semantic_function": "상태·사태 실현"
+          }
+        ]
+      }
+    },
+    {
+      "type": "inability",
+      "name": "불가능성",
+      "count": 132,
+      "label": "ccomp",
+      "example": {
+        "source_sent_id": "302001.fid.utf8-s00005",
+        "sent_id": "penn-train-s5",
+        "split": "train",
+        "token_id": 8,
+        "form": "기소할",
+        "head": 10,
+        "head_form": "없다는",
+        "semantic_type": "inability",
+        "semantic_name": "불가능성",
+        "group_name": "가능·당위·허용·충분·가치",
+        "reason": "가능·당위·허용·평가가 적용되는 사태를 구성 전체의 서술 보충부로 기술한다. 수의 개별 HEAD나 품사를 변경하지 않는다.",
+        "current_subjects_in_lower_predicate_chain": [],
+        "historical_subject_flag": false,
+        "selected_sejong_frames": [],
+        "additional_discussion_frames": [],
+        "constituency": {
+          "original_penn": {
+            "branch": "VP",
+            "branch_category": "VP",
+            "span": [
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          },
+          "harmonised": {
+            "branch": "VP",
+            "branch_category": "VP",
+            "span": [
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          }
+        },
+        "discussion_conditions": [
+          "기능핵 HEAD와 내용 술어의 기존 논항 연결을 보존",
+          "aux·xcomp의 기존 정의를 역전하거나 완화한 확정 주석으로 취급하지 않음",
+          "수/것을 포함한 복합 구성의 선택 관계를 현재 기능핵에 투영하는 정의 확장이 필요"
+        ],
+        "text": "이 학생은 그러나 7 세 이하의 미성년자는 기소할 수 없다는 미시간주법에 따라 재판에 회부되지는 않을 것이라고 부시 검사는 덧붙였다.",
+        "stdict_references": [
+          {
+            "word_no": 454741,
+            "headword": "없다",
+            "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=454741&searchKeywordTo=3",
+            "sense_index_in_snapshot": 5,
+            "sense_example_id": 72598,
+            "pos": "「형용사」",
+            "semantic_function": "불가능성"
+          }
+        ]
+      }
+    },
+    {
+      "type": "result_state",
+      "name": "결과 상태 지속",
+      "count": 132,
+      "label": "ccomp",
+      "example": {
+        "source_sent_id": "302004.fid.utf8-s00009",
+        "sent_id": "penn-train-s162",
+        "split": "train",
+        "token_id": 9,
+        "form": "남아",
+        "head": 10,
+        "head_form": "있으나",
+        "semantic_type": "result_state",
+        "semantic_name": "결과 상태 지속",
+        "group_name": "상·상태·시도",
+        "reason": "후행 기능핵이 선행 사태의 진행·지속·완료·시도에 작용한다. 별개의 대등 사건이나 자유 부가절로 일괄 분석하지 않는다.",
+        "current_subjects_in_lower_predicate_chain": [
+          {
+            "token_id": 2,
+            "form": "북한이",
+            "head": 9,
+            "deprel": "nsubj"
+          }
+        ],
+        "historical_subject_flag": true,
+        "selected_sejong_frames": [
+          {
+            "frame_id": "va:있다:3.2.2.1",
+            "pattern": "V-어 Aaux"
+          }
+        ],
+        "additional_discussion_frames": [],
+        "constituency": {
+          "original_penn": {
+            "branch": "VP",
+            "branch_category": "VP",
+            "span": [
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          },
+          "harmonised": {
+            "branch": "VP",
+            "branch_category": "VP",
+            "span": [
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "ADJP",
+            "parent_category": "ADJP",
+            "parent_span": [
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          }
+        },
+        "discussion_conditions": [
+          "기능핵 HEAD와 내용 술어의 기존 논항 연결을 보존",
+          "aux·xcomp의 기존 정의를 역전하거나 완화한 확정 주석으로 취급하지 않음"
+        ],
+        "text": "국무부는 북한이 현재 7 개 테러지원국 중의 하나로 남아 있으나 지난 1987 년 이래 테러활동에 연루된 바 없다면서 만일 북한측이 앞으로 테러행동에 관여하지 않을 것임을 공개적으로 서약하는 등의 조치를 취할 경우 명단에서 제외시킬 용의가 있음을 밝혀왔다.",
+        "stdict_references": [
+          {
+            "word_no": 275069,
+            "headword": "있다 1",
+            "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=275069&searchKeywordTo=3",
+            "sense_index_in_snapshot": 21,
+            "sense_example_id": 441040,
+            "pos": "[Ⅲ] 「보조 동사」",
+            "semantic_function": "결과 상태 지속"
+          }
+        ]
+      }
+    },
+    {
+      "type": "continuation_past",
+      "name": "기준점까지의 진행·지속",
+      "count": 83,
+      "label": "ccomp",
+      "example": {
+        "source_sent_id": "302002.fid.utf8-s00015",
+        "sent_id": "penn-train-s69",
+        "split": "train",
+        "token_id": 13,
+        "form": "허용해",
+        "head": 14,
+        "head_form": "온",
+        "semantic_type": "continuation_past",
+        "semantic_name": "기준점까지의 진행·지속",
+        "group_name": "상·상태·시도",
+        "reason": "후행 기능핵이 선행 사태의 진행·지속·완료·시도에 작용한다. 별개의 대등 사건이나 자유 부가절로 일괄 분석하지 않는다.",
+        "current_subjects_in_lower_predicate_chain": [
+          {
+            "token_id": 1,
+            "form": "북한이",
+            "head": 13,
+            "deprel": "nsubj"
+          }
+        ],
+        "historical_subject_flag": true,
+        "selected_sejong_frames": [
+          {
+            "frame_id": "vv:오다:3.1.1.1",
+            "pattern": "V-어 Vaux"
+          },
+          {
+            "frame_id": "vv:오다:3.2.1.1",
+            "pattern": "A-어 Vaux"
+          }
+        ],
+        "additional_discussion_frames": [],
+        "constituency": {
+          "original_penn": {
+            "branch": "VP",
+            "branch_category": "VP",
+            "span": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          },
+          "harmonised": {
+            "branch": "VP",
+            "branch_category": "VP",
+            "span": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          }
+        },
+        "discussion_conditions": [
+          "기능핵 HEAD와 내용 술어의 기존 논항 연결을 보존",
+          "aux·xcomp의 기존 정의를 역전하거나 완화한 확정 주석으로 취급하지 않음"
+        ],
+        "text": "북한이 당초 100 평으로 제한했던 시장 규모를 500 평까지 확대하고 농민시장의 신설을 허용해 온 것은 이를 암묵적으로 인정하는 것이라고 보고서는 주장했다.",
+        "stdict_references": [
+          {
+            "word_no": 237686,
+            "headword": "오다",
+            "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=237686&searchKeywordTo=3",
+            "sense_index_in_snapshot": 23,
+            "sense_example_id": 233233,
+            "pos": "[Ⅱ] 「보조 동사」",
+            "semantic_function": "기준점까지의 진행·지속"
+          }
+        ]
+      }
+    },
+    {
+      "type": "inability_negative",
+      "name": "능력·실현 부정",
+      "count": 60,
+      "label": "ccomp",
+      "example": {
+        "source_sent_id": "302000.fid.utf8-s00010",
+        "sent_id": "penn-test-s10",
+        "split": "test",
+        "token_id": 26,
+        "form": "내리지",
+        "head": 27,
+        "head_form": "못하고",
+        "semantic_type": "inability_negative",
+        "semantic_name": "능력·실현 부정",
+        "group_name": "부정·불능·금지",
+        "reason": "부정·불능·금지가 적용되는 서술을 기능핵의 보충부로 기술한다. 본용언을 부정 부사로 재분류하지 않는다.",
+        "current_subjects_in_lower_predicate_chain": [
+          {
+            "token_id": 5,
+            "form": "상임이사국은",
+            "head": 26,
+            "deprel": "nsubj"
+          }
+        ],
+        "historical_subject_flag": true,
+        "selected_sejong_frames": [
+          {
+            "frame_id": "va:못하다:1.3.1.1",
+            "pattern": "A-지 Aaux"
+          },
+          {
+            "frame_id": "vv:못하다:2.1.1.1",
+            "pattern": "V-지 Vaux"
+          }
+        ],
+        "additional_discussion_frames": [],
+        "constituency": {
+          "original_penn": {
+            "branch": "VP",
+            "branch_category": "VP",
+            "span": [
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          },
+          "harmonised": {
+            "branch": "VP",
+            "branch_category": "VP",
+            "span": [
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          }
+        },
+        "discussion_conditions": [
+          "기능핵 HEAD와 내용 술어의 기존 논항 연결을 보존",
+          "aux·xcomp의 기존 정의를 역전하거나 완화한 확정 주석으로 취급하지 않음"
+        ],
+        "text": "유엔 안전보장이사회의 5 개 상임이사국은 이라크의 석유 수출 자금 중 메카 순례 비용을 중앙은행으로 이전하지 않고 사용하도록 허용하자는 코피 아난 유엔 사무총장의 제안에 대해 결론을 내리지 못하고 있는 상태다.",
+        "stdict_references": [
+          {
+            "word_no": 423255,
+            "headword": "못-하다",
+            "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=423255&searchKeywordTo=3",
+            "sense_index_in_snapshot": 3,
+            "sense_example_id": 153467,
+            "pos": "[Ⅲ] 「보조 동사」",
+            "semantic_function": "능력·실현 부정"
+          }
+        ]
+      }
+    },
+    {
+      "type": "affirmation",
+      "name": "긍정·강조",
+      "count": 50,
+      "label": "ccomp",
+      "example": {
+        "source_sent_id": "302000.fid.utf8-s00008",
+        "sent_id": "penn-test-s8",
+        "split": "test",
+        "token_id": 17,
+        "form": "도전하기도",
+        "head": 18,
+        "head_form": "했다",
+        "semantic_type": "affirmation",
+        "semantic_name": "긍정·강조",
+        "group_name": "긍정·강조",
+        "reason": "-기도/-기는 하다가 초점화하는 선행 서술을 보충부로 기록한다. 강조의 의미 때문에 내용 술어에 advmod를 붙이지 않는다.",
+        "current_subjects_in_lower_predicate_chain": [
+          {
+            "token_id": 1,
+            "form": "이라크는",
+            "head": 17,
+            "deprel": "nsubj"
+          }
+        ],
+        "historical_subject_flag": true,
+        "selected_sejong_frames": [
+          {
+            "frame_id": "va:하다:1.1.2.1",
+            "pattern": "A-기도 Aaux"
+          },
+          {
+            "frame_id": "vv:하다:7.6.1.1",
+            "pattern": "V-기도 Vaux"
+          }
+        ],
+        "additional_discussion_frames": [],
+        "constituency": {
+          "original_penn": {
+            "branch": "VP",
+            "branch_category": "VP",
+            "span": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          },
+          "harmonised": {
+            "branch": "VP",
+            "branch_category": "VP",
+            "span": [
+              14,
+              15,
+              16,
+              17
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              14,
+              15,
+              16,
+              17,
+              18
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          }
+        },
+        "discussion_conditions": [
+          "기능핵 HEAD와 내용 술어의 기존 논항 연결을 보존",
+          "aux·xcomp의 기존 정의를 역전하거나 완화한 확정 주석으로 취급하지 않음"
+        ],
+        "text": "이라크는 지난해 늙거나 병든 순례자 345 명을 유엔의 허가 없이 비행기에 태워보냄으로써 유엔의 공중봉쇄 조치에 도전하기도 했다.",
+        "stdict_references": [
+          {
+            "word_no": 363685,
+            "headword": "하다 1",
+            "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=363685&searchKeywordTo=3",
+            "sense_index_in_snapshot": 38,
+            "sense_example_id": 522382,
+            "pos": "[Ⅱ] 「보조 동사」",
+            "semantic_function": "긍정·강조"
+          }
+        ]
+      }
+    },
+    {
+      "type": "intention",
+      "name": "의도",
+      "count": 28,
+      "label": "ccomp",
+      "example": {
+        "source_sent_id": "303002.fid.utf8-s00016",
+        "sent_id": "penn-train-s317",
+        "split": "train",
+        "token_id": 29,
+        "form": "미치려",
+        "head": 30,
+        "head_form": "하고",
+        "semantic_type": "intention",
+        "semantic_name": "의도",
+        "group_name": "의도·희망",
+        "reason": "의도·희망의 내용이 되는 서술을 연결한다. 의미상 행위자 공유만으로 현재 그래프에 외부 통제 논항이 있다고 가정하지 않는다.",
+        "current_subjects_in_lower_predicate_chain": [],
+        "historical_subject_flag": false,
+        "selected_sejong_frames": [
+          {
+            "frame_id": "vv:하다:7.3.1.1",
+            "pattern": "V-려고 Vaux"
+          }
+        ],
+        "additional_discussion_frames": [],
+        "constituency": {
+          "original_penn": {
+            "branch": "S-COMP",
+            "branch_category": "S",
+            "span": [
+              28,
+              29
+            ],
+            "function": "COMP",
+            "function_category": "S-COMP",
+            "function_span": [
+              28,
+              29
+            ],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              28,
+              29,
+              30
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": true
+          },
+          "harmonised": {
+            "branch": "S-COMP",
+            "branch_category": "S",
+            "span": [
+              28,
+              29
+            ],
+            "function": "COMP",
+            "function_category": "S-COMP",
+            "function_span": [
+              28,
+              29
+            ],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              28,
+              29,
+              30
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": true
+          }
+        },
+        "discussion_conditions": [
+          "기능핵 HEAD와 내용 술어의 기존 논항 연결을 보존",
+          "aux·xcomp의 기존 정의를 역전하거나 완화한 확정 주석으로 취급하지 않음"
+        ],
+        "text": "중국은 5 일부터 가장 공식적인 연례 정치행사인 전국인민대표대회(전인대)를 오는 18 일의 대만 총통선거 직전까지 개최하며, 특히 대만총통선거에서 대만독립을 주장하는 후보가 당선되지 않도록 영향을 미치려 하고 있는 것으로 분석되고 있다.",
+        "stdict_references": [
+          {
+            "word_no": 363685,
+            "headword": "하다 1",
+            "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=363685&searchKeywordTo=3",
+            "sense_index_in_snapshot": 37,
+            "sense_example_id": 522173,
+            "pos": "[Ⅱ] 「보조 동사」",
+            "semantic_function": "의도"
+          }
+        ]
+      }
+    },
+    {
+      "type": "benefactive",
+      "name": "수혜",
+      "count": 22,
+      "label": "ccomp",
+      "example": {
+        "source_sent_id": "303003.fid.utf8-s00048",
+        "sent_id": "penn-train-s393",
+        "split": "train",
+        "token_id": 15,
+        "form": "탕감해",
+        "head": 16,
+        "head_form": "줄",
+        "semantic_type": "benefactive",
+        "semantic_name": "수혜",
+        "group_name": "수혜·수혜 요청",
+        "reason": "수혜나 요청이 적용되는 행위를 연결한다. 수혜자·요청자 역할은 현재 논항 간선 및 기존 PropBank와 별도로 보존한다.",
+        "current_subjects_in_lower_predicate_chain": [
+          {
+            "token_id": 10,
+            "form": "채권국들이",
+            "head": 15,
+            "deprel": "nsubj"
+          }
+        ],
+        "historical_subject_flag": true,
+        "selected_sejong_frames": [
+          {
+            "frame_id": "vv:주다:3.1.1.1",
+            "pattern": "V-어 Vaux"
+          },
+          {
+            "frame_id": "vv:주다:3.2.1.1",
+            "pattern": "V-어 Vaux"
+          },
+          {
+            "frame_id": "vv:주다:3.3.1.1",
+            "pattern": "V-어 Vaux"
+          }
+        ],
+        "additional_discussion_frames": [],
+        "constituency": {
+          "original_penn": {
+            "branch": "VP",
+            "branch_category": "VP",
+            "span": [
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              11,
+              12,
+              13,
+              14,
+              15,
+              16
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          },
+          "harmonised": {
+            "branch": "VP",
+            "branch_category": "VP",
+            "span": [
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              11,
+              12,
+              13,
+              14,
+              15,
+              16
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          }
+        },
+        "discussion_conditions": [
+          "기능핵 HEAD와 내용 술어의 기존 논항 연결을 보존",
+          "aux·xcomp의 기존 정의를 역전하거나 완화한 확정 주석으로 취급하지 않음"
+        ],
+        "text": "현지 관리들은 모잠비크를 재건하는 데 수억달러가 소요될 것이라면서 서구 채권국들이 모잠비크의 대외채무 83 억달러를 탕감해 줄 것을 촉구했다.",
+        "stdict_references": [
+          {
+            "word_no": 482489,
+            "headword": "주다 1",
+            "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=482489&searchKeywordTo=3",
+            "sense_index_in_snapshot": 11,
+            "sense_example_id": 274765,
+            "pos": "[Ⅱ] 「보조 동사」",
+            "semantic_function": "수혜"
+          }
+        ]
+      }
+    },
+    {
+      "type": "epistemic",
+      "name": "추측",
+      "count": 18,
+      "label": "ccomp",
+      "example": {
+        "source_sent_id": "302001.fid.utf8-s00004",
+        "sent_id": "penn-train-s4",
+        "split": "train",
+        "token_id": 10,
+        "form": "있는",
+        "head": 12,
+        "head_form": "같다고",
+        "semantic_type": "epistemic",
+        "semantic_name": "추측",
+        "group_name": "추측",
+        "reason": "것 같다·듯하다가 평가하는 명제적 서술을 보충부로 기록한다. 현재 명사 성분을 우회하는 연결임을 별도 표시한다.",
+        "current_subjects_in_lower_predicate_chain": [
+          {
+            "token_id": 3,
+            "form": "남학생이",
+            "head": 8,
+            "deprel": "nsubj"
+          }
+        ],
+        "historical_subject_flag": true,
+        "selected_sejong_frames": [],
+        "additional_discussion_frames": [
+          {
+            "frame_id": "va:같다:1.9.1.1",
+            "pattern": "X=N0 A",
+            "subsenses_json": "[[[\"sel_rst\",{\"arg\":\"X\",\"tht\":\"THM\"},\"온\"]],[[\"sel_rst\",{\"arg\":\"X\",\"tht\":\"THM\"},\"S것\"]]]"
+          }
+        ],
+        "constituency": {
+          "original_penn": {
+            "branch": "VP",
+            "branch_category": "VP",
+            "span": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          },
+          "harmonised": {
+            "branch": "ADJP",
+            "branch_category": "ADJP",
+            "span": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          }
+        },
+        "discussion_conditions": [
+          "기능핵 HEAD와 내용 술어의 기존 논항 연결을 보존",
+          "aux·xcomp의 기존 정의를 역전하거나 완화한 확정 주석으로 취급하지 않음",
+          "수/것을 포함한 복합 구성의 선택 관계를 현재 기능핵에 투영하는 정의 확장이 필요"
+        ],
+        "text": "부시 검사는 남학생이 자신이 저지른 행동의 중대성을 인식하지 못하고 있는 것 같다고 말했다.",
+        "stdict_references": [
+          {
+            "word_no": 391368,
+            "headword": "같다",
+            "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=391368&searchKeywordTo=3",
+            "sense_index_in_snapshot": 1,
+            "sense_example_id": 334093,
+            "pos": "「형용사」",
+            "semantic_function": "추측"
+          },
+          {
+            "word_no": 391368,
+            "headword": "같다",
+            "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=391368&searchKeywordTo=3",
+            "sense_index_in_snapshot": 8,
+            "sense_example_id": 339451,
+            "pos": "「형용사」",
+            "semantic_function": "추측"
+          }
+        ]
+      }
+    },
+    {
+      "type": "worth",
+      "name": "가치·가능성",
+      "count": 12,
+      "label": "ccomp",
+      "example": {
+        "source_sent_id": "306002.fid.utf8-s00039",
+        "sent_id": "penn-train-s700",
+        "split": "train",
+        "token_id": 8,
+        "form": "매료시킬",
+        "head": 9,
+        "head_form": "만한",
+        "semantic_type": "worth",
+        "semantic_name": "가치·가능성",
+        "group_name": "가능·당위·허용·충분·가치",
+        "reason": "가능·당위·허용·평가가 적용되는 사태를 구성 전체의 서술 보충부로 기술한다. 수의 개별 HEAD나 품사를 변경하지 않는다.",
+        "current_subjects_in_lower_predicate_chain": [
+          {
+            "token_id": 3,
+            "form": "고속열차가",
+            "head": 8,
+            "deprel": "nsubj"
+          }
+        ],
+        "historical_subject_flag": true,
+        "selected_sejong_frames": [],
+        "additional_discussion_frames": [
+          {
+            "frame_id": "va:만하다:1.1.1.1",
+            "pattern": "X=S0-을 A",
+            "subsenses_json": "[[[\"sel_rst\",{\"arg\":\"X\",\"tht\":\"CNT\"},\"\"]]]"
+          }
+        ],
+        "constituency": {
+          "original_penn": {
+            "branch": "VP",
+            "branch_category": "VP",
+            "span": [
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          },
+          "harmonised": {
+            "branch": "VP",
+            "branch_category": "VP",
+            "span": [
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          }
+        },
+        "discussion_conditions": [
+          "기능핵 HEAD와 내용 술어의 기존 논항 연결을 보존",
+          "aux·xcomp의 기존 정의를 역전하거나 완화한 확정 주석으로 취급하지 않음",
+          "세종 X=S0-을 A와 Penn VP+VX의 차이를 보존; csubj 대안을 별도 논의"
+        ],
+        "text": "그는 새 고속열차가 철도여행의 안락함에 비행기 승객을 매료시킬 만한 속도를 느끼게 될 것이라고 자랑했다.",
+        "stdict_references": [
+          {
+            "word_no": 109491,
+            "headword": "만-하다",
+            "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=109491&searchKeywordTo=3",
+            "sense_index_in_snapshot": 0,
+            "sense_example_id": 1144,
+            "pos": "「보조 형용사」",
+            "semantic_function": "가치·가능성"
+          },
+          {
+            "word_no": 109491,
+            "headword": "만-하다",
+            "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=109491&searchKeywordTo=3",
+            "sense_index_in_snapshot": 1,
+            "sense_example_id": 40080,
+            "pos": "「보조 형용사」",
+            "semantic_function": "가치·가능성"
+          }
+        ]
+      }
+    },
+    {
+      "type": "request",
+      "name": "수혜 요청",
+      "count": 11,
+      "label": "ccomp",
+      "example": {
+        "source_sent_id": "303001.fid.utf8-s00018",
+        "sent_id": "penn-train-s267",
+        "split": "train",
+        "token_id": 17,
+        "form": "방문해",
+        "head": 18,
+        "head_form": "달라는",
+        "semantic_type": "request",
+        "semantic_name": "수혜 요청",
+        "group_name": "수혜·수혜 요청",
+        "reason": "수혜나 요청이 적용되는 행위를 연결한다. 수혜자·요청자 역할은 현재 논항 간선 및 기존 PropBank와 별도로 보존한다.",
+        "current_subjects_in_lower_predicate_chain": [],
+        "historical_subject_flag": false,
+        "selected_sejong_frames": [],
+        "additional_discussion_frames": [],
+        "constituency": {
+          "original_penn": {
+            "branch": "VP",
+            "branch_category": "VP",
+            "span": [
+              16,
+              17
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              16,
+              17,
+              18
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          },
+          "harmonised": {
+            "branch": "VP",
+            "branch_category": "VP",
+            "span": [
+              16,
+              17
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              16,
+              17,
+              18
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          }
+        },
+        "discussion_conditions": [
+          "기능핵 HEAD와 내용 술어의 기존 논항 연결을 보존",
+          "aux·xcomp의 기존 정의를 역전하거나 완화한 확정 주석으로 취급하지 않음"
+        ],
+        "text": "이에 참피 대통령은 \"우리의 대북한 관계가 한반도 긴장완화에 도움이 되도록 노력하겠다\"고 약속하고 한국을 방문해 달라는 김 대통령의 초청에 감사의 뜻을 표시했다.",
+        "stdict_references": [
+          {
+            "word_no": 77530,
+            "headword": "달다 5",
+            "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=77530&searchKeywordTo=3",
+            "sense_index_in_snapshot": 1,
+            "sense_example_id": 123809,
+            "pos": "[Ⅱ] 「보조 동사」",
+            "semantic_function": "수혜 요청"
+          }
+        ]
+      }
+    },
+    {
+      "type": "continuation",
+      "name": "진행",
+      "count": 9,
+      "label": "ccomp",
+      "example": {
+        "source_sent_id": "308006.fid.utf8-s00015",
+        "sent_id": "penn-train-s1732",
+        "split": "train",
+        "token_id": 22,
+        "form": "지속해",
+        "head": 23,
+        "head_form": "가려는",
+        "semantic_type": "continuation",
+        "semantic_name": "진행",
+        "group_name": "상·상태·시도",
+        "reason": "후행 기능핵이 선행 사태의 진행·지속·완료·시도에 작용한다. 별개의 대등 사건이나 자유 부가절로 일괄 분석하지 않는다.",
+        "current_subjects_in_lower_predicate_chain": [],
+        "historical_subject_flag": false,
+        "selected_sejong_frames": [
+          {
+            "frame_id": "vv:가다:3.1.1.1",
+            "pattern": "V-어 Vaux"
+          },
+          {
+            "frame_id": "vv:가다:3.2.1.1",
+            "pattern": "V-어 Vaux"
+          },
+          {
+            "frame_id": "vv:가다:3.3.1.1",
+            "pattern": "A-어 Vaux"
+          }
+        ],
+        "additional_discussion_frames": [],
+        "constituency": {
+          "original_penn": {
+            "branch": "VP",
+            "branch_category": "VP",
+            "span": [
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          },
+          "harmonised": {
+            "branch": "VP",
+            "branch_category": "VP",
+            "span": [
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          }
+        },
+        "discussion_conditions": [
+          "기능핵 HEAD와 내용 술어의 기존 논항 연결을 보존",
+          "aux·xcomp의 기존 정의를 역전하거나 완화한 확정 주석으로 취급하지 않음"
+        ],
+        "text": "백악관측은 이번 파키스탄 방문 의미에 대해 \"민선정부가 수립되지 않고 있는 데 대한 우리의 심대한 우려에도 불구, 역내 주요국가와 대화를 지속해 가려는 뜻\"이라고 설명했다.",
+        "stdict_references": [
+          {
+            "word_no": 707,
+            "headword": "가다 1",
+            "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=707&searchKeywordTo=3",
+            "sense_index_in_snapshot": 33,
+            "sense_example_id": 73473,
+            "pos": "[Ⅱ] 「보조 동사」",
+            "semantic_function": "진행"
+          }
+        ]
+      }
+    },
+    {
+      "type": "retention",
+      "name": "결과 유지",
+      "count": 6,
+      "label": "ccomp",
+      "example": {
+        "source_sent_id": "302000.fid.utf8-s00037",
+        "sent_id": "penn-test-s37",
+        "split": "test",
+        "token_id": 32,
+        "form": "확보해",
+        "head": 33,
+        "head_form": "놓았다고",
+        "semantic_type": "retention",
+        "semantic_name": "결과 유지",
+        "group_name": "상·상태·시도",
+        "reason": "후행 기능핵이 선행 사태의 진행·지속·완료·시도에 작용한다. 별개의 대등 사건이나 자유 부가절로 일괄 분석하지 않는다.",
+        "current_subjects_in_lower_predicate_chain": [
+          {
+            "token_id": 26,
+            "form": "총리가",
+            "head": 32,
+            "deprel": "nsubj"
+          }
+        ],
+        "historical_subject_flag": true,
+        "selected_sejong_frames": [
+          {
+            "frame_id": "vv:놓다:3.1.1.1",
+            "pattern": "V-어 Vaux"
+          },
+          {
+            "frame_id": "vv:놓다:3.1.2.1",
+            "pattern": "A-어 Vaux"
+          }
+        ],
+        "additional_discussion_frames": [],
+        "constituency": {
+          "original_penn": {
+            "branch": "VP",
+            "branch_category": "VP",
+            "span": [
+              27,
+              28,
+              29,
+              30,
+              31,
+              32
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          },
+          "harmonised": {
+            "branch": "VP",
+            "branch_category": "VP",
+            "span": [
+              27,
+              28,
+              29,
+              30,
+              31,
+              32
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          }
+        },
+        "discussion_conditions": [
+          "기능핵 HEAD와 내용 술어의 기존 논항 연결을 보존",
+          "aux·xcomp의 기존 정의를 역전하거나 완화한 확정 주석으로 취급하지 않음"
+        ],
+        "text": "경제주간지 비르트샤프트스보케는 비자금 조성 등 비리혐의로 지난달 4 천 130 만마르크(2 천 60 만달러)의 벌금납부가 결정된 기민당을 지원키 위해 콜 전 총리가 재계 친지들로부터 이미 300 만마르크를 확보해 놓았다고 전했다.",
+        "stdict_references": [
+          {
+            "word_no": 68357,
+            "headword": "놓다",
+            "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=68357&searchKeywordTo=3",
+            "sense_index_in_snapshot": 27,
+            "sense_example_id": 331062,
+            "pos": "[Ⅱ] 「보조 동사」",
+            "semantic_function": "결과 유지"
+          },
+          {
+            "word_no": 68357,
+            "headword": "놓다",
+            "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=68357&searchKeywordTo=3",
+            "sense_index_in_snapshot": 28,
+            "sense_example_id": 334151,
+            "pos": "[Ⅱ] 「보조 동사」",
+            "semantic_function": "결과 유지"
+          }
+        ]
+      }
+    },
+    {
+      "type": "prohibitive",
+      "name": "금지",
+      "count": 5,
+      "label": "ccomp",
+      "example": {
+        "source_sent_id": "303009.fid.utf8-s00016",
+        "sent_id": "penn-dev-s16",
+        "split": "dev",
+        "token_id": 17,
+        "form": "침범하지",
+        "head": 18,
+        "head_form": "말라고",
+        "semantic_type": "prohibitive",
+        "semantic_name": "금지",
+        "group_name": "부정·불능·금지",
+        "reason": "부정·불능·금지가 적용되는 서술을 기능핵의 보충부로 기술한다. 본용언을 부정 부사로 재분류하지 않는다.",
+        "current_subjects_in_lower_predicate_chain": [],
+        "historical_subject_flag": false,
+        "selected_sejong_frames": [
+          {
+            "frame_id": "vv:말다:4.1.1.1",
+            "pattern": "V-지 Vaux"
+          }
+        ],
+        "additional_discussion_frames": [],
+        "constituency": {
+          "original_penn": {
+            "branch": "VP",
+            "branch_category": "VP",
+            "span": [
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          },
+          "harmonised": {
+            "branch": "VP",
+            "branch_category": "VP",
+            "span": [
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          }
+        },
+        "discussion_conditions": [
+          "기능핵 HEAD와 내용 술어의 기존 논항 연결을 보존",
+          "aux·xcomp의 기존 정의를 역전하거나 완화한 확정 주석으로 취급하지 않음"
+        ],
+        "text": "다벤그와 장관은 정부가 침공을 배후에서 조종했다는 의혹을 부인하면서도 흑인들이 농장으로 들어가 시위할 수 있는 민주적 권한을 침범하지 말라고 경찰에 지시했다고 밝혀 폭력사태를 사실상 방조했음을 시인했다.",
+        "stdict_references": [
+          {
+            "word_no": 426667,
+            "headword": "말다 3",
+            "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=426667&searchKeywordTo=3",
+            "sense_index_in_snapshot": 3,
+            "sense_example_id": 2441,
+            "pos": "[Ⅱ] 「보조 동사」",
+            "semantic_function": "금지"
+          }
+        ]
+      }
+    },
+    {
+      "type": "trial",
+      "name": "시도·경험",
+      "count": 5,
+      "label": "ccomp",
+      "example": {
+        "source_sent_id": "307005.fid.utf8-s00021",
+        "sent_id": "penn-train-s1230",
+        "split": "train",
+        "token_id": 12,
+        "form": "맡아",
+        "head": 13,
+        "head_form": "볼",
+        "semantic_type": "trial",
+        "semantic_name": "시도·경험",
+        "group_name": "상·상태·시도",
+        "reason": "후행 기능핵이 선행 사태의 진행·지속·완료·시도에 작용한다. 별개의 대등 사건이나 자유 부가절로 일괄 분석하지 않는다.",
+        "current_subjects_in_lower_predicate_chain": [
+          {
+            "token_id": 9,
+            "form": "방문객들이",
+            "head": 12,
+            "deprel": "nsubj"
+          }
+        ],
+        "historical_subject_flag": true,
+        "selected_sejong_frames": [
+          {
+            "frame_id": "vv:보다:3.1.1.1",
+            "pattern": "V-어 Vaux"
+          },
+          {
+            "frame_id": "vv:보다:3.1.4.1",
+            "pattern": "V|A-어 Vaux"
+          }
+        ],
+        "additional_discussion_frames": [],
+        "constituency": {
+          "original_penn": {
+            "branch": "VP",
+            "branch_category": "VP",
+            "span": [
+              10,
+              11,
+              12
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              10,
+              11,
+              12,
+              13
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          },
+          "harmonised": {
+            "branch": "VP",
+            "branch_category": "VP",
+            "span": [
+              10,
+              11,
+              12
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              10,
+              11,
+              12,
+              13
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          }
+        },
+        "discussion_conditions": [
+          "기능핵 HEAD와 내용 술어의 기존 논항 연결을 보존",
+          "aux·xcomp의 기존 정의를 역전하거나 완화한 확정 주석으로 취급하지 않음"
+        ],
+        "text": "이 박물관에는 각 시대별로 인기를 끌었던 향기 향수를 방문객들이 직접 냄새 맡아 볼 수 있는 \"후각 코너\", 그리고 여태까지의 각종 향기 향수 선전 광고를 시청할 수 있는 \"시각 코너\"도 설치해두고 있다.",
+        "stdict_references": [
+          {
+            "word_no": 149229,
+            "headword": "보다 1",
+            "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+            "sense_index_in_snapshot": 29,
+            "sense_example_id": 514788,
+            "pos": "[Ⅱ] 「보조 동사」",
+            "semantic_function": "시도·경험"
+          },
+          {
+            "word_no": 149229,
+            "headword": "보다 1",
+            "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+            "sense_index_in_snapshot": 30,
+            "sense_example_id": 517972,
+            "pos": "[Ⅱ] 「보조 동사」",
+            "semantic_function": "시도·경험"
+          }
+        ]
+      }
+    },
+    {
+      "type": "desire",
+      "name": "희망·욕구",
+      "count": 3,
+      "label": "ccomp",
+      "example": {
+        "source_sent_id": "303008.fid.utf8-s00019",
+        "sent_id": "penn-train-s585",
+        "split": "train",
+        "token_id": 27,
+        "form": "포기하고",
+        "head": 28,
+        "head_form": "싶지",
+        "semantic_type": "desire",
+        "semantic_name": "희망·욕구",
+        "group_name": "의도·희망",
+        "reason": "의도·희망의 내용이 되는 서술을 연결한다. 의미상 행위자 공유만으로 현재 그래프에 외부 통제 논항이 있다고 가정하지 않는다.",
+        "current_subjects_in_lower_predicate_chain": [
+          {
+            "token_id": 16,
+            "form": "우리는",
+            "head": 27,
+            "deprel": "nsubj"
+          }
+        ],
+        "historical_subject_flag": true,
+        "selected_sejong_frames": [
+          {
+            "frame_id": "vv:싶다:2.1.1.1",
+            "pattern": "V-고 Aaux"
+          }
+        ],
+        "additional_discussion_frames": [],
+        "constituency": {
+          "original_penn": {
+            "branch": "VP",
+            "branch_category": "VP",
+            "span": [
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          },
+          "harmonised": {
+            "branch": "VP",
+            "branch_category": "VP",
+            "span": [
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "ADJP",
+            "parent_category": "ADJP",
+            "parent_span": [
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          }
+        },
+        "discussion_conditions": [
+          "기능핵 HEAD와 내용 술어의 기존 논항 연결을 보존",
+          "aux·xcomp의 기존 정의를 역전하거나 완화한 확정 주석으로 취급하지 않음"
+        ],
+        "text": "보니어 총무는 \"민주당 의원 211 명 중 128 명이 반대하고 있다\"면서 \"우리는 중국에게 NTR 지위를 부여함으로써 인권과 기타 다른 문제를 해결할 수단을 포기하고 싶지 않다\"고 밝혔다.",
+        "stdict_references": [
+          {
+            "word_no": 455652,
+            "headword": "싶다",
+            "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=455652&searchKeywordTo=3",
+            "sense_index_in_snapshot": 0,
+            "sense_example_id": 15746,
+            "pos": "「보조 형용사」",
+            "semantic_function": "희망·욕구"
+          }
+        ]
+      }
+    },
+    {
+      "type": "sufficiency",
+      "name": "충분·적절성",
+      "count": 3,
+      "label": "ccomp",
+      "example": {
+        "source_sent_id": "309004.fid.utf8-s00040",
+        "sent_id": "penn-train-s1934",
+        "split": "train",
+        "token_id": 39,
+        "form": "지원하면",
+        "head": 40,
+        "head_form": "된다고",
+        "semantic_type": "sufficiency",
+        "semantic_name": "충분·적절성",
+        "group_name": "가능·당위·허용·충분·가치",
+        "reason": "가능·당위·허용·평가가 적용되는 사태를 구성 전체의 서술 보충부로 기술한다. 수의 개별 HEAD나 품사를 변경하지 않는다.",
+        "current_subjects_in_lower_predicate_chain": [
+          {
+            "token_id": 31,
+            "form": "세계은행은",
+            "head": 39,
+            "deprel": "nsubj"
+          }
+        ],
+        "historical_subject_flag": true,
+        "selected_sejong_frames": [],
+        "additional_discussion_frames": [],
+        "constituency": {
+          "original_penn": {
+            "branch": "VP",
+            "branch_category": "VP",
+            "span": [
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          },
+          "harmonised": {
+            "branch": "VP",
+            "branch_category": "VP",
+            "span": [
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          }
+        },
+        "discussion_conditions": [
+          "기능핵 HEAD와 내용 술어의 기존 논항 연결을 보존",
+          "aux·xcomp의 기존 정의를 역전하거나 완화한 확정 주석으로 취급하지 않음",
+          "허용·충분성의 보조 용법과 독립된 되다에 붙는 양보·조건 부가절을 구별"
+        ],
+        "text": "위원회는 이와 함께 민간 자본이 불충분한 빈곤국의 각종 사회기간시설 건설계획에 지원의 초점이 맞춰져야 할 것이라면서도 아시아와 중남미에 대한 지원은 각각 아시아개발은행(ADB)과 미주개발은행이 맡아야 할 일이기 때문에 세계은행은 아프리카, 중동, 그리고 일부 유럽국만 지원하면 된다고 말했다.",
+        "stdict_references": [
+          {
+            "word_no": 90723,
+            "headword": "되다 1",
+            "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=90723&searchKeywordTo=3",
+            "sense_index_in_snapshot": 23,
+            "sense_example_id": 62899,
+            "pos": "[Ⅱ] 「보조 동사」",
+            "semantic_function": "충분·적절성"
+          }
+        ]
+      }
+    },
+    {
+      "type": "completion",
+      "name": "완료·성취",
+      "count": 2,
+      "label": "ccomp",
+      "example": {
+        "source_sent_id": "306002.fid.utf8-s00028",
+        "sent_id": "penn-train-s689",
+        "split": "train",
+        "token_id": 23,
+        "form": "배출해",
+        "head": 24,
+        "head_form": "내는",
+        "semantic_type": "completion",
+        "semantic_name": "완료·성취",
+        "group_name": "상·상태·시도",
+        "reason": "후행 기능핵이 선행 사태의 진행·지속·완료·시도에 작용한다. 별개의 대등 사건이나 자유 부가절로 일괄 분석하지 않는다.",
+        "current_subjects_in_lower_predicate_chain": [],
+        "historical_subject_flag": false,
+        "selected_sejong_frames": [
+          {
+            "frame_id": "vv:내다:3.1.1.1",
+            "pattern": "V-어 Vaux"
+          }
+        ],
+        "additional_discussion_frames": [],
+        "constituency": {
+          "original_penn": {
+            "branch": "VP",
+            "branch_category": "VP",
+            "span": [
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          },
+          "harmonised": {
+            "branch": "VP",
+            "branch_category": "VP",
+            "span": [
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          }
+        },
+        "discussion_conditions": [
+          "기능핵 HEAD와 내용 술어의 기존 논항 연결을 보존",
+          "aux·xcomp의 기존 정의를 역전하거나 완화한 확정 주석으로 취급하지 않음"
+        ],
+        "text": "셀마 민권시위는 루이스와 같은 흑인 지도자들뿐만 아니라 클린턴 대통령과 같이 민권 운동에 동조하며 백인뿐만 아니라 흑인들에게도 호감을 주는 남부 출신의 백인 정치인들을 배출해 내는 역할을 했다는 점에서 또한 역사적 의의를 평가받고 있다.",
+        "stdict_references": [
+          {
+            "word_no": 61405,
+            "headword": "내다 2",
+            "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=61405&searchKeywordTo=3",
+            "sense_index_in_snapshot": 30,
+            "sense_example_id": 116742,
+            "pos": "[Ⅱ] 「보조 동사」",
+            "semantic_function": "완료·성취"
+          }
+        ]
+      }
+    },
+    {
+      "type": "posterior_completion",
+      "name": "행위 완료 후행",
+      "count": 2,
+      "label": "ccomp",
+      "example": {
+        "source_sent_id": "309008.fid.utf8-s00047",
+        "sent_id": "penn-train-s2184",
+        "split": "train",
+        "token_id": 16,
+        "form": "착륙시키고",
+        "head": 17,
+        "head_form": "나서",
+        "semantic_type": "posterior_completion",
+        "semantic_name": "행위 완료 후행",
+        "group_name": "상·상태·시도",
+        "reason": "후행 기능핵이 선행 사태의 진행·지속·완료·시도에 작용한다. 별개의 대등 사건이나 자유 부가절로 일괄 분석하지 않는다.",
+        "current_subjects_in_lower_predicate_chain": [
+          {
+            "token_id": 3,
+            "form": "납치범은",
+            "head": 16,
+            "deprel": "nsubj"
+          }
+        ],
+        "historical_subject_flag": true,
+        "selected_sejong_frames": [
+          {
+            "frame_id": "vv:나다:4.1.1.1",
+            "pattern": "V-고 Vaux"
+          }
+        ],
+        "additional_discussion_frames": [],
+        "constituency": {
+          "original_penn": {
+            "branch": "VP",
+            "branch_category": "VP",
+            "span": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          },
+          "harmonised": {
+            "branch": "VP",
+            "branch_category": "VP",
+            "span": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          }
+        },
+        "discussion_conditions": [
+          "기능핵 HEAD와 내용 술어의 기존 논항 연결을 보존",
+          "aux·xcomp의 기존 정의를 역전하거나 완화한 확정 주석으로 취급하지 않음"
+        ],
+        "text": "이들과 다른 납치범은 지난 70 년 항공기를 납치한 뒤 김포공항을 거쳐 평양에 납치 항공기를 강제로 착륙시키고 나서 북한당국에 투항했다.",
+        "stdict_references": [
+          {
+            "word_no": 57495,
+            "headword": "나다 1",
+            "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=57495&searchKeywordTo=3",
+            "sense_index_in_snapshot": 31,
+            "sense_example_id": 337420,
+            "pos": "[Ⅱ] 「보조 동사」",
+            "semantic_function": "행위 완료 후행"
+          }
+        ]
+      }
+    },
+    {
+      "type": "permission",
+      "name": "허용",
+      "count": 1,
+      "label": "ccomp",
+      "example": {
+        "source_sent_id": "309004.fid.utf8-s00028",
+        "sent_id": "penn-train-s1922",
+        "split": "train",
+        "token_id": 13,
+        "form": "않아도",
+        "head": 14,
+        "head_form": "된다고",
+        "semantic_type": "permission",
+        "semantic_name": "허용",
+        "group_name": "가능·당위·허용·충분·가치",
+        "reason": "가능·당위·허용·평가가 적용되는 사태를 구성 전체의 서술 보충부로 기술한다. 수의 개별 HEAD나 품사를 변경하지 않는다.",
+        "current_subjects_in_lower_predicate_chain": [
+          {
+            "token_id": 7,
+            "form": "국민은",
+            "head": 12,
+            "deprel": "nsubj"
+          }
+        ],
+        "historical_subject_flag": true,
+        "selected_sejong_frames": [],
+        "additional_discussion_frames": [],
+        "constituency": {
+          "original_penn": {
+            "branch": "VP",
+            "branch_category": "VP",
+            "span": [
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          },
+          "harmonised": {
+            "branch": "VP",
+            "branch_category": "VP",
+            "span": [
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          }
+        },
+        "discussion_conditions": [
+          "기능핵 HEAD와 내용 술어의 기존 논항 연결을 보존",
+          "aux·xcomp의 기존 정의를 역전하거나 완화한 확정 주석으로 취급하지 않음",
+          "허용·충분성의 보조 용법과 독립된 되다에 붙는 양보·조건 부가절을 구별"
+        ],
+        "text": "그는 국회의원이나 공무원이 되기 위해 인도네시아 국민은 이 예비심사기관의 조사를 더이상 받지 않아도 된다고 밝혔다.",
+        "stdict_references": [
+          {
+            "word_no": 90723,
+            "headword": "되다 1",
+            "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=90723&searchKeywordTo=3",
+            "sense_index_in_snapshot": 24,
+            "sense_example_id": 71938,
+            "pos": "[Ⅱ] 「보조 동사」",
+            "semantic_function": "허용"
+          }
+        ]
+      }
+    }
+  ]
+}

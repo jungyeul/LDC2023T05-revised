@@ -49,6 +49,8 @@ Penn Korean 의존구조 **112파일·5,010문장·132,041토큰**의 원래 HEA
 
 보조용언 후보 2,968건의 최신 재판정에서 9건에 ccomp를 부착했습니다. 한 어절 내부 171건과 어절 사이 2,797건을 구별했습니다. [사전 대조·처리 결과·대표 예문](https://github.com/jungyeul/LDC2023T05-revised/blob/main/AUXILIARY_REJUDGMENT.md)을 확인하세요. 앞 단락의 23,765건 재판정 집계는 이 추가 판정 이전 단계의 기록입니다.
 
+표기 원칙으로 남은 2,774건의 [유형별 관계표지 제안과 논의 항목](https://github.com/jungyeul/LDC2023T05-revised/blob/main/AUXILIARY_POLICY_PROPOSALS.md)을 정리했습니다. 현재 HEAD를 유지한 ccomp 확장안이며 미적용 상태입니다. [웹 문서](https://jungyeul.github.io/LDC2023T05-revised/auxiliary-policy-proposals.html)에서도 볼 수 있습니다.
+
 ## 재현
 
 Python 3.10 이상과 표준 라이브러리를 사용합니다. 필요한 원자료와 환경 변수는 [INPUTS.md](https://github.com/jungyeul/LDC2023T05-revised/blob/main/INPUTS.md)를 따릅니다.
