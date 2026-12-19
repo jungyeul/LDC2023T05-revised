@@ -36,6 +36,12 @@ def build(result,out):
  lines+=['','## 사전 연결과 검증','','전체 판정 원장 residual-rejudgment.jsonl과 decisions.csv에는 출처·split·논항 범위·가능 문형·두 사전 근거·기존 의미역·판정 사유를 보존했습니다. 현재 `_`는 review.jsonl/csv와 새로운 UD 가이드라인의 unassigned.csv에 일대일 대응합니다. 사전 사본의 residual_relation_examples에 3,773건 모두를 연결하고 dependency_deprel_examples에도 최신 표지를 반영했습니다. 원래 사전 항목·예문과 기존 PropBank 주석은 보존했습니다.','',
  '112파일·5,010문장·132,041행을 다시 읽었습니다. 원래 11열과 HEAD·헤더 보존, 대상 밖 표지 불변, 수정 전 자료와 판정 기록의 정확 복원, 단일 루트·순환 부재, 실제 12열과 원장 및 검토 목록의 대응을 확인했습니다. 원본 Penn .fid와 수정 PropBank에 보존된 PARSE도 5,010문장 전체에서 일치합니다. 공개 k-ud-deprel 사이트는 변경하지 않았습니다.','',
  '[현재 지침](new-ud-guidelines.html) · [집계와 대표 근거](reports/residual-rejudgment.json) · [자료와 재현](INPUTS.md)','']
+ if (result/'open-head-rejudgment-summary.json').exists():
+  public['stage']='historical_frozen_HEAD_stage_before_authorized_repairs'
+  public['current_unassigned_after_subsequent_HEAD_repairs']=0
+  (out/'reports/residual-rejudgment.json').write_text(json.dumps(public,ensure_ascii=False,indent=2)+'\n')
+  lines[2:2]=['**앞선 HEAD 유지 단계의 기록입니다. 이후 마지막 113건도 HEAD·DEPREL을 재판정하여 현재 미부착은 0건입니다.** [후속 판정과 변경 근거](OPEN_HEAD_DEPREL_REJUDGMENT.md)','']
+  lines=[x.replace('## 대표 판정','## 그 단계의 대표 판정·보류 사례').replace('현재 `_`는 review.jsonl/csv와 새로운 UD 가이드라인의 unassigned.csv에 일대일 대응합니다.','그 단계의 `_` 113건은 후속 HEAD 재판정에서 모두 처리했으며 현재 검토 목록은 비어 있습니다.') for x in lines]
  (out/'RESIDUAL_DEPREL_REJUDGMENT.md').write_text(ui.markdown_document_links('\n'.join(lines)))
  print(json.dumps({k:report[k] for k in ['targets','supported','remaining','remaining_groups']},ensure_ascii=False))
 if __name__=='__main__':

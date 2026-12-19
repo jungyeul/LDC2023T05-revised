@@ -1,21 +1,22 @@
 # Penn Korean HEAD 변경 유형과 실제 예문
 
-원래 HEAD와 최종 수정 HEAD가 다른 **13,893개 토큰**을 **9개 유형·19개 세부 유형**으로 구분합니다.
+원래 HEAD와 최종 수정 HEAD가 다른 **14,015개 토큰**을 **10개 유형·29개 세부 유형**으로 구분합니다.
 
 7열과 11열이 다른 토큰만 세고, 각 토큰은 최종 근거에 따라 한 번만 분류합니다. 문장 수는 유형 간에 겹칠 수 있습니다.
 
 | 변경 유형 | 변경 토큰 | 변경 문장 |
 | --- | ---: | ---: |
-| [보조용언 복합체](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#auxiliary) | 7,572 | 2,629 |
+| [보조용언 복합체](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#auxiliary) | 7,567 | 2,629 |
 | [인용 표지와 내부 핵](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#quotative) | 2,741 | 1,003 |
 | [인용부호와 괄호](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#paired) | 876 | 401 |
 | [종결 문장부호](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#terminal) | 752 | 751 |
 | [쉼표의 구문 범위](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#comma) | 1,898 | 1,192 |
 | [연도 생략 부호](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#year) | 2 | 1 |
-| [문장부호를 거친 연결](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#punctuation-head) | 36 | 28 |
+| [문장부호를 거친 연결](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#punctuation-head) | 34 | 26 |
 | [논항의 지배소](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#argument) | 5 | 5 |
 | [원본 의존그래프의 오류](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#graph) | 11 | 11 |
-| **고유 변경 토큰 합계** | **13,893** | **3,517** |
+| [사전·원본에 따른 연결 재판정](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#source-review) | 129 | 97 |
+| **고유 변경 토큰 합계** | **14,015** | **3,541** |
 
 화살표는 **핵 → 의존소**입니다. 그림은 변경 간선과 필요한 토큰을 발췌하며, 정수는 원본 토큰 번호입니다. 사전 문형 후보와 특정 어의의 확정은 구별합니다.
 
@@ -25,7 +26,7 @@
 
 본용언과 보조용언의 내부 연결 및 복합체의 외부 핵을 조정합니다. 본용언 자체의 논항은 해당 어휘적 지배 범위에 둡니다.
 
-**변경 토큰 7,572개 · 변경 문장 2,629개**
+**변경 토큰 7,567개 · 변경 문장 2,629개**
 
 ### 본용언·보조용언의 내부 연결
 
@@ -68,7 +69,7 @@
 
 ### 복합체의 외부 연결
 
-변경 토큰 **3,514개** · 변경 문장 2,458개
+변경 토큰 **3,509개** · 변경 문장 2,456개
 
 마지막 보조용언이 복합체 바깥의 지배소에 연결됩니다. 내부 연결 변경과 구별해 셉니다.
 
@@ -762,11 +763,11 @@ UD의 접속 구분 문장부호 원칙에 따라 쉼표를 뒤 접속항의 현
 
 어휘·기능 토큰이 문장부호를 HEAD로 삼은 경우, 원본 구구조가 지지하는 표현의 핵에 직접 연결합니다.
 
-**변경 토큰 36개 · 변경 문장 28개**
+**변경 토큰 34개 · 변경 문장 26개**
 
 ### 부호 대신 표현의 핵에 연결
 
-변경 토큰 **36개** · 변경 문장 28개
+변경 토큰 **34개** · 변경 문장 26개
 
 닫는 부호나 구분 기호를 지배소로 삼은 토큰을 그 부호가 속한 표현의 실제 핵에 연결합니다.
 
@@ -1041,5 +1042,318 @@ UD의 접속 구분 문장부호 원칙에 따라 쉼표를 뒤 접속항의 현
 - `va:하다:1.1.2.1` · A-기도 Aaux
 
 지원키로 했다고의 상호 순환을 끊고 인용 내용의 최종 술어를 말했다에 연결한다.
+
+</details>
+
+<a id="source-review"></a>
+
+## 10. 사전·원본에 따른 연결 재판정
+
+직전 미부착 사례의 HEAD와 필요한 동반 연결을 사전·Penn 원본·기존 의미역으로 판정합니다.
+
+**변경 토큰 129개 · 변경 문장 97개**
+
+### 부가절의 지배 범위
+
+변경 토큰 **36개** · 변경 문장 33개
+
+사전과 원본의 실제 범위에 따른 HEAD 판정입니다. 전체 기준과 근거는 마지막 113건의 재판정 문서에 기록합니다.
+
+**원문** 뒤마 전 장관은 엘프 그룹의 부정사건과 관련 사기 등 혐의로 기소됐다.
+
+`303001.fid.utf8-s00002` · penn-train-s251 · train
+
+| HEAD가 바뀐 토큰 | 원래 HEAD · 7열 | 수정 HEAD · 11열 |
+| --- | --- | --- |
+| 관련 (7) | 사기 (8) | 기소됐다 (11) |
+
+**원래 HEAD**
+
+![원래 HEAD · 303001.fid.utf8-s00002](assets/changes/reviewed-adverbial_clause-303001-fid-utf8-s00002-original.svg)
+
+**수정 HEAD**
+
+![수정 HEAD · 303001.fid.utf8-s00002](assets/changes/reviewed-adverbial_clause-303001-fid-utf8-s00002-revised.svg)
+
+<details>
+<summary>원본 구구조·사전 근거</summary>
+
+
+**관련하다** · 항목·문형 있음 · 가능한 문형 2개
+- `vv:관련하다:1.1.1.1` · X=N0-이 Y=N1-에 V
+- `vv:관련하다:1.1.2.1` · X=N0-이 Y=N1-와 V
+
+**기소되다** · 항목·문형 있음 · 가능한 문형 1개
+- `vv:기소되다:1.1.1.1` · X=N0-이 Y=N1-로 V
+
+세종사전 관련하다의 -와 문형, 표준국어대사전 관련하다, Penn 원본 S 및 기소되다의 AM-ADV가 일치한다. 부정사건과 관련은 사기의 병렬·복합어가 아니라 기소 서술의 부가 범위이다.
+
+</details>
+
+### 명사형 부가어의 지배 범위
+
+변경 토큰 **33개** · 변경 문장 31개
+
+사전과 원본의 실제 범위에 따른 HEAD 판정입니다. 전체 기준과 근거는 마지막 113건의 재판정 문서에 기록합니다.
+
+**원문** 쿠웨이트에선 이날 여성의 참정권을 인정하지 않는 현행법 개정을 요구하며 일단의 여성들이 법정에서 투쟁을 벌였다.
+
+`309002.fid.utf8-s00021` · penn-train-s1866 · train
+
+| HEAD가 바뀐 토큰 | 원래 HEAD · 7열 | 수정 HEAD · 11열 |
+| --- | --- | --- |
+| 쿠웨이트에선 (1) | 이날 (2) | 벌였다 (14) |
+
+**원래 HEAD**
+
+![원래 HEAD · 309002.fid.utf8-s00021](assets/changes/reviewed-oblique_scope-309002-fid-utf8-s00021-original.svg)
+
+**수정 HEAD**
+
+![수정 HEAD · 309002.fid.utf8-s00021](assets/changes/reviewed-oblique_scope-309002-fid-utf8-s00021-revised.svg)
+
+<details>
+<summary>원본 구구조·사전 근거</summary>
+
+
+**벌이다** · 항목·문형 있음 · 가능한 문형 6개
+- `vv:벌이다:1.1.1.1` · X=N0-이 Y=N1-을 V
+- `vv:벌이다:1.2.1.1` · X=N0-이 Y=N1-을 V
+
+원본 S의 공통 장소 쿠웨이트에선과 요구하다·벌이다의 AM-LOC를 확인했다. 이날 대신 마지막 병렬 술어 벌였다에 연결한다.
+
+</details>
+
+### 대등·상관접속
+
+변경 토큰 **23개** · 변경 문장 17개
+
+사전과 원본의 실제 범위에 따른 HEAD 판정입니다. 전체 기준과 근거는 마지막 113건의 재판정 문서에 기록합니다.
+
+**원문** 카다피 역시 실질적인 국가 통치자로서의 권력을 행사하고 있지만 직책은 단순히 `혁명지도자'일 뿐이다.
+
+`303010.fid.utf8-s00030` · penn-test-s133 · test
+
+| HEAD가 바뀐 토큰 | 원래 HEAD · 7열 | 수정 HEAD · 11열 |
+| --- | --- | --- |
+| 있지만 (8) | 행사하고 (7) | 뿐이다 (15) |
+
+**원래 HEAD**
+
+![원래 HEAD · 303010.fid.utf8-s00030](assets/changes/reviewed-coordination-303010-fid-utf8-s00030-original.svg)
+
+**수정 HEAD**
+
+![수정 HEAD · 303010.fid.utf8-s00030](assets/changes/reviewed-coordination-303010-fid-utf8-s00030-revised.svg)
+
+<details>
+<summary>원본 구구조·사전 근거</summary>
+
+
+**있다** · 항목·문형 있음 · 가능한 문형 27개
+- `va:있다:1.1.1.1` · X=N0-이 A
+- `va:있다:1.10.1.1` · Y=N1-에\|에게\|이 X=N0-이 A
+
+원본 두 S는 권력 행사와 직책의 대비이다. 첫 절의 마지막 보조용언 있지만을 마지막 명사·계사 서술 뿐이다에 연결한다. 혁명지도자 내부 계사와 주어는 보존한다.
+
+</details>
+
+### 원본의 술어 생략
+
+변경 토큰 **26개** · 변경 문장 14개
+
+사전과 원본의 실제 범위에 따른 HEAD 판정입니다. 전체 기준과 근거는 마지막 113건의 재판정 문서에 기록합니다.
+
+**원문** 경기선행지수는 3 개월 연속, 동행지수는 4 개월 연속 증가세를 나타낸 것이라고 컨퍼런스 보드는 덧붙였다.
+
+`303003.fid.utf8-s00031` · penn-train-s376 · train
+
+| HEAD가 바뀐 토큰 | 원래 HEAD · 7열 | 수정 HEAD · 11열 |
+| --- | --- | --- |
+| 경기선행지수는 (1) | 연속 (4) | 나타낸 (11) |
+
+**원래 HEAD**
+
+![원래 HEAD · 303003.fid.utf8-s00031](assets/changes/reviewed-gapping-303003-fid-utf8-s00031-original.svg)
+
+**수정 HEAD**
+
+![수정 HEAD · 303003.fid.utf8-s00031](assets/changes/reviewed-gapping-303003-fid-utf8-s00031-revised.svg)
+
+<details>
+<summary>원본 구구조·사전 근거</summary>
+
+
+**나타내다** · 항목·문형 있음 · 가능한 문형 7개
+- `vv:나타내다:1.1.1.1` · X=N0-이 Y=N1-을 V
+- `vv:나타내다:1.2.1.1` · X=N0-이 Y=N1-을 V
+
+생략절의 대표 주어를 마지막 서술 나타낸에 연결해 원본 S 병렬을 보존한다.
+
+</details>
+
+### 실제 명사 술어
+
+변경 토큰 **1개** · 변경 문장 1개
+
+사전과 원본의 실제 범위에 따른 HEAD 판정입니다. 전체 기준과 근거는 마지막 113건의 재판정 문서에 기록합니다.
+
+**원문** 99 년 미국의 온라인 소매는 360 억달러, 유럽은 35 억달러였다.
+
+`303005.fid.utf8-s00016` · penn-train-s459 · train
+
+| HEAD가 바뀐 토큰 | 원래 HEAD · 7열 | 수정 HEAD · 11열 |
+| --- | --- | --- |
+| 년 (2) | 억달러 (7) | 억달러였다 (11) |
+
+**원래 HEAD**
+
+![원래 HEAD · 303005.fid.utf8-s00016](assets/changes/reviewed-nominal_predication-303005-fid-utf8-s00016-original.svg)
+
+**수정 HEAD**
+
+![수정 HEAD · 303005.fid.utf8-s00016](assets/changes/reviewed-nominal_predication-303005-fid-utf8-s00016-revised.svg)
+
+<details>
+<summary>원본 구구조·사전 근거</summary>
+
+
+원본의 99년은 두 병렬 명사 술어절 밖의 공통 NP-ADV이다. 마지막 계사형 명사 술어 억달러였다에 시간 부가어를 연결하며 빈 계사를 추가하지 않는다.
+
+</details>
+
+### 관형절과 명사 핵
+
+변경 토큰 **3개** · 변경 문장 3개
+
+사전과 원본의 실제 범위에 따른 HEAD 판정입니다. 전체 기준과 근거는 마지막 113건의 재판정 문서에 기록합니다.
+
+**원문** 밀스는 93 년 경찰 모터사이클에 치여 왼쪽 무릎밑 다리를 잘라내는 아픔을 겪으면서 장애인 돕는 일에 앞장섰는데 작년 장애인들을 위한 자선 공연인 '보이스'를 매카트니가 도와주면서 두사람의 관계가 발전했다.
+
+`316000.fid.utf8-s00033` · penn-test-s564 · test
+
+| HEAD가 바뀐 토큰 | 원래 HEAD · 7열 | 수정 HEAD · 11열 |
+| --- | --- | --- |
+| 공연인 (22) | 를 (26) | 보이스 (24) |
+
+**원래 HEAD**
+
+![원래 HEAD · 316000.fid.utf8-s00033](assets/changes/reviewed-relative_nominal-316000-fid-utf8-s00033-original.svg)
+
+**수정 HEAD**
+
+![수정 HEAD · 316000.fid.utf8-s00033](assets/changes/reviewed-relative_nominal-316000-fid-utf8-s00033-revised.svg)
+
+<details>
+<summary>원본 구구조·사전 근거</summary>
+
+
+**돕다** · 항목·문형 있음 · 가능한 문형 3개
+- `vv:돕다:1.1.1.1` · X=N0-이 Y=N1-을 V
+- `vv:돕다:1.1.2.1` · X=N0-이 Z=N2-와 서로 Y=N1-을 V
+
+원본 NP-OBJ 내부의 자선 공연인 관형 서술은 보이스를 한정한다. 분리된 목적격 조사 를이 아니라 실제 명사 핵 보이스에 연결한다. 조사와 인용부호의 기존 연결은 보존한다.
+
+</details>
+
+### 범위 표현
+
+변경 토큰 **1개** · 변경 문장 1개
+
+사전과 원본의 실제 범위에 따른 HEAD 판정입니다. 전체 기준과 근거는 마지막 113건의 재판정 문서에 기록합니다.
+
+**원문** 양국 수교협상의 북한측 수석대표는 지난 91 년 1 월에 시작된 제 1 회 회담부터 제 6 회 회담까지는 전인철 당시 외무성 부상이, 이후 회담이 결렬된 92 년 11 월 제 8 차 회담까지는 리삼로(이삼로) 대사가 맡았었다.
+
+`309004.fid.utf8-s00003` · penn-train-s1897 · train
+
+| HEAD가 바뀐 토큰 | 원래 HEAD · 7열 | 수정 HEAD · 11열 |
+| --- | --- | --- |
+| 회담부터 (14) | 부상이 (22) | 회담까지는 (18) |
+
+**원래 HEAD**
+
+![원래 HEAD · 309004.fid.utf8-s00003](assets/changes/reviewed-range_expression-309004-fid-utf8-s00003-original.svg)
+
+**수정 HEAD**
+
+![수정 HEAD · 309004.fid.utf8-s00003](assets/changes/reviewed-range_expression-309004-fid-utf8-s00003-revised.svg)
+
+<details>
+<summary>원본 구구조·사전 근거</summary>
+
+
+**맡다** · 항목·문형 있음 · 가능한 문형 3개
+- `vv:맡다:1.1.1.1` · X=N0-이 Y=N1-을 V
+- `vv:맡다:2.1.1.1` · X=N0-이 Npr1-을 V
+
+원본의 제1회 회담부터와 제6회 회담까지는은 하나의 시간 범위를 이룬다. 시작점 회담부터를 종점 회담까지는에 연결하고 원본의 관형절 시작된은 보존한다.
+
+</details>
+
+### 인명·직함·약칭
+
+변경 토큰 **4개** · 변경 문장 1개
+
+사전과 원본의 실제 범위에 따른 HEAD 판정입니다. 전체 기준과 근거는 마지막 113건의 재판정 문서에 기록합니다.
+
+**원문** 한국을 비롯해 금융 위기를 겪은 아시아 5 개국은 올해 확고한 경제 회복세를 보이며 내년에도 그 추세가 유지될 것이라고 휴버트 나이스 전 국제통화기금(IMF) 아시아, 태평양국장이 16 일 전망했다.
+
+`316009.fid.utf8-s00001` · penn-dev-s263 · dev
+
+| HEAD가 바뀐 토큰 | 원래 HEAD · 7열 | 수정 HEAD · 11열 |
+| --- | --- | --- |
+| 나이스 (20) | 전 (21) | 태평양국장이 (28) |
+
+**원래 HEAD**
+
+![원래 HEAD · 316009.fid.utf8-s00001](assets/changes/reviewed-name_scope-316009-fid-utf8-s00001-original.svg)
+
+**수정 HEAD**
+
+![수정 HEAD · 316009.fid.utf8-s00001](assets/changes/reviewed-name_scope-316009-fid-utf8-s00001-revised.svg)
+
+<details>
+<summary>원본 구구조·사전 근거</summary>
+
+
+**전망하다** · 항목·문형 있음 · 가능한 문형 2개
+- `vv:전망하다:1.1.1.1` · X=N0-이 Y=N1-을 ADV V
+- `vv:전망하다:1.1.2.1` · X=N0-이 Y=S1-다고 V
+
+원본 NP-SBJ의 휴버트 나이스는 한 인명이고 전 IMF 아시아·태평양국장은 그 직함이다. 인명을 관형사 전에 붙이지 않고 현재 직함 핵 태평양국장이에 flat으로 연결한다.
+
+</details>
+
+### 원본 보존 생략절
+
+변경 토큰 **2개** · 변경 문장 1개
+
+사전과 원본의 실제 범위에 따른 HEAD 판정입니다. 전체 기준과 근거는 마지막 113건의 재판정 문서에 기록합니다.
+
+**원문** 그는 북한의 현 정부를 "구세대와 신세대 지도자들의 조화가 잘된 정부"로, 정치체제에 대해서는 "내용적으로는 1 인 독재체제이나 구조상으로는 집단지도 또는 집체적 지도정치로 볼 수 있다"고 말했다.
+
+`320005.fid.utf8-s00040` · penn-train-s3725 · train
+
+| HEAD가 바뀐 토큰 | 원래 HEAD · 7열 | 수정 HEAD · 11열 |
+| --- | --- | --- |
+| 정부를 (4) | 정부 (11) | 고 (31) |
+
+**원래 HEAD**
+
+![원래 HEAD · 320005.fid.utf8-s00040](assets/changes/reviewed-gapping_preserved_source-320005-fid-utf8-s00040-original.svg)
+
+**수정 HEAD**
+
+![수정 HEAD · 320005.fid.utf8-s00040](assets/changes/reviewed-gapping_preserved_source-320005-fid-utf8-s00040-revised.svg)
+
+<details>
+<summary>원본 구구조·사전 근거</summary>
+
+
+**말하다** · 항목·문형 있음 · 가능한 문형 8개
+- `vv:말하다:1.1.1.1` · X=N0-이 Z=N2-에게 Y=N1-을\|에대해 V
+- `vv:말하다:1.1.2.1` · X=N0-이 Z=N2-에게 Y=S1-고 V
+
+원본 첫 생략절의 목적어 대표를 마지막 인용 구성의 핵 고에 연결한다. 뒤 절 내부 논항 정치체제에를 지배소로 삼지 않는다.
 
 </details>

@@ -2177,5 +2177,432 @@
     ],
     "original_diagram": "assets/changes/graph-cycle-302003-fid-utf8-s00052-original.svg",
     "revised_diagram": "assets/changes/graph-cycle-302003-fid-utf8-s00052-revised.svg"
+  },
+  {
+    "id": "reviewed-adverbial_clause-303001-fid-utf8-s00002",
+    "subtype": "reviewed-adverbial_clause",
+    "source_sent_id": "303001.fid.utf8-s00002",
+    "sent_id": "penn-train-s251",
+    "source_file": "303001.fid.conllu",
+    "split": "train",
+    "text": "뒤마 전 장관은 엘프 그룹의 부정사건과 관련 사기 등 혐의로 기소됐다.",
+    "changes": [
+      {
+        "token_id": 7,
+        "form": "관련",
+        "original_head": 8,
+        "original_governor": "사기 (8)",
+        "revised_head": 11,
+        "revised_governor": "기소됐다 (11)",
+        "subtype": "reviewed-adverbial_clause"
+      }
+    ],
+    "evidence": {
+      "constituency": [],
+      "dictionary": [
+        {
+          "lemma": "관련하다",
+          "statuses": [
+            "entry_with_frames"
+          ],
+          "candidate_count": 2,
+          "example_frame_candidates": [
+            {
+              "frame_id": "vv:관련하다:1.1.1.1",
+              "pattern": "X=N0-이 Y=N1-에 V"
+            },
+            {
+              "frame_id": "vv:관련하다:1.1.2.1",
+              "pattern": "X=N0-이 Y=N1-와 V"
+            }
+          ]
+        },
+        {
+          "lemma": "기소되다",
+          "statuses": [
+            "entry_with_frames"
+          ],
+          "candidate_count": 1,
+          "example_frame_candidates": [
+            {
+              "frame_id": "vv:기소되다:1.1.1.1",
+              "pattern": "X=N0-이 Y=N1-로 V"
+            }
+          ]
+        }
+      ],
+      "recorded_reasons": [
+        "세종사전 관련하다의 -와 문형, 표준국어대사전 관련하다, Penn 원본 S 및 기소되다의 AM-ADV가 일치한다. 부정사건과 관련은 사기의 병렬·복합어가 아니라 기소 서술의 부가 범위이다."
+      ]
+    },
+    "original_cycle": [],
+    "original_diagram": "assets/changes/reviewed-adverbial_clause-303001-fid-utf8-s00002-original.svg",
+    "revised_diagram": "assets/changes/reviewed-adverbial_clause-303001-fid-utf8-s00002-revised.svg"
+  },
+  {
+    "id": "reviewed-oblique_scope-309002-fid-utf8-s00021",
+    "subtype": "reviewed-oblique_scope",
+    "source_sent_id": "309002.fid.utf8-s00021",
+    "sent_id": "penn-train-s1866",
+    "source_file": "309002.fid.conllu",
+    "split": "train",
+    "text": "쿠웨이트에선 이날 여성의 참정권을 인정하지 않는 현행법 개정을 요구하며 일단의 여성들이 법정에서 투쟁을 벌였다.",
+    "changes": [
+      {
+        "token_id": 1,
+        "form": "쿠웨이트에선",
+        "original_head": 2,
+        "original_governor": "이날 (2)",
+        "revised_head": 14,
+        "revised_governor": "벌였다 (14)",
+        "subtype": "reviewed-oblique_scope"
+      }
+    ],
+    "evidence": {
+      "constituency": [],
+      "dictionary": [
+        {
+          "lemma": "벌이다",
+          "statuses": [
+            "entry_with_frames"
+          ],
+          "candidate_count": 6,
+          "example_frame_candidates": [
+            {
+              "frame_id": "vv:벌이다:1.1.1.1",
+              "pattern": "X=N0-이 Y=N1-을 V"
+            },
+            {
+              "frame_id": "vv:벌이다:1.2.1.1",
+              "pattern": "X=N0-이 Y=N1-을 V"
+            }
+          ]
+        }
+      ],
+      "recorded_reasons": [
+        "원본 S의 공통 장소 쿠웨이트에선과 요구하다·벌이다의 AM-LOC를 확인했다. 이날 대신 마지막 병렬 술어 벌였다에 연결한다."
+      ]
+    },
+    "original_cycle": [],
+    "original_diagram": "assets/changes/reviewed-oblique_scope-309002-fid-utf8-s00021-original.svg",
+    "revised_diagram": "assets/changes/reviewed-oblique_scope-309002-fid-utf8-s00021-revised.svg"
+  },
+  {
+    "id": "reviewed-coordination-303010-fid-utf8-s00030",
+    "subtype": "reviewed-coordination",
+    "source_sent_id": "303010.fid.utf8-s00030",
+    "sent_id": "penn-test-s133",
+    "source_file": "303010.fid.conllu",
+    "split": "test",
+    "text": "카다피 역시 실질적인 국가 통치자로서의 권력을 행사하고 있지만 직책은 단순히 `혁명지도자'일 뿐이다.",
+    "changes": [
+      {
+        "token_id": 8,
+        "form": "있지만",
+        "original_head": 7,
+        "original_governor": "행사하고 (7)",
+        "revised_head": 15,
+        "revised_governor": "뿐이다 (15)",
+        "subtype": "reviewed-coordination"
+      }
+    ],
+    "evidence": {
+      "constituency": [],
+      "dictionary": [
+        {
+          "lemma": "있다",
+          "statuses": [
+            "entry_with_frames"
+          ],
+          "candidate_count": 27,
+          "example_frame_candidates": [
+            {
+              "frame_id": "va:있다:1.1.1.1",
+              "pattern": "X=N0-이 A"
+            },
+            {
+              "frame_id": "va:있다:1.10.1.1",
+              "pattern": "Y=N1-에|에게|이 X=N0-이 A"
+            }
+          ]
+        }
+      ],
+      "recorded_reasons": [
+        "원본 두 S는 권력 행사와 직책의 대비이다. 첫 절의 마지막 보조용언 있지만을 마지막 명사·계사 서술 뿐이다에 연결한다. 혁명지도자 내부 계사와 주어는 보존한다."
+      ]
+    },
+    "original_cycle": [],
+    "original_diagram": "assets/changes/reviewed-coordination-303010-fid-utf8-s00030-original.svg",
+    "revised_diagram": "assets/changes/reviewed-coordination-303010-fid-utf8-s00030-revised.svg"
+  },
+  {
+    "id": "reviewed-gapping-303003-fid-utf8-s00031",
+    "subtype": "reviewed-gapping",
+    "source_sent_id": "303003.fid.utf8-s00031",
+    "sent_id": "penn-train-s376",
+    "source_file": "303003.fid.conllu",
+    "split": "train",
+    "text": "경기선행지수는 3 개월 연속, 동행지수는 4 개월 연속 증가세를 나타낸 것이라고 컨퍼런스 보드는 덧붙였다.",
+    "changes": [
+      {
+        "token_id": 1,
+        "form": "경기선행지수는",
+        "original_head": 4,
+        "original_governor": "연속 (4)",
+        "revised_head": 11,
+        "revised_governor": "나타낸 (11)",
+        "subtype": "reviewed-gapping"
+      }
+    ],
+    "evidence": {
+      "constituency": [],
+      "dictionary": [
+        {
+          "lemma": "나타내다",
+          "statuses": [
+            "entry_with_frames"
+          ],
+          "candidate_count": 7,
+          "example_frame_candidates": [
+            {
+              "frame_id": "vv:나타내다:1.1.1.1",
+              "pattern": "X=N0-이 Y=N1-을 V"
+            },
+            {
+              "frame_id": "vv:나타내다:1.2.1.1",
+              "pattern": "X=N0-이 Y=N1-을 V"
+            }
+          ]
+        }
+      ],
+      "recorded_reasons": [
+        "생략절의 대표 주어를 마지막 서술 나타낸에 연결해 원본 S 병렬을 보존한다."
+      ]
+    },
+    "original_cycle": [],
+    "original_diagram": "assets/changes/reviewed-gapping-303003-fid-utf8-s00031-original.svg",
+    "revised_diagram": "assets/changes/reviewed-gapping-303003-fid-utf8-s00031-revised.svg"
+  },
+  {
+    "id": "reviewed-nominal_predication-303005-fid-utf8-s00016",
+    "subtype": "reviewed-nominal_predication",
+    "source_sent_id": "303005.fid.utf8-s00016",
+    "sent_id": "penn-train-s459",
+    "source_file": "303005.fid.conllu",
+    "split": "train",
+    "text": "99 년 미국의 온라인 소매는 360 억달러, 유럽은 35 억달러였다.",
+    "changes": [
+      {
+        "token_id": 2,
+        "form": "년",
+        "original_head": 7,
+        "original_governor": "억달러 (7)",
+        "revised_head": 11,
+        "revised_governor": "억달러였다 (11)",
+        "subtype": "reviewed-nominal_predication"
+      }
+    ],
+    "evidence": {
+      "constituency": [],
+      "dictionary": [],
+      "recorded_reasons": [
+        "원본의 99년은 두 병렬 명사 술어절 밖의 공통 NP-ADV이다. 마지막 계사형 명사 술어 억달러였다에 시간 부가어를 연결하며 빈 계사를 추가하지 않는다."
+      ]
+    },
+    "original_cycle": [],
+    "original_diagram": "assets/changes/reviewed-nominal_predication-303005-fid-utf8-s00016-original.svg",
+    "revised_diagram": "assets/changes/reviewed-nominal_predication-303005-fid-utf8-s00016-revised.svg"
+  },
+  {
+    "id": "reviewed-relative_nominal-316000-fid-utf8-s00033",
+    "subtype": "reviewed-relative_nominal",
+    "source_sent_id": "316000.fid.utf8-s00033",
+    "sent_id": "penn-test-s564",
+    "source_file": "316000.fid.conllu",
+    "split": "test",
+    "text": "밀스는 93 년 경찰 모터사이클에 치여 왼쪽 무릎밑 다리를 잘라내는 아픔을 겪으면서 장애인 돕는 일에 앞장섰는데 작년 장애인들을 위한 자선 공연인 '보이스'를 매카트니가 도와주면서 두사람의 관계가 발전했다.",
+    "changes": [
+      {
+        "token_id": 22,
+        "form": "공연인",
+        "original_head": 26,
+        "original_governor": "를 (26)",
+        "revised_head": 24,
+        "revised_governor": "보이스 (24)",
+        "subtype": "reviewed-relative_nominal"
+      }
+    ],
+    "evidence": {
+      "constituency": [],
+      "dictionary": [
+        {
+          "lemma": "돕다",
+          "statuses": [
+            "entry_with_frames"
+          ],
+          "candidate_count": 3,
+          "example_frame_candidates": [
+            {
+              "frame_id": "vv:돕다:1.1.1.1",
+              "pattern": "X=N0-이 Y=N1-을 V"
+            },
+            {
+              "frame_id": "vv:돕다:1.1.2.1",
+              "pattern": "X=N0-이 Z=N2-와 서로 Y=N1-을 V"
+            }
+          ]
+        }
+      ],
+      "recorded_reasons": [
+        "원본 NP-OBJ 내부의 자선 공연인 관형 서술은 보이스를 한정한다. 분리된 목적격 조사 를이 아니라 실제 명사 핵 보이스에 연결한다. 조사와 인용부호의 기존 연결은 보존한다."
+      ]
+    },
+    "original_cycle": [],
+    "original_diagram": "assets/changes/reviewed-relative_nominal-316000-fid-utf8-s00033-original.svg",
+    "revised_diagram": "assets/changes/reviewed-relative_nominal-316000-fid-utf8-s00033-revised.svg"
+  },
+  {
+    "id": "reviewed-range_expression-309004-fid-utf8-s00003",
+    "subtype": "reviewed-range_expression",
+    "source_sent_id": "309004.fid.utf8-s00003",
+    "sent_id": "penn-train-s1897",
+    "source_file": "309004.fid.conllu",
+    "split": "train",
+    "text": "양국 수교협상의 북한측 수석대표는 지난 91 년 1 월에 시작된 제 1 회 회담부터 제 6 회 회담까지는 전인철 당시 외무성 부상이, 이후 회담이 결렬된 92 년 11 월 제 8 차 회담까지는 리삼로(이삼로) 대사가 맡았었다.",
+    "changes": [
+      {
+        "token_id": 14,
+        "form": "회담부터",
+        "original_head": 22,
+        "original_governor": "부상이 (22)",
+        "revised_head": 18,
+        "revised_governor": "회담까지는 (18)",
+        "subtype": "reviewed-range_expression"
+      }
+    ],
+    "evidence": {
+      "constituency": [],
+      "dictionary": [
+        {
+          "lemma": "맡다",
+          "statuses": [
+            "entry_with_frames"
+          ],
+          "candidate_count": 3,
+          "example_frame_candidates": [
+            {
+              "frame_id": "vv:맡다:1.1.1.1",
+              "pattern": "X=N0-이 Y=N1-을 V"
+            },
+            {
+              "frame_id": "vv:맡다:2.1.1.1",
+              "pattern": "X=N0-이 Npr1-을 V"
+            }
+          ]
+        }
+      ],
+      "recorded_reasons": [
+        "원본의 제1회 회담부터와 제6회 회담까지는은 하나의 시간 범위를 이룬다. 시작점 회담부터를 종점 회담까지는에 연결하고 원본의 관형절 시작된은 보존한다."
+      ]
+    },
+    "original_cycle": [],
+    "original_diagram": "assets/changes/reviewed-range_expression-309004-fid-utf8-s00003-original.svg",
+    "revised_diagram": "assets/changes/reviewed-range_expression-309004-fid-utf8-s00003-revised.svg"
+  },
+  {
+    "id": "reviewed-name_scope-316009-fid-utf8-s00001",
+    "subtype": "reviewed-name_scope",
+    "source_sent_id": "316009.fid.utf8-s00001",
+    "sent_id": "penn-dev-s263",
+    "source_file": "316009.fid.conllu",
+    "split": "dev",
+    "text": "한국을 비롯해 금융 위기를 겪은 아시아 5 개국은 올해 확고한 경제 회복세를 보이며 내년에도 그 추세가 유지될 것이라고 휴버트 나이스 전 국제통화기금(IMF) 아시아, 태평양국장이 16 일 전망했다.",
+    "changes": [
+      {
+        "token_id": 20,
+        "form": "나이스",
+        "original_head": 21,
+        "original_governor": "전 (21)",
+        "revised_head": 28,
+        "revised_governor": "태평양국장이 (28)",
+        "subtype": "reviewed-name_scope"
+      }
+    ],
+    "evidence": {
+      "constituency": [],
+      "dictionary": [
+        {
+          "lemma": "전망하다",
+          "statuses": [
+            "entry_with_frames"
+          ],
+          "candidate_count": 2,
+          "example_frame_candidates": [
+            {
+              "frame_id": "vv:전망하다:1.1.1.1",
+              "pattern": "X=N0-이 Y=N1-을 ADV V"
+            },
+            {
+              "frame_id": "vv:전망하다:1.1.2.1",
+              "pattern": "X=N0-이 Y=S1-다고 V"
+            }
+          ]
+        }
+      ],
+      "recorded_reasons": [
+        "원본 NP-SBJ의 휴버트 나이스는 한 인명이고 전 IMF 아시아·태평양국장은 그 직함이다. 인명을 관형사 전에 붙이지 않고 현재 직함 핵 태평양국장이에 flat으로 연결한다."
+      ]
+    },
+    "original_cycle": [],
+    "original_diagram": "assets/changes/reviewed-name_scope-316009-fid-utf8-s00001-original.svg",
+    "revised_diagram": "assets/changes/reviewed-name_scope-316009-fid-utf8-s00001-revised.svg"
+  },
+  {
+    "id": "reviewed-gapping_preserved_source-320005-fid-utf8-s00040",
+    "subtype": "reviewed-gapping_preserved_source",
+    "source_sent_id": "320005.fid.utf8-s00040",
+    "sent_id": "penn-train-s3725",
+    "source_file": "320005.fid.conllu",
+    "split": "train",
+    "text": "그는 북한의 현 정부를 \"구세대와 신세대 지도자들의 조화가 잘된 정부\"로, 정치체제에 대해서는 \"내용적으로는 1 인 독재체제이나 구조상으로는 집단지도 또는 집체적 지도정치로 볼 수 있다\"고 말했다.",
+    "changes": [
+      {
+        "token_id": 4,
+        "form": "정부를",
+        "original_head": 11,
+        "original_governor": "정부 (11)",
+        "revised_head": 31,
+        "revised_governor": "고 (31)",
+        "subtype": "reviewed-gapping_preserved_source"
+      }
+    ],
+    "evidence": {
+      "constituency": [],
+      "dictionary": [
+        {
+          "lemma": "말하다",
+          "statuses": [
+            "entry_with_frames"
+          ],
+          "candidate_count": 8,
+          "example_frame_candidates": [
+            {
+              "frame_id": "vv:말하다:1.1.1.1",
+              "pattern": "X=N0-이 Z=N2-에게 Y=N1-을|에대해 V"
+            },
+            {
+              "frame_id": "vv:말하다:1.1.2.1",
+              "pattern": "X=N0-이 Z=N2-에게 Y=S1-고 V"
+            }
+          ]
+        }
+      ],
+      "recorded_reasons": [
+        "원본 첫 생략절의 목적어 대표를 마지막 인용 구성의 핵 고에 연결한다. 뒤 절 내부 논항 정치체제에를 지배소로 삼지 않는다."
+      ]
+    },
+    "original_cycle": [],
+    "original_diagram": "assets/changes/reviewed-gapping_preserved_source-320005-fid-utf8-s00040-original.svg",
+    "revised_diagram": "assets/changes/reviewed-gapping_preserved_source-320005-fid-utf8-s00040-revised.svg"
   }
 ]

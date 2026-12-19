@@ -1,6 +1,6 @@
 # Penn Korean HEAD 변경
 
-Penn Korean 의존구조 **112파일·5,010문장·132,041토큰**의 원래 HEAD와 최종 수정 HEAD를 비교합니다. 실제 HEAD 차이가 있는 **13,893개 토큰**을 유형별로 설명합니다.
+Penn Korean 의존구조 **112파일·5,010문장·132,041토큰**의 원래 HEAD와 최종 수정 HEAD를 비교합니다. 실제 HEAD 차이가 있는 **14,015개 토큰**을 유형별로 설명합니다.
 
 원본 Penn 구구조·통합 구구조·세종사전 문형 및 기존 PropBank를 판정 근거로 사용합니다. 원래 HEAD는 7열에 보존하고 수정 HEAD를 11열에 기록합니다. UPOS·XPOS·DEPREL·DEPS는 원래 값을 유지합니다.
 
@@ -8,16 +8,17 @@ Penn Korean 의존구조 **112파일·5,010문장·132,041토큰**의 원래 HEA
 
 | 변경 유형 | 변경 토큰 | 변경 문장 |
 | --- | ---: | ---: |
-| [보조용언 복합체](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#auxiliary) | 7,572 | 2,629 |
+| [보조용언 복합체](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#auxiliary) | 7,567 | 2,629 |
 | [인용 표지와 내부 핵](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#quotative) | 2,741 | 1,003 |
 | [인용부호와 괄호](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#paired) | 876 | 401 |
 | [종결 문장부호](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#terminal) | 752 | 751 |
 | [쉼표의 구문 범위](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#comma) | 1,898 | 1,192 |
 | [연도 생략 부호](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#year) | 2 | 1 |
-| [문장부호를 거친 연결](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#punctuation-head) | 36 | 28 |
+| [문장부호를 거친 연결](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#punctuation-head) | 34 | 26 |
 | [논항의 지배소](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#argument) | 5 | 5 |
 | [원본 의존그래프의 오류](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#graph) | 11 | 11 |
-| **고유 변경 토큰 합계** | **13,893** | **3,517** |
+| [사전·원본에 따른 연결 재판정](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#source-review) | 129 | 97 |
+| **고유 변경 토큰 합계** | **14,015** | **3,541** |
 
 한 토큰은 최종 변경 근거에 따라 한 번만 셉니다. 문장은 여러 유형에 나타날 수 있으므로 유형별 문장 수를 합산하지 않습니다.
 
@@ -43,7 +44,7 @@ Penn Korean 의존구조 **112파일·5,010문장·132,041토큰**의 원래 HEA
 
 ## 펜 한국어 관계표지 분류
 
-확정 HEAD를 유지한 132,041토큰 가운데 131,928토큰은 근거 일치 제안, 113토큰은 문맥·구조 검토, 0토큰은 표기 원칙 결정으로 분류합니다. 원래 11열을 보존하고 12열 DEPREL_PROPOSED에 제안 표지 또는 미확정 표시를 둡니다. [관계표지 분류](https://github.com/jungyeul/LDC2023T05-revised/blob/main/DEPREL_ASSESSMENT.md)와 [재현 절차](https://github.com/jungyeul/LDC2023T05-revised/blob/main/INPUTS.md#관계표지-분류)를 참고하세요. 공개 한국어 UD 지침은 변경하지 않습니다.
+현재 HEAD에 대한 132,041토큰 가운데 132,041토큰은 근거 일치 제안, 0토큰은 문맥·구조 검토, 0토큰은 표기 원칙 결정으로 분류합니다. 원래 10열을 보존하고 현재 HEAD는 11열, 해당 관계표지는 12열 DEPREL_PROPOSED에 기록합니다. [관계표지 분류](https://github.com/jungyeul/LDC2023T05-revised/blob/main/DEPREL_ASSESSMENT.md)와 [재현 절차](https://github.com/jungyeul/LDC2023T05-revised/blob/main/INPUTS.md#관계표지-분류)를 참고하세요. 공개 한국어 UD 지침은 변경하지 않습니다.
 
 초기 재판정 기록에서는 미확정 23,765건 중 15,835건을 반영하고 7,930건을 남겼습니다. [유형별 건수와 대표 예문](https://github.com/jungyeul/LDC2023T05-revised/blob/main/DEPREL_REASSESSMENT.md)을 정리했으며 모든 HEAD와 이전 확정 판정은 보존했습니다.
 
@@ -53,13 +54,17 @@ Penn Korean 의존구조 **112파일·5,010문장·132,041토큰**의 원래 HEA
 
 ## 새로운 UD 가이드라인
 
-앞으로 새로 정의하거나 기존 「다시 쓰는 한국어 UD 주석 지침」에서 구분하지 못해 새로 제시하는 내용은 [새로운 UD 가이드라인](https://github.com/jungyeul/LDC2023T05-revised/blob/main/NEW_UD_GUIDELINES.md)에 누적합니다. [웹 문서](https://jungyeul.github.io/LDC2023T05-revised/new-ud-guidelines.html)는 채택 기준과 미적용 제안, 현재 12열 미부착 113건을 구별해 보여 줍니다.
+앞으로 새로 정의하거나 기존 「다시 쓰는 한국어 UD 주석 지침」에서 구분하지 못해 새로 제시하는 내용은 [새로운 UD 가이드라인](https://github.com/jungyeul/LDC2023T05-revised/blob/main/NEW_UD_GUIDELINES.md)에 누적합니다. [웹 문서](https://jungyeul.github.io/LDC2023T05-revised/new-ud-guidelines.html)는 채택 기준과 미적용 제안, 현재 12열 미부착 0건을 구별해 보여 줍니다.
 
 인용 내부 1,374건을 다시 판정해 ccomp 1,315, xcomp 6, nmod 53을 부착했습니다. 모든 HEAD를 유지하며 내용절·명사 이차 서술·인용 발화 단편·이름 수식을 구별했습니다. [현재 기준과 실제 예문](https://github.com/jungyeul/LDC2023T05-revised/blob/main/NEW_UD_GUIDELINES.md) · [판정 근거 집계](reports/quotation-rejudgment.json)
 
 열거 쉼표 1,889건을 확인해 1,886건을 뒤 접속항 핵으로 수정했고, 이미 맞는 3건과 비열거 353건은 보존했습니다. 마지막 접속항 대표 핵과 모든 내용어 HEAD·DEPREL은 유지합니다. 이번 수정 건수와 원래 HEAD 대비 최종 차이 13,893건은 구별합니다. [집계와 적용 검증](reports/enumeration-commas.json)
 
-남은 DEPREL 3,773건을 두 사전·Penn 원본·수정 PropBank와 대조해 3,660건에 표지를 부착했습니다. 미부착 113건은 현재 HEAD와 원본 범위의 대응 사유를 보존했습니다. [유형별 판정과 대표 예문](https://github.com/jungyeul/LDC2023T05-revised/blob/main/RESIDUAL_DEPREL_REJUDGMENT.md) · [집계와 검증](reports/residual-rejudgment.json)
+남은 DEPREL 3,773건을 두 사전·Penn 원본·수정 PropBank와 대조해 3,660건에 표지를 부착했습니다. 앞선 단계에서 보류한 113건도 후속 HEAD 재판정으로 모두 처리했습니다. [유형별 판정과 대표 예문](https://github.com/jungyeul/LDC2023T05-revised/blob/main/RESIDUAL_DEPREL_REJUDGMENT.md) · [집계와 검증](reports/residual-rejudgment.json)
+
+## 마지막 미부착의 HEAD·DEPREL 판정
+
+남은 113건 모두에 부착하여 현재 미부착은 **0건**입니다. 대상 HEAD 99건과 동반 HEAD 30건을 수정했고 동반 표지 판정까지 147건을 기록했습니다. 원래 10열·토큰·품사·기존 의미역은 보존했습니다. [전체 판정과 대표 예문](https://github.com/jungyeul/LDC2023T05-revised/blob/main/OPEN_HEAD_DEPREL_REJUDGMENT.md) · [집계와 검증](reports/open-head-rejudgment.json) · [새로운 UD 가이드라인](https://github.com/jungyeul/LDC2023T05-revised/blob/main/NEW_UD_GUIDELINES.md)
 
 ## 재현
 

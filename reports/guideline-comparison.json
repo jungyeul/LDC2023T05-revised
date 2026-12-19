@@ -13,22 +13,23 @@
     "quotation_pairs_nonauxiliary_head": 1028,
     "quotative_markers_nonauxiliary_head": 1027,
     "terminal_punctuation_final_auxiliary_verified": 745,
-    "changed_heads": 13893,
+    "changed_heads": 14015,
     "changed_edges_with_punctuation_governor": 0,
-    "auxiliary_convention_changed_tokens": 7572
+    "auxiliary_convention_changed_tokens": 7567
   },
   "revised_head_rule_counts": {
     "auxiliary_internal_edge": 4058,
-    "auxiliary_external_edge": 3514,
-    "terminal_punctuation_to_final_auxiliary": 745,
+    "auxiliary_external_edge": 3509,
     "enumeration_comma_following_conjunct": 1875,
+    "quotation_marks_to_final_predicate": 706,
     "quotation_predicate_under_marker": 1369,
     "quotation_marker_to_external_governor": 1372,
-    "quotation_marks_to_final_predicate": 706,
+    "content_head_bypasses_punctuation": 34,
+    "terminal_punctuation_to_final_auxiliary": 745,
     "punctuation_scope_source_review": 196,
-    "content_head_bypasses_punctuation": 36,
-    "joint_source_constituency_PB_dictionary_repair": 5,
+    "source_reviewed_head_and_deprel_repair": 129,
     "source_graph_error_constituency_repair": 11,
+    "joint_source_constituency_PB_dictionary_repair": 5,
     "mismatched_pair_original_content_scope_repair": 6
   },
   "guide_pages": [
@@ -106,7 +107,7 @@
       "current": "last_auxiliary_head",
       "units": 4058,
       "unit": "predicate_auxiliary_pair",
-      "affected_changed_tokens": 7572
+      "affected_changed_tokens": 7567
     },
     {
       "construction": "coordination",

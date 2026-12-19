@@ -1,5 +1,7 @@
 # 남은 DEPREL 3,773건의 사전·원본 재판정
 
+**앞선 HEAD 유지 단계의 기록입니다. 이후 마지막 113건도 HEAD·DEPREL을 재판정하여 현재 미부착은 0건입니다.** [후속 판정과 변경 근거](https://github.com/jungyeul/LDC2023T05-revised/blob/main/OPEN_HEAD_DEPREL_REJUDGMENT.md)
+
 3,660건에 표지를 부착했고 113건은 현재 HEAD에서 원본 관계를 확정하기 어려워 `_`로 보존했습니다. 대상 밖 표지와 모든 HEAD·원래 11열·문장 헤더는 그대로입니다. 이 수는 판정·보존 검사의 결과이며 독립적인 주석 정확도가 아닙니다.
 
 | 최초 검토 유형 | 대상 | 부착 | 남음 |
@@ -29,7 +31,7 @@
 
 현재 HEAD가 원본의 다른 절 내부 논항이나 부사·관형사·분리 조사·멀리 떨어진 명사를 가리키는 경우, nmod·advcl·conj·dep로 불일치를 숨기지 않습니다. 원본의 범위와 가능한 사전 문형을 남기고 HEAD 유지 조건에서 표지를 보류합니다.
 
-## 대표 판정
+## 그 단계의 대표 판정·보류 사례
 
 화살표는 HEAD → 의존소입니다.
 
@@ -176,7 +178,7 @@
 
 ## 사전 연결과 검증
 
-전체 판정 원장 residual-rejudgment.jsonl과 decisions.csv에는 출처·split·논항 범위·가능 문형·두 사전 근거·기존 의미역·판정 사유를 보존했습니다. 현재 `_`는 review.jsonl/csv와 새로운 UD 가이드라인의 unassigned.csv에 일대일 대응합니다. 사전 사본의 residual_relation_examples에 3,773건 모두를 연결하고 dependency_deprel_examples에도 최신 표지를 반영했습니다. 원래 사전 항목·예문과 기존 PropBank 주석은 보존했습니다.
+전체 판정 원장 residual-rejudgment.jsonl과 decisions.csv에는 출처·split·논항 범위·가능 문형·두 사전 근거·기존 의미역·판정 사유를 보존했습니다. 그 단계의 `_` 113건은 후속 HEAD 재판정에서 모두 처리했으며 현재 검토 목록은 비어 있습니다. 사전 사본의 residual_relation_examples에 3,773건 모두를 연결하고 dependency_deprel_examples에도 최신 표지를 반영했습니다. 원래 사전 항목·예문과 기존 PropBank 주석은 보존했습니다.
 
 112파일·5,010문장·132,041행을 다시 읽었습니다. 원래 11열과 HEAD·헤더 보존, 대상 밖 표지 불변, 수정 전 자료와 판정 기록의 정확 복원, 단일 루트·순환 부재, 실제 12열과 원장 및 검토 목록의 대응을 확인했습니다. 원본 Penn .fid와 수정 PropBank에 보존된 PARSE도 5,010문장 전체에서 일치합니다. 공개 k-ud-deprel 사이트는 변경하지 않았습니다.
 

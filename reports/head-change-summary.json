@@ -3,14 +3,14 @@
   "files": 112,
   "sentences": 5010,
   "tokens": 132041,
-  "changed_tokens": 13893,
-  "changed_sentences": 3517,
+  "changed_tokens": 14015,
+  "changed_sentences": 3541,
   "groups": [
     {
       "id": "auxiliary",
       "label": "보조용언 복합체",
       "description": "본용언과 보조용언의 내부 연결 및 복합체의 외부 핵을 조정합니다. 본용언 자체의 논항은 해당 어휘적 지배 범위에 둡니다.",
-      "changed_tokens": 7572,
+      "changed_tokens": 7567,
       "changed_sentences": 2629,
       "subtypes": [
         {
@@ -29,8 +29,8 @@
           "group": "auxiliary",
           "label": "복합체의 외부 연결",
           "description": "마지막 보조용언이 복합체 바깥의 지배소에 연결됩니다. 내부 연결 변경과 구별해 셉니다.",
-          "changed_tokens": 3514,
-          "changed_sentences": 2458,
+          "changed_tokens": 3509,
+          "changed_sentences": 2456,
           "example_ids": [
             "aux-external-302000-fid-utf8-s00003"
           ]
@@ -232,16 +232,16 @@
       "id": "punctuation-head",
       "label": "문장부호를 거친 연결",
       "description": "어휘·기능 토큰이 문장부호를 HEAD로 삼은 경우, 원본 구구조가 지지하는 표현의 핵에 직접 연결합니다.",
-      "changed_tokens": 36,
-      "changed_sentences": 28,
+      "changed_tokens": 34,
+      "changed_sentences": 26,
       "subtypes": [
         {
           "id": "punctuation-bypass",
           "group": "punctuation-head",
           "label": "부호 대신 표현의 핵에 연결",
           "description": "닫는 부호나 구분 기호를 지배소로 삼은 토큰을 그 부호가 속한 표현의 실제 핵에 연결합니다.",
-          "changed_tokens": 36,
-          "changed_sentences": 28,
+          "changed_tokens": 34,
+          "changed_sentences": 26,
           "example_ids": [
             "punctuation-bypass-302001-fid-utf8-s00025"
           ]
@@ -302,23 +302,131 @@
           ]
         }
       ]
+    },
+    {
+      "id": "source-review",
+      "label": "사전·원본에 따른 연결 재판정",
+      "description": "직전 미부착 사례의 HEAD와 필요한 동반 연결을 사전·Penn 원본·기존 의미역으로 판정합니다.",
+      "changed_tokens": 129,
+      "changed_sentences": 97,
+      "subtypes": [
+        {
+          "id": "reviewed-adverbial_clause",
+          "group": "source-review",
+          "label": "부가절의 지배 범위",
+          "description": "사전과 원본의 실제 범위에 따른 HEAD 판정입니다. 전체 기준과 근거는 마지막 113건의 재판정 문서에 기록합니다.",
+          "changed_tokens": 36,
+          "changed_sentences": 33,
+          "example_ids": [
+            "reviewed-adverbial_clause-303001-fid-utf8-s00002"
+          ]
+        },
+        {
+          "id": "reviewed-oblique_scope",
+          "group": "source-review",
+          "label": "명사형 부가어의 지배 범위",
+          "description": "사전과 원본의 실제 범위에 따른 HEAD 판정입니다. 전체 기준과 근거는 마지막 113건의 재판정 문서에 기록합니다.",
+          "changed_tokens": 33,
+          "changed_sentences": 31,
+          "example_ids": [
+            "reviewed-oblique_scope-309002-fid-utf8-s00021"
+          ]
+        },
+        {
+          "id": "reviewed-coordination",
+          "group": "source-review",
+          "label": "대등·상관접속",
+          "description": "사전과 원본의 실제 범위에 따른 HEAD 판정입니다. 전체 기준과 근거는 마지막 113건의 재판정 문서에 기록합니다.",
+          "changed_tokens": 23,
+          "changed_sentences": 17,
+          "example_ids": [
+            "reviewed-coordination-303010-fid-utf8-s00030"
+          ]
+        },
+        {
+          "id": "reviewed-gapping",
+          "group": "source-review",
+          "label": "원본의 술어 생략",
+          "description": "사전과 원본의 실제 범위에 따른 HEAD 판정입니다. 전체 기준과 근거는 마지막 113건의 재판정 문서에 기록합니다.",
+          "changed_tokens": 26,
+          "changed_sentences": 14,
+          "example_ids": [
+            "reviewed-gapping-303003-fid-utf8-s00031"
+          ]
+        },
+        {
+          "id": "reviewed-nominal_predication",
+          "group": "source-review",
+          "label": "실제 명사 술어",
+          "description": "사전과 원본의 실제 범위에 따른 HEAD 판정입니다. 전체 기준과 근거는 마지막 113건의 재판정 문서에 기록합니다.",
+          "changed_tokens": 1,
+          "changed_sentences": 1,
+          "example_ids": [
+            "reviewed-nominal_predication-303005-fid-utf8-s00016"
+          ]
+        },
+        {
+          "id": "reviewed-relative_nominal",
+          "group": "source-review",
+          "label": "관형절과 명사 핵",
+          "description": "사전과 원본의 실제 범위에 따른 HEAD 판정입니다. 전체 기준과 근거는 마지막 113건의 재판정 문서에 기록합니다.",
+          "changed_tokens": 3,
+          "changed_sentences": 3,
+          "example_ids": [
+            "reviewed-relative_nominal-316000-fid-utf8-s00033"
+          ]
+        },
+        {
+          "id": "reviewed-range_expression",
+          "group": "source-review",
+          "label": "범위 표현",
+          "description": "사전과 원본의 실제 범위에 따른 HEAD 판정입니다. 전체 기준과 근거는 마지막 113건의 재판정 문서에 기록합니다.",
+          "changed_tokens": 1,
+          "changed_sentences": 1,
+          "example_ids": [
+            "reviewed-range_expression-309004-fid-utf8-s00003"
+          ]
+        },
+        {
+          "id": "reviewed-name_scope",
+          "group": "source-review",
+          "label": "인명·직함·약칭",
+          "description": "사전과 원본의 실제 범위에 따른 HEAD 판정입니다. 전체 기준과 근거는 마지막 113건의 재판정 문서에 기록합니다.",
+          "changed_tokens": 4,
+          "changed_sentences": 1,
+          "example_ids": [
+            "reviewed-name_scope-316009-fid-utf8-s00001"
+          ]
+        },
+        {
+          "id": "reviewed-gapping_preserved_source",
+          "group": "source-review",
+          "label": "원본 보존 생략절",
+          "description": "사전과 원본의 실제 범위에 따른 HEAD 판정입니다. 전체 기준과 근거는 마지막 113건의 재판정 문서에 기록합니다.",
+          "changed_tokens": 2,
+          "changed_sentences": 1,
+          "example_ids": [
+            "reviewed-gapping_preserved_source-320005-fid-utf8-s00040"
+          ]
+        }
+      ]
     }
   ],
   "by_split": {
     "train": {
       "sentences": 3877,
       "tokens": 102613,
-      "changed_tokens": 10668
+      "changed_tokens": 10765
     },
     "test": {
       "sentences": 685,
       "tokens": 17354,
-      "changed_tokens": 1819
+      "changed_tokens": 1832
     },
     "dev": {
       "sentences": 428,
       "tokens": 11435,
-      "changed_tokens": 1316
+      "changed_tokens": 1328
     },
     "additional": {
       "sentences": 20,
@@ -326,7 +434,7 @@
       "changed_tokens": 90
     }
   },
-  "examples": 26,
+  "examples": 35,
   "preserved_fields": [
     "original HEAD",
     "UPOS",

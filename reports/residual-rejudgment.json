@@ -1310,5 +1310,7 @@
     "existing_PropBank_and_constituency_preserved": true,
     "new_empty_nodes": 0,
     "new_PropBank_roles": 0
-  }
+  },
+  "stage": "historical_frozen_HEAD_stage_before_authorized_repairs",
+  "current_unassigned_after_subsequent_HEAD_repairs": 0
 }

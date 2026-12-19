@@ -1,0 +1,2504 @@
+{
+  "targets": 113,
+  "supported": 113,
+  "remaining": 0,
+  "target_HEAD_changes": 99,
+  "companion_repairs": 34,
+  "companion_HEAD_changes": 30,
+  "HEAD_changes": 129,
+  "affected_sentences": 104,
+  "target_by_type": {
+    "adverbial_clause": 33,
+    "gapping": 16,
+    "coordination": 17,
+    "oblique_scope": 33,
+    "nominal_predication": 6,
+    "relative_nominal": 4,
+    "range_expression": 1,
+    "name_scope": 1,
+    "gapping_preserved_source": 1,
+    "reported_coordination": 1
+  },
+  "target_by_relation": {
+    "advcl": 35,
+    "orphan": 17,
+    "conj": 16,
+    "obl": 38,
+    "acl": 3,
+    "nmod": 1,
+    "cc": 1,
+    "acl:relcl": 1,
+    "flat": 1
+  },
+  "all_repairs_by_relation": {
+    "advcl": 35,
+    "orphan": 19,
+    "conj": 35,
+    "obl": 40,
+    "acl": 3,
+    "nmod": 3,
+    "cc": 4,
+    "acl:relcl": 1,
+    "punct": 2,
+    "flat": 2,
+    "det": 1,
+    "appos": 1,
+    "advmod": 1
+  },
+  "type_names": {
+    "adverbial_clause": "부가절의 지배 범위",
+    "oblique_scope": "명사형 부가어의 지배 범위",
+    "coordination": "대등·상관접속",
+    "gapping": "원본의 술어 생략",
+    "nominal_predication": "실제 명사 술어",
+    "relative_nominal": "관형절과 명사 핵",
+    "range_expression": "범위 표현",
+    "name_scope": "인명·직함·약칭",
+    "gapping_preserved_source": "원본 보존 생략절",
+    "reported_coordination": "인용 내용의 병렬"
+  },
+  "raw_Penn_constituency_verification": {
+    "raw_penn_constituency_sentences_verified": 5010,
+    "raw_penn_constituency_files_verified": 112
+  },
+  "stdict_queries": 127,
+  "all_dictionary_queries_retrieved": true,
+  "original_10_fields_preserved": true,
+  "new_empty_nodes": 0,
+  "new_PropBank_roles": 0,
+  "protected_Penn_source_analyses_preserved": true,
+  "existing_public_k_ud_guideline_modified": false,
+  "current_original_to_revised_HEAD_differences": 14015,
+  "current_changed_sentences": 3541,
+  "examples": [
+    {
+      "source_sent_id": "303001.fid.utf8-s00002",
+      "sent_id": "penn-train-s251",
+      "split": "train",
+      "token_id": 7,
+      "form": "관련",
+      "previous_head": 8,
+      "previous_head_form": "사기",
+      "previous_deprel": "_",
+      "head": 11,
+      "head_form": "기소됐다",
+      "label": "advcl",
+      "kind": "adverbial_clause",
+      "target": true,
+      "reason": "세종사전 관련하다의 -와 문형, 표준국어대사전 관련하다, Penn 원본 S 및 기소되다의 AM-ADV가 일치한다. 부정사건과 관련은 사기의 병렬·복합어가 아니라 기소 서술의 부가 범위이다.",
+      "text": "뒤마 전 장관은 엘프 그룹의 부정사건과 관련 사기 등 혐의로 기소됐다.",
+      "original_span": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "original_category": "S",
+      "dictionary_frame_status": "possible_frames_checked_source_scope_selected",
+      "dictionary": [
+        {
+          "lemma": "관련하다",
+          "status": "entry_with_frames",
+          "entry_ids": [
+            "vv:관련하다:1"
+          ],
+          "candidate_frame_ids": [
+            "vv:관련하다:1.1.1.1",
+            "vv:관련하다:1.1.2.1"
+          ],
+          "example_frames": [
+            {
+              "frame_id": "vv:관련하다:1.1.1.1",
+              "pattern": "X=N0-이 Y=N1-에 V",
+              "sem_class": "관계속성값"
+            },
+            {
+              "frame_id": "vv:관련하다:1.1.2.1",
+              "pattern": "X=N0-이 Y=N1-와 V",
+              "sem_class": "관계속성값"
+            }
+          ],
+          "sense_status": "candidate_not_uniquely_assigned"
+        },
+        {
+          "lemma": "기소되다",
+          "status": "entry_with_frames",
+          "entry_ids": [
+            "vv:기소되다:1"
+          ],
+          "candidate_frame_ids": [
+            "vv:기소되다:1.1.1.1"
+          ],
+          "example_frames": [
+            {
+              "frame_id": "vv:기소되다:1.1.1.1",
+              "pattern": "X=N0-이 Y=N1-로 V",
+              "sem_class": "피동적행위"
+            }
+          ],
+          "sense_status": "candidate_not_uniquely_assigned"
+        }
+      ],
+      "source_scope": {
+        "branch": "S",
+        "branch_category": "S",
+        "span": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "function": null,
+        "function_category": null,
+        "function_span": [],
+        "parent": "VP",
+        "parent_category": "VP",
+        "parent_span": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "branch_is_preterminal": false,
+        "source_light_verb": false,
+        "unique_scope_head": true,
+        "own_overt_subject": false,
+        "contains_clause": true
+      },
+      "stdict_references": [
+        {
+          "query": "관련하다",
+          "status": "verified_entries",
+          "references": [
+            {
+              "word_no": 27126,
+              "headword": "관련-하다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=27126&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 94866
+            }
+          ]
+        },
+        {
+          "query": "기소되다",
+          "status": "verified_entries",
+          "references": [
+            {
+              "word_no": 402287,
+              "headword": "기소-되다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=402287&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 342573
+            }
+          ]
+        }
+      ],
+      "existing_PropBank": [
+        {
+          "roleset": "ki-so.01",
+          "label": "A1",
+          "argument_tokens": [
+            1,
+            2,
+            3
+          ],
+          "lexical_predicate": 11
+        },
+        {
+          "roleset": "ki-so.01",
+          "label": "AM-ADV",
+          "argument_tokens": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "lexical_predicate": 11
+        },
+        {
+          "roleset": "ki-so.01",
+          "label": "A2",
+          "argument_tokens": [
+            8,
+            9,
+            10
+          ],
+          "lexical_predicate": 11
+        }
+      ]
+    },
+    {
+      "source_sent_id": "303003.fid.utf8-s00031",
+      "sent_id": "penn-train-s376",
+      "split": "train",
+      "token_id": 4,
+      "form": "연속",
+      "previous_head": 9,
+      "previous_head_form": "연속",
+      "previous_deprel": "_",
+      "head": 1,
+      "head_form": "경기선행지수는",
+      "label": "orphan",
+      "kind": "gapping",
+      "target": true,
+      "reason": "원본 첫 S의 VP는 비어 있고 경기선행지수는과 3개월 연속만 남았다. 명시된 주어를 대표로 승격하고 시간 잔여 성분을 orphan으로 연결한다.",
+      "text": "경기선행지수는 3 개월 연속, 동행지수는 4 개월 연속 증가세를 나타낸 것이라고 컨퍼런스 보드는 덧붙였다.",
+      "original_span": [
+        2,
+        3,
+        4
+      ],
+      "original_category": "VP",
+      "dictionary_frame_status": "possible_frames_checked_source_scope_selected",
+      "dictionary": [
+        {
+          "lemma": "나타내다",
+          "status": "entry_with_frames",
+          "entry_ids": [
+            "vv:나타내다:1"
+          ],
+          "candidate_frame_ids": [
+            "vv:나타내다:1.1.1.1",
+            "vv:나타내다:1.2.1.1",
+            "vv:나타내다:1.3.1.1",
+            "vv:나타내다:1.3.2.1",
+            "vv:나타내다:1.4.1.1",
+            "vv:나타내다:1.5.1.1",
+            "vv:나타내다:1.6.1.1"
+          ],
+          "example_frames": [
+            {
+              "frame_id": "vv:나타내다:1.1.1.1",
+              "pattern": "X=N0-이 Y=N1-을 V",
+              "sem_class": "생물생리현상"
+            },
+            {
+              "frame_id": "vv:나타내다:1.2.1.1",
+              "pattern": "X=N0-이 Y=N1-을 V",
+              "sem_class": "관계속성값"
+            }
+          ],
+          "sense_status": "candidate_not_uniquely_assigned"
+        }
+      ],
+      "source_scope": {
+        "branch": "VP",
+        "branch_category": "VP",
+        "span": [
+          2,
+          3,
+          4
+        ],
+        "function": "ADV",
+        "function_category": "NP-ADV",
+        "function_span": [
+          2,
+          3,
+          4
+        ],
+        "parent": "S",
+        "parent_category": "S",
+        "parent_span": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "branch_is_preterminal": false,
+        "source_light_verb": false,
+        "unique_scope_head": true,
+        "own_overt_subject": false,
+        "contains_clause": false
+      },
+      "stdict_references": [
+        {
+          "query": "나타내다",
+          "status": "verified_entries",
+          "references": [
+            {
+              "word_no": 59712,
+              "headword": "나타-내다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=59712&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 30486
+            },
+            {
+              "word_no": 59712,
+              "headword": "나타-내다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=59712&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 60896
+            },
+            {
+              "word_no": 59712,
+              "headword": "나타-내다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=59712&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 111275
+            },
+            {
+              "word_no": 59712,
+              "headword": "나타-내다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=59712&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 111276
+            }
+          ]
+        }
+      ],
+      "existing_PropBank": [
+        {
+          "roleset": "teos-puth.01",
+          "label": "A2",
+          "argument_tokens": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "lexical_predicate": 15
+        }
+      ]
+    },
+    {
+      "source_sent_id": "303010.fid.utf8-s00030",
+      "sent_id": "penn-test-s133",
+      "split": "test",
+      "token_id": 8,
+      "form": "있지만",
+      "previous_head": 12,
+      "previous_head_form": "혁명지도자",
+      "previous_deprel": "_",
+      "head": 15,
+      "head_form": "뿐이다",
+      "label": "conj",
+      "kind": "coordination",
+      "target": true,
+      "reason": "원본 두 S는 권력 행사와 직책의 대비이다. 첫 절의 마지막 보조용언 있지만을 마지막 명사·계사 서술 뿐이다에 연결한다. 혁명지도자 내부 계사와 주어는 보존한다.",
+      "text": "카다피 역시 실질적인 국가 통치자로서의 권력을 행사하고 있지만 직책은 단순히 `혁명지도자'일 뿐이다.",
+      "original_span": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "original_category": "S",
+      "dictionary_frame_status": "possible_frames_checked_source_scope_selected",
+      "dictionary": [
+        {
+          "lemma": "있다",
+          "status": "entry_with_frames",
+          "entry_ids": [
+            "va:있다:1",
+            "va:있다:2",
+            "va:있다:3",
+            "vv:있다:1"
+          ],
+          "candidate_frame_ids": [
+            "va:있다:1.1.1.1",
+            "va:있다:1.2.1.1",
+            "va:있다:1.2.2.1",
+            "va:있다:1.2.3.1",
+            "va:있다:1.3.1.1",
+            "va:있다:1.4.1.1",
+            "va:있다:1.5.1.1",
+            "va:있다:1.5.2.1",
+            "va:있다:1.6.1.1",
+            "va:있다:1.7.1.1",
+            "va:있다:1.8.1.1",
+            "va:있다:1.9.1.1",
+            "va:있다:1.10.1.1",
+            "va:있다:1.10.2.1",
+            "va:있다:1.11.1.1",
+            "va:있다:1.12.1.1",
+            "va:있다:1.13.1.1",
+            "va:있다:2.1.1.1",
+            "va:있다:2.1.2.1",
+            "va:있다:2.1.3.1",
+            "va:있다:2.1.4.1",
+            "va:있다:2.1.5.1",
+            "va:있다:3.1.1.1",
+            "va:있다:3.2.1.1",
+            "va:있다:3.2.2.1",
+            "vv:있다:1.1.1.1",
+            "vv:있다:1.2.1.1"
+          ],
+          "example_frames": [
+            {
+              "frame_id": "va:있다:1.1.1.1",
+              "pattern": "X=N0-이 A",
+              "sem_class": "속성"
+            },
+            {
+              "frame_id": "va:있다:1.2.1.1",
+              "pattern": "X=N0-이 A",
+              "sem_class": "속성"
+            }
+          ],
+          "sense_status": "candidate_not_uniquely_assigned"
+        }
+      ],
+      "source_scope": {
+        "branch": "S",
+        "branch_category": "S",
+        "span": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "function": null,
+        "function_category": null,
+        "function_span": [],
+        "parent": "S",
+        "parent_category": "S",
+        "parent_span": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "branch_is_preterminal": false,
+        "source_light_verb": false,
+        "unique_scope_head": true,
+        "own_overt_subject": true,
+        "contains_clause": true
+      },
+      "stdict_references": [
+        {
+          "query": "그리고",
+          "status": "verified_entries",
+          "references": [
+            {
+              "word_no": 43527,
+              "headword": "그리고",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=43527&searchKeywordTo=3",
+              "pos": "「부사」",
+              "sense_example_id": 102267
+            }
+          ]
+        },
+        {
+          "query": "뿐",
+          "status": "verified_entries",
+          "references": [
+            {
+              "word_no": 443239,
+              "headword": "뿐 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=443239&searchKeywordTo=3",
+              "pos": "「의존 명사」",
+              "sense_example_id": 12485
+            },
+            {
+              "word_no": 443239,
+              "headword": "뿐 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=443239&searchKeywordTo=3",
+              "pos": "「의존 명사」",
+              "sense_example_id": 44647
+            },
+            {
+              "word_no": 156866,
+              "headword": "뿐 2",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=156866&searchKeywordTo=3",
+              "pos": "「조사」",
+              "sense_example_id": 184853
+            }
+          ]
+        },
+        {
+          "query": "아니다",
+          "status": "verified_entries",
+          "references": [
+            {
+              "word_no": 453924,
+              "headword": "아니다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=453924&searchKeywordTo=3",
+              "pos": "「형용사」",
+              "sense_example_id": 15965
+            },
+            {
+              "word_no": 453924,
+              "headword": "아니다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=453924&searchKeywordTo=3",
+              "pos": "「형용사」",
+              "sense_example_id": 47259
+            }
+          ]
+        },
+        {
+          "query": "있다",
+          "status": "verified_entries",
+          "references": [
+            {
+              "word_no": 275069,
+              "headword": "있다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=275069&searchKeywordTo=3",
+              "pos": "[Ⅰ] 「동사」",
+              "sense_example_id": 370630
+            },
+            {
+              "word_no": 275069,
+              "headword": "있다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=275069&searchKeywordTo=3",
+              "pos": "[Ⅰ] 「동사」",
+              "sense_example_id": 374152
+            },
+            {
+              "word_no": 275069,
+              "headword": "있다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=275069&searchKeywordTo=3",
+              "pos": "[Ⅰ] 「동사」",
+              "sense_example_id": 395554
+            },
+            {
+              "word_no": 275069,
+              "headword": "있다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=275069&searchKeywordTo=3",
+              "pos": "[Ⅰ] 「동사」",
+              "sense_example_id": 395555
+            },
+            {
+              "word_no": 275069,
+              "headword": "있다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=275069&searchKeywordTo=3",
+              "pos": "[Ⅱ] 「형용사」",
+              "sense_example_id": 333940
+            },
+            {
+              "word_no": 275069,
+              "headword": "있다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=275069&searchKeywordTo=3",
+              "pos": "[Ⅱ] 「형용사」",
+              "sense_example_id": 337421
+            },
+            {
+              "word_no": 275069,
+              "headword": "있다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=275069&searchKeywordTo=3",
+              "pos": "[Ⅱ] 「형용사」",
+              "sense_example_id": 338167
+            },
+            {
+              "word_no": 275069,
+              "headword": "있다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=275069&searchKeywordTo=3",
+              "pos": "[Ⅱ] 「형용사」",
+              "sense_example_id": 338461
+            },
+            {
+              "word_no": 275069,
+              "headword": "있다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=275069&searchKeywordTo=3",
+              "pos": "[Ⅱ] 「형용사」",
+              "sense_example_id": 338639
+            },
+            {
+              "word_no": 275069,
+              "headword": "있다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=275069&searchKeywordTo=3",
+              "pos": "[Ⅱ] 「형용사」",
+              "sense_example_id": 338674
+            },
+            {
+              "word_no": 275069,
+              "headword": "있다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=275069&searchKeywordTo=3",
+              "pos": "[Ⅱ] 「형용사」",
+              "sense_example_id": 334087
+            },
+            {
+              "word_no": 275069,
+              "headword": "있다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=275069&searchKeywordTo=3",
+              "pos": "[Ⅱ] 「형용사」",
+              "sense_example_id": 337505
+            },
+            {
+              "word_no": 275069,
+              "headword": "있다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=275069&searchKeywordTo=3",
+              "pos": "[Ⅱ] 「형용사」",
+              "sense_example_id": 338263
+            },
+            {
+              "word_no": 275069,
+              "headword": "있다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=275069&searchKeywordTo=3",
+              "pos": "[Ⅱ] 「형용사」",
+              "sense_example_id": 338556
+            },
+            {
+              "word_no": 275069,
+              "headword": "있다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=275069&searchKeywordTo=3",
+              "pos": "[Ⅱ] 「형용사」",
+              "sense_example_id": 338603
+            },
+            {
+              "word_no": 275069,
+              "headword": "있다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=275069&searchKeywordTo=3",
+              "pos": "[Ⅱ] 「형용사」",
+              "sense_example_id": 334226
+            },
+            {
+              "word_no": 275069,
+              "headword": "있다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=275069&searchKeywordTo=3",
+              "pos": "[Ⅱ] 「형용사」",
+              "sense_example_id": 337561
+            },
+            {
+              "word_no": 275069,
+              "headword": "있다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=275069&searchKeywordTo=3",
+              "pos": "[Ⅱ] 「형용사」",
+              "sense_example_id": 338322
+            },
+            {
+              "word_no": 275069,
+              "headword": "있다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=275069&searchKeywordTo=3",
+              "pos": "[Ⅱ] 「형용사」",
+              "sense_example_id": 359068
+            },
+            {
+              "word_no": 275069,
+              "headword": "있다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=275069&searchKeywordTo=3",
+              "pos": "[Ⅱ] 「형용사」",
+              "sense_example_id": 359069
+            },
+            {
+              "word_no": 275069,
+              "headword": "있다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=275069&searchKeywordTo=3",
+              "pos": "[Ⅱ] 「형용사」",
+              "sense_example_id": 359070
+            },
+            {
+              "word_no": 275069,
+              "headword": "있다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=275069&searchKeywordTo=3",
+              "pos": "[Ⅲ] 「보조 동사」",
+              "sense_example_id": 441040
+            },
+            {
+              "word_no": 275069,
+              "headword": "있다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=275069&searchKeywordTo=3",
+              "pos": "[Ⅲ] 「보조 동사」",
+              "sense_example_id": 444370
+            },
+            {
+              "word_no": 275070,
+              "headword": "있다 2",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=275070&searchKeywordTo=3",
+              "pos": "「부사」",
+              "sense_example_id": null
+            }
+          ]
+        },
+        {
+          "query": "혹은",
+          "status": "verified_entries",
+          "references": [
+            {
+              "word_no": 505531,
+              "headword": "혹-은",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=505531&searchKeywordTo=3",
+              "pos": "「부사」",
+              "sense_example_id": 28272
+            },
+            {
+              "word_no": 505531,
+              "headword": "혹-은",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=505531&searchKeywordTo=3",
+              "pos": "「부사」",
+              "sense_example_id": 60646
+            }
+          ]
+        }
+      ],
+      "existing_PropBank": []
+    },
+    {
+      "source_sent_id": "309002.fid.utf8-s00021",
+      "sent_id": "penn-train-s1866",
+      "split": "train",
+      "token_id": 1,
+      "form": "쿠웨이트에선",
+      "previous_head": 2,
+      "previous_head_form": "이날",
+      "previous_deprel": "_",
+      "head": 14,
+      "head_form": "벌였다",
+      "label": "obl",
+      "kind": "oblique_scope",
+      "target": true,
+      "reason": "원본 S의 공통 장소 쿠웨이트에선과 요구하다·벌이다의 AM-LOC를 확인했다. 이날 대신 마지막 병렬 술어 벌였다에 연결한다.",
+      "text": "쿠웨이트에선 이날 여성의 참정권을 인정하지 않는 현행법 개정을 요구하며 일단의 여성들이 법정에서 투쟁을 벌였다.",
+      "original_span": [
+        1
+      ],
+      "original_category": "NP-ADV",
+      "dictionary_frame_status": "possible_frames_checked_source_scope_selected",
+      "dictionary": [
+        {
+          "lemma": "벌이다",
+          "status": "entry_with_frames",
+          "entry_ids": [
+            "vv:벌이다:1",
+            "vv:벌이다:2"
+          ],
+          "candidate_frame_ids": [
+            "vv:벌이다:1.1.1.1",
+            "vv:벌이다:1.2.1.1",
+            "vv:벌이다:1.3.1.1",
+            "vv:벌이다:2.1.1.1",
+            "vv:벌이다:2.1.2.1",
+            "vv:벌이다:2.2.1.1"
+          ],
+          "example_frames": [
+            {
+              "frame_id": "vv:벌이다:1.1.1.1",
+              "pattern": "X=N0-이 Y=N1-을 V",
+              "sem_class": "개시행위"
+            },
+            {
+              "frame_id": "vv:벌이다:1.2.1.1",
+              "pattern": "X=N0-이 Y=N1-을 V",
+              "sem_class": "결과행위"
+            }
+          ],
+          "sense_status": "candidate_not_uniquely_assigned"
+        }
+      ],
+      "source_scope": {
+        "branch": "NP-ADV",
+        "branch_category": "NP",
+        "span": [
+          1
+        ],
+        "function": "ADV",
+        "function_category": "NP-ADV",
+        "function_span": [
+          1
+        ],
+        "parent": "S",
+        "parent_category": "S",
+        "parent_span": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "branch_is_preterminal": true,
+        "source_light_verb": false,
+        "unique_scope_head": true,
+        "own_overt_subject": false,
+        "contains_clause": false
+      },
+      "stdict_references": [
+        {
+          "query": "경우",
+          "status": "verified_entries",
+          "references": [
+            {
+              "word_no": 20759,
+              "headword": "경우 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=20759&searchKeywordTo=3",
+              "pos": "「명사」",
+              "sense_example_id": null
+            },
+            {
+              "word_no": 20760,
+              "headword": "경우 2",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=20760&searchKeywordTo=3",
+              "pos": "「명사」",
+              "sense_example_id": 404260
+            },
+            {
+              "word_no": 20760,
+              "headword": "경우 2",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=20760&searchKeywordTo=3",
+              "pos": "「명사」",
+              "sense_example_id": 407542
+            },
+            {
+              "word_no": 18917,
+              "headword": "경우 3",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=18917&searchKeywordTo=3",
+              "pos": "「명사」",
+              "sense_example_id": null
+            },
+            {
+              "word_no": 388622,
+              "headword": "경우 4",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=388622&searchKeywordTo=3",
+              "pos": "「명사」",
+              "sense_example_id": null
+            },
+            {
+              "word_no": 18918,
+              "headword": "경우 5",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=18918&searchKeywordTo=3",
+              "pos": "「명사」",
+              "sense_example_id": null
+            }
+          ]
+        },
+        {
+          "query": "때문",
+          "status": "verified_entries",
+          "references": [
+            {
+              "word_no": 95708,
+              "headword": "때문",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=95708&searchKeywordTo=3",
+              "pos": "「의존 명사」",
+              "sense_example_id": 566641
+            }
+          ]
+        },
+        {
+          "query": "벌이다",
+          "status": "verified_entries",
+          "references": [
+            {
+              "word_no": 430931,
+              "headword": "벌이다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=430931&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 517871
+            },
+            {
+              "word_no": 430931,
+              "headword": "벌이다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=430931&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 521385
+            },
+            {
+              "word_no": 430931,
+              "headword": "벌이다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=430931&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 517923
+            },
+            {
+              "word_no": 430931,
+              "headword": "벌이다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=430931&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 521481
+            },
+            {
+              "word_no": 430931,
+              "headword": "벌이다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=430931&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 532916
+            }
+          ]
+        }
+      ],
+      "existing_PropBank": [
+        {
+          "roleset": "yo-ku.01",
+          "label": "AM-LOC",
+          "argument_tokens": [
+            1
+          ],
+          "lexical_predicate": 9
+        },
+        {
+          "roleset": "peol-i.01",
+          "label": "AM-LOC",
+          "argument_tokens": [
+            1
+          ],
+          "lexical_predicate": 14
+        },
+        {
+          "roleset": "peol-i.01",
+          "label": "AM-TMP",
+          "argument_tokens": [
+            2
+          ],
+          "lexical_predicate": 14
+        }
+      ]
+    },
+    {
+      "source_sent_id": "303005.fid.utf8-s00016",
+      "sent_id": "penn-train-s459",
+      "split": "train",
+      "token_id": 2,
+      "form": "년",
+      "previous_head": 7,
+      "previous_head_form": "억달러",
+      "previous_deprel": "_",
+      "head": 11,
+      "head_form": "억달러였다",
+      "label": "obl",
+      "kind": "nominal_predication",
+      "target": true,
+      "reason": "원본의 99년은 두 병렬 명사 술어절 밖의 공통 NP-ADV이다. 마지막 계사형 명사 술어 억달러였다에 시간 부가어를 연결하며 빈 계사를 추가하지 않는다.",
+      "text": "99 년 미국의 온라인 소매는 360 억달러, 유럽은 35 억달러였다.",
+      "original_span": [
+        1,
+        2
+      ],
+      "original_category": "NP-ADV",
+      "dictionary_frame_status": "no_lexical_selector_applicable",
+      "dictionary": [],
+      "source_scope": {
+        "branch": "NP-ADV",
+        "branch_category": "NP",
+        "span": [
+          1,
+          2
+        ],
+        "function": "ADV",
+        "function_category": "NP-ADV",
+        "function_span": [
+          1,
+          2
+        ],
+        "parent": "S",
+        "parent_category": "S",
+        "parent_span": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "branch_is_preterminal": false,
+        "source_light_verb": false,
+        "unique_scope_head": true,
+        "own_overt_subject": false,
+        "contains_clause": false
+      },
+      "stdict_references": [
+        {
+          "query": "이다",
+          "status": "verified_entries",
+          "references": [
+            {
+              "word_no": 469854,
+              "headword": "이다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=469854&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 19437
+            },
+            {
+              "word_no": 469854,
+              "headword": "이다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=469854&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 51486
+            },
+            {
+              "word_no": 266206,
+              "headword": "이다 2",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=266206&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 249200
+            },
+            {
+              "word_no": 469673,
+              "headword": "이다 3",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=469673&searchKeywordTo=3",
+              "pos": "「조사」",
+              "sense_example_id": 358404
+            },
+            {
+              "word_no": 469673,
+              "headword": "이다 3",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=469673&searchKeywordTo=3",
+              "pos": "「조사」",
+              "sense_example_id": 1282602
+            },
+            {
+              "word_no": 469673,
+              "headword": "이다 3",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=469673&searchKeywordTo=3",
+              "pos": "「조사」",
+              "sense_example_id": 1282604
+            },
+            {
+              "word_no": 469673,
+              "headword": "이다 3",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=469673&searchKeywordTo=3",
+              "pos": "「조사」",
+              "sense_example_id": 1282605
+            },
+            {
+              "word_no": 469673,
+              "headword": "이다 3",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=469673&searchKeywordTo=3",
+              "pos": "「조사」",
+              "sense_example_id": 1282606
+            },
+            {
+              "word_no": 266469,
+              "headword": "이다 4",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=266469&searchKeywordTo=3",
+              "pos": "「조사」",
+              "sense_example_id": 249386
+            },
+            {
+              "word_no": 265959,
+              "headword": "-이다 5",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=265959&searchKeywordTo=3",
+              "pos": "「접사」",
+              "sense_example_id": 358405
+            }
+          ]
+        }
+      ],
+      "existing_PropBank": []
+    },
+    {
+      "source_sent_id": "316000.fid.utf8-s00033",
+      "sent_id": "penn-test-s564",
+      "split": "test",
+      "token_id": 22,
+      "form": "공연인",
+      "previous_head": 26,
+      "previous_head_form": "를",
+      "previous_deprel": "_",
+      "head": 24,
+      "head_form": "보이스",
+      "label": "acl",
+      "kind": "relative_nominal",
+      "target": true,
+      "reason": "원본 NP-OBJ 내부의 자선 공연인 관형 서술은 보이스를 한정한다. 분리된 목적격 조사 를이 아니라 실제 명사 핵 보이스에 연결한다. 조사와 인용부호의 기존 연결은 보존한다.",
+      "text": "밀스는 93 년 경찰 모터사이클에 치여 왼쪽 무릎밑 다리를 잘라내는 아픔을 겪으면서 장애인 돕는 일에 앞장섰는데 작년 장애인들을 위한 자선 공연인 '보이스'를 매카트니가 도와주면서 두사람의 관계가 발전했다.",
+      "original_span": [
+        19,
+        20,
+        21,
+        22
+      ],
+      "original_category": "S",
+      "dictionary_frame_status": "possible_frames_checked_source_scope_selected",
+      "dictionary": [
+        {
+          "lemma": "돕다",
+          "status": "entry_with_frames",
+          "entry_ids": [
+            "vv:돕다:1"
+          ],
+          "candidate_frame_ids": [
+            "vv:돕다:1.1.1.1",
+            "vv:돕다:1.1.2.1",
+            "vv:돕다:1.1.3.1"
+          ],
+          "example_frames": [
+            {
+              "frame_id": "vv:돕다:1.1.1.1",
+              "pattern": "X=N0-이 Y=N1-을 V",
+              "sem_class": "방향성행위"
+            },
+            {
+              "frame_id": "vv:돕다:1.1.2.1",
+              "pattern": "X=N0-이 Z=N2-와 서로 Y=N1-을 V",
+              "sem_class": "방향성행위"
+            }
+          ],
+          "sense_status": "candidate_not_uniquely_assigned"
+        }
+      ],
+      "source_scope": {
+        "branch": "S",
+        "branch_category": "S",
+        "span": [
+          19,
+          20,
+          21,
+          22
+        ],
+        "function": null,
+        "function_category": null,
+        "function_span": [],
+        "parent": "NP-OBJ-1",
+        "parent_category": "NP",
+        "parent_span": [
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26
+        ],
+        "branch_is_preterminal": false,
+        "source_light_verb": false,
+        "unique_scope_head": true,
+        "own_overt_subject": false,
+        "contains_clause": true
+      },
+      "stdict_references": [
+        {
+          "query": "돕다",
+          "status": "verified_entries",
+          "references": [
+            {
+              "word_no": 412091,
+              "headword": "돕다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=412091&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 517861
+            },
+            {
+              "word_no": 412091,
+              "headword": "돕다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=412091&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 521313
+            },
+            {
+              "word_no": 412091,
+              "headword": "돕다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=412091&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 522098
+            },
+            {
+              "word_no": 412091,
+              "headword": "돕다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=412091&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 522327
+            },
+            {
+              "word_no": 412091,
+              "headword": "돕다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=412091&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 522482
+            },
+            {
+              "word_no": 412091,
+              "headword": "돕다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=412091&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 529147
+            },
+            {
+              "word_no": 412091,
+              "headword": "돕다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=412091&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 529148
+            }
+          ]
+        }
+      ],
+      "existing_PropBank": [
+        {
+          "roleset": "wi-ha.01",
+          "label": "A0",
+          "argument_tokens": [
+            21,
+            22
+          ],
+          "lexical_predicate": 20
+        },
+        {
+          "roleset": "top.01",
+          "label": "A1",
+          "argument_tokens": [
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "lexical_predicate": 28
+        },
+        {
+          "roleset": "pal-ceon.01",
+          "label": "AM-INS",
+          "argument_tokens": [
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29
+          ],
+          "lexical_predicate": 32
+        }
+      ]
+    },
+    {
+      "source_sent_id": "309004.fid.utf8-s00003",
+      "sent_id": "penn-train-s1897",
+      "split": "train",
+      "token_id": 14,
+      "form": "회담부터",
+      "previous_head": 22,
+      "previous_head_form": "부상이",
+      "previous_deprel": "_",
+      "head": 18,
+      "head_form": "회담까지는",
+      "label": "nmod",
+      "kind": "range_expression",
+      "target": true,
+      "reason": "원본의 제1회 회담부터와 제6회 회담까지는은 하나의 시간 범위를 이룬다. 시작점 회담부터를 종점 회담까지는에 연결하고 원본의 관형절 시작된은 보존한다.",
+      "text": "양국 수교협상의 북한측 수석대표는 지난 91 년 1 월에 시작된 제 1 회 회담부터 제 6 회 회담까지는 전인철 당시 외무성 부상이, 이후 회담이 결렬된 92 년 11 월 제 8 차 회담까지는 리삼로(이삼로) 대사가 맡았었다.",
+      "original_span": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "original_category": "NP-ADV",
+      "dictionary_frame_status": "possible_frames_checked_source_scope_selected",
+      "dictionary": [
+        {
+          "lemma": "맡다",
+          "status": "entry_with_frames",
+          "entry_ids": [
+            "vv:맡다:1",
+            "vv:맡다:2"
+          ],
+          "candidate_frame_ids": [
+            "vv:맡다:1.1.1.1",
+            "vv:맡다:2.1.1.1",
+            "vv:맡다:2.1.2.1"
+          ],
+          "example_frames": [
+            {
+              "frame_id": "vv:맡다:1.1.1.1",
+              "pattern": "X=N0-이 Y=N1-을 V",
+              "sem_class": "결과행위"
+            },
+            {
+              "frame_id": "vv:맡다:2.1.1.1",
+              "pattern": "X=N0-이 Npr1-을 V",
+              "sem_class": "결과행위"
+            }
+          ],
+          "sense_status": "candidate_not_uniquely_assigned"
+        }
+      ],
+      "source_scope": {
+        "branch": "NP-ADV",
+        "branch_category": "NP",
+        "span": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "function": "ADV",
+        "function_category": "NP-ADV",
+        "function_span": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "parent": "S",
+        "parent_category": "S",
+        "parent_span": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+        ],
+        "branch_is_preterminal": false,
+        "source_light_verb": false,
+        "unique_scope_head": true,
+        "own_overt_subject": false,
+        "contains_clause": false
+      },
+      "stdict_references": [
+        {
+          "query": "맡다",
+          "status": "verified_entries",
+          "references": [
+            {
+              "word_no": 423947,
+              "headword": "맡다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=423947&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 29905
+            },
+            {
+              "word_no": 423947,
+              "headword": "맡다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=423947&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 60853
+            },
+            {
+              "word_no": 423947,
+              "headword": "맡다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=423947&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 68760
+            },
+            {
+              "word_no": 423947,
+              "headword": "맡다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=423947&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 70975
+            },
+            {
+              "word_no": 423947,
+              "headword": "맡다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=423947&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 30586
+            },
+            {
+              "word_no": 423947,
+              "headword": "맡다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=423947&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 62614
+            },
+            {
+              "word_no": 111789,
+              "headword": "맡다 2",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=111789&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 5792
+            },
+            {
+              "word_no": 111789,
+              "headword": "맡다 2",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=111789&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 40296
+            }
+          ]
+        }
+      ],
+      "existing_PropBank": [
+        {
+          "roleset": "si-cak.01",
+          "label": "A1",
+          "argument_tokens": [
+            11,
+            12,
+            13,
+            14
+          ],
+          "lexical_predicate": 10
+        }
+      ]
+    },
+    {
+      "source_sent_id": "316009.fid.utf8-s00001",
+      "sent_id": "penn-dev-s263",
+      "split": "dev",
+      "token_id": 20,
+      "form": "나이스",
+      "previous_head": 21,
+      "previous_head_form": "전",
+      "previous_deprel": "_",
+      "head": 28,
+      "head_form": "태평양국장이",
+      "label": "flat",
+      "kind": "name_scope",
+      "target": true,
+      "reason": "원본 NP-SBJ의 휴버트 나이스는 한 인명이고 전 IMF 아시아·태평양국장은 그 직함이다. 인명을 관형사 전에 붙이지 않고 현재 직함 핵 태평양국장이에 flat으로 연결한다.",
+      "text": "한국을 비롯해 금융 위기를 겪은 아시아 5 개국은 올해 확고한 경제 회복세를 보이며 내년에도 그 추세가 유지될 것이라고 휴버트 나이스 전 국제통화기금(IMF) 아시아, 태평양국장이 16 일 전망했다.",
+      "original_span": [
+        20
+      ],
+      "original_category": "@25",
+      "dictionary_frame_status": "possible_frames_checked_source_scope_selected",
+      "dictionary": [
+        {
+          "lemma": "전망하다",
+          "status": "entry_with_frames",
+          "entry_ids": [
+            "vv:전망하다:1"
+          ],
+          "candidate_frame_ids": [
+            "vv:전망하다:1.1.1.1",
+            "vv:전망하다:1.1.2.1"
+          ],
+          "example_frames": [
+            {
+              "frame_id": "vv:전망하다:1.1.1.1",
+              "pattern": "X=N0-이 Y=N1-을 ADV V",
+              "sem_class": "결과행위"
+            },
+            {
+              "frame_id": "vv:전망하다:1.1.2.1",
+              "pattern": "X=N0-이 Y=S1-다고 V",
+              "sem_class": "결과행위"
+            }
+          ],
+          "sense_status": "candidate_not_uniquely_assigned"
+        }
+      ],
+      "source_scope": {
+        "branch": "@25",
+        "branch_category": "@25",
+        "span": [
+          20
+        ],
+        "function": null,
+        "function_category": null,
+        "function_span": [],
+        "parent": "NP-SBJ",
+        "parent_category": "NP",
+        "parent_span": [
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28
+        ],
+        "branch_is_preterminal": false,
+        "source_light_verb": false,
+        "unique_scope_head": true,
+        "own_overt_subject": false,
+        "contains_clause": false
+      },
+      "stdict_references": [
+        {
+          "query": "전",
+          "status": "verified_entries",
+          "references": [
+            {
+              "word_no": 286769,
+              "headword": "전 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=286769&searchKeywordTo=3",
+              "pos": "「명사」",
+              "sense_example_id": 580568
+            },
+            {
+              "word_no": 286770,
+              "headword": "전 2",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=286770&searchKeywordTo=3",
+              "pos": "[Ⅰ] 「명사」",
+              "sense_example_id": null
+            },
+            {
+              "word_no": 286770,
+              "headword": "전 2",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=286770&searchKeywordTo=3",
+              "pos": "[Ⅱ] 「의존 명사」",
+              "sense_example_id": 264089
+            },
+            {
+              "word_no": 286772,
+              "headword": "전 3",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=286772&searchKeywordTo=3",
+              "pos": "「명사」",
+              "sense_example_id": null
+            },
+            {
+              "word_no": 286773,
+              "headword": "전 4",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=286773&searchKeywordTo=3",
+              "pos": "「명사」",
+              "sense_example_id": null
+            },
+            {
+              "word_no": 477633,
+              "headword": "전 5",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=477633&searchKeywordTo=3",
+              "pos": "「명사」",
+              "sense_example_id": null
+            },
+            {
+              "word_no": 477634,
+              "headword": "전 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=477634&searchKeywordTo=3",
+              "pos": "「관형사」",
+              "sense_example_id": 264092
+            },
+            {
+              "word_no": 477812,
+              "headword": "전 7",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=477812&searchKeywordTo=3",
+              "pos": "[Ⅰ] 「명사」",
+              "sense_example_id": 2525
+            },
+            {
+              "word_no": 477812,
+              "headword": "전 7",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=477812&searchKeywordTo=3",
+              "pos": "[Ⅰ] 「명사」",
+              "sense_example_id": 31710
+            },
+            {
+              "word_no": 477812,
+              "headword": "전 7",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=477812&searchKeywordTo=3",
+              "pos": "[Ⅰ] 「명사」",
+              "sense_example_id": 62556
+            },
+            {
+              "word_no": 477812,
+              "headword": "전 7",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=477812&searchKeywordTo=3",
+              "pos": "[Ⅱ] 「관형사」",
+              "sense_example_id": 2600
+            },
+            {
+              "word_no": 477812,
+              "headword": "전 7",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=477812&searchKeywordTo=3",
+              "pos": "[Ⅱ] 「관형사」",
+              "sense_example_id": 31719
+            },
+            {
+              "word_no": 286774,
+              "headword": "전 8",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=286774&searchKeywordTo=3",
+              "pos": "「명사」",
+              "sense_example_id": 264093
+            },
+            {
+              "word_no": 286775,
+              "headword": "전 9",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=286775&searchKeywordTo=3",
+              "pos": "「명사」",
+              "sense_example_id": null
+            },
+            {
+              "word_no": 286775,
+              "headword": "전 9",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=286775&searchKeywordTo=3",
+              "pos": "「명사」",
+              "sense_example_id": null
+            },
+            {
+              "word_no": 286786,
+              "headword": "전 10",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=286786&searchKeywordTo=3",
+              "pos": "「명사」",
+              "sense_example_id": null
+            },
+            {
+              "word_no": 286786,
+              "headword": "전 10",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=286786&searchKeywordTo=3",
+              "pos": "「명사」",
+              "sense_example_id": null
+            }
+          ]
+        },
+        {
+          "query": "전망하다",
+          "status": "verified_entries",
+          "references": [
+            {
+              "word_no": 296412,
+              "headword": "전망-하다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=296412&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": null
+            },
+            {
+              "word_no": 296424,
+              "headword": "전망-하다 2",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=296424&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 21050
+            },
+            {
+              "word_no": 296424,
+              "headword": "전망-하다 2",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=296424&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 53536
+            },
+            {
+              "word_no": 474937,
+              "headword": "전망-하다 3",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=474937&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 360385
+            }
+          ]
+        }
+      ],
+      "existing_PropBank": [
+        {
+          "roleset": "ceon-mang.01",
+          "label": "A0",
+          "argument_tokens": [
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28
+          ],
+          "lexical_predicate": 31
+        }
+      ]
+    },
+    {
+      "source_sent_id": "320005.fid.utf8-s00040",
+      "sent_id": "penn-train-s3725",
+      "split": "train",
+      "token_id": 11,
+      "form": "정부",
+      "previous_head": 15,
+      "previous_head_form": "정치체제에",
+      "previous_deprel": "_",
+      "head": 4,
+      "head_form": "정부를",
+      "label": "orphan",
+      "kind": "gapping_preserved_source",
+      "target": true,
+      "reason": "사용자가 확정한 원본 보존 문장이다. 원본 첫 S에는 정부를과 정부로가 남고 보다에 대응하는 VV가 비어 있다. 명시된 목적어 정부를을 대표로 승격하고 명사 서술 보충어 정부를 orphan으로 연결한다. 원본 범주·기능·계층과 빈 노드 비추가를 유지한다.",
+      "text": "그는 북한의 현 정부를 \"구세대와 신세대 지도자들의 조화가 잘된 정부\"로, 정치체제에 대해서는 \"내용적으로는 1 인 독재체제이나 구조상으로는 집단지도 또는 집체적 지도정치로 볼 수 있다\"고 말했다.",
+      "original_span": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "original_category": "NP-COMP",
+      "dictionary_frame_status": "possible_frames_checked_source_scope_selected",
+      "dictionary": [
+        {
+          "lemma": "말하다",
+          "status": "entry_with_frames",
+          "entry_ids": [
+            "vv:말하다:1"
+          ],
+          "candidate_frame_ids": [
+            "vv:말하다:1.1.1.1",
+            "vv:말하다:1.1.2.1",
+            "vv:말하다:1.2.1.1",
+            "vv:말하다:1.3.1.1",
+            "vv:말하다:1.4.1.1",
+            "vv:말하다:1.5.1.1",
+            "vv:말하다:1.6.1.1",
+            "vv:말하다:1.7.1.1"
+          ],
+          "example_frames": [
+            {
+              "frame_id": "vv:말하다:1.1.1.1",
+              "pattern": "X=N0-이 Z=N2-에게 Y=N1-을|에대해 V",
+              "sem_class": "이야기"
+            },
+            {
+              "frame_id": "vv:말하다:1.1.2.1",
+              "pattern": "X=N0-이 Z=N2-에게 Y=S1-고 V",
+              "sem_class": "이야기"
+            }
+          ],
+          "sense_status": "candidate_not_uniquely_assigned"
+        }
+      ],
+      "source_scope": {
+        "branch": "NP-COMP",
+        "branch_category": "NP",
+        "span": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "function": "COMP",
+        "function_category": "NP-COMP",
+        "function_span": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "parent": "VP",
+        "parent_category": "VP",
+        "parent_span": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "branch_is_preterminal": false,
+        "source_light_verb": false,
+        "unique_scope_head": true,
+        "own_overt_subject": false,
+        "contains_clause": false
+      },
+      "stdict_references": [
+        {
+          "query": "말하다",
+          "status": "verified_entries",
+          "references": [
+            {
+              "word_no": 109565,
+              "headword": "말-하다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=109565&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 444210
+            },
+            {
+              "word_no": 109565,
+              "headword": "말-하다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=109565&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 447691
+            },
+            {
+              "word_no": 109565,
+              "headword": "말-하다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=109565&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 448601
+            },
+            {
+              "word_no": 109565,
+              "headword": "말-하다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=109565&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 448859
+            },
+            {
+              "word_no": 109565,
+              "headword": "말-하다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=109565&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 457179
+            },
+            {
+              "word_no": 109565,
+              "headword": "말-하다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=109565&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 457180
+            },
+            {
+              "word_no": 109565,
+              "headword": "말-하다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=109565&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 457181
+            },
+            {
+              "word_no": 109565,
+              "headword": "말-하다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=109565&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 457182
+            }
+          ]
+        }
+      ],
+      "existing_PropBank": [
+        {
+          "roleset": "tae-ha.01",
+          "label": "AM-PRD",
+          "argument_tokens": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "lexical_predicate": 16
+        },
+        {
+          "roleset": "mal-ha.01",
+          "label": "A1",
+          "argument_tokens": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
+          ],
+          "lexical_predicate": 32
+        }
+      ]
+    },
+    {
+      "source_sent_id": "320008.fid.utf8-s00048",
+      "sent_id": "penn-train-s3861",
+      "split": "train",
+      "token_id": 15,
+      "form": "꾸몄다면서",
+      "previous_head": 29,
+      "previous_head_form": "라고",
+      "previous_deprel": "_",
+      "head": 29,
+      "head_form": "라고",
+      "label": "conj",
+      "kind": "reported_coordination",
+      "target": true,
+      "reason": "원본 S-COMP는 꾸몄다면서 S와 뒤 직접 인용 S를 병렬 내용으로 묶는다. 현재 라고는 마지막 인용 구성의 대표 핵이므로 HEAD를 유지하고 conj를 부착한다. 첫 S를 라고 자신의 내용 보충부 ccomp로 처리하지 않는다.",
+      "text": "쿠레쉬 수석 검사는 샤리프 전 총리가 이슬라마마바드에 있는 총리 관저에서 다른 피고인들과 함께 음모를 꾸몄다면서 \"피고인들이 모의 당시 현장에 있었음이 입증됐으며 범죄 실행에 전적으로 연루된 상태\"라고 말했다.",
+      "original_span": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "original_category": "S",
+      "dictionary_frame_status": "possible_frames_checked_source_scope_selected",
+      "dictionary": [
+        {
+          "lemma": "꾸미다",
+          "status": "entry_with_frames",
+          "entry_ids": [
+            "vv:꾸미다:1"
+          ],
+          "candidate_frame_ids": [
+            "vv:꾸미다:1.1.1.1",
+            "vv:꾸미다:1.2.1.1",
+            "vv:꾸미다:1.3.1.1",
+            "vv:꾸미다:1.3.2.1",
+            "vv:꾸미다:1.4.1.1",
+            "vv:꾸미다:1.5.1.1",
+            "vv:꾸미다:1.6.1.1",
+            "vv:꾸미다:1.7.1.1"
+          ],
+          "example_frames": [
+            {
+              "frame_id": "vv:꾸미다:1.1.1.1",
+              "pattern": "X=N0-이 Y=N1-을 ADV V",
+              "sem_class": "단독행위"
+            },
+            {
+              "frame_id": "vv:꾸미다:1.2.1.1",
+              "pattern": "X=N0-이 Z=N2-에|에서 Y=N1-을 V",
+              "sem_class": "창조행위"
+            }
+          ],
+          "sense_status": "candidate_not_uniquely_assigned"
+        },
+        {
+          "lemma": "말하다",
+          "status": "entry_with_frames",
+          "entry_ids": [
+            "vv:말하다:1"
+          ],
+          "candidate_frame_ids": [
+            "vv:말하다:1.1.1.1",
+            "vv:말하다:1.1.2.1",
+            "vv:말하다:1.2.1.1",
+            "vv:말하다:1.3.1.1",
+            "vv:말하다:1.4.1.1",
+            "vv:말하다:1.5.1.1",
+            "vv:말하다:1.6.1.1",
+            "vv:말하다:1.7.1.1"
+          ],
+          "example_frames": [
+            {
+              "frame_id": "vv:말하다:1.1.1.1",
+              "pattern": "X=N0-이 Z=N2-에게 Y=N1-을|에대해 V",
+              "sem_class": "이야기"
+            },
+            {
+              "frame_id": "vv:말하다:1.1.2.1",
+              "pattern": "X=N0-이 Z=N2-에게 Y=S1-고 V",
+              "sem_class": "이야기"
+            }
+          ],
+          "sense_status": "candidate_not_uniquely_assigned"
+        }
+      ],
+      "source_scope": {
+        "branch": "S",
+        "branch_category": "S",
+        "span": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "function": null,
+        "function_category": null,
+        "function_span": [],
+        "parent": "S-COMP",
+        "parent_category": "S",
+        "parent_span": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29
+        ],
+        "branch_is_preterminal": false,
+        "source_light_verb": false,
+        "unique_scope_head": true,
+        "own_overt_subject": true,
+        "contains_clause": true
+      },
+      "stdict_references": [
+        {
+          "query": "꾸미다",
+          "status": "verified_entries",
+          "references": [
+            {
+              "word_no": 406788,
+              "headword": "꾸미다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=406788&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 8381
+            },
+            {
+              "word_no": 406788,
+              "headword": "꾸미다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=406788&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 35976
+            },
+            {
+              "word_no": 406788,
+              "headword": "꾸미다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=406788&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 63213
+            },
+            {
+              "word_no": 406788,
+              "headword": "꾸미다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=406788&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 69249
+            },
+            {
+              "word_no": 406788,
+              "headword": "꾸미다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=406788&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 71639
+            },
+            {
+              "word_no": 406788,
+              "headword": "꾸미다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=406788&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 72399
+            },
+            {
+              "word_no": 406788,
+              "headword": "꾸미다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=406788&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 72374
+            }
+          ]
+        },
+        {
+          "query": "말하다",
+          "status": "verified_entries",
+          "references": [
+            {
+              "word_no": 109565,
+              "headword": "말-하다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=109565&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 444210
+            },
+            {
+              "word_no": 109565,
+              "headword": "말-하다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=109565&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 447691
+            },
+            {
+              "word_no": 109565,
+              "headword": "말-하다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=109565&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 448601
+            },
+            {
+              "word_no": 109565,
+              "headword": "말-하다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=109565&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 448859
+            },
+            {
+              "word_no": 109565,
+              "headword": "말-하다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=109565&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 457179
+            },
+            {
+              "word_no": 109565,
+              "headword": "말-하다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=109565&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 457180
+            },
+            {
+              "word_no": 109565,
+              "headword": "말-하다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=109565&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 457181
+            },
+            {
+              "word_no": 109565,
+              "headword": "말-하다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=109565&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 457182
+            }
+          ]
+        }
+      ],
+      "existing_PropBank": [
+        {
+          "roleset": "kku-mi.01",
+          "label": "A0",
+          "argument_tokens": [
+            4,
+            5,
+            6
+          ],
+          "lexical_predicate": 15
+        },
+        {
+          "roleset": "kku-mi.01",
+          "label": "AM-LOC",
+          "argument_tokens": [
+            7,
+            8,
+            9,
+            10
+          ],
+          "lexical_predicate": 15
+        },
+        {
+          "roleset": "kku-mi.01",
+          "label": "AM-INS",
+          "argument_tokens": [
+            11,
+            12,
+            13
+          ],
+          "lexical_predicate": 15
+        }
+      ]
+    },
+    {
+      "source_sent_id": "316009.fid.utf8-s00014",
+      "sent_id": "penn-dev-s276",
+      "split": "dev",
+      "token_id": 27,
+      "form": "관련",
+      "previous_head": 28,
+      "previous_head_form": "제품을",
+      "previous_deprel": "_",
+      "head": 30,
+      "head_form": "전시한다",
+      "label": "advcl",
+      "kind": "adverbial_clause",
+      "target": true,
+      "reason": "관련 제품이라는 명사 결합 독법도 가능하지만 Penn 원본은 관련을 VV의 핵으로, 수정 PropBank는 제시하다·전시하다의 AM-ADV/AM-PRD로 분석한다. 두 사전의 관련하다 용법을 확인하고 원본의 해결책과 관련 서술 독법을 채택해 마지막 전시한다에 연결한다.",
+      "text": "이와 함께 세계 수자원 박람회도 개최돼 유엔 산하 기관, 펀드 매니저, 비정부 기구(NGO), 다국적 기업이 제각기 수자원 문제에 대한 해결책과 관련 제품을 제시하고 전시한다.",
+      "original_span": [
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "original_category": "S",
+      "dictionary_frame_status": "possible_frames_checked_source_scope_selected",
+      "dictionary": [
+        {
+          "lemma": "관련하다",
+          "status": "entry_with_frames",
+          "entry_ids": [
+            "vv:관련하다:1"
+          ],
+          "candidate_frame_ids": [
+            "vv:관련하다:1.1.1.1",
+            "vv:관련하다:1.1.2.1"
+          ],
+          "example_frames": [
+            {
+              "frame_id": "vv:관련하다:1.1.1.1",
+              "pattern": "X=N0-이 Y=N1-에 V",
+              "sem_class": "관계속성값"
+            },
+            {
+              "frame_id": "vv:관련하다:1.1.2.1",
+              "pattern": "X=N0-이 Y=N1-와 V",
+              "sem_class": "관계속성값"
+            }
+          ],
+          "sense_status": "candidate_not_uniquely_assigned"
+        },
+        {
+          "lemma": "전시하다",
+          "status": "entry_with_frames",
+          "entry_ids": [
+            "vv:전시하다:1"
+          ],
+          "candidate_frame_ids": [
+            "vv:전시하다:1.1.1.1",
+            "vv:전시하다:1.2.1.1"
+          ],
+          "example_frames": [
+            {
+              "frame_id": "vv:전시하다:1.1.1.1",
+              "pattern": "X=N0-이 Z=N2-에 Y=N1-을 V",
+              "sem_class": "결과행위"
+            },
+            {
+              "frame_id": "vv:전시하다:1.2.1.1",
+              "pattern": "X=N0-이 Y=N1-을 V",
+              "sem_class": "결과행위"
+            }
+          ],
+          "sense_status": "candidate_not_uniquely_assigned"
+        }
+      ],
+      "source_scope": {
+        "branch": "S",
+        "branch_category": "S",
+        "span": [
+          23,
+          24,
+          25,
+          26,
+          27
+        ],
+        "function": null,
+        "function_category": null,
+        "function_span": [],
+        "parent": "VP",
+        "parent_category": "VP",
+        "parent_span": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "branch_is_preterminal": false,
+        "source_light_verb": false,
+        "unique_scope_head": true,
+        "own_overt_subject": false,
+        "contains_clause": true
+      },
+      "stdict_references": [
+        {
+          "query": "관련하다",
+          "status": "verified_entries",
+          "references": [
+            {
+              "word_no": 27126,
+              "headword": "관련-하다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=27126&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 94866
+            }
+          ]
+        },
+        {
+          "query": "전시하다",
+          "status": "verified_entries",
+          "references": [
+            {
+              "word_no": 476900,
+              "headword": "전시-하다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=476900&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 406191
+            },
+            {
+              "word_no": 476900,
+              "headword": "전시-하다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=476900&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": 409839
+            },
+            {
+              "word_no": 289024,
+              "headword": "전시-하다 2",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=289024&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": null
+            },
+            {
+              "word_no": 288148,
+              "headword": "전시-하다 3",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=288148&searchKeywordTo=3",
+              "pos": "「동사」",
+              "sense_example_id": null
+            }
+          ]
+        }
+      ],
+      "existing_PropBank": [
+        {
+          "roleset": "ce-si.01",
+          "label": "AM-ADV",
+          "argument_tokens": [
+            23,
+            24,
+            25,
+            26,
+            27
+          ],
+          "lexical_predicate": 29
+        },
+        {
+          "roleset": "ceon-si.01",
+          "label": "AM-DIS",
+          "argument_tokens": [
+            1,
+            2
+          ],
+          "lexical_predicate": 30
+        },
+        {
+          "roleset": "ceon-si.01",
+          "label": "AM-DIS",
+          "argument_tokens": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "lexical_predicate": 30
+        }
+      ]
+    }
+  ],
+  "validation": {
+    "passed": true,
+    "targets": 113,
+    "newly_attached": 113,
+    "remaining": 0,
+    "current_unassigned": 0,
+    "companion_repairs": 34,
+    "target_HEAD_changes": 99,
+    "companion_HEAD_changes": 30,
+    "counts": {
+      "files": 112,
+      "sentences": 5010,
+      "tokens": 132041
+    },
+    "all_graphs_single_root_acyclic": true,
+    "two_layers_share_current_HEADs": true,
+    "original_10_fields_and_non_target_annotations_preserved": true,
+    "pre_stage_corpus_and_token_records_exactly_reconstructed": true,
+    "current_labels_match_all_token_records": true,
+    "all_147_dictionary_links_match_final_decisions": true,
+    "existing_PropBank_roles_and_constituency_preserved": true,
+    "protected_original_Penn_analyses_preserved": true,
+    "new_empty_nodes": 0,
+    "new_PropBank_roles": 0,
+    "current_original_to_revised_HEAD_differences": 14015,
+    "current_changed_sentences": 3541
+  },
+  "stage": "authorized_HEAD_and_DEPREL_repairs_after_frozen_HEAD_adjudication"
+}

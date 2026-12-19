@@ -84,11 +84,15 @@ TYPES = [
     ('graph-self', 'graph', '자기 지배 해소', '토큰이 자기 자신을 HEAD로 삼은 연결을 원본 구구조가 지지하는 외부 핵으로 바꿉니다.', None),
     ('graph-cycle', 'graph', '순환 해소', '원래 연결의 순환을 끊되, 원본의 명사화절·수식절·명사구 내부 구조가 지지하는 범위를 유지합니다.', None),
 ]
+REVIEWED_TYPE_NAMES = {'adverbial_clause': '부가절의 지배 범위', 'oblique_scope': '명사형 부가어의 지배 범위', 'coordination': '대등·상관접속', 'gapping': '원본의 술어 생략', 'nominal_predication': '실제 명사 술어', 'relative_nominal': '관형절과 명사 핵', 'range_expression': '범위 표현', 'name_scope': '인명·직함·약칭', 'gapping_preserved_source': '원본 보존 생략절', 'reported_coordination': '인용 내용의 병렬'}
+GROUPS.append(('source-review', '사전·원본에 따른 연결 재판정', '직전 미부착 사례의 HEAD와 필요한 동반 연결을 사전·Penn 원본·기존 의미역으로 판정합니다.'))
+TYPES += [('reviewed-'+kind, 'source-review', name, '사전과 원본의 실제 범위에 따른 HEAD 판정입니다. 전체 기준과 근거는 마지막 113건의 재판정 문서에 기록합니다.', None) for kind,name in REVIEWED_TYPE_NAMES.items()]
 TYPE_BY_ID = {t[0]: t for t in TYPES}
 
 
 def classify(edit):
     b = edit['basis']; rule = b['rule']
+    if rule == 'source_reviewed_head_and_deprel_repair': return 'reviewed-'+b['kind']
     if rule == 'enumeration_comma_following_conjunct': return 'comma-enumeration'
     if rule == 'auxiliary_internal_edge': return 'aux-internal'
     if rule == 'auxiliary_external_edge': return 'aux-external'
@@ -283,13 +287,14 @@ def main(result, out):
     by_type = collections.defaultdict(list); by_sentence = collections.defaultdict(list)
     for e in edits:
         by_type[classify(e)].append(e); by_sentence[e['sent_id']].append(e)
-    assert set(by_type)==set(TYPE_BY_ID)
+    assert set(by_type)<=set(TYPE_BY_ID)
     asset = out/'assets/changes'; asset.mkdir(parents=True,exist_ok=True)
     for p in asset.glob('*.svg'): p.unlink()
     db = sqlite3.connect('file:'+str(result/'sejong-valency-with-penn-dependency-examples.sqlite')+'?mode=ro',uri=True)
     cases = []; subtype_reports = []
     for tid,gid,label,description,preferred in TYPES:
         pool = sorted(by_type[tid],key=lambda e:(len(sentences[e['sent_id']][1]),e['sent_id'],e['token_id']))
+        if not pool: continue
         seed = next((e for e in pool if e['sent_id']==preferred),pool[0])
         selected = [case_for(seed,tid,sentences,by_sentence,db)]
         if tid=='quote-name':
@@ -338,6 +343,8 @@ def main(result, out):
         rr=json.loads((out/'reports/residual-rejudgment.json').read_text())
         residual_section='<section><h2>남은 DEPREL 재판정</h2><p>남은 3,773건을 두 사전·Penn 원본·수정 PropBank와 대조해 '+f'{rr["supported"]:,}'+'건에 표지를 부착했습니다. 현재 HEAD는 모두 보존했고 '+str(rr['remaining'])+'건은 원본 범위와 함께 미부착 사유를 기록했습니다.</p><p><a href="RESIDUAL_DEPREL_REJUDGMENT.md">재판정 문서</a> · <a href="new-ud-guidelines.html">판정 기준과 남은 항목</a></p></section>'
     new_guide_section = '<section><h2>새로운 UD 가이드라인</h2><p>앞으로 새로 정의하거나 기존 한국어 UD 지침에서 구분하지 못해 제시하는 내용을 모으는 문서입니다. 채택한 HEAD 기준, 현재 DEPREL 판정, 미적용 제안과 미정 항목을 구별합니다.</p><p><a href="new-ud-guidelines.html">가이드라인과 현재 미부착 항목</a> · <a href="NEW_UD_GUIDELINES.md">GitHub 문서</a></p></section>' if (out/'reports/new-ud-guidelines.json').exists() else ''
+    if (out/'reports/open-head-rejudgment.json').exists():
+        residual_section='<section><h2>HEAD·DEPREL 최종 판정</h2><p>마지막 113건 모두에 관계표지를 부착하여 현재 미부착은 0건입니다. 대상 HEAD 99건과 필요한 동반 HEAD 30건을 수정했습니다. 원래 10열·형태·품사·기존 의미역은 보존했습니다.</p><p><a href="OPEN_HEAD_DEPREL_REJUDGMENT.md">유형별 판정과 실제 근거</a> · <a href="new-ud-guidelines.html">새로운 UD 가이드라인</a></p></section>'
     page(out,'index.html','Penn Korean HEAD 변경',lead+intro+counting+overview_table+proposal_section+quote_section+residual_section+new_guide_section+'<section><h2>공개 UD 지침과 현재 HEAD 기준</h2><p>보조용언·대등접속·인용 표지의 핵 방향 차이와 열거 쉼표의 UD 기준 일치를 실제 Penn 예문과 논거로 설명합니다. 지침의 기본 정의와의 차이, 수록 예문과의 차이, 일치하는 기준을 구별합니다.</p><p><a href="guideline-comparison.html">공개 UD 지침과의 비교 웹 문서</a> · <a href="GUIDELINE_COMPARISON.md">비교 GitHub 문서</a></p></section><section><h2>펜 한국어 관계표지 부착</h2><p>확정 HEAD를 유지하면서 세종사전·수정 PropBank·원본 및 통합 구구조로 관계표지를 검토했습니다. 부착 가능한 제안과 문맥 검토, 표기 원칙이 필요한 간선을 구별합니다.</p><p><a href="deprel-assessment.html">관계표지 분류와 실제 예문</a> · <a href="DEPREL_ASSESSMENT.md">GitHub 문서</a> · <a href="deprel-reassessment.html">초기 재판정 결과</a> · <a href="auxiliary-rejudgment.html">보조용언 최신 재판정</a></p></section><p class="button-row"><a class="button" href="changes.html">유형별 설명과 실제 예문</a><a href="HEAD_CHANGES.md">GitHub Markdown 문서</a></p><section><h2>자료의 범위</h2><p>112개 원래 파일을 유지합니다. 통합 Penn에 대응하는 4,990문장과 추가 보존 20문장을 구분하며, 분할은 문장 헤더에 기록합니다.</p><h2>검증</h2><p>모든 변경 토큰을 실제 7열·11열과 대조하고, 원본 주석 보존·단일 루트·순환 부재·문장부호 범위를 확인했습니다.</p><p><a href="reports/head-change-summary.json">유형별 집계 JSON</a> · <a href="reports/validation.json">전체 검증 JSON</a> · <a href="INPUTS.md">입력·출력 형식과 재현</a></p></section>')
     html_doc='<div class="hero"><h1>HEAD 변경 유형과 실제 예문</h1><p>표와 그림은 최종 자료에서 실제 HEAD가 바뀐 토큰을 보여줍니다.</p></div>'+counting+overview_table
     html_doc+='<p class="reading">화살표는 <strong>핵 → 의존소</strong>입니다. 그림은 변경 간선과 필요한 토큰을 발췌합니다. ⋯은 생략한 토큰 구간이며 정수 번호는 원본 그대로입니다. 사전 문형은 가능한 후보로 제시하며 특정 어의의 확정과 구별합니다.</p>'
@@ -388,6 +395,10 @@ def main(result, out):
         rr=json.loads((out/'reports/residual-rejudgment.json').read_text());where=readme.index('## 재현')
         readme[where:where]=['남은 DEPREL 3,773건을 두 사전·Penn 원본·수정 PropBank와 대조해 '+f'{rr["supported"]:,}'+'건에 표지를 부착했습니다. 미부착 '+str(rr['remaining'])+'건은 현재 HEAD와 원본 범위의 대응 사유를 보존했습니다. [유형별 판정과 대표 예문](RESIDUAL_DEPREL_REJUDGMENT.md) · [집계와 검증](reports/residual-rejudgment.json)','']
         readme=[x.replace('현재 이 집합의 부착은 2,783건이며 한 어절 내부 171건과 추가 판정 14건은 남아 있습니다.', '후속 사전·원본 재판정으로 나머지 185건도 부착하여 현재 이 집합 2,968건의 미부착은 0입니다.') for x in readme]
+    if (out/'reports/open-head-rejudgment.json').exists():
+        where=readme.index('## 재현')
+        readme[where:where]=['## 마지막 미부착의 HEAD·DEPREL 판정','', '남은 113건 모두에 부착하여 현재 미부착은 **0건**입니다. 대상 HEAD 99건과 동반 HEAD 30건을 수정했고 동반 표지 판정까지 147건을 기록했습니다. 원래 10열·토큰·품사·기존 의미역은 보존했습니다. [전체 판정과 대표 예문](OPEN_HEAD_DEPREL_REJUDGMENT.md) · [집계와 검증](reports/open-head-rejudgment.json) · [새로운 UD 가이드라인](NEW_UD_GUIDELINES.md)','']
+        readme=[x.replace('원래 11열을 보존하고 12열 DEPREL_PROPOSED에 제안 표지 또는 미확정 표시를 둡니다.', '원래 10열을 보존하고 현재 HEAD는 11열, 해당 관계표지는 12열 DEPREL_PROPOSED에 기록합니다.').replace('확정 HEAD를 유지한 ', '현재 HEAD에 대한 ').replace('미부착 113건은 현재 HEAD와 원본 범위의 대응 사유를 보존했습니다.', '앞선 단계에서 보류한 113건도 후속 HEAD 재판정으로 모두 처리했습니다.') for x in readme]
     (out/'README.md').write_text(markdown_document_links('\n'.join(readme)))
     if (out/'INPUTS.md').exists():
         inputs=out/'INPUTS.md'

@@ -8,8 +8,8 @@
     "harmonised": 4990,
     "harmonised_tokens": 131402,
     "split_test": 685,
-    "changed_heads": 13893,
-    "changed_sentences": 3517,
+    "changed_heads": 14015,
+    "changed_sentences": 3541,
     "paired_marks": 3084,
     "split_train": 3877,
     "original_graph_error_sentences": 18,
@@ -78,5 +78,33 @@
       "changed_heads_from_original": 13893
     },
     "proof": "Previous full source/dictionary audits plus exact reconstruction of both pre-revision corpora and all pre-revision decision records; current graph and layer checks."
-  }
+  },
+  "open_head_rejudgment": {
+    "passed": true,
+    "targets": 113,
+    "newly_attached": 113,
+    "remaining": 0,
+    "current_unassigned": 0,
+    "companion_repairs": 34,
+    "target_HEAD_changes": 99,
+    "companion_HEAD_changes": 30,
+    "counts": {
+      "files": 112,
+      "sentences": 5010,
+      "tokens": 132041
+    },
+    "all_graphs_single_root_acyclic": true,
+    "two_layers_share_current_HEADs": true,
+    "original_10_fields_and_non_target_annotations_preserved": true,
+    "pre_stage_corpus_and_token_records_exactly_reconstructed": true,
+    "current_labels_match_all_token_records": true,
+    "all_147_dictionary_links_match_final_decisions": true,
+    "existing_PropBank_roles_and_constituency_preserved": true,
+    "protected_original_Penn_analyses_preserved": true,
+    "new_empty_nodes": 0,
+    "new_PropBank_roles": 0,
+    "current_original_to_revised_HEAD_differences": 14015,
+    "current_changed_sentences": 3541
+  },
+  "legacy_checks_stage": "Earlier scope-specific checks are retained as stage witnesses; open_head_rejudgment is the current full-corpus repair validation."
 }

@@ -83,7 +83,7 @@ STATIC = [
         "문장 종결부호는 해당 절의 최종 유한 핵에 연결한다. 본용언 뒤에 보조용언이 오는 경우 그 보조용언을 확인한다. 맡아_5 왔다_6 ._7에서는 HEAD(7)=6이며 왔다_6 → ._7이다. 본용언의 논항까지 함께 이동하는 규칙은 아니다.",
         "절 인용의 짝 따옴표는 같은 내부 마지막 술어에 연결한다. 구구조에서 짝 부호가 같은 부모 아래에 있는지와 의존구조에서 같은 내부 핵에 붙는지를 각각 확인한다. 부분 인용도 실제 범위를 따지며 단순히 가장 가까운 용언에 붙이지 않는다.",
         "열거·대등접속을 구분하는 쉼표는 UD의 punct 원칙에 따라 뒤 접속항의 현재 핵에 연결한다. 재무, 공보장관은에서는 HEAD(쉼표_4)=공보장관은_5이며 이전의 재무_3 부착을 대체한다. 마지막 접속항 대표 핵과 접속항 사이의 기존 경로는 유지한다. 뒤 접속항의 핵은 단순히 다음 단어가 아니며 원본·통합 구구조와 현재 보조·인용 기능핵 분석으로 확인한다.",
-        "Penn 쉼표 2,242건 가운데 열거 1,889건을 확인하여 1,886건의 HEAD를 수정했고 이미 맞는 3건은 보존했다. 이번 1,886건은 직전 자료에서 바뀐 수이며 원래 7열과 최종 11열의 전체 차이 13,893건과 구별한다. 비열거 353건의 부가절·동격·상술·관형 수식 범위와 연도 생략 부호는 유지한다. 형태·POS·DEPREL·내용어 HEAD는 바꾸지 않았다. 사전 사본의 enumeration_punctuation_examples에도 같은 용례를 출처·split·문장 ID·접속 범위와 함께 연결한다.",
+        "Penn 쉼표 2,242건 가운데 열거 1,889건을 확인하여 1,886건의 HEAD를 수정했고 이미 맞는 3건은 보존했다. 이번 1,886건은 직전 자료에서 바뀐 수이며 당시 원래 7열과 수정 11열의 전체 차이 13,893건과 구별한다. 후속 HEAD 재판정 뒤 현재 전체 차이는 14,015건이며 새로 확인한 병렬 쉼표도 후속 원장에 구별해 기록한다. 비열거 353건의 부가절·동격·상술·관형 수식 범위와 연도 생략 부호는 유지한다. 형태·POS·DEPREL·내용어 HEAD는 바꾸지 않았다. 사전 사본의 enumeration_punctuation_examples에도 같은 용례를 출처·split·문장 ID·접속 범위와 함께 연결한다.",
         "문장부호도 실제 연결이 확인되면 punct를 사용한다. 원본/통합 구구조와 최종 보조 사슬을 대조한 근거를 남기며 문장부호 HEAD 전수 점검과 내용어의 관계 판정을 구별한다.",
     ]),
     ("논항과 부가어 및 격 실현", [
@@ -179,7 +179,7 @@ def collect(result, proposals, out, site):
     adoption = previous.get("auxiliary_policy_adoption")
     pending_proposals = set(proposal_map) & keys
     if adoption:
-        assert not pending_proposals and len(selected) == (previous["residual_rejudgment"]["remaining"] if previous.get("residual_rejudgment") else 3773 if previous.get("quotation_rejudgment") else 5147)
+        assert not pending_proposals and len(selected) == (previous["open_head_rejudgment"]["remaining"] if previous.get("open_head_rejudgment") else previous["residual_rejudgment"]["remaining"] if previous.get("residual_rejudgment") else 3773 if previous.get("quotation_rejudgment") else 5147)
         assert all(actual_edges[k] == (p["head"], p["form"], "ccomp") for k, p in proposal_map.items())
     else:
         assert len(pending_proposals) == 2774 and len(selected) == 7921
@@ -226,6 +226,9 @@ def collect(result, proposals, out, site):
             example = {k:x[k] for k in ["source_sent_id","sent_id","split","token_id","form","head","head_form","reason","candidates","text","dictionary"]}
             example.update(existing_propbank=x["propbank"][:2],source_scope=x["residual_rejudgment"]["original_context"])
             summary["rules"].append({"rule":"residual_remaining_"+str(idx),"name":name,"count":n,"example":example})
+    if previous.get("open_head_rejudgment"):
+        summary["open_head_rejudgment"] = json.loads((site / "reports/open-head-rejudgment.json").read_text())
+        summary["HEAD_changes_authorized_in_adjudication"] = True
     assert sum(g["count"] for g in summary["groups"]) == len(selected)
     assert {p.name: digest(p) for p in files} == before
     validation = {"passed": True, "all_unassigned_edges_read_from_actual_column_12": len(keys), "exact_review_coverage": True, "discussion_proposal_coverage": len(pending_proposals), "adopted_auxiliary_ccomp_verified": 2774 if adoption else 0, "existing_corpus_files_byte_identical": len(files), "no_new_HEAD_or_DEPREL_changes": True, "new_original_guideline_definitions_applied": bool(adoption), "guideline_builder_changes_corpus": False}
@@ -288,7 +291,7 @@ def render(summary, site):
         section(heading, paragraphs)
     if summary.get("residual_rejudgment"):
         r = summary["residual_rejudgment"]
-        section("남은 3,773건의 사전·원본 재판정", [f'세종사전의 가능한 술어·문형을 먼저 조회한 뒤 표준국어대사전, Penn 원본, 수정 PropBank의 기존 주석을 대조했습니다. {r["supported"]:,}건에 표지를 부착했고 {r["remaining"]:,}건은 현재 HEAD에서 원본 관계를 확정하기 어려워 _로 보존했습니다. 최종 범위 검사는 서로 다른 논항·부가어를 일반 nmod로 채우지 않도록 제한합니다.',
+        section("HEAD를 유지한 앞선 3,773건의 판정 기록", [f'세종사전의 가능한 술어·문형을 먼저 조회한 뒤 표준국어대사전, Penn 원본, 수정 PropBank의 기존 주석을 대조했습니다. {r["supported"]:,}건에 표지를 부착했고 {r["remaining"]:,}건은 그 단계의 HEAD 유지 조건에서 원본 관계를 확정하기 어려워 _로 보존했습니다. 후속 HEAD 재판정이 적용된 경우 현재 상태는 다음 절을 따릅니다. 그 단계의 범위 검사는 서로 다른 논항·부가어를 일반 nmod로 채우지 않도록 제한합니다.',
         '선택절과 부가절, 병렬 서술, 실제 의존명사 내부 관형절을 구별합니다. 필수 통제는 사전과 원본에서 적극적으로 확인하며 주어 생략만으로 xcomp를 부착하지 않습니다. 원본 NP-COMP 전체를 xcomp로 바꾸지 않고 수량·증감 정도를 obl로 구별합니다.',
         '인명·직함의 비구조적 연쇄는 flat, 국가·기관 소속은 nmod로 구별합니다. 현재 직함 쪽 핵을 보존한 flat은 보편 UD의 첫 성분 핵 기본값과 다릅니다. 원본의 복합 술어·명사 관계·병렬·동격·수량을 구별하며 붙여쓰기나 의미적 관련성만으로 compound를 사용하지 않습니다.',
         '한 어절 내부 보조 구성 171건은 현재 두 행을 유지한 내부 ccomp입니다. 별도 보조 구성 14건도 판정했습니다. 이전 인용 내부 1,374건과 보조용언 2,774건, 원래 11열·HEAD·헤더와 대상 밖 관계표지는 보존했습니다.',
@@ -297,6 +300,22 @@ def render(summary, site):
         table(["새 표지","건수"], [[name,f'{n:,}'] for name,n in sorted(r["by_relation"].items())])
         lines += ["[재판정 근거와 대표 예문](RESIDUAL_DEPREL_REJUDGMENT.md)", ""]
         body += '<p><a href="RESIDUAL_DEPREL_REJUDGMENT.md">재판정 근거와 대표 예문</a> · <a href="reports/residual-rejudgment.json">집계와 근거</a></p>'
+    if summary.get("open_head_rejudgment"):
+        r = summary["open_head_rejudgment"]
+        section("마지막 113건의 HEAD·DEPREL 판정", [
+            f'사용자가 HEAD 수정도 허가한 뒤 남은 113건 모두를 판정했습니다. 대상의 HEAD 수정은 {r["target_HEAD_changes"]}건이고 나머지 14건은 기존 핵을 유지했습니다. 연결의 일관성을 위한 동반 수정은 {r["companion_repairs"]}건이며 이 중 HEAD 수정은 {r["companion_HEAD_changes"]}건입니다. 현재 전체 미부착은 0건입니다.',
+            '세종사전의 가능한 술어·문형을 먼저 확인한 뒤 표준국어대사전, Penn 원본, 수정 PropBank의 기존 주석을 대조했습니다. 원래 10열은 보존하고 수정 HEAD를 두 자료층의 11열에, 관계표지를 12열에 반영했습니다. 문서 생성 자체는 자료를 바꾸지 않습니다.',
+            '원본에 술어가 비어 있고 핵심 논항이 남은 절은 명시된 주어, 주어가 없으면 명시된 목적어를 대표로 삼습니다. 대표는 마지막 명시 접속항의 현재 핵에 conj로, 나머지 직접 잔여 성분은 orphan으로 연결합니다. 잔여 명사구 내부 구조는 보존하며 빈 술어를 추가하지 않습니다. 실제 명사 술어는 생략절과 구별합니다.',
+            '보고 내용이 병렬 S이면 conj이고 인용 표지가 직접 취하는 내용이면 ccomp입니다. 실제 접속 표지는 cc로 구별하며 마지막 인용 구성의 표지가 접속의 기술적 핵일 수 있습니다. -뿐만 아니라의 대등 기능은 아니다·뿐의 사전 기술과 문맥에 근거한 구성 해석으로 기록합니다.',
+            '인명·직함의 flat, 소속 기관의 nmod, 약칭의 appos, 이전 직함을 한정하는 전의 det를 구별합니다. 신-구경제는 접속 생략으로 보되 생략된 경제 토큰을 만들지 않습니다. 가능하어지다의 조회용 원형과 구성 본용언 조회는 원래 형태소열의 수정과 구별합니다.',
+            '원본 보존이 확정된 Penn 3건의 구구조·문법 기능·계층은 유지했습니다. 320005.fid.utf8-s00040에서는 명시된 목적어가 생략절 대표입니다. 독립적인 주석 정확도 100%를 주장하지 않습니다.'])
+        table(["유형", "판정한 최초 미부착"], [[r["type_names"][name], n] for name,n in r["target_by_type"].items()])
+        for e in r["examples"]:
+            if e["kind"] not in {"gapping_preserved_source", "reported_coordination"} and not (e["form"] == "관련" and e["head_form"] == "기소됐다"):
+                continue
+            section(e["head_form"]+'_'+str(e["head"])+" → "+e["form"]+'_'+str(e["token_id"])+" · "+e["label"], [e["text"],e["source_sent_id"],e["reason"]])
+        lines += ["[전체 판정 기준과 대표 근거](OPEN_HEAD_DEPREL_REJUDGMENT.md)", ""]
+        body += '<p><a href="OPEN_HEAD_DEPREL_REJUDGMENT.md">전체 판정 기준과 대표 근거</a> · <a href="reports/open-head-rejudgment.json">집계와 검증</a></p>'
     section("현재 DEPREL이 부여되지 않은 항목", [
         f'실제 {c["files"]}파일·{c["sentences"]:,}문장·{c["tokens"]:,}토큰의 12열을 다시 읽었습니다. 관계표지가 기록된 것은 {c["labels_recorded"]:,}건, _인 것은 {c["unassigned"]:,}건입니다. 미부착 항목은 {c["affected_sentences"]:,}문장에 분포합니다. 한 건은 현재 HEAD에 대응하는 의존소 한 행입니다.',
         f'미부착 {c["unassigned"]:,}건 가운데 표기 원칙 검토는 {c["policy_review"]:,}건, 문맥·구조·단위 판정은 {c["context_review"]:,}건입니다. 보조용언 ccomp {c.get("adopted_auxiliary_ccomp", 0):,}건과 인용 내부 {c.get("adopted_quotation_relations", 0):,}건은 적용되어 미부착 합계에서 제외했습니다.',

@@ -6,9 +6,7 @@
     "sentences": 5010
   },
   "states": {
-    "supported": 131928,
-    "context_review": 113,
-    "policy_review": 0
+    "supported": 132041
   },
   "all_11_input_fields_preserved": true,
   "original_headers_preserved_except_columns_extension": true,
@@ -58,7 +56,7 @@
     "stage": "historical_auxiliary_rejudgment_with_later_user_adopted_ccomp",
     "later_adopted_ccomp_edges": 2774
   },
-  "current_remaining": 113,
+  "current_remaining": 0,
   "auxiliary_policy_adoption": {
     "passed": true,
     "applied_edges": 2774,
@@ -118,7 +116,7 @@
     "current_unassigned": 3773,
     "stage": "quotation_application_before_residual_rejudgment"
   },
-  "current_unassigned": 113,
+  "current_unassigned": 0,
   "states_before_quotation_rejudgment": {
     "supported": 126894,
     "context_review": 3773,
@@ -152,6 +150,39 @@
     },
     "existing_PropBank_and_constituency_preserved": true,
     "new_empty_nodes": 0,
-    "new_PropBank_roles": 0
+    "new_PropBank_roles": 0,
+    "stage": "historical_frozen_HEAD_stage_before_authorized_repairs"
+  },
+  "states_before_open_head_rejudgment": {
+    "supported": 131928,
+    "context_review": 113,
+    "policy_review": 0
+  },
+  "open_head_rejudgment": {
+    "passed": true,
+    "targets": 113,
+    "newly_attached": 113,
+    "remaining": 0,
+    "current_unassigned": 0,
+    "companion_repairs": 34,
+    "target_HEAD_changes": 99,
+    "companion_HEAD_changes": 30,
+    "counts": {
+      "files": 112,
+      "sentences": 5010,
+      "tokens": 132041
+    },
+    "all_graphs_single_root_acyclic": true,
+    "two_layers_share_current_HEADs": true,
+    "original_10_fields_and_non_target_annotations_preserved": true,
+    "pre_stage_corpus_and_token_records_exactly_reconstructed": true,
+    "current_labels_match_all_token_records": true,
+    "all_147_dictionary_links_match_final_decisions": true,
+    "existing_PropBank_roles_and_constituency_preserved": true,
+    "protected_original_Penn_analyses_preserved": true,
+    "new_empty_nodes": 0,
+    "new_PropBank_roles": 0,
+    "current_original_to_revised_HEAD_differences": 14015,
+    "current_changed_sentences": 3541
   }
 }

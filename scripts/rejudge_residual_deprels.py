@@ -443,6 +443,9 @@ def apply(result,heads,work):
  (stage/'data').rmdir();stage.rmdir();export_review_tables(result,summary);dictionary_links(heads,result,plan);return validate(result,heads)
 
 def validate(result,heads=None):
+ if (result/'open-head-rejudgment-summary.json').exists():
+  from rejudge_open_heads import validate as validate_current
+  return validate_current(result,heads)
  report=json.loads((result/'residual-rejudgment-summary.json').read_text());heads=heads or result/report['head_output_relative_to_deprel'];plan={key(e):e for e in map(json.loads,(result/'residual-rejudgment.jsonl').open())};assert len(plan)==3773
  back=hashlib.sha256();decisions={};states=collections.Counter();pending=set()
  allowed={r['label'] for r in json.loads((result/'summary.json').read_text())['guide_inventory']}

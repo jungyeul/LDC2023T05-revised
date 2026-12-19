@@ -3,51 +3,51 @@
   "scope": "Penn Korean only; existing final HEAD has priority; public UD guide unchanged.",
   "counts": {
     "tokens": 132041,
-    "supported": 131928,
-    "context_review": 113,
+    "supported": 132041,
     "files": 112,
     "sentences": 5010,
+    "context_review": 0,
     "policy_review": 0
   },
   "sentence_status": {
-    "fully_supported": 4906,
-    "has_review": 104
+    "fully_supported": 5010,
+    "has_review": 0
   },
   "supported_labels": {
-    "nmod": 15746,
-    "compound": 11489,
-    "nsubj": 11659,
-    "obl": 15913,
-    "flat": 2337,
-    "obj": 9332,
+    "nmod": 15743,
+    "compound": 11488,
+    "nsubj": 11642,
+    "obl": 15953,
+    "flat": 2339,
+    "obj": 9331,
     "ccomp": 8272,
     "nummod": 7460,
     "root": 5010,
     "punct": 13785,
     "xcomp": 1159,
-    "acl": 7203,
+    "acl": 7206,
     "iobj": 153,
-    "acl:relcl": 2965,
-    "advcl": 4402,
+    "acl:relcl": 2966,
+    "advcl": 4436,
     "det": 2276,
     "fixed": 571,
-    "conj": 5644,
+    "conj": 5679,
     "obl:arg": 479,
-    "advmod": 3581,
+    "advmod": 3577,
     "amod": 1004,
-    "cc": 342,
+    "cc": 346,
     "csubj": 70,
     "case": 802,
-    "appos": 238,
+    "appos": 239,
     "compound:lvc": 18,
-    "orphan": 3,
+    "orphan": 22,
     "cop": 10,
     "obl:agent": 4,
     "vocative": 1
   },
   "supported_vs_original": {
-    "label_retained": 91938,
-    "label_changed": 39990
+    "label_retained": 91986,
+    "label_changed": 40055
   },
   "original_labels": {
     "nmod": 5501,
@@ -90,7 +90,7 @@
       "label": "punct",
       "group": "문장부호",
       "reason": "현재 구문 범위에 연결된 실제 문장부호이다.",
-      "tokens": 13785
+      "tokens": 13783
     },
     {
       "id": "auxiliary_functional_head",
@@ -114,7 +114,7 @@
       "label": "nsubj",
       "group": "명사구 주어",
       "reason": "현행 구구조의 명사구 주어가 현재 술어에 연결된다. 은/는이나 PropBank A0만으로 판정하지 않는다.",
-      "tokens": 11599
+      "tokens": 11583
     },
     {
       "id": "clausal_subject",
@@ -130,7 +130,7 @@
       "label": "obj",
       "group": "명사구 목적어",
       "reason": "현행 구구조의 명사구 목적어가 해당 술어에 연결된다.",
-      "tokens": 9293
+      "tokens": 9292
     },
     {
       "id": "oblique",
@@ -178,7 +178,7 @@
       "label": null,
       "group": "명사 서술 보충어",
       "reason": "선택된 명사 보충어의 사격 논항과 이차 서술을 구별해야 한다. NP-COMP만으로 xcomp를 확정하지 않는다.",
-      "tokens": 2
+      "tokens": 0
     },
     {
       "id": "adnominal_clause",
@@ -210,7 +210,7 @@
       "label": "advmod",
       "group": "비절 부사 수식",
       "reason": "현행 ADVP의 비절 부사 표현이 실제 수식 대상에 붙는다.",
-      "tokens": 3554
+      "tokens": 3549
     },
     {
       "id": "adverbial_clause",
@@ -218,7 +218,7 @@
       "label": "advcl",
       "group": "부가절",
       "reason": "선택된 논항절과 구별되는 부가절 범위가 원본·현행 구조에서 확인된다.",
-      "tokens": 3502
+      "tokens": 3501
     },
     {
       "id": "genitive_modifier",
@@ -250,7 +250,7 @@
       "label": "det",
       "group": "명사 한정",
       "reason": "실제 한정사가 명사구의 명사류 핵을 한정한다.",
-      "tokens": 2264
+      "tokens": 2263
     },
     {
       "id": "coordinator",
@@ -274,7 +274,7 @@
       "label": "compound",
       "group": "일반명사 결합",
       "reason": "기존 compound 분석과 원본·현행 명사구의 비격 일반명사 결합이 일치한다. 고유명사·동격·격 명사구는 제외한다.",
-      "tokens": 11138
+      "tokens": 11137
     },
     {
       "id": "nominal_structure_review",
@@ -362,7 +362,7 @@
       "label": null,
       "group": "분리 기능어",
       "reason": "분리된 조사·어미·계사의 기능과 범위를 확인해야 한다. 경계 뒤 기능어라는 이유만으로 goeswith를 사용하지 않는다.",
-      "tokens": 1
+      "tokens": 0
     },
     {
       "id": "ellipsis_review",
@@ -378,7 +378,7 @@
       "label": null,
       "group": "범위·기능 재검토",
       "reason": "현재 HEAD를 유지하면서 원본·현행 구성 범위와 어휘 기능을 추가 대조해야 한다.",
-      "tokens": 110
+      "tokens": 0
     },
     {
       "id": "recipient_rechecked",
@@ -442,7 +442,7 @@
       "label": "nmod",
       "group": "원본 명사구 내부의 명사 수식",
       "reason": "원본의 명사 수식 범위와 현재 명사류 핵을 확인했다. 무표지 고유명사·단위 명사 수식을 복합어 또는 동격으로 일괄 처리하지 않는다.",
-      "tokens": 9723
+      "tokens": 9722
     },
     {
       "id": "nominal_compound_audit",
@@ -706,7 +706,7 @@
       "label": "nmod",
       "group": "원본 사격·명사 수식",
       "reason": "원본의 비절 명사구 부가 범위와 현재 술어/명사 핵을 구별했다.",
-      "tokens": 62
+      "tokens": 59
     },
     {
       "id": "residual_parallel_predication__conj",
@@ -746,7 +746,7 @@
       "label": "nmod",
       "group": "원본 명사 관계",
       "reason": "현재 명사 핵과 원본의 명사 성분 범위가 확인된다. 병렬·수량·인명·동격이 아닌 기본 명사 수식 관계를 기록한다.",
-      "tokens": 373
+      "tokens": 371
     },
     {
       "id": "residual_nominal_quantity__nummod",
@@ -922,7 +922,7 @@
       "label": "nsubj",
       "group": "원본 주어",
       "reason": "원본의 명시적 주어 범위를 현재 HEAD와 대조했다. 은/는이나 의미역 번호만으로 주어를 정하지 않는다.",
-      "tokens": 33
+      "tokens": 32
     },
     {
       "id": "residual_nominal_aspect_host__nmod",
@@ -1274,6 +1274,198 @@
       "label": "nmod",
       "group": "원본 문맥의 개별 판정",
       "reason": "원본 NP 안에서 인용한 사자는 주식 매수 주문의 명칭으로 세를 수식한다. 독립적인 주어·목적어를 보충하거나 새 통제절로 만들지 않는다.",
+      "tokens": 1
+    },
+    {
+      "id": "open_head_adverbial_clause__advcl",
+      "status": "supported",
+      "label": "advcl",
+      "group": "부가절의 지배 범위",
+      "reason": "원본 방문에 맞춰 S와 있다의 AM-DIS를 확인했다. 호주에서는 장소 명사 대신 시위가 있었다에 시간·상황 대응절을 연결한다.",
+      "tokens": 33
+    },
+    {
+      "id": "open_head_gapping__orphan",
+      "status": "supported",
+      "label": "orphan",
+      "group": "원본의 술어 생략",
+      "reason": "원본 첫 S는 김정일 총비서가와 수신자 명사구만 남고 목적어·VV가 비어 있다. 원본 주어 총비서가를 대표로 승격하고 마지막 수신자 총리를 orphan으로 연결한다. 첫 수신자 명사구 내부 접속 사슬은 유지한다.",
+      "tokens": 18
+    },
+    {
+      "id": "open_head_gapping__conj",
+      "status": "supported",
+      "label": "conj",
+      "group": "원본의 술어 생략",
+      "reason": "첫 생략절의 대표 주어를 마지막 명시 술어 전하는에 연결한다. 뒤 절 주어 홍성남 총리가를 지배소로 삼지 않는다.",
+      "tokens": 15
+    },
+    {
+      "id": "open_head_coordination__conj",
+      "status": "supported",
+      "label": "conj",
+      "group": "대등·상관접속",
+      "reason": "원본 NP의 질병치료시스템과 전 사회의 문제는 나아가로 범위를 넓히는 병렬 명사 표현이다. 부사 나아가 대신 마지막 명사·서술 토큰 문제라고에 연결한다.",
+      "tokens": 18
+    },
+    {
+      "id": "open_head_oblique_scope__obl",
+      "status": "supported",
+      "label": "obl",
+      "group": "명사형 부가어의 지배 범위",
+      "reason": "원본 전체 S의 20일과 인하다·마감되다의 AM-TMP를 대조했다. 주식시장 명사 대신 마감됐다에 공통 시간을 연결한다.",
+      "tokens": 33
+    },
+    {
+      "id": "open_head_nominal_predication__obl",
+      "status": "supported",
+      "label": "obl",
+      "group": "실제 명사 술어",
+      "reason": "원본 하한가가 달하는 등 NP-ADV는 내린 종목이 376개라는 명사 서술을 예시한다. 개는 실제 명사 술어의 핵이므로 HEAD를 유지해 obl을 부착한다. 빈 계사는 추가하지 않는다.",
+      "tokens": 5
+    },
+    {
+      "id": "open_head_relative_nominal__acl",
+      "status": "supported",
+      "label": "acl",
+      "group": "관형절과 명사 핵",
+      "reason": "원본의 기부할 수 있는 정치자금인 관형 서술은 인용된 명사 소프트 머니를 한정한다. 분리된 에 대신 실제 명사 핵 머니에 연결한다.",
+      "tokens": 3
+    },
+    {
+      "id": "open_head_range_expression__nmod",
+      "status": "supported",
+      "label": "nmod",
+      "group": "범위 표현",
+      "reason": "원본의 제1회 회담부터와 제6회 회담까지는은 하나의 시간 범위를 이룬다. 시작점 회담부터를 종점 회담까지는에 연결하고 원본의 관형절 시작된은 보존한다.",
+      "tokens": 1
+    },
+    {
+      "id": "open_head_adverbial_clause__obl",
+      "status": "supported",
+      "label": "obl",
+      "group": "부가절의 지배 범위",
+      "reason": "같은 원본 ADVP의 15년 사이에는 실제 시간 명사구이다. 불과를 지배소로 삼지 않고 멸종된에 연결한다.",
+      "tokens": 2
+    },
+    {
+      "id": "open_head_coordination__cc",
+      "status": "supported",
+      "label": "cc",
+      "group": "대등·상관접속",
+      "reason": "혹은은 실제 대안 접속 표지이므로 마지막 접속항의 핵 의해에 cc로 연결한다.",
+      "tokens": 3
+    },
+    {
+      "id": "open_head_relative_nominal__acl_relcl",
+      "status": "supported",
+      "label": "acl:relcl",
+      "group": "관형절과 명사 핵",
+      "reason": "원본 WHNP-2를 가진 관계절은 구애작전 명사를 한정한다. 위한의 사전 용법과 목적 구성을 확인해 에 대신 구애작전에 연결한다. 원본 관계절 공백은 증거로만 읽고 새 빈 노드는 만들지 않는다.",
+      "tokens": 1
+    },
+    {
+      "id": "open_head_coordination__punct",
+      "status": "supported",
+      "label": "punct",
+      "group": "대등·상관접속",
+      "reason": "새로 확인한 명사 병렬의 쉼표는 뒤 접속항의 핵 문제라고에 연결한다. 기존 앞 접속항 부착을 보존하지 않는다.",
+      "tokens": 2
+    },
+    {
+      "id": "open_head_coordination__nmod",
+      "status": "supported",
+      "label": "nmod",
+      "group": "대등·상관접속",
+      "reason": "신-구경제가 분류하는 것은 종목간의 명사 범위이다. 구경제 접속항을 종목간에 연결해 폭등락의 직접 복합 성분으로 처리하지 않는다.",
+      "tokens": 1
+    },
+    {
+      "id": "open_head_name_scope__flat",
+      "status": "supported",
+      "label": "flat",
+      "group": "인명·직함·약칭",
+      "reason": "휴버트와 나이스는 한 인명의 구성 성분이다. 내부 nmod를 flat으로 구별하며 기존 이름 사슬은 유지한다.",
+      "tokens": 2
+    },
+    {
+      "id": "open_head_name_scope__det",
+      "status": "supported",
+      "label": "det",
+      "group": "인명·직함·약칭",
+      "reason": "전은 기관 자체가 아니라 과거의 직함을 한정한다. 태평양국장이에 관형 한정을 연결한다.",
+      "tokens": 1
+    },
+    {
+      "id": "open_head_name_scope__nmod",
+      "status": "supported",
+      "label": "nmod",
+      "group": "인명·직함·약칭",
+      "reason": "국제통화기금은 아시아라는 지역 명사를 한정하는 것이 아니라 직함의 소속 기관이다. 최종 직함 핵에 연결한다.",
+      "tokens": 1
+    },
+    {
+      "id": "open_head_name_scope__appos",
+      "status": "supported",
+      "label": "appos",
+      "group": "인명·직함·약칭",
+      "reason": "괄호의 IMF는 국제통화기금의 약칭이다. 두 괄호의 기존 핵 IMF는 유지하고 기관 명사에 appos로 연결한다.",
+      "tokens": 1
+    },
+    {
+      "id": "open_head_coordination__advcl",
+      "status": "supported",
+      "label": "advcl",
+      "group": "대등·상관접속",
+      "reason": "원본 ADVP는 스스로와 외부 영향력에 의해를 혹은으로 잇는다. 마지막 접속항의 실제 술어 의해를 착수한에 연결하고 첫 접속항은 그 아래에 둔다.",
+      "tokens": 1
+    },
+    {
+      "id": "open_head_nominal_predication__advcl",
+      "status": "supported",
+      "label": "advcl",
+      "group": "실제 명사 술어",
+      "reason": "원본 최소 S에서 베트남 참전군인 수와 LH 조사 대상 수를 비교한다. 명으로는 대상은 1300명이라는 실제 명사 서술의 핵이다. 현재 HEAD를 유지해 비교절을 advcl로 부착하고 빈 계사를 추가하지 않는다.",
+      "tokens": 1
+    },
+    {
+      "id": "open_head_adverbial_clause__advmod",
+      "status": "supported",
+      "label": "advmod",
+      "group": "부가절의 지배 범위",
+      "reason": "불과는 15년 사이의 짧은 기간을 한정하는 부사이다. 시간 명사구의 핵 사이에에 연결한다.",
+      "tokens": 1
+    },
+    {
+      "id": "open_head_gapping_preserved_source__orphan",
+      "status": "supported",
+      "label": "orphan",
+      "group": "원본 보존 생략절",
+      "reason": "사용자가 확정한 원본 보존 문장이다. 원본 첫 S에는 정부를과 정부로가 남고 보다에 대응하는 VV가 비어 있다. 명시된 목적어 정부를을 대표로 승격하고 명사 서술 보충어 정부를 orphan으로 연결한다. 원본 범주·기능·계층과 빈 노드 비추가를 유지한다.",
+      "tokens": 1
+    },
+    {
+      "id": "open_head_gapping_preserved_source__conj",
+      "status": "supported",
+      "label": "conj",
+      "group": "원본 보존 생략절",
+      "reason": "원본 첫 생략절의 목적어 대표를 마지막 인용 구성의 핵 고에 연결한다. 뒤 절 내부 논항 정치체제에를 지배소로 삼지 않는다.",
+      "tokens": 1
+    },
+    {
+      "id": "open_head_reported_coordination__conj",
+      "status": "supported",
+      "label": "conj",
+      "group": "인용 내용의 병렬",
+      "reason": "원본 S-COMP는 꾸몄다면서 S와 뒤 직접 인용 S를 병렬 내용으로 묶는다. 현재 라고는 마지막 인용 구성의 대표 핵이므로 HEAD를 유지하고 conj를 부착한다. 첫 S를 라고 자신의 내용 보충부 ccomp로 처리하지 않는다.",
+      "tokens": 1
+    },
+    {
+      "id": "open_head_gapping__cc",
+      "status": "supported",
+      "label": "cc",
+      "group": "원본의 술어 생략",
+      "reason": "그리고는 원본에서 두 S를 잇는 접속 표지이다. 마지막 접속항의 핵 전하는에 연결해 실제 대등관계를 표시한다.",
       "tokens": 1
     }
   ],
@@ -2468,5 +2660,161 @@
       "sentences": 5010,
       "policy_review": 0
     }
+  },
+  "open_head_rejudgment": {
+    "targets": 113,
+    "supported": 113,
+    "remaining": 0,
+    "target_HEAD_changes": 99,
+    "companion_repairs": 34,
+    "companion_HEAD_changes": 30,
+    "HEAD_changes": 129,
+    "affected_sentences": 104,
+    "target_by_type": {
+      "adverbial_clause": 33,
+      "gapping": 16,
+      "coordination": 17,
+      "oblique_scope": 33,
+      "nominal_predication": 6,
+      "relative_nominal": 4,
+      "range_expression": 1,
+      "name_scope": 1,
+      "gapping_preserved_source": 1,
+      "reported_coordination": 1
+    },
+    "target_by_relation": {
+      "advcl": 35,
+      "orphan": 17,
+      "conj": 16,
+      "obl": 38,
+      "acl": 3,
+      "nmod": 1,
+      "cc": 1,
+      "acl:relcl": 1,
+      "flat": 1
+    },
+    "all_repairs_by_relation": {
+      "advcl": 35,
+      "orphan": 19,
+      "conj": 35,
+      "obl": 40,
+      "acl": 3,
+      "nmod": 3,
+      "cc": 4,
+      "acl:relcl": 1,
+      "punct": 2,
+      "flat": 2,
+      "det": 1,
+      "appos": 1,
+      "advmod": 1
+    },
+    "type_names": {
+      "adverbial_clause": "부가절의 지배 범위",
+      "oblique_scope": "명사형 부가어의 지배 범위",
+      "coordination": "대등·상관접속",
+      "gapping": "원본의 술어 생략",
+      "nominal_predication": "실제 명사 술어",
+      "relative_nominal": "관형절과 명사 핵",
+      "range_expression": "범위 표현",
+      "name_scope": "인명·직함·약칭",
+      "gapping_preserved_source": "원본 보존 생략절",
+      "reported_coordination": "인용 내용의 병렬"
+    },
+    "raw_Penn_constituency_verification": {
+      "raw_penn_constituency_sentences_verified": 5010,
+      "raw_penn_constituency_files_verified": 112
+    },
+    "stdict_queries": 127,
+    "all_dictionary_queries_retrieved": true,
+    "original_10_fields_preserved": true,
+    "new_empty_nodes": 0,
+    "new_PropBank_roles": 0,
+    "protected_Penn_source_analyses_preserved": true,
+    "existing_public_k_ud_guideline_modified": false,
+    "head_output_relative_to_deprel": "../penn-dependency-heads",
+    "new_dictionary_link_keys": [
+      [
+        "302002.fid.utf8-s00007",
+        4
+      ],
+      [
+        "303003.fid.utf8-s00031",
+        1
+      ],
+      [
+        "306011.fid.utf8-s00002",
+        16
+      ],
+      [
+        "307002.fid.utf8-s00022",
+        6
+      ],
+      [
+        "308001.fid.utf8-s00016",
+        10
+      ],
+      [
+        "309004.fid.utf8-s00003",
+        22
+      ],
+      [
+        "309005.fid.utf8-s00035",
+        21
+      ],
+      [
+        "310001.fid.utf8-s00010",
+        13
+      ],
+      [
+        "316001.fid.utf8-s00044",
+        28
+      ],
+      [
+        "316001.fid.utf8-s00044",
+        29
+      ],
+      [
+        "316006.fid.utf8-s00025",
+        11
+      ],
+      [
+        "316008.fid.utf8-s00014",
+        17
+      ],
+      [
+        "316009.fid.utf8-s00001",
+        21
+      ],
+      [
+        "316009.fid.utf8-s00004",
+        12
+      ],
+      [
+        "320001.fid.utf8-s00018",
+        13
+      ],
+      [
+        "320002.fid.utf8-s00023",
+        4
+      ],
+      [
+        "320003.fid.utf8-s00027",
+        7
+      ],
+      [
+        "320003.fid.utf8-s00039",
+        24
+      ],
+      [
+        "320005.fid.utf8-s00040",
+        4
+      ],
+      [
+        "320008.fid.utf8-s00061",
+        7
+      ]
+    ],
+    "current_original_to_revised_HEAD_differences": 14015,
+    "current_changed_sentences": 3541
   }
 }

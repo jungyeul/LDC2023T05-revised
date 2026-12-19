@@ -328,7 +328,7 @@ python3 scripts/build_site.py --result output/penn-dependency-heads
 
 내용절 1,312건과 명사형 인용 발화 단편 3건은 ccomp, 명사 이차 서술 6건은 xcomp, 이름·제목 수식 53건은 nmod이다. 마지막 두 관계도 현재 인용 기능핵을 중개하는 방향으로 기록하며 표준 UD의 내용어 핵 방향과 구별한다. 원본 NP를 S로 바꾸거나 빈 노드·새 의미역을 추가하지 않는다. 명사 평가 자리가 사전에 별도로 없거나 전체 복합 술어가 사전에 없으면 그 한계를 판정 근거에 남긴다.
 
-현재 자료의 `quotation-rejudgment.jsonl`과 `quotation-rejudgment-validation.json`에서 적용 원장과 보존 검사를 확인한다. 수정 전 자료와 전체 판정 기록을 정확히 복원하여 대상 밖 표지·모든 HEAD·원래 열·헤더의 보존을 검증한다. 사전 사본의 `quotation_relation_examples`와 `dependency_deprel_examples`에 같은 용례를 연결하고 기존 항목·예문은 보존한다. 전체 코퍼스·사전 페이지·전체 문장 목록은 Git에 포함하지 않는다. 인용 내부 판정 직후 미부착은 3,773건이었다. 후속 재판정 뒤 현재 미부착 113건의 목록은 `output/penn-new-ud-guidelines/unassigned.csv`이다.
+현재 자료의 `quotation-rejudgment.jsonl`과 `quotation-rejudgment-validation.json`에서 적용 원장과 보존 검사를 확인한다. 수정 전 자료와 전체 판정 기록을 정확히 복원하여 대상 밖 표지·모든 HEAD·원래 열·헤더의 보존을 검증한다. 사전 사본의 `quotation_relation_examples`와 `dependency_deprel_examples`에 같은 용례를 연결하고 기존 항목·예문은 보존한다. 전체 코퍼스·사전 페이지·전체 문장 목록은 Git에 포함하지 않는다. 인용 내부 판정 직후 미부착은 3,773건이었다. 후속 HEAD 유지 단계에서는 113건이 남았으나 마지막 HEAD·DEPREL 재판정에서 모두 처리했다. 현재 `output/penn-new-ud-guidelines/unassigned.csv`에는 자료 행이 없다.
 
 
 ## 남은 DEPREL의 사전·원본 재판정
@@ -370,3 +370,55 @@ python3 scripts/build_site.py --result output/penn-dependency-heads
 ```
 
 `resources/residual-deprel-adjudications.json`에는 개별 원본 검토가 필요한 파생·수량·명명·인용 사례를 기록한다. 사전 어의의 유일 확정과 표지 판정을 구별하며 원래 PropBank 역할은 추가하거나 수정하지 않는다. 사전 사본의 `residual_relation_examples`에는 3,773건 모두, `dependency_deprel_examples`에는 해당 용례의 최신 표지를 기록한다. 입력 사전의 원래 항목·예문은 그대로이다. 검증은 수정 전 전체 자료·판정 원장의 정확한 복원, 실제 12열과 원장 대응, 모든 HEAD·원래 11열·헤더·대상 밖 표지 보존과 `_` 목록의 완전 일치를 확인한다. 공개 집계는 독립 수작업 정답률을 뜻하지 않는다.
+
+## 마지막 113건의 HEAD·DEPREL 판정
+
+이 단계에서는 사용자가 HEAD 수정도 허가했습니다. 앞선 HEAD 유지 단계에서 보류했던 113건 모두를 판정했고 현재 미부착은 0건입니다. 대상 HEAD 99건을 수정하고 14건은 유지했습니다. 연결 일관성을 위한 동반 수정은 34건이며 이 중 HEAD 수정은 30건입니다. 전체 147개 토큰의 근거는 `resources/open-head-deprel-adjudications.json`에 있습니다. 각 토큰의 직전 HEAD·표지·표면형을 확인하므로 다른 자료에 조용히 덮어쓰지 않습니다.
+
+원래 10열과 파일명·토큰·ID·split·빈 노드 비추가·기존 의미역은 보존합니다. 수정 HEAD는 11열 자료층과 12열 자료층에 동일하게 반영하고 관계표지는 12열에 부착합니다. `# head_changes`는 실제 원래 HEAD와 최종 HEAD 차이에 맞춰 다시 계산합니다. 이전 HEAD 유지 검사는 이전 단계의 증명으로 보존합니다.
+
+```sh
+python3 scripts/rejudge_open_heads.py --prepare \
+  --result output/penn-dependency-deprel --heads output/penn-dependency-heads \
+  --work output/penn-open-head-rejudgment --propbank "$PENN_PROPBANK" \
+  --harmonised "$PENN_HARMONISED" --dictionary "$SEJONG_DICTIONARY"
+python3 scripts/rejudge_open_heads.py --queries \
+  --result output/penn-dependency-deprel --heads output/penn-dependency-heads \
+  --work output/penn-open-head-rejudgment --propbank "$PENN_PROPBANK" \
+  --harmonised "$PENN_HARMONISED" --dictionary "$SEJONG_DICTIONARY" \
+  --penn "$PENN_ORIGINAL_TREES"
+python3 scripts/collect_residual_dictionary.py \
+  --terms output/penn-open-head-rejudgment/stdict-terms.json \
+  --out output/penn-open-head-rejudgment/stdict \
+  --reuse output/penn-residual-deprel-rejudgment/stdict/entries.json
+python3 scripts/rejudge_open_heads.py --plan \
+  --result output/penn-dependency-deprel --heads output/penn-dependency-heads \
+  --work output/penn-open-head-rejudgment --propbank "$PENN_PROPBANK" \
+  --harmonised "$PENN_HARMONISED" --dictionary "$SEJONG_DICTIONARY" \
+  --penn "$PENN_ORIGINAL_TREES"
+python3 scripts/rejudge_open_heads.py --apply \
+  --result output/penn-dependency-deprel --heads output/penn-dependency-heads \
+  --work output/penn-open-head-rejudgment
+python3 scripts/link_deprel_dictionary.py \
+  --source output/penn-dependency-heads/sejong-valency-with-penn-dependency-examples.sqlite \
+  --result output/penn-dependency-deprel
+python3 scripts/rejudge_open_heads.py --validate \
+  --result output/penn-dependency-deprel --heads output/penn-dependency-heads
+python3 scripts/audit_guideline_heads.py \
+  --result output/penn-dependency-heads --guide "$K_UD_GUIDE_HTML"
+python3 scripts/publish_open_head_rejudgment.py \
+  --result output/penn-dependency-deprel --work output/penn-open-head-rejudgment
+python3 scripts/publish_residual_rejudgment.py --result output/penn-dependency-deprel
+python3 scripts/build_new_ud_guidelines.py \
+  --result output/penn-dependency-deprel \
+  --proposals output/penn-auxiliary-policy-proposals/proposals.jsonl \
+  --out output/penn-new-ud-guidelines
+python3 scripts/build_deprel_assessment.py --result output/penn-dependency-deprel
+python3 scripts/build_site.py --result output/penn-dependency-heads
+```
+
+127개 표준국어대사전 조회어를 실제로 확인했습니다. 조회용 `가능해지다`와 구성 본용언 `가능하다`·`지다`의 결과를 구별하며 사전 부재를 조회 실패와 혼동하지 않습니다. -뿐만 아니라의 대등 기능은 `아니다`·`뿐`의 사전 기술과 원본 문맥을 결합한 구성 판정입니다. 어의가 하나로 확정되지 않은 경우 가능한 문형을 보존하고 그 상태를 표시합니다.
+
+전체 적용 원장은 `open-head-rejudgment.jsonl`, 사용자 검토용 표는 `output/penn-open-head-rejudgment/decisions.csv`입니다. 사전 사본의 `head_deprel_repair_examples`에 147건 모두를 연결하고 `dependency_deprel_examples`에 최종 HEAD·표지를 반영했습니다. 확인된 어휘 항목의 `dependency_examples`에도 출처·split·논항 범위와 같은 문장을 추가했습니다. 원래 사전 항목과 예문, 앞선 단계의 근거는 보존합니다.
+
+변경 전 전체 CoNLL 파일과 판정 기록을 정확히 복원하여 허가한 147개 토큰과 파생 `head_changes` 헤더 이외의 보존을 검사합니다. 실제 11·12열, 두 자료층과 원장·사전 예문 연결을 대조하고 5,010문장 전체의 단일 루트·순환 부재를 확인합니다. 원본 보존 Penn 3건의 구구조·문법 기능·계층과 기존 PropBank 주석은 그대로이며 빈 술어를 추가하지 않습니다. 이전 보존 검사는 해당 시점의 기록입니다. 현재 0건은 미부착의 해소이지 독립적인 주석 정확도 100%가 아닙니다.

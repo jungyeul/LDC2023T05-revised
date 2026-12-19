@@ -109,10 +109,10 @@ def build(result,out):
  body+='<p><a href="'+GUIDE+'">관계표지의 공개 정의</a> · <a href="guideline-comparison.html">현재 HEAD와 공개 지침의 차이</a></p>'
  lines += ['[공개 관계표지 정의]('+GUIDE+') · [현재 HEAD와 지침의 차이](guideline-comparison.html)','']
  if summary.get('auxiliary_rejudgment'):
-  note='보조용언 후보 2,968건의 최신 재판정에서는 9건에 ccomp를 부착하고 어절 내부 171건을 별도로 구별했습니다. 현재 전체 집계는 아래 표에 반영하며, 사전 대조와 남은 사유는 최신 보조용언 문서에서 설명합니다.'
+  note='보조용언 후보 2,968건은 앞선 단계의 9건과 추가 채택 2,774건, 후속 185건을 거쳐 모두 부착됐습니다. 현재 집계와 마지막 미부착 판정은 새로운 UD 가이드라인에서 확인할 수 있습니다.'
   body+='<p>'+note+' <a href="auxiliary-rejudgment.html">보조용언 재판정 결과</a></p>';lines +=[note,'','[보조용언 재판정 결과](AUXILIARY_REJUDGMENT.md)','']
- body+='<p><a href="deprel-reassessment.html">기존 미확정 항목의 재판정 결과와 현재 남은 유형별 예문</a>을 별도로 정리했습니다.</p>'
- lines+=['[기존 미확정 항목의 재판정 결과와 남은 유형별 예문](DEPREL_REASSESSMENT.md)','']
+ body+='<p><a href="new-ud-guidelines.html">현재 기준과 미부착 집계</a> · <a href="OPEN_HEAD_DEPREL_REJUDGMENT.md">마지막 113건의 HEAD·DEPREL 판정</a>. 앞선 단계의 HEAD 유지 검사는 해당 시점의 기록입니다.</p>'
+ lines+=['[현재 기준과 미부착 집계](new-ud-guidelines.html) · [마지막 113건의 판정](OPEN_HEAD_DEPREL_REJUDGMENT.md). 앞선 HEAD 유지 검사는 해당 시점의 기록입니다.','']
  body+='<section><h2>전체 분류</h2><div class="table-scroll"><table><thead><tr><th>상태</th><th>토큰 수</th><th>비율</th></tr></thead><tbody>'
  lines += ['## 전체 분류','','| 상태 | 토큰 수 | 비율 |','| --- | ---: | ---: |']
  for status in STATUS:
@@ -183,7 +183,7 @@ def build(result,out):
  output=[
   '기존 11열 값을 그대로 보존하고 12열 DEPREL_PROPOSED를 덧붙였습니다. columns 헤더에도 새 열 이름을 명시합니다. 근거 일치 토큰에는 제안 표지를, 검토 토큰에는 _를 씁니다. 원래 8열 DEPREL과 9열 DEPS도 보존합니다. 따라서 원본과 새 제안을 언제든 대조할 수 있습니다.',
   '파일별 제안 자료, 토큰별 판정, 전체 검토 목록, 사전 용례 연결은 별도 출력 디렉터리에 보관합니다. 사전 사본의 dependency_deprel_examples 표에 출처·split·문장 ID·논항 범위와 후보 문형을 연결했으며 원래 사전 항목과 기존 용례는 보존했습니다.',
-  '모든 토큰을 다시 읽어 원래 11열과 HEAD·토큰·분할·문장 헤더의 보존, 후보 표지의 공개 목록 포함, _와 검토 목록의 대응을 검사했습니다. 이러한 검증은 보존·내적 대응 검사이며 언어학적 정답률을 대신하지 않습니다.'
+  '모든 토큰을 다시 읽어 원래 10열·토큰·분할 보존, 허가된 HEAD 수정 범위, 두 자료층과 판정 원장·사전 예문 및 검토 목록의 대응을 검사했습니다. 이전 HEAD 유지 검사는 해당 시점의 기록입니다. 이러한 검증은 보존·내적 대응 검사이며 언어학적 정답률을 대신하지 않습니다.'
  ]
  candidate_counts=collections.Counter()
  for rule in rules:
@@ -205,11 +205,11 @@ def build(result,out):
  (out/'DEPREL_ASSESSMENT.md').write_text(ui.markdown_document_links('\n'.join(lines)))
  if result is not None:
   local=['# Penn Korean 관계표지 제안과 검토 목록','',
-   '현재 확정한 HEAD를 보존한 파일별 12열 자료입니다. 원래 DEPREL은 8열, 현재 HEAD는 11열, 제안 DEPREL은 12열입니다. 기존 11열 값과 문장 헤더를 보존하며 columns 헤더에만 DEPREL_PROPOSED를 덧붙였습니다.','',
+   '현재 HEAD와 판정 표지를 담은 파일별 12열 자료입니다. 원래 DEPREL은 8열, 현재 HEAD는 11열, 판정 DEPREL은 12열입니다. 원래 10열은 보존하고 허가된 HEAD 수정과 파생 head_changes 헤더만 두 자료층에 반영했습니다.','',
    '| 상태 | 토큰 수 |','| --- | ---: |']
   for status in STATUS:local.append('| '+STATUS[status]+f' | {counts[status]:,} |')
   local+=['','12열이 _인 토큰은 review.jsonl에 후보와 이유를 기록했습니다. 원래 8열은 그대로 두고 proposals.jsonl에는 근거 일치 제안만 모았습니다. token-decisions.jsonl은 모든 토큰의 근거를 보존합니다.','',
-   f'현재 미확정은 문맥·구조 검토 {counts["context_review"]:,}개와 표기 원칙 결정 {counts["policy_review"]:,}개입니다. 남은 항목의 유형별 수·실제 예문·사전 및 원본 근거는 저장소의 DEPREL_REASSESSMENT.md와 reassessment-summary.json에 정리했습니다. 현재 HEAD는 미확정이 아니며 모두 보존합니다.','',
+   f'현재 미확정은 문맥·구조 검토 {counts["context_review"]:,}개와 표기 원칙 결정 {counts["policy_review"]:,}개입니다. 남은 항목의 유형별 수·실제 예문·사전 및 원본 근거는 저장소의 DEPREL_REASSESSMENT.md와 reassessment-summary.json에 정리했습니다. 후속 HEAD 재판정에서는 허가된 범위의 핵을 수정하고 실제 관계표지를 부착했습니다. 현재 결과는 새로운 UD 가이드라인과 OPEN_HEAD_DEPREL_REJUDGMENT.md를 따릅니다.','',
    '이후 남은 3,773건의 재판정과 최신 근거는 저장소의 RESIDUAL_DEPREL_REJUDGMENT.md 및 residual-rejudgment-summary.json에 기록했습니다. 원본·통합 구구조와 세종사전을 먼저 대조하고 수정 PropBank의 기존 역할을 참고했습니다. A0/A1을 주어/목적어에 직접 대응시키거나 조사 하나로 표지를 확정하지 않았습니다. 사전 어의 후보와 구문 관계표지의 확정도도 구별합니다.','',
    '사전 사본 sejong-valency-with-penn-deprel-examples.sqlite의 dependency_deprel_examples에 출처·split·논항 범위·후보 문형·판정 상태를 연결했습니다. 원래 사전 표와 이전 용례는 유지하며 dictionary-validation.json에서 확인할 수 있습니다.','',
    'validation.json은 전체 보존·단일 루트·순환 부재·표지 목록·미결 목록 대응을 검사합니다. 이 검사는 독립 수작업 정답률을 뜻하지 않습니다. 원래 파일 이름과 순서를 그대로 유지하며 train/dev/test로 합치지 않습니다. 공개 한국어 UD 지침과 다른 트리뱅크는 변경하지 않았습니다.','']
