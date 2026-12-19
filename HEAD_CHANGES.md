@@ -1,6 +1,6 @@
 # Penn Korean HEAD 변경 유형과 실제 예문
 
-원래 HEAD와 최종 수정 HEAD가 다른 **14,015개 토큰**을 **10개 유형·29개 세부 유형**으로 구분합니다.
+원래 HEAD와 최종 수정 HEAD가 다른 **14,093개 토큰**을 **11개 유형·34개 세부 유형**으로 구분합니다.
 
 7열과 11열이 다른 토큰만 세고, 각 토큰은 최종 근거에 따라 한 번만 분류합니다. 문장 수는 유형 간에 겹칠 수 있습니다.
 
@@ -12,11 +12,12 @@
 | [종결 문장부호](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#terminal) | 752 | 751 |
 | [쉼표의 구문 범위](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#comma) | 1,898 | 1,192 |
 | [연도 생략 부호](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#year) | 2 | 1 |
-| [문장부호를 거친 연결](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#punctuation-head) | 34 | 26 |
+| [문장부호를 거친 연결](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#punctuation-head) | 33 | 25 |
 | [논항의 지배소](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#argument) | 5 | 5 |
 | [원본 의존그래프의 오류](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#graph) | 11 | 11 |
-| [사전·원본에 따른 연결 재판정](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#source-review) | 129 | 97 |
-| **고유 변경 토큰 합계** | **14,015** | **3,541** |
+| [사전·원본에 따른 연결 재판정](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#source-review) | 128 | 97 |
+| [분리 표지의 중개 구조](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#detached-marker) | 80 | 40 |
+| **고유 변경 토큰 합계** | **14,093** | **3,550** |
 
 화살표는 **핵 → 의존소**입니다. 그림은 변경 간선과 필요한 토큰을 발췌하며, 정수는 원본 토큰 번호입니다. 사전 문형 후보와 특정 어의의 확정은 구별합니다.
 
@@ -763,11 +764,11 @@ UD의 접속 구분 문장부호 원칙에 따라 쉼표를 뒤 접속항의 현
 
 어휘·기능 토큰이 문장부호를 HEAD로 삼은 경우, 원본 구구조가 지지하는 표현의 핵에 직접 연결합니다.
 
-**변경 토큰 34개 · 변경 문장 26개**
+**변경 토큰 33개 · 변경 문장 25개**
 
 ### 부호 대신 표현의 핵에 연결
 
-변경 토큰 **34개** · 변경 문장 26개
+변경 토큰 **33개** · 변경 문장 25개
 
 닫는 부호나 구분 기호를 지배소로 삼은 토큰을 그 부호가 속한 표현의 실제 핵에 연결합니다.
 
@@ -1051,7 +1052,7 @@ UD의 접속 구분 문장부호 원칙에 따라 쉼표를 뒤 접속항의 현
 
 직전 미부착 사례의 HEAD와 필요한 동반 연결을 사전·Penn 원본·기존 의미역으로 판정합니다.
 
-**변경 토큰 129개 · 변경 문장 97개**
+**변경 토큰 128개 · 변경 문장 97개**
 
 ### 부가절의 지배 범위
 
@@ -1326,7 +1327,7 @@ UD의 접속 구분 문장부호 원칙에 따라 쉼표를 뒤 접속항의 현
 
 ### 원본 보존 생략절
 
-변경 토큰 **2개** · 변경 문장 1개
+변경 토큰 **1개** · 변경 문장 1개
 
 사전과 원본의 실제 범위에 따른 HEAD 판정입니다. 전체 기준과 근거는 마지막 113건의 재판정 문서에 기록합니다.
 
@@ -1355,5 +1356,180 @@ UD의 접속 구분 문장부호 원칙에 따라 쉼표를 뒤 접속항의 현
 - `vv:말하다:1.1.2.1` · X=N0-이 Z=N2-에게 Y=S1-고 V
 
 원본 첫 생략절의 목적어 대표를 마지막 인용 구성의 핵 고에 연결한다. 뒤 절 내부 논항 정치체제에를 지배소로 삼지 않는다.
+
+</details>
+
+<a id="detached-marker"></a>
+
+## 11. 분리 표지의 중개 구조
+
+서술 보어·명칭 표지를 거치는 연결과 일반 격조사를 사전·원본에 따라 구별합니다.
+
+**변경 토큰 80개 · 변경 문장 40개**
+
+### 명사 이차 서술의 로·으로
+
+변경 토큰 **60개** · 변경 문장 30개
+
+외부 핵 → 표지 → 내용 핵으로 연결하며 일반 격조사와 원본의 내부 관계는 구별합니다.
+
+**원문** 많은 공화당원들은 아직도 매케인을 조직에서 이탈한 `이단자'로 보고 있기 때문이다.
+
+`302002.fid.utf8-s00029` · penn-train-s82 · train
+
+| HEAD가 바뀐 토큰 | 원래 HEAD · 7열 | 수정 HEAD · 11열 |
+| --- | --- | --- |
+| 이단자 (8) | 보고 (11) | 로 (10) |
+| 로 (10) | 이단자 (8) | 보고 (11) |
+
+**원래 HEAD**
+
+![원래 HEAD · 302002.fid.utf8-s00029](assets/changes/marker-nominal_predication-302002-fid-utf8-s00029-original.svg)
+
+**수정 HEAD**
+
+![수정 HEAD · 302002.fid.utf8-s00029](assets/changes/marker-nominal_predication-302002-fid-utf8-s00029-revised.svg)
+
+<details>
+<summary>원본 구구조·사전 근거</summary>
+
+
+**보다** · 항목·문형 있음 · 가능한 문형 39개
+- `vv:보다:1.1.1.1` · X=N0-이 Y=N1-을 V
+- `vv:보다:1.10.1.1` · X=N0-이 Y=N1-을 V
+
+보다의 X=N0-이 Y=N1-을 Z=N2-로 문형과 FNS 자리, 원본 NP-OBJ 매케인을·NP-COMP 이단자로, 기존 po.02 주석을 대조했다. 평가되는 대상은 매케인이므로 로가 이차 서술을 중개한다.
+
+</details>
+
+### 명칭·자격 수식의 분리 표지
+
+변경 토큰 **12개** · 변경 문장 6개
+
+외부 핵 → 표지 → 내용 핵으로 연결하며 일반 격조사와 원본의 내부 관계는 구별합니다.
+
+**원문** 선데이 타임스에 따르면, 이들 주인공은 DC 코믹스의 한 부서가 제작한 "권위"(Authority)란 제목의 만화를 통해 내달 독자들에게 첫 선을 보이게 된다.
+
+`308004.fid.utf8-s00050` · penn-train-s1655 · train
+
+| HEAD가 바뀐 토큰 | 원래 HEAD · 7열 | 수정 HEAD · 11열 |
+| --- | --- | --- |
+| 권위 (13) | 제목의 (19) | 란 (18) |
+| 란 (18) | 권위 (13) | 제목의 (19) |
+
+**원래 HEAD**
+
+![원래 HEAD · 308004.fid.utf8-s00050](assets/changes/marker-name_or_nominal_modifier-308004-fid-utf8-s00050-original.svg)
+
+**수정 HEAD**
+
+![수정 HEAD · 308004.fid.utf8-s00050](assets/changes/marker-name_or_nominal_modifier-308004-fid-utf8-s00050-revised.svg)
+
+<details>
+<summary>원본 구구조·사전 근거</summary>
+
+
+원본의 명칭·설명 명사구와 후행 명사를 대조했다. 괄호 풀이가 사이에 있어도 뒤 표지가 앞 명칭을 중개한다.
+
+</details>
+
+### 분리 표지의 인용 내용
+
+변경 토큰 **4개** · 변경 문장 2개
+
+외부 핵 → 표지 → 내용 핵으로 연결하며 일반 격조사와 원본의 내부 관계는 구별합니다.
+
+**원문** 대만 신문들은 "리 원장이 특정 후보 지지를 선언할 경우 적어도 3-7 퍼센트의 유권자 표를 끌어올 수 있을 것"으로 보고 있다.
+
+`306006.fid.utf8-s00005` · penn-train-s880 · train
+
+| HEAD가 바뀐 토큰 | 원래 HEAD · 7열 | 수정 HEAD · 11열 |
+| --- | --- | --- |
+| 것 (19) | 보고 (22) | 으로 (21) |
+| 으로 (21) | 것 (19) | 보고 (22) |
+
+**원래 HEAD**
+
+![원래 HEAD · 306006.fid.utf8-s00005](assets/changes/marker-quoted_content-306006-fid-utf8-s00005-original.svg)
+
+**수정 HEAD**
+
+![수정 HEAD · 306006.fid.utf8-s00005](assets/changes/marker-quoted_content-306006-fid-utf8-s00005-revised.svg)
+
+<details>
+<summary>원본 구구조·사전 근거</summary>
+
+
+**보다** · 항목·문형 있음 · 가능한 문형 39개
+- `vv:보다:1.1.1.1` · X=N0-이 Y=N1-을 V
+- `vv:보다:1.10.1.1` · X=N0-이 Y=N1-을 V
+
+인용 범위 안에 리 원장이와 특정 후보 지지·표를 끌어올 수 있을 것이라는 독립 내용이 있다. 보다의 S것-로 문형과 원본 절을 대조해 로가 매개하는 내용절 ccomp로 판정하고 외부 신문들을 하위 주어의 통제자로 만들지 않는다.
+
+</details>
+
+### 범주명 결과의 분리 표지
+
+변경 토큰 **2개** · 변경 문장 1개
+
+외부 핵 → 표지 → 내용 핵으로 연결하며 일반 격조사와 원본의 내부 관계는 구별합니다.
+
+**원문** 모건스탠리 증권 서울지점은 3 일 모건스탠리 딘위터 증권이 지난 2 일자 '아시아 태평양 투자 보고서'에서 삼성전자와 현대전자의 투자등급을 '실적호전(Outperform)'에서 '적극 매수(Strong buy)'로 높였다고 밝혔다.
+
+`303006.fid.utf8-s00002` · penn-train-s485 · train
+
+| HEAD가 바뀐 토큰 | 원래 HEAD · 7열 | 수정 HEAD · 11열 |
+| --- | --- | --- |
+| buy (34) | 높였다고 (38) | 로 (37) |
+| 로 (37) | buy (34) | 높였다고 (38) |
+
+**원래 HEAD**
+
+![원래 HEAD · 303006.fid.utf8-s00002](assets/changes/marker-category_result-303006-fid-utf8-s00002-original.svg)
+
+**수정 HEAD**
+
+![수정 HEAD · 303006.fid.utf8-s00002](assets/changes/marker-category_result-303006-fid-utf8-s00002-revised.svg)
+
+<details>
+<summary>원본 구구조·사전 근거</summary>
+
+
+**높이다** · 항목·문형 있음 · 가능한 문형 3개
+- `vv:높이다:1.1.1.1` · X=N0-이 Y=N1-을 V
+- `vv:높이다:1.2.1.1` · X=N0-이 Y=N1-을 V
+
+적극 매수는 투자등급의 새 범주명이다. 원본 NP-ADV와 기존 목적지·결과 범위를 보존해 외부 obl을 유지하고 표지가 범주명 내용을 nmod로 취한다. 수치·비율의 일반 변화량과 구별한다.
+
+</details>
+
+### 원본 보존 생략절의 분리 표지
+
+변경 토큰 **2개** · 변경 문장 1개
+
+외부 핵 → 표지 → 내용 핵으로 연결하며 일반 격조사와 원본의 내부 관계는 구별합니다.
+
+**원문** 그는 북한의 현 정부를 "구세대와 신세대 지도자들의 조화가 잘된 정부"로, 정치체제에 대해서는 "내용적으로는 1 인 독재체제이나 구조상으로는 집단지도 또는 집체적 지도정치로 볼 수 있다"고 말했다.
+
+`320005.fid.utf8-s00040` · penn-train-s3725 · train
+
+| HEAD가 바뀐 토큰 | 원래 HEAD · 7열 | 수정 HEAD · 11열 |
+| --- | --- | --- |
+| 정부 (11) | 정치체제에 (15) | 로 (13) |
+| 로 (13) | 정부 (11) | 정부를 (4) |
+
+**원래 HEAD**
+
+![원래 HEAD · 320005.fid.utf8-s00040](assets/changes/marker-source_preserved_gapping-320005-fid-utf8-s00040-original.svg)
+
+**수정 HEAD**
+
+![수정 HEAD · 320005.fid.utf8-s00040](assets/changes/marker-source_preserved_gapping-320005-fid-utf8-s00040-revised.svg)
+
+<details>
+<summary>원본 구구조·사전 근거</summary>
+
+
+사용자 확정 원본 보존 문장이다. 원본의 목적어 정부를과 명사 보충어 정부로를 유지한다. 생략절 대표 정부를 아래 로를 orphan으로 두고 로→정부는 xcomp로 연결한다. 구구조·문법 기능·계층을 바꾸거나 빈 술어를 추가하지 않는다.
 
 </details>

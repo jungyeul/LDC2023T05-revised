@@ -24,7 +24,7 @@
 | 문맥·구조 검토 필요 | 0 | 0.00% |
 | 현재 핵 방향에 맞는 표기 원칙 필요 | 0 | 0.00% |
 
-근거 일치 제안 중 91,986개는 기존 표지를 유지하고, 40,055개는 다른 표지를 제안합니다. 모든 토큰은 위 세 상태 중 하나에만 속합니다. 문장 전체의 모든 토큰이 근거 일치인 경우는 5,010문장입니다.
+근거 일치 제안 중 91,985개는 기존 표지를 유지하고, 40,056개는 다른 표지를 제안합니다. 모든 토큰은 위 세 상태 중 하나에만 속합니다. 문장 전체의 모든 토큰이 근거 일치인 경우는 5,010문장입니다.
 
 ## 판정 기준
 
@@ -171,7 +171,7 @@ NP-OBJ는 명사구 목적어로, S-OBJ·S-COMP는 절의 내부 구조와 통�
 | 비절 부사 수식 | 3,549 | advmod |
 | 부가절 | 3,501 | advcl |
 | 명사류의 관형 수식 | 5,272 | nmod |
-| 구를 이루는 명사 수식 | 157 | nmod |
+| 구를 이루는 명사 수식 | 156 | nmod |
 | 명사의 수량 수식 | 7,248 | nummod |
 | 명사 한정 | 2,263 | det |
 | 대등 접속어 | 334 | cc |
@@ -191,14 +191,14 @@ NP-OBJ는 명사구 목적어로, S-OBJ·S-COMP는 절의 내부 구조와 통�
 | 띄어 쓴 이름·호칭 | 1,658 | flat |
 | 명시적 수량과 단위 | 88 | nummod |
 | 재명명·번역 동격 | 68 | appos |
-| 분리된 실제 조사 | 415 | case |
+| 분리된 실제 조사 | 380 | case |
 | 분리된 실제 계사 | 2 | cop |
 | 문법화된 수 있다·없다 내부 | 554 | fixed |
 | 경동사 구성의 독립 목적어 | 31 | obj |
 | 경동사 구성의 명사 주어 | 2 | nsubj |
 | 사전과 원본이 지지하는 경동사 결합 | 16 | compound:lvc |
-| 사전 문형의 선택된 사격 논항 | 354 | obl:arg |
-| 통제되는 이차 서술 | 18 | xcomp |
+| 사전 문형의 선택된 사격 논항 | 339 | obl:arg |
+| 통제되는 이차 서술 | 3 | xcomp |
 | 사전·원본의 선택된 절 | 545 | ccomp |
 | 선택·공유 주어가 확인된 열린 보충부 | 1,123 | xcomp |
 | 명사 핵에 붙는 원본 관형절 | 904 | acl |
@@ -219,7 +219,7 @@ NP-OBJ는 명사구 목적어로, S-OBJ·S-COMP는 절의 내부 구조와 통�
 | 술어 연결 부가절 | 72 | advcl |
 | 목적·수단·관련 서술 | 160 | advcl |
 | 한 표면 어절 내부 보조 구성 | 171 | ccomp |
-| 원본 명사 관계 | 371 | nmod |
+| 원본 명사 관계 | 366 | nmod |
 | 명사 수량·서수 | 120 | nummod |
 | 원본 명사구 내부 절 | 108 | acl |
 | 원본 목적어 | 41 | ccomp |
@@ -235,7 +235,7 @@ NP-OBJ는 명사구 목적어로, S-OBJ·S-COMP는 절의 내부 구조와 통�
 | 인명·직함과 소속 | 67 | nmod |
 | 명사 핵의 명사 보충어 | 4 | nmod |
 | 선택된 데·줄·바 명사구 | 21 | obl:arg |
-| 무표지 명사 이차 서술 | 5 | xcomp |
+| 무표지 명사 이차 서술 | 4 | xcomp |
 | 존재 서술의 바 명사구 | 2 | nsubj |
 | 접속과 담화 부사 | 8 | cc |
 | 존재 서술의 명사 논항 | 23 | nsubj |
@@ -245,12 +245,12 @@ NP-OBJ는 명사구 목적어로, S-OBJ·S-COMP는 절의 내부 구조와 통�
 | 명사형 내용과 중·뿐 | 20 | nmod |
 | 원본의 복합 술어 내부 | 28 | compound |
 | 원본 고유명 연쇄 | 10 | flat |
-| 원본 사격·명사 수식 | 32 | obl |
+| 원본 사격·명사 수식 | 31 | obl |
 | 기호·등급 표기 | 19 | flat |
 | 존재 서술의 영역 | 7 | obl:arg |
 | 어휘 부사 수식 | 11 | advmod |
 | 원본 주어 | 1 | csubj |
-| 격 미실현·분리된 선택 논항 | 9 | obl:arg |
+| 격 미실현·분리된 선택 논항 | 8 | obl:arg |
 | 결정·추측·대조 구성 | 14 | ccomp |
 | 관형사와 수량 한정 | 9 | advmod |
 | 원본 부가절 | 1 | advcl |
@@ -262,7 +262,7 @@ NP-OBJ는 명사구 목적어로, S-OBJ·S-COMP는 절의 내부 구조와 통�
 | 분리된 순수 계사 | 8 | cop |
 | 분리된 복수·격 표지 | 2 | case |
 | 열거 표현의 포함 범위 | 13 | advcl |
-| 분리된 조사·관형 표지 | 7 | case |
+| 분리된 조사·관형 표지 | 2 | case |
 | 원본 술어 생략의 잔여 구조 | 4 | conj |
 | 실제 의존명사 결합 | 13 | nmod |
 | 수량 근사 표현 | 1 | advmod |
@@ -306,10 +306,16 @@ NP-OBJ는 명사구 목적어로, S-OBJ·S-COMP는 절의 내부 구조와 통�
 | 대등·상관접속 | 1 | advcl |
 | 실제 명사 술어 | 1 | advcl |
 | 부가절의 지배 범위 | 1 | advmod |
-| 원본 보존 생략절 | 1 | orphan |
 | 원본 보존 생략절 | 1 | conj |
 | 인용 내용의 병렬 | 1 | conj |
 | 원본의 술어 생략 | 1 | cc |
+| 명사 이차 서술 | 60 | xcomp |
+| 명칭·자격 수식 | 12 | nmod |
+| 범주명 결과 | 1 | obl |
+| 범주명 결과 | 1 | nmod |
+| 인용 내용 | 4 | ccomp |
+| 원본 보존 생략절 | 1 | orphan |
+| 원본 보존 생략절 | 1 | xcomp |
 
 ### 문장 루트
 
@@ -1267,21 +1273,21 @@ D 램의 수출가격이 이달 들어 큰 폭으로 하락했다.
 
 [xcomp](https://jungyeul.github.io/k-ud-deprel/xcomp.html)
 
-많은 공화당원들은 아직도 매케인을 조직에서 이탈한 `이단자'로 보고 있기 때문이다.
+로스 차관보는 "아시아에 대한 미국의 이해 관계가 너무 커서 어떤 대통령도 아시아를 우선시할 것"이라고 강조하면서 아시아 정책에서 미국과 중국의 관계가 수년내 "핵심 요소"가 될 것이라고 덧붙였다.
 
-`302002.fid.utf8-s00029` · penn-train-s82
+`306000.fid.utf8-s00047` · penn-test-s207
 
-**보고 (11) → 이단자 (8)** · xcomp · 기존 `obl`
+**될 (30) → 요소 (27)** · xcomp · 기존 `csubj`
 
 <details>
 <summary>구구조·사전·기존 의미역 근거</summary>
 
-- Penn 원본 · NP-COMP · 범위 [5, 6, 7, 8, 9, 10]
-- 현행 구구조 · NP-COMP · 범위 [5, 6, 7, 8, 9, 10]
-- 보다 · 항목·문형 있음 · 후보 문형 39개
-- vv:보다:1.1.1.1 · X=N0-이 Y=N1-을 V
-- vv:보다:1.2.1.1 · X=N0-이 Y=N1-을 V
-- PropBank po.02 · C-A1 · 범위 [5, 6, 7, 8, 9, 10] · newswire:575
+- Penn 원본 · NP-COMP · 범위 [25, 26, 27, 28, 29]
+- 현행 구구조 · NP-COMP · 범위 [25, 26, 27, 28, 29]
+- 되다 · 항목·문형 있음 · 후보 문형 50개
+- va:되다:1.1.1.1 · Y=N1-에게\|이 X=N0-이 A
+- va:되다:2.1.1.1 · X=N0-이 A
+- PropBank toe.01 · A2 · 범위 [25, 26, 27, 28, 29] · newswire:4136
 
 </details>
 
@@ -2162,22 +2168,21 @@ OECD는 그러나 이 방안이 아직도 `잠정적인' 것이며 추가 검토
 
 [xcomp](https://jungyeul.github.io/k-ud-deprel/xcomp.html)
 
-그는 '크로코딜린'으로 이름이 붙여진 이 물질이 언젠가 인간의 감염을 치료해 주는 약품으로 이용될 수 있을 것이라고 말했다.
+앞서 지난 4 일 짐바브웨 세관은 수도 하레레 인근의 공항에 도착한 외교행낭에 `고감도의 통신장비'가 들어 있는 것을 문제삼아 압류한 뒤 이날 강제로 개봉했다.
 
-`320004.fid.utf8-s00023` · penn-train-s3651
+`310001.fid.utf8-s00033` · penn-train-s2234
 
-**붙여진 (7) → 크로코딜린 (3)** · xcomp · 기존 `obl`
+**삼아 (22) → 문제 (21)** · xcomp · 기존 `obj`
 
 <details>
 <summary>구구조·사전·기존 의미역 근거</summary>
 
-- Penn 원본 · NP-COMP-3 · 범위 [2, 3, 4, 5]
-- 현행 구구조 · NP-COMP · 범위 [2, 3, 4, 5]
-- 붙이다 · 항목·문형 있음 · 후보 문형 5개
-- vv:붙이다:1.1.1.1 · X=N0-이 Z=N1-에 Y=N2-을 V
-- vv:붙이다:1.1.2.1 · X=N0-이 Y=N1-을 V
-- 붙이어지다 · 술어 항목 없음 · 후보 문형 0개
-- PropBank puth.01 · A1 · 범위 [2, 3, 4, 5] · newswire:22571
+- Penn 원본 · NP-COMP · 범위 [21]
+- 현행 구구조 · NP-COMP · 범위 [21]
+- 삼다 · 항목·문형 있음 · 후보 문형 5개
+- vv:삼다:1.1.1.1 · X=N0-이 Y=N1-을 V
+- vv:삼다:2.1.1.1 · X=N0-이 Y=N1-을 Z=N2-로 V
+- PropBank sam.01 · A2 · 범위 [21] · newswire:13761
 
 </details>
 
@@ -2800,20 +2805,19 @@ PC 통신으로 시작한 유니텔이 본사인 삼성 SDS로부터 분리, 종
 
 [case](https://jungyeul.github.io/k-ud-deprel/case.html)
 
-선데이 타임스에 따르면, 이들 주인공은 DC 코믹스의 한 부서가 제작한 "권위"(Authority)란 제목의 만화를 통해 내달 독자들에게 첫 선을 보이게 된다.
+또 교통단속방법을 선별적이고 과학적으로 전환하겠다는 방침에 대해 절대다수가 찬성하고 있지만 `실제로 이행되고 있는가'에 대한 긍정적인 답변은 일반시민의 46 퍼센트, 여론주도층의 38 퍼센트에 그쳤다.
 
-`308004.fid.utf8-s00050` · penn-train-s1655
+`309007.fid.utf8-s00039` · penn-train-s2115
 
-**권위 (13) → 란 (18)** · case · 기존 `goeswith`
+**이행되고 (13) → 에 (16)** · case · 기존 `goeswith`
 
 <details>
 <summary>구구조·사전·기존 의미역 근거</summary>
 
-- Penn 원본 · 어절 · 범위 [18]
-- 현행 구구조 · VERB · 범위 [18]
-- 통하다 · 항목·문형 있음 · 후보 문형 14개
-- vv:통하다:1.1.1.1 · X=N0-이 Y=N1-로 V
-- vv:통하다:1.1.2.1 · X=N0-이 Y=N1-와 (서로) V
+- Penn 원본 · 어절 · 범위 [16]
+- 현행 구구조 · ADP · 범위 [16]
+- 이행되다 · 항목·문형 있음 · 후보 문형 1개
+- vv:이행되다:1.1.1.1 · X=N0-이 V
 
 </details>
 
@@ -3857,30 +3861,6 @@ GPS라고 불리는 위성유도체제에서 원본 NP-COMP는 위성유도체�
 
 ### 원본 보존 생략절
 
-사용자가 확정한 원본 보존 문장이다. 원본 첫 S에는 정부를과 정부로가 남고 보다에 대응하는 VV가 비어 있다. 명시된 목적어 정부를을 대표로 승격하고 명사 서술 보충어 정부를 orphan으로 연결한다. 원본 범주·기능·계층과 빈 노드 비추가를 유지한다.
-
-[orphan](https://jungyeul.github.io/k-ud-deprel/orphan.html)
-
-그는 북한의 현 정부를 "구세대와 신세대 지도자들의 조화가 잘된 정부"로, 정치체제에 대해서는 "내용적으로는 1 인 독재체제이나 구조상으로는 집단지도 또는 집체적 지도정치로 볼 수 있다"고 말했다.
-
-`320005.fid.utf8-s00040` · penn-train-s3725
-
-**정부를 (4) → 정부 (11)** · orphan · 기존 `conj`
-
-<details>
-<summary>구구조·사전·기존 의미역 근거</summary>
-
-- Penn 원본 · NP-COMP · 범위 [5, 6, 7, 8, 9, 10, 11, 12, 13]
-- 현행 구구조 · NP-COMP · 범위 [5, 6, 7, 8, 9, 10, 11, 12, 13]
-- 말하다 · 항목·문형 있음 · 후보 문형 8개
-- vv:말하다:1.1.1.1 · X=N0-이 Z=N2-에게 Y=N1-을\|에대해 V
-- vv:말하다:1.1.2.1 · X=N0-이 Z=N2-에게 Y=S1-고 V
-
-</details>
-
-
-### 원본 보존 생략절
-
 원본 첫 생략절의 목적어 대표를 마지막 인용 구성의 핵 고에 연결한다. 뒤 절 내부 논항 정치체제에를 지배소로 삼지 않는다.
 
 [conj](https://jungyeul.github.io/k-ud-deprel/conj.html)
@@ -3954,6 +3934,161 @@ GPS라고 불리는 위성유도체제에서 원본 NP-COMP는 위성유도체�
 
 </details>
 
+
+### 명사 이차 서술
+
+두 사전의 명사 보충·표지 용법과 원본의 명사 술어 및 서술 대상, 기존 의미역을 대조했다. 표지의 외부 선택과 내부 명사 서술을 구별해 중개 경로로 연결한다.
+
+[xcomp](https://jungyeul.github.io/k-ud-deprel/xcomp.html)
+
+많은 공화당원들은 아직도 매케인을 조직에서 이탈한 `이단자'로 보고 있기 때문이다.
+
+`302002.fid.utf8-s00029` · penn-train-s82
+
+**로 (10) → 이단자 (8)** · xcomp · 기존 `obl`
+
+<details>
+<summary>구구조·사전·기존 의미역 근거</summary>
+
+- Penn 원본 · NP-COMP · 범위 [5, 6, 7, 8, 9, 10]
+- 보다 · 항목·문형 있음 · 후보 문형 39개
+- vv:보다:1.1.1.1 · X=N0-이 Y=N1-을 V
+- vv:보다:1.2.1.1 · X=N0-이 Y=N1-을 V
+- PropBank po.02 · C-A1 · 범위 [5, 6, 7, 8, 9, 10] · newswire:575
+
+</details>
+
+
+### 명칭·자격 수식
+
+원본의 명칭·설명 명사구와 후행 명사를 대조했다. 괄호 풀이가 사이에 있어도 뒤 표지가 앞 명칭을 중개한다.
+
+[nmod](https://jungyeul.github.io/k-ud-deprel/nmod.html)
+
+선데이 타임스에 따르면, 이들 주인공은 DC 코믹스의 한 부서가 제작한 "권위"(Authority)란 제목의 만화를 통해 내달 독자들에게 첫 선을 보이게 된다.
+
+`308004.fid.utf8-s00050` · penn-train-s1655
+
+**란 (18) → 권위 (13)** · nmod · 기존 `acl`
+
+<details>
+<summary>구구조·사전·기존 의미역 근거</summary>
+
+- Penn 원본 · NP · 범위 [12, 13, 14, 15, 16, 17, 18]
+
+</details>
+
+
+### 범주명 결과
+
+적극 매수는 투자등급의 새 범주명이다. 원본 NP-ADV와 기존 목적지·결과 범위를 보존해 외부 obl을 유지하고 표지가 범주명 내용을 nmod로 취한다. 수치·비율의 일반 변화량과 구별한다.
+
+[obl](https://jungyeul.github.io/k-ud-deprel/obl.html)
+
+모건스탠리 증권 서울지점은 3 일 모건스탠리 딘위터 증권이 지난 2 일자 '아시아 태평양 투자 보고서'에서 삼성전자와 현대전자의 투자등급을 '실적호전(Outperform)'에서 '적극 매수(Strong buy)'로 높였다고 밝혔다.
+
+`303006.fid.utf8-s00002` · penn-train-s485
+
+**높였다고 (38) → 로 (37)** · obl · 기존 `goeswith`
+
+<details>
+<summary>구구조·사전·기존 의미역 근거</summary>
+
+- Penn 원본 · NP-ADV · 범위 [29, 30, 31, 32, 33, 34, 35, 36, 37]
+- 높이다 · 항목·문형 있음 · 후보 문형 3개
+- vv:높이다:1.1.1.1 · X=N0-이 Y=N1-을 V
+- vv:높이다:1.2.1.1 · X=N0-이 Y=N1-을 V
+
+</details>
+
+
+### 범주명 결과
+
+적극 매수는 투자등급의 새 범주명이다. 원본 NP-ADV와 기존 목적지·결과 범위를 보존해 외부 obl을 유지하고 표지가 범주명 내용을 nmod로 취한다. 수치·비율의 일반 변화량과 구별한다.
+
+[nmod](https://jungyeul.github.io/k-ud-deprel/nmod.html)
+
+모건스탠리 증권 서울지점은 3 일 모건스탠리 딘위터 증권이 지난 2 일자 '아시아 태평양 투자 보고서'에서 삼성전자와 현대전자의 투자등급을 '실적호전(Outperform)'에서 '적극 매수(Strong buy)'로 높였다고 밝혔다.
+
+`303006.fid.utf8-s00002` · penn-train-s485
+
+**로 (37) → buy (34)** · nmod · 기존 `obl`
+
+<details>
+<summary>구구조·사전·기존 의미역 근거</summary>
+
+- Penn 원본 · NP-ADV · 범위 [29, 30, 31, 32, 33, 34, 35, 36, 37]
+- 높이다 · 항목·문형 있음 · 후보 문형 3개
+- vv:높이다:1.1.1.1 · X=N0-이 Y=N1-을 V
+- vv:높이다:1.2.1.1 · X=N0-이 Y=N1-을 V
+- PropBank noph.01 · A3 · 범위 [29, 30, 31, 32, 33, 34, 35, 36, 37] · newswire:2852
+
+</details>
+
+
+### 인용 내용
+
+인용 안 이들 대화는과 두 철로와 같은 것이라는 내용의 자체 주어·서술을 원본에서 확인했다. 비유하다 문형과 기존 A2를 대조하되 실현되지 않은 통제 목적어를 새로 만들지 않고 인용 발화 내용 ccomp로 판정한다.
+
+[ccomp](https://jungyeul.github.io/k-ud-deprel/ccomp.html)
+
+대만 신문들은 "리 원장이 특정 후보 지지를 선언할 경우 적어도 3-7 퍼센트의 유권자 표를 끌어올 수 있을 것"으로 보고 있다.
+
+`306006.fid.utf8-s00005` · penn-train-s880
+
+**으로 (21) → 것 (19)** · ccomp · 기존 `obl`
+
+<details>
+<summary>구구조·사전·기존 의미역 근거</summary>
+
+- Penn 원본 · NP-COMP · 범위 [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+- 보다 · 항목·문형 있음 · 후보 문형 39개
+- vv:보다:1.1.1.1 · X=N0-이 Y=N1-을 V
+- vv:보다:1.2.1.1 · X=N0-이 Y=N1-을 V
+- PropBank po.05 · A1 · 범위 [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21] · newswire:5389
+
+</details>
+
+
+### 원본 보존 생략절
+
+사용자 확정 원본 보존 문장이다. 원본의 목적어 정부를과 명사 보충어 정부로를 유지한다. 생략절 대표 정부를 아래 로를 orphan으로 두고 로→정부는 xcomp로 연결한다. 구구조·문법 기능·계층을 바꾸거나 빈 술어를 추가하지 않는다.
+
+[orphan](https://jungyeul.github.io/k-ud-deprel/orphan.html)
+
+그는 북한의 현 정부를 "구세대와 신세대 지도자들의 조화가 잘된 정부"로, 정치체제에 대해서는 "내용적으로는 1 인 독재체제이나 구조상으로는 집단지도 또는 집체적 지도정치로 볼 수 있다"고 말했다.
+
+`320005.fid.utf8-s00040` · penn-train-s3725
+
+**정부를 (4) → 로 (13)** · orphan · 기존 `goeswith`
+
+<details>
+<summary>구구조·사전·기존 의미역 근거</summary>
+
+- Penn 원본 · NP-COMP · 범위 [5, 6, 7, 8, 9, 10, 11, 12, 13]
+
+</details>
+
+
+### 원본 보존 생략절
+
+사용자 확정 원본 보존 문장이다. 원본의 목적어 정부를과 명사 보충어 정부로를 유지한다. 생략절 대표 정부를 아래 로를 orphan으로 두고 로→정부는 xcomp로 연결한다. 구구조·문법 기능·계층을 바꾸거나 빈 술어를 추가하지 않는다.
+
+[xcomp](https://jungyeul.github.io/k-ud-deprel/xcomp.html)
+
+그는 북한의 현 정부를 "구세대와 신세대 지도자들의 조화가 잘된 정부"로, 정치체제에 대해서는 "내용적으로는 1 인 독재체제이나 구조상으로는 집단지도 또는 집체적 지도정치로 볼 수 있다"고 말했다.
+
+`320005.fid.utf8-s00040` · penn-train-s3725
+
+**로 (13) → 정부 (11)** · xcomp · 기존 `conj`
+
+<details>
+<summary>구구조·사전·기존 의미역 근거</summary>
+
+- Penn 원본 · NP-COMP · 범위 [5, 6, 7, 8, 9, 10, 11, 12, 13]
+
+</details>
+
 ## 문맥·구조 검토 필요
 
 | 유형 | 토큰 수 | 제안 표지 |
@@ -3993,10 +4128,10 @@ GPS라고 불리는 위성유도체제에서 원본 NP-COMP는 위성유도체�
 | [appos](https://jungyeul.github.io/k-ud-deprel/appos.html) | 239 | 별도 확정 없음 |
 | [aux](https://jungyeul.github.io/k-ud-deprel/aux.html) | 0 | 별도 확정 없음 |
 | [aux:pass](https://jungyeul.github.io/k-ud-deprel/aux-pass.html) | 0 | 별도 확정 없음 |
-| [case](https://jungyeul.github.io/k-ud-deprel/case.html) | 802 | 별도 확정 없음 |
+| [case](https://jungyeul.github.io/k-ud-deprel/case.html) | 762 | 별도 확정 없음 |
 | [cc](https://jungyeul.github.io/k-ud-deprel/cc.html) | 346 | 별도 확정 없음 |
 | [cc:preconj](https://jungyeul.github.io/k-ud-deprel/cc-preconj.html) | 0 | 별도 확정 없음 |
-| [ccomp](https://jungyeul.github.io/k-ud-deprel/ccomp.html) | 8,272 | 별도 확정 없음 |
+| [ccomp](https://jungyeul.github.io/k-ud-deprel/ccomp.html) | 8,276 | 별도 확정 없음 |
 | [clf](https://jungyeul.github.io/k-ud-deprel/clf.html) | 0 | 별도 확정 없음 |
 | [compound](https://jungyeul.github.io/k-ud-deprel/compound.html) | 11,488 | 별도 확정 없음 |
 | [compound:lvc](https://jungyeul.github.io/k-ud-deprel/compound-lvc.html) | 18 | 별도 확정 없음 |
@@ -4027,7 +4162,7 @@ GPS라고 불리는 위성유도체제에서 원본 NP-COMP는 위성유도체�
 | [iobj](https://jungyeul.github.io/k-ud-deprel/iobj.html) | 153 | 별도 확정 없음 |
 | [list](https://jungyeul.github.io/k-ud-deprel/list.html) | 0 | 별도 확정 없음 |
 | [mark](https://jungyeul.github.io/k-ud-deprel/mark.html) | 0 | 별도 확정 없음 |
-| [nmod](https://jungyeul.github.io/k-ud-deprel/nmod.html) | 15,743 | 별도 확정 없음 |
+| [nmod](https://jungyeul.github.io/k-ud-deprel/nmod.html) | 15,750 | 별도 확정 없음 |
 | [nmod:poss](https://jungyeul.github.io/k-ud-deprel/nmod-poss.html) | 0 | 별도 확정 없음 |
 | [nmod:tmod](https://jungyeul.github.io/k-ud-deprel/nmod-tmod.html) | 0 | 별도 확정 없음 |
 | [nsubj](https://jungyeul.github.io/k-ud-deprel/nsubj.html) | 11,642 | 별도 확정 없음 |
@@ -4038,7 +4173,7 @@ GPS라고 불리는 위성유도체제에서 원본 NP-COMP는 위성유도체�
 | [obj](https://jungyeul.github.io/k-ud-deprel/obj.html) | 9,331 | 별도 확정 없음 |
 | [obl](https://jungyeul.github.io/k-ud-deprel/obl.html) | 15,953 | 별도 확정 없음 |
 | [obl:agent](https://jungyeul.github.io/k-ud-deprel/obl-agent.html) | 4 | 별도 확정 없음 |
-| [obl:arg](https://jungyeul.github.io/k-ud-deprel/obl-arg.html) | 479 | 별도 확정 없음 |
+| [obl:arg](https://jungyeul.github.io/k-ud-deprel/obl-arg.html) | 463 | 별도 확정 없음 |
 | [obl:lmod](https://jungyeul.github.io/k-ud-deprel/obl-lmod.html) | 0 | 별도 확정 없음 |
 | [obl:tmod](https://jungyeul.github.io/k-ud-deprel/obl-tmod.html) | 0 | 별도 확정 없음 |
 | [orphan](https://jungyeul.github.io/k-ud-deprel/orphan.html) | 22 | 별도 확정 없음 |
@@ -4047,7 +4182,7 @@ GPS라고 불리는 위성유도체제에서 원본 NP-COMP는 위성유도체�
 | [reparandum](https://jungyeul.github.io/k-ud-deprel/reparandum.html) | 0 | 별도 확정 없음 |
 | [root](https://jungyeul.github.io/k-ud-deprel/root.html) | 5,010 | 별도 확정 없음 |
 | [vocative](https://jungyeul.github.io/k-ud-deprel/vocative.html) | 1 | 별도 확정 없음 |
-| [xcomp](https://jungyeul.github.io/k-ud-deprel/xcomp.html) | 1,159 | 별도 확정 없음 |
+| [xcomp](https://jungyeul.github.io/k-ud-deprel/xcomp.html) | 1,204 | 별도 확정 없음 |
 
 ## 출력과 검증
 

@@ -11,7 +11,7 @@ def verify_auxiliary_links(db,result):
   a=json.loads(line)
   row=db.execute('SELECT evidence_json FROM dependency_deprel_examples WHERE source_sent_id=? AND token_id=?',(a['source_sent_id'],a['token_id'])).fetchone();assert row
   linked=json.loads(row[0]);assert linked['auxiliary_rejudgment']==a
-  final=linked.get('open_head_rejudgment',linked.get('residual_rejudgment',linked.get('auxiliary_policy_adoption',a)))
+  final=linked.get('separated_marker_revision',linked.get('open_head_rejudgment',linked.get('residual_rejudgment',linked.get('auxiliary_policy_adoption',a))))
   assert (linked['head'],linked['proposed_deprel'],linked['status'])==(final['head'],final['proposed_deprel'],final['status']);n+=1
  assert n==2968
  return n
@@ -48,13 +48,14 @@ def main(source,result):
   e=json.loads(evidence)
   if e.get('unresolved_reassessment'):
    a=e['unresolved_reassessment']
-   if e.get('open_head_rejudgment'):assert (e['open_head_rejudgment']['head'],e['open_head_rejudgment']['proposed_deprel'])==(head,label)
+   if e.get('separated_marker_revision'):assert (e['separated_marker_revision']['head'],e['separated_marker_revision']['proposed_deprel'])==(head,label)
+   elif e.get('open_head_rejudgment'):assert (e['open_head_rejudgment']['head'],e['open_head_rejudgment']['proposed_deprel'])==(head,label)
    elif e.get('residual_rejudgment'):assert (e['residual_rejudgment']['head'],e['residual_rejudgment']['proposed_deprel'])==(head,label)
    elif e.get('quotation_rejudgment'):assert (e['quotation_rejudgment']['head'],e['quotation_rejudgment']['proposed_deprel'])==(head,label)
    elif e.get('auxiliary_policy_adoption'):assert (e['auxiliary_policy_adoption']['head'],e['auxiliary_policy_adoption']['proposed_deprel'])==(head,label)
    elif e.get('auxiliary_rejudgment'):assert (e['auxiliary_rejudgment']['head'],e['auxiliary_rejudgment']['proposed_deprel'])==(head,label)
    else:assert (a['head'],a['proposed_deprel'])==(head,label)
-   expected_span=e['open_head_rejudgment']['original_span'] if e.get('open_head_rejudgment') else e['residual_rejudgment']['original_span'] if e.get('residual_rejudgment') else e['quotation_rejudgment']['original_content_span'] if e.get('quotation_rejudgment') else e['auxiliary_rejudgment']['constituency']['original_penn']['span'] if e.get('auxiliary_rejudgment') else a['facts']['original_span']
+   expected_span=e['separated_marker_revision']['original_span'] if e.get('separated_marker_revision') else e['open_head_rejudgment']['original_span'] if e.get('open_head_rejudgment') else e['residual_rejudgment']['original_span'] if e.get('residual_rejudgment') else e['quotation_rejudgment']['original_content_span'] if e.get('quotation_rejudgment') else e['auxiliary_rejudgment']['constituency']['original_penn']['span'] if e.get('auxiliary_rejudgment') else a['facts']['original_span']
    assert e['argument_span']==expected_span;reviewed+=1
   checked+=1
  assert checked==n
@@ -70,17 +71,23 @@ def main(source,result):
   for line in (result/'residual-rejudgment.jsonl').open():
    p=json.loads(line);row=db.execute('SELECT evidence_json FROM dependency_deprel_examples WHERE source_sent_id=? AND token_id=?',(p['source_sent_id'],p['token_id'])).fetchone();assert row
    linked=json.loads(row[0]);assert linked['residual_rejudgment']==p
-   final=linked.get('open_head_rejudgment',p);assert (linked['proposed_deprel'],linked['status'],linked['argument_span'])==(final['proposed_deprel'],final['status'],final['original_span']);residual_linked+=1
+   final=linked.get('separated_marker_revision',linked.get('open_head_rejudgment',p));assert (linked['proposed_deprel'],linked['status'],linked['argument_span'])==(final['proposed_deprel'],final['status'],final['original_span']);residual_linked+=1
   assert residual_linked==3773 and db.execute('SELECT count(*) FROM residual_relation_examples').fetchone()[0]==3773
  repair_linked=0
  if (result/'open-head-rejudgment.jsonl').exists():
   for line in (result/'open-head-rejudgment.jsonl').open():
    p=json.loads(line);row=db.execute('SELECT evidence_json FROM dependency_deprel_examples WHERE source_sent_id=? AND token_id=?',(p['source_sent_id'],p['token_id'])).fetchone();assert row
-   linked=json.loads(row[0]);assert linked['open_head_rejudgment']==p and (linked['head'],linked['proposed_deprel'],linked['argument_span'])==(p['head'],p['label'],p['original_span']);repair_linked+=1
+   linked=json.loads(row[0]);assert linked['open_head_rejudgment']==p;final=linked.get('separated_marker_revision',p);assert (linked['head'],linked['proposed_deprel'],linked['argument_span'])==(final['head'],final['label'],final['original_span']);repair_linked+=1
   assert repair_linked==147 and db.execute('SELECT count(*) FROM head_deprel_repair_examples').fetchone()[0]==147
+ marker_linked=0
+ if (result/'separated-marker-rejudgment.jsonl').exists():
+  for line in (result/'separated-marker-rejudgment.jsonl').open():
+   p=json.loads(line);row=db.execute('SELECT evidence_json FROM dependency_deprel_examples WHERE source_sent_id=? AND token_id=?',(p['source_sent_id'],p['token_id'])).fetchone();assert row
+   linked=json.loads(row[0]);assert linked['separated_marker_revision']==p and (linked['head'],linked['proposed_deprel'],linked['argument_span'])==(p['head'],p['label'],p['original_span']);marker_linked+=1
+  assert marker_linked==80 and db.execute('SELECT count(*) FROM separated_marker_examples').fetchone()[0]==80 and db.execute('SELECT count(*) FROM separated_marker_reviews').fetchone()[0]==66
  db.close();original.close()
  adopted_links=sum(1 for line in (result/'dictionary-example-links.jsonl').open() if json.loads(line).get('auxiliary_policy_adoption'))
- report={'examples_added':n,'authorized_HEAD_DEPREL_repairs_linked':repair_linked,'original_tables_and_examples_preserved':True,'original_table_counts':original_counts,'new_table':'dependency_deprel_examples','dictionary_copy':target.name,'sense_status':'candidate_not_uniquely_assigned','includes_review_examples':True,'source_dictionary_unchanged':True,'links_match_final_token_decisions':checked,'reassessed_examples_with_source_scope':reviewed,'auxiliary_examples_match_final_audit':aux_linked,'adopted_auxiliary_ccomp_examples':adopted_links,'quotation_examples_match_final_audit':quote_linked,'residual_examples_match_final_audit':residual_linked}
+ report={'examples_added':n,'separated_marker_changed_rows_linked':marker_linked,'authorized_HEAD_DEPREL_repairs_linked':repair_linked,'original_tables_and_examples_preserved':True,'original_table_counts':original_counts,'new_table':'dependency_deprel_examples','dictionary_copy':target.name,'sense_status':'candidate_not_uniquely_assigned','includes_review_examples':True,'source_dictionary_unchanged':True,'links_match_final_token_decisions':checked,'reassessed_examples_with_source_scope':reviewed,'auxiliary_examples_match_final_audit':aux_linked,'adopted_auxiliary_ccomp_examples':adopted_links,'quotation_examples_match_final_audit':quote_linked,'residual_examples_match_final_audit':residual_linked}
  (result/'dictionary-validation.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
  print(json.dumps({k:v for k,v in report.items() if k!='original_table_counts'},ensure_ascii=False))
 if __name__=='__main__':

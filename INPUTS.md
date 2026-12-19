@@ -422,3 +422,10 @@ python3 scripts/build_site.py --result output/penn-dependency-heads
 전체 적용 원장은 `open-head-rejudgment.jsonl`, 사용자 검토용 표는 `output/penn-open-head-rejudgment/decisions.csv`입니다. 사전 사본의 `head_deprel_repair_examples`에 147건 모두를 연결하고 `dependency_deprel_examples`에 최종 HEAD·표지를 반영했습니다. 확인된 어휘 항목의 `dependency_examples`에도 출처·split·논항 범위와 같은 문장을 추가했습니다. 원래 사전 항목과 예문, 앞선 단계의 근거는 보존합니다.
 
 변경 전 전체 CoNLL 파일과 판정 기록을 정확히 복원하여 허가한 147개 토큰과 파생 `head_changes` 헤더 이외의 보존을 검사합니다. 실제 11·12열, 두 자료층과 원장·사전 예문 연결을 대조하고 5,010문장 전체의 단일 루트·순환 부재를 확인합니다. 원본 보존 Penn 3건의 구구조·문법 기능·계층과 기존 PropBank 주석은 그대로이며 빈 술어를 추가하지 않습니다. 이전 보존 검사는 해당 시점의 기록입니다. 현재 0건은 미부착의 해소이지 독립적인 주석 정확도 100%가 아닙니다.
+
+
+## 분리 표지의 중개 구조
+
+최종 미부착 판정 다음에 분리된 서술 보어·명칭 표지를 재검토합니다. [기준과 실제 예문](https://github.com/jungyeul/LDC2023T05-revised/blob/main/SEPARATED_MARKER_REVISION.md)의 재현 명령을 사용합니다. `--prepare`는 검토 대상과 `stdict-terms.json`을 만들고, 표준국어대사전 조회 도구로 실제 항목과 의미·문법·URL을 `stdict/entries.json`에 확보한 뒤 `--plan --apply`를 실행합니다. 기존 조회 스냅숏은 `collect_residual_dictionary.py --merge`로 재사용할 수 있습니다. `--validate`는 이전 단계 전체 산출물의 정확 복원과 현재 연결을 확인하며, `--report`는 공개 집계와 선별 예문만 재생성합니다. 판정 원장은 `resources/separated-marker-adjudications.json`이고 전체 검토·원본·사전 근거는 별도 출력에 보존합니다.
+
+수정 시 `separated-marker-rejudgment.jsonl`(80행), `separated-marker-reviews.jsonl`(66표지), `separated-marker-validation.json`과 사전 용례 사본을 함께 갱신합니다. 기존 HEAD/DEPREL 판정 원장은 이전 단계의 증거로 보존합니다. 공개 k-ud-deprel 사이트의 원문은 변경하지 않습니다.

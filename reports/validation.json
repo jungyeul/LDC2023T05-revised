@@ -8,8 +8,8 @@
     "harmonised": 4990,
     "harmonised_tokens": 131402,
     "split_test": 685,
-    "changed_heads": 14015,
-    "changed_sentences": 3541,
+    "changed_heads": 14093,
+    "changed_sentences": 3550,
     "paired_marks": 3084,
     "split_train": 3877,
     "original_graph_error_sentences": 18,
@@ -106,5 +106,43 @@
     "current_original_to_revised_HEAD_differences": 14015,
     "current_changed_sentences": 3541
   },
-  "legacy_checks_stage": "Earlier scope-specific checks are retained as stage witnesses; open_head_rejudgment is the current full-corpus repair validation."
+  "legacy_checks_stage": "Earlier checks are historical stage witnesses; separated_marker_revision validates the authorized current pivots and exact prior restoration.",
+  "separated_marker_revision": {
+    "passed": true,
+    "reviewed_markers": 66,
+    "revised_markers": 40,
+    "ordinary_case_preserved": 26,
+    "changed_rows": 80,
+    "affected_sentences": 40,
+    "current_unassigned": 0,
+    "counts": {
+      "files": 112,
+      "sentences": 5010,
+      "tokens": 132041
+    },
+    "all_graphs_single_root_acyclic": true,
+    "two_layers_share_current_HEADs": true,
+    "original_10_fields_and_non_target_annotations_preserved": true,
+    "pre_stage_corpus_and_token_records_exactly_reconstructed": true,
+    "current_labels_match_all_token_records": true,
+    "all_changed_dictionary_links_match_final_decisions": true,
+    "existing_PropBank_roles_and_constituency_preserved": true,
+    "protected_original_Penn_analyses_preserved": true,
+    "paired_quotation_scope_preserved": true,
+    "user_example_chain": [
+      11,
+      10,
+      8
+    ],
+    "same_form_inventory": {
+      "all": 119,
+      "reviewed": 66,
+      "previously_mediated": 53
+    },
+    "unreviewed_marker_bypass_in_inventory": 0,
+    "new_empty_nodes": 0,
+    "new_PropBank_roles": 0,
+    "current_original_to_revised_HEAD_differences": 14093,
+    "current_changed_sentences": 3550
+  }
 }

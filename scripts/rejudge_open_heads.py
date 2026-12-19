@@ -197,6 +197,9 @@ def dictionary_links(heads,result,ps):
  assert db.execute('PRAGMA integrity_check').fetchone()[0]=='ok';db.close();write_json(result/'open-head-dictionary-validation.json',{'passed':True,'repairs_linked':147,'original_tables_preserved':True,'source_dictionary_unchanged':True,'original_table_counts':counts})
 
 def validate(result,heads=None):
+ if (result/'separated-marker-rejudgment-summary.json').exists():
+  from revise_separated_markers import validate as validate_current
+  return validate_current(result,heads)
  report=json.loads((result/'open-head-rejudgment-summary.json').read_text());heads=heads or result/report['head_output_relative_to_deprel'];ps={key(p):p for p in read(result/'open-head-rejudgment.jsonl')};backup=result/'open-head-preimages';assert len(ps)==147
  pre={key(x):x['line'] for x in read(backup/'before-token-records.jsonl')};back=hashlib.sha256();decisions={};states=collections.Counter();allowed={r['label'] for r in json.loads((result/'summary.json').read_text())['guide_inventory']}
  for line in (result/'token-decisions.jsonl').open():

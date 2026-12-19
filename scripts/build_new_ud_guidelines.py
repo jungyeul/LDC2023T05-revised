@@ -68,6 +68,13 @@ STATIC = [
         "이름·제목 수식 53건에는 nmod를 부착했다. 이름을 → 라는 → 쿨리오에서 라는은 현재 명사적 인용 구성의 대표로 남고 쿨리오는 그 내부 이름 핵이다. 이 nmod는 현재 기능핵을 매개한 명사 관계의 표기이며 표준 UD의 명사 핵 방향과 동일하다고 주장하지 않는다. 이름을 절로 만들거나 표지의 원래 품사를 바꾸지 않는다.",
         "이번 1,374건은 ccomp 1,315, xcomp 6, nmod 53으로 모두 판정했다. 이는 내부 간선의 집계이며 외부 핵과 인용 표지 사이의 기존 관계표지는 별도이다. 일반 화제 조사 9건에는 이 인용 기준을 적용하지 않는다. 사전 사본에는 원본 범위·외부 술어·가능 문형·표준국어대사전 항목·현재 판정과 함께 같은 예문을 연결한다.",
     ]),
+    ("분리된 로·으로와 명칭 표지", [
+        "로·으로의 명사 서술 보어가 별도 토큰인 경우에도 외부 술어 → 표지 → 명사 내용 핵으로 연결한다. 많은 공화당원들은 매케인을 이단자로 보고에서는 보고_11 → 로_10 → 이단자_8이다. 로는 표준국어대사전의 부사격조사 기술을 보존하며 인용조사로 다시 분류하지 않는다.",
+        "보다의 vv:보다:1.22.4.1 X=N0-이 Y=N1-을 Z=N2-로 V와 원본 목적어·보어 대응은 명사 이차 서술 xcomp를 지지한다. 각 간선의 외부 기능과 내부 내용을 구별하고 실제로 통제되는 대상이 있는지 확인한다. 별도 주어가 있는 인용 내용은 ccomp, 명칭·수식은 nmod로 구별한다.",
+        "괄호 풀이가 이름과 라는·이라는·란 사이에 있어도 원본 명사구의 실제 범위와 핵을 확인한다. 뒤 명사 → 표지 → 이름으로 연결하며 괄호 설명의 마지막 토큰을 명칭의 핵으로 바꾸지 않는다. 표지의 native 품사와 내부 접속·수식·인용부호 HEAD는 보존한다.",
+        "분리 표지 66건을 사전·원본·기존 의미역으로 재검토해 명사 이차 서술 30, 명칭·자격 수식 6, 인용 내용 2, 범주명 결과 1, 원본 보존 생략절 1의 40건(80행)을 수정했다. 시간·금액·비율·수단·원인·단순 자격 부가어 26건은 일반 case를 보존했다. 모든 로·으로를 표지 핵으로 일괄 바꾸는 규칙이 아니다.",
+        "알리어지다는 알려지다, 붙이어지다는 붙여지다와 구성 본용언으로 복원해 조회하되 원래 형태소열은 수정하지 않는다. 알려지다의 항목 존재와 해당 명칭 문형의 미기재를 구별한다. 원본 생략절의 명시 논항을 새 술어로 바꾸거나 빈 노드를 추가하지 않는다. 현재 전체 원래 HEAD와 수정 HEAD 차이는 14,093행이다.",
+    ]),
     ("인용 관계표지의 판정 기준", [
         "인용 표지가 지배하는 내용절에는 ccomp를 사용한다. 직접 인용이라는 이유만으로 parataxis를 쓰지 않는다. parataxis는 종속·논항 관계가 없는 병렬 서술이나 삽입 보고절 등과 구별하여 검토한다.",
         "명사 이차 서술의 xcomp에는 그 서술의 대상을 정하는 원본 논항이나 관계절 공백의 근거가 필요하다. 문맥상 인물이 떠오르거나 주어가 생략되었다는 사실만으로 필수 통제를 가정하지 않는다. 세종사전에 명사 평가 자리가 별도 문형으로 수록되지 않았다면 그 한계와 원본의 대응을 함께 기록한다.",
@@ -83,7 +90,7 @@ STATIC = [
         "문장 종결부호는 해당 절의 최종 유한 핵에 연결한다. 본용언 뒤에 보조용언이 오는 경우 그 보조용언을 확인한다. 맡아_5 왔다_6 ._7에서는 HEAD(7)=6이며 왔다_6 → ._7이다. 본용언의 논항까지 함께 이동하는 규칙은 아니다.",
         "절 인용의 짝 따옴표는 같은 내부 마지막 술어에 연결한다. 구구조에서 짝 부호가 같은 부모 아래에 있는지와 의존구조에서 같은 내부 핵에 붙는지를 각각 확인한다. 부분 인용도 실제 범위를 따지며 단순히 가장 가까운 용언에 붙이지 않는다.",
         "열거·대등접속을 구분하는 쉼표는 UD의 punct 원칙에 따라 뒤 접속항의 현재 핵에 연결한다. 재무, 공보장관은에서는 HEAD(쉼표_4)=공보장관은_5이며 이전의 재무_3 부착을 대체한다. 마지막 접속항 대표 핵과 접속항 사이의 기존 경로는 유지한다. 뒤 접속항의 핵은 단순히 다음 단어가 아니며 원본·통합 구구조와 현재 보조·인용 기능핵 분석으로 확인한다.",
-        "Penn 쉼표 2,242건 가운데 열거 1,889건을 확인하여 1,886건의 HEAD를 수정했고 이미 맞는 3건은 보존했다. 이번 1,886건은 직전 자료에서 바뀐 수이며 당시 원래 7열과 수정 11열의 전체 차이 13,893건과 구별한다. 후속 HEAD 재판정 뒤 현재 전체 차이는 14,015건이며 새로 확인한 병렬 쉼표도 후속 원장에 구별해 기록한다. 비열거 353건의 부가절·동격·상술·관형 수식 범위와 연도 생략 부호는 유지한다. 형태·POS·DEPREL·내용어 HEAD는 바꾸지 않았다. 사전 사본의 enumeration_punctuation_examples에도 같은 용례를 출처·split·문장 ID·접속 범위와 함께 연결한다.",
+        "Penn 쉼표 2,242건 가운데 열거 1,889건을 확인하여 1,886건의 HEAD를 수정했고 이미 맞는 3건은 보존했다. 이번 1,886건은 직전 자료에서 바뀐 수이며 당시 원래 7열과 수정 11열의 전체 차이 13,893건과 구별한다. 이전 HEAD 재판정 단계의 전체 차이는 14,015건이며 새로 확인한 병렬 쉼표도 후속 원장에 구별해 기록한다. 비열거 353건의 부가절·동격·상술·관형 수식 범위와 연도 생략 부호는 유지한다. 형태·POS·DEPREL·내용어 HEAD는 바꾸지 않았다. 사전 사본의 enumeration_punctuation_examples에도 같은 용례를 출처·split·문장 ID·접속 범위와 함께 연결한다.",
         "문장부호도 실제 연결이 확인되면 punct를 사용한다. 원본/통합 구구조와 최종 보조 사슬을 대조한 근거를 남기며 문장부호 HEAD 전수 점검과 내용어의 관계 판정을 구별한다.",
     ]),
     ("논항과 부가어 및 격 실현", [
@@ -257,6 +264,8 @@ def collect(result, proposals, out, site):
     summary["counts"]["adopted_quotation_relations"] = 1374 if previous.get("quotation_rejudgment") else 0
     summary["auxiliary_policy_adoption"] = adoption
     summary["enumeration_comma_revision"] = previous.get("enumeration_comma_revision")
+    if previous.get("separated_marker_revision"):
+        summary["separated_marker_revision"] = json.loads((site/"reports/separated-marker-revision.json").read_text())
     summary["validation"] = validation
     for path, obj in [(out / "summary.json", summary), (out / "validation.json", validation), (site / "reports/new-ud-guidelines.json", summary)]:
         path.write_text(json.dumps(obj, ensure_ascii=False, indent=2) + "\n")
@@ -329,6 +338,11 @@ def render(summary, site):
             section(e["head_form"]+'_'+str(e["head"])+" → "+e["form"]+'_'+str(e["token_id"])+" · "+e["label"], [e["text"],e["source_sent_id"],e["reason"]])
         lines += ["[전체 판정 기준과 대표 근거](OPEN_HEAD_DEPREL_REJUDGMENT.md)", ""]
         body += '<p><a href="OPEN_HEAD_DEPREL_REJUDGMENT.md">전체 판정 기준과 대표 근거</a> · <a href="reports/open-head-rejudgment.json">집계와 검증</a></p>'
+    if summary.get("separated_marker_revision"):
+        r=summary["separated_marker_revision"]
+        section("분리 표지의 누락 보완", ["분리 표지 66건 가운데 40건의 두 연결씩 80행을 수정하고 일반 case 26건은 보존했습니다. 보고_11 → 로_10 → 이단자_8이며 원래 10열과 내부 수식·인용부호는 그대로입니다."])
+        lines += ["[실제 예문과 사전 근거](SEPARATED_MARKER_REVISION.md)", ""]
+        body += '<p><a href="SEPARATED_MARKER_REVISION.md">실제 예문과 사전 근거</a> · <a href="reports/separated-marker-revision.json">집계와 검증</a></p>'
     section("현재 DEPREL이 부여되지 않은 항목", [
         f'실제 {c["files"]}파일·{c["sentences"]:,}문장·{c["tokens"]:,}토큰의 12열을 다시 읽었습니다. 관계표지가 기록된 것은 {c["labels_recorded"]:,}건, _인 것은 {c["unassigned"]:,}건입니다. 미부착 항목은 {c["affected_sentences"]:,}문장에 분포합니다. 한 건은 현재 HEAD에 대응하는 의존소 한 행입니다.',
         f'미부착 {c["unassigned"]:,}건 가운데 표기 원칙 검토는 {c["policy_review"]:,}건, 문맥·구조·단위 판정은 {c["context_review"]:,}건입니다. 보조용언 ccomp {c.get("adopted_auxiliary_ccomp", 0):,}건과 인용 내부 {c.get("adopted_quotation_relations", 0):,}건은 적용되어 미부착 합계에서 제외했습니다.',

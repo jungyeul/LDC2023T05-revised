@@ -1,0 +1,2459 @@
+{
+  "reviewed_markers": 66,
+  "revised_markers": 40,
+  "retained_ordinary_case_markers": 26,
+  "changed_rows": 80,
+  "affected_sentences": 40,
+  "by_type": {
+    "nominal_predication": 30,
+    "ordinary_case_preserved": 26,
+    "name_or_nominal_modifier": 6,
+    "category_result": 1,
+    "quoted_content": 2,
+    "source_preserved_gapping": 1
+  },
+  "validation": {
+    "passed": true,
+    "reviewed_markers": 66,
+    "revised_markers": 40,
+    "ordinary_case_preserved": 26,
+    "changed_rows": 80,
+    "affected_sentences": 40,
+    "current_unassigned": 0,
+    "counts": {
+      "files": 112,
+      "sentences": 5010,
+      "tokens": 132041
+    },
+    "all_graphs_single_root_acyclic": true,
+    "two_layers_share_current_HEADs": true,
+    "original_10_fields_and_non_target_annotations_preserved": true,
+    "pre_stage_corpus_and_token_records_exactly_reconstructed": true,
+    "current_labels_match_all_token_records": true,
+    "all_changed_dictionary_links_match_final_decisions": true,
+    "existing_PropBank_roles_and_constituency_preserved": true,
+    "protected_original_Penn_analyses_preserved": true,
+    "paired_quotation_scope_preserved": true,
+    "user_example_chain": [
+      11,
+      10,
+      8
+    ],
+    "same_form_inventory": {
+      "all": 119,
+      "reviewed": 66,
+      "previously_mediated": 53
+    },
+    "unreviewed_marker_bypass_in_inventory": 0,
+    "new_empty_nodes": 0,
+    "new_PropBank_roles": 0,
+    "current_original_to_revised_HEAD_differences": 14093,
+    "current_changed_sentences": 3550
+  },
+  "examples": [
+    {
+      "source_sent_id": "302002.fid.utf8-s00029",
+      "sent_id": "penn-train-s82",
+      "split": "train",
+      "text": "많은 공화당원들은 아직도 매케인을 조직에서 이탈한 `이단자'로 보고 있기 때문이다.",
+      "marker": 10,
+      "marker_form": "로",
+      "content": 8,
+      "content_form": "이단자",
+      "external": 11,
+      "external_form": "보고",
+      "apply": true,
+      "type": "nominal_predication",
+      "reason": "보다의 X=N0-이 Y=N1-을 Z=N2-로 문형과 FNS 자리, 원본 NP-OBJ 매케인을·NP-COMP 이단자로, 기존 po.02 주석을 대조했다. 평가되는 대상은 매케인이므로 로가 이차 서술을 중개한다.",
+      "selected_frame_evidence": [
+        {
+          "frame_id": "vv:보다:1.22.4.1",
+          "pattern": "X=N0-이 Y=N1-을 Z=N2-로 V",
+          "arguments": [
+            {
+              "frame_id": "vv:보다:1.22.4.1",
+              "subsense": 1,
+              "ordinal": 1,
+              "variable": "X",
+              "role": "AGT",
+              "selection": "인간"
+            },
+            {
+              "frame_id": "vv:보다:1.22.4.1",
+              "subsense": 1,
+              "ordinal": 2,
+              "variable": "Y",
+              "role": "THM",
+              "selection": "인간"
+            },
+            {
+              "frame_id": "vv:보다:1.22.4.1",
+              "subsense": 1,
+              "ordinal": 3,
+              "variable": "Z",
+              "role": "FNS",
+              "selection": "인간"
+            },
+            {
+              "frame_id": "vv:보다:1.22.4.1",
+              "subsense": 2,
+              "ordinal": 1,
+              "variable": "X",
+              "role": "AGT",
+              "selection": "인간"
+            },
+            {
+              "frame_id": "vv:보다:1.22.4.1",
+              "subsense": 2,
+              "ordinal": 2,
+              "variable": "Y",
+              "role": "THM",
+              "selection": "추상적대상"
+            },
+            {
+              "frame_id": "vv:보다:1.22.4.1",
+              "subsense": 2,
+              "ordinal": 3,
+              "variable": "Z",
+              "role": "FNS",
+              "selection": "추상적대상"
+            },
+            {
+              "frame_id": "vv:보다:1.22.4.1",
+              "subsense": 3,
+              "ordinal": 1,
+              "variable": "X",
+              "role": "AGT",
+              "selection": "인간"
+            },
+            {
+              "frame_id": "vv:보다:1.22.4.1",
+              "subsense": 3,
+              "ordinal": 2,
+              "variable": "Y",
+              "role": "THM",
+              "selection": "S것"
+            },
+            {
+              "frame_id": "vv:보다:1.22.4.1",
+              "subsense": 3,
+              "ordinal": 3,
+              "variable": "Z",
+              "role": "FNS",
+              "selection": "S것"
+            }
+          ]
+        }
+      ],
+      "lookup_normalizations": [],
+      "dictionary_frame_status": "possible_frames_checked_source_scope_selected",
+      "current_chain": [
+        11,
+        10,
+        8
+      ],
+      "actual_rows": [
+        {
+          "id": 11,
+          "form": "보고",
+          "head": 12,
+          "deprel": "ccomp"
+        },
+        {
+          "id": 10,
+          "form": "로",
+          "head": 11,
+          "deprel": "xcomp"
+        },
+        {
+          "id": 8,
+          "form": "이단자",
+          "head": 10,
+          "deprel": "xcomp"
+        }
+      ],
+      "dictionary_references": [
+        {
+          "query": "로",
+          "status": "verified_entries",
+          "references": [
+            {
+              "word_no": 103850,
+              "headword": "로 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=103850&searchKeywordTo=3",
+              "sense_example_id": null,
+              "pos": "「명사」"
+            },
+            {
+              "word_no": 103852,
+              "headword": "로 2",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=103852&searchKeywordTo=3",
+              "sense_example_id": null,
+              "pos": "「명사」"
+            },
+            {
+              "word_no": 421432,
+              "headword": "로 3",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421432&searchKeywordTo=3",
+              "sense_example_id": null,
+              "pos": "「명사」"
+            },
+            {
+              "word_no": 103853,
+              "headword": "로 4",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=103853&searchKeywordTo=3",
+              "sense_example_id": null,
+              "pos": "「명사」"
+            },
+            {
+              "word_no": 104103,
+              "headword": "로 5",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=104103&searchKeywordTo=3",
+              "sense_example_id": null,
+              "pos": "「명사」"
+            },
+            {
+              "word_no": 421619,
+              "headword": "로 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421619&searchKeywordTo=3",
+              "sense_example_id": 440824,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 421619,
+              "headword": "로 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421619&searchKeywordTo=3",
+              "sense_example_id": 445194,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 421619,
+              "headword": "로 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421619&searchKeywordTo=3",
+              "sense_example_id": 448127,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 421619,
+              "headword": "로 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421619&searchKeywordTo=3",
+              "sense_example_id": 448754,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 421619,
+              "headword": "로 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421619&searchKeywordTo=3",
+              "sense_example_id": 448967,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 421619,
+              "headword": "로 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421619&searchKeywordTo=3",
+              "sense_example_id": 449040,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 421619,
+              "headword": "로 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421619&searchKeywordTo=3",
+              "sense_example_id": 449027,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 421619,
+              "headword": "로 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421619&searchKeywordTo=3",
+              "sense_example_id": 449117,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 421619,
+              "headword": "로 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421619&searchKeywordTo=3",
+              "sense_example_id": 449100,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 421619,
+              "headword": "로 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421619&searchKeywordTo=3",
+              "sense_example_id": 449070,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 421619,
+              "headword": "로 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421619&searchKeywordTo=3",
+              "sense_example_id": 449094,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 421619,
+              "headword": "로 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421619&searchKeywordTo=3",
+              "sense_example_id": 449108,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 421619,
+              "headword": "로 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421619&searchKeywordTo=3",
+              "sense_example_id": 589967,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 104106,
+              "headword": "-로 7",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=104106&searchKeywordTo=3",
+              "sense_example_id": 688,
+              "pos": "「접사」"
+            },
+            {
+              "word_no": 104106,
+              "headword": "-로 7",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=104106&searchKeywordTo=3",
+              "sense_example_id": 38936,
+              "pos": "「접사」"
+            },
+            {
+              "word_no": 104107,
+              "headword": "-로 8",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=104107&searchKeywordTo=3",
+              "sense_example_id": 143648,
+              "pos": "「접사」"
+            }
+          ]
+        },
+        {
+          "query": "보다",
+          "status": "verified_entries",
+          "references": [
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 29235,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 61074,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 68216,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 70649,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 72306,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 72596,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 72170,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 72820,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 73245,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 72915,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 73082,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 73216,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 73299,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 72638,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 72643,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 72684,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 72687,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 72690,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 72693,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 590505,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 590504,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 590501,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 590500,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 590499,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 590497,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 590495,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 1396772,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 170604,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 170605,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 514788,
+              "pos": "[Ⅱ] 「보조 동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 517972,
+              "pos": "[Ⅱ] 「보조 동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 1394254,
+              "pos": "[Ⅱ] 「보조 동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 521461,
+              "pos": "[Ⅱ] 「보조 동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 522172,
+              "pos": "[Ⅱ] 「보조 동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 2747,
+              "pos": "[Ⅲ] 「보조 형용사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 31811,
+              "pos": "[Ⅲ] 「보조 형용사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 62773,
+              "pos": "[Ⅲ] 「보조 형용사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 1394273,
+              "pos": "[Ⅲ] 「보조 형용사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 69282,
+              "pos": "[Ⅲ] 「보조 형용사」"
+            },
+            {
+              "word_no": 149230,
+              "headword": "보다 2",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149230&searchKeywordTo=3",
+              "sense_example_id": 170606,
+              "pos": "「부사」"
+            },
+            {
+              "word_no": 432943,
+              "headword": "보다 3",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=432943&searchKeywordTo=3",
+              "sense_example_id": 570208,
+              "pos": "「조사」"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_sent_id": "306004.fid.utf8-s00021",
+      "sent_id": "penn-train-s793",
+      "split": "train",
+      "text": "민주당은 그러나 한나라당의 공천헌금 의혹논란에 대해선 `명백한 정치자금법 위반'이라며 이회창 총재와 하순봉 사무총장을 `처벌대상'으로 지목하고, 중앙선거관리위원회에도 이 문제에 대한 입장 표명을 촉구하는 등 이슈확산 방침을 분명히 했다.",
+      "marker": 20,
+      "marker_form": "으로",
+      "content": 18,
+      "content_form": "처벌대상",
+      "external": 21,
+      "external_form": "지목하고",
+      "apply": true,
+      "type": "nominal_predication",
+      "reason": "두 사전의 명사 보충·표지 용법과 원본의 명사 술어 및 서술 대상, 기존 의미역을 대조했다. 표지의 외부 선택과 내부 명사 서술을 구별해 중개 경로로 연결한다.",
+      "selected_frame_evidence": [
+        {
+          "frame_id": "vv:지목하다:1.1.1.1",
+          "pattern": "X=N0-이 Y=N1-을 Z=N2-로 V",
+          "arguments": [
+            {
+              "frame_id": "vv:지목하다:1.1.1.1",
+              "subsense": 1,
+              "ordinal": 1,
+              "variable": "X",
+              "role": "AGT",
+              "selection": "인간|인간집단"
+            },
+            {
+              "frame_id": "vv:지목하다:1.1.1.1",
+              "subsense": 1,
+              "ordinal": 2,
+              "variable": "Y",
+              "role": "THM",
+              "selection": "온"
+            },
+            {
+              "frame_id": "vv:지목하다:1.1.1.1",
+              "subsense": 1,
+              "ordinal": 3,
+              "variable": "Z",
+              "role": "FNS",
+              "selection": "온"
+            }
+          ]
+        }
+      ],
+      "lookup_normalizations": [],
+      "dictionary_frame_status": "possible_frames_checked_source_scope_selected",
+      "current_chain": [
+        21,
+        20,
+        18
+      ],
+      "actual_rows": [
+        {
+          "id": 21,
+          "form": "지목하고",
+          "head": 34,
+          "deprel": "conj"
+        },
+        {
+          "id": 20,
+          "form": "으로",
+          "head": 21,
+          "deprel": "xcomp"
+        },
+        {
+          "id": 18,
+          "form": "처벌대상",
+          "head": 20,
+          "deprel": "xcomp"
+        }
+      ],
+      "dictionary_references": [
+        {
+          "query": "으로",
+          "status": "verified_entries",
+          "references": [
+            {
+              "word_no": 473314,
+              "headword": "으로",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=473314&searchKeywordTo=3",
+              "sense_example_id": 19973,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 473314,
+              "headword": "으로",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=473314&searchKeywordTo=3",
+              "sense_example_id": 51095,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 473314,
+              "headword": "으로",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=473314&searchKeywordTo=3",
+              "sense_example_id": 66940,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 473314,
+              "headword": "으로",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=473314&searchKeywordTo=3",
+              "sense_example_id": 69641,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 473314,
+              "headword": "으로",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=473314&searchKeywordTo=3",
+              "sense_example_id": 71518,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 473314,
+              "headword": "으로",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=473314&searchKeywordTo=3",
+              "sense_example_id": 72240,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 473314,
+              "headword": "으로",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=473314&searchKeywordTo=3",
+              "sense_example_id": 71965,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 473314,
+              "headword": "으로",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=473314&searchKeywordTo=3",
+              "sense_example_id": 72669,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 473314,
+              "headword": "으로",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=473314&searchKeywordTo=3",
+              "sense_example_id": 73159,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 473314,
+              "headword": "으로",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=473314&searchKeywordTo=3",
+              "sense_example_id": 72831,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 473314,
+              "headword": "으로",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=473314&searchKeywordTo=3",
+              "sense_example_id": 73037,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 473314,
+              "headword": "으로",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=473314&searchKeywordTo=3",
+              "sense_example_id": 593445,
+              "pos": "「조사」"
+            }
+          ]
+        },
+        {
+          "query": "지목하다",
+          "status": "verified_entries",
+          "references": [
+            {
+              "word_no": 306599,
+              "headword": "지목-하다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=306599&searchKeywordTo=3",
+              "sense_example_id": 361676,
+              "pos": "「동사」"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_sent_id": "306006.fid.utf8-s00005",
+      "sent_id": "penn-train-s880",
+      "split": "train",
+      "text": "대만 신문들은 \"리 원장이 특정 후보 지지를 선언할 경우 적어도 3-7 퍼센트의 유권자 표를 끌어올 수 있을 것\"으로 보고 있다.",
+      "marker": 21,
+      "marker_form": "으로",
+      "content": 19,
+      "content_form": "것",
+      "external": 22,
+      "external_form": "보고",
+      "apply": true,
+      "type": "quoted_content",
+      "reason": "인용 범위 안에 리 원장이와 특정 후보 지지·표를 끌어올 수 있을 것이라는 독립 내용이 있다. 보다의 S것-로 문형과 원본 절을 대조해 로가 매개하는 내용절 ccomp로 판정하고 외부 신문들을 하위 주어의 통제자로 만들지 않는다.",
+      "selected_frame_evidence": [
+        {
+          "frame_id": "vv:보다:1.22.3.1",
+          "pattern": "X=N0-이 Y=S것1-로 V",
+          "arguments": [
+            {
+              "frame_id": "vv:보다:1.22.3.1",
+              "subsense": 1,
+              "ordinal": 1,
+              "variable": "X",
+              "role": "AGT",
+              "selection": "인간"
+            },
+            {
+              "frame_id": "vv:보다:1.22.3.1",
+              "subsense": 1,
+              "ordinal": 2,
+              "variable": "Y",
+              "role": "FNS",
+              "selection": ""
+            }
+          ]
+        },
+        {
+          "frame_id": "vv:보다:1.22.4.1",
+          "pattern": "X=N0-이 Y=N1-을 Z=N2-로 V",
+          "arguments": [
+            {
+              "frame_id": "vv:보다:1.22.4.1",
+              "subsense": 1,
+              "ordinal": 1,
+              "variable": "X",
+              "role": "AGT",
+              "selection": "인간"
+            },
+            {
+              "frame_id": "vv:보다:1.22.4.1",
+              "subsense": 1,
+              "ordinal": 2,
+              "variable": "Y",
+              "role": "THM",
+              "selection": "인간"
+            },
+            {
+              "frame_id": "vv:보다:1.22.4.1",
+              "subsense": 1,
+              "ordinal": 3,
+              "variable": "Z",
+              "role": "FNS",
+              "selection": "인간"
+            },
+            {
+              "frame_id": "vv:보다:1.22.4.1",
+              "subsense": 2,
+              "ordinal": 1,
+              "variable": "X",
+              "role": "AGT",
+              "selection": "인간"
+            },
+            {
+              "frame_id": "vv:보다:1.22.4.1",
+              "subsense": 2,
+              "ordinal": 2,
+              "variable": "Y",
+              "role": "THM",
+              "selection": "추상적대상"
+            },
+            {
+              "frame_id": "vv:보다:1.22.4.1",
+              "subsense": 2,
+              "ordinal": 3,
+              "variable": "Z",
+              "role": "FNS",
+              "selection": "추상적대상"
+            },
+            {
+              "frame_id": "vv:보다:1.22.4.1",
+              "subsense": 3,
+              "ordinal": 1,
+              "variable": "X",
+              "role": "AGT",
+              "selection": "인간"
+            },
+            {
+              "frame_id": "vv:보다:1.22.4.1",
+              "subsense": 3,
+              "ordinal": 2,
+              "variable": "Y",
+              "role": "THM",
+              "selection": "S것"
+            },
+            {
+              "frame_id": "vv:보다:1.22.4.1",
+              "subsense": 3,
+              "ordinal": 3,
+              "variable": "Z",
+              "role": "FNS",
+              "selection": "S것"
+            }
+          ]
+        }
+      ],
+      "lookup_normalizations": [],
+      "dictionary_frame_status": "possible_frames_checked_source_scope_selected",
+      "current_chain": [
+        22,
+        21,
+        19
+      ],
+      "actual_rows": [
+        {
+          "id": 22,
+          "form": "보고",
+          "head": 23,
+          "deprel": "ccomp"
+        },
+        {
+          "id": 21,
+          "form": "으로",
+          "head": 22,
+          "deprel": "ccomp"
+        },
+        {
+          "id": 19,
+          "form": "것",
+          "head": 21,
+          "deprel": "ccomp"
+        }
+      ],
+      "dictionary_references": [
+        {
+          "query": "보다",
+          "status": "verified_entries",
+          "references": [
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 29235,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 61074,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 68216,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 70649,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 72306,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 72596,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 72170,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 72820,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 73245,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 72915,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 73082,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 73216,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 73299,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 72638,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 72643,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 72684,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 72687,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 72690,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 72693,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 590505,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 590504,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 590501,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 590500,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 590499,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 590497,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 590495,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 1396772,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 170604,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 170605,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 514788,
+              "pos": "[Ⅱ] 「보조 동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 517972,
+              "pos": "[Ⅱ] 「보조 동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 1394254,
+              "pos": "[Ⅱ] 「보조 동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 521461,
+              "pos": "[Ⅱ] 「보조 동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 522172,
+              "pos": "[Ⅱ] 「보조 동사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 2747,
+              "pos": "[Ⅲ] 「보조 형용사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 31811,
+              "pos": "[Ⅲ] 「보조 형용사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 62773,
+              "pos": "[Ⅲ] 「보조 형용사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 1394273,
+              "pos": "[Ⅲ] 「보조 형용사」"
+            },
+            {
+              "word_no": 149229,
+              "headword": "보다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149229&searchKeywordTo=3",
+              "sense_example_id": 69282,
+              "pos": "[Ⅲ] 「보조 형용사」"
+            },
+            {
+              "word_no": 149230,
+              "headword": "보다 2",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=149230&searchKeywordTo=3",
+              "sense_example_id": 170606,
+              "pos": "「부사」"
+            },
+            {
+              "word_no": 432943,
+              "headword": "보다 3",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=432943&searchKeywordTo=3",
+              "sense_example_id": 570208,
+              "pos": "「조사」"
+            }
+          ]
+        },
+        {
+          "query": "으로",
+          "status": "verified_entries",
+          "references": [
+            {
+              "word_no": 473314,
+              "headword": "으로",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=473314&searchKeywordTo=3",
+              "sense_example_id": 19973,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 473314,
+              "headword": "으로",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=473314&searchKeywordTo=3",
+              "sense_example_id": 51095,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 473314,
+              "headword": "으로",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=473314&searchKeywordTo=3",
+              "sense_example_id": 66940,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 473314,
+              "headword": "으로",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=473314&searchKeywordTo=3",
+              "sense_example_id": 69641,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 473314,
+              "headword": "으로",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=473314&searchKeywordTo=3",
+              "sense_example_id": 71518,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 473314,
+              "headword": "으로",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=473314&searchKeywordTo=3",
+              "sense_example_id": 72240,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 473314,
+              "headword": "으로",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=473314&searchKeywordTo=3",
+              "sense_example_id": 71965,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 473314,
+              "headword": "으로",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=473314&searchKeywordTo=3",
+              "sense_example_id": 72669,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 473314,
+              "headword": "으로",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=473314&searchKeywordTo=3",
+              "sense_example_id": 73159,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 473314,
+              "headword": "으로",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=473314&searchKeywordTo=3",
+              "sense_example_id": 72831,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 473314,
+              "headword": "으로",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=473314&searchKeywordTo=3",
+              "sense_example_id": 73037,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 473314,
+              "headword": "으로",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=473314&searchKeywordTo=3",
+              "sense_example_id": 593445,
+              "pos": "「조사」"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_sent_id": "306000.fid.utf8-s00038",
+      "sent_id": "penn-test-s198",
+      "split": "test",
+      "text": "더구나 베트남은 양국 업체의 과당경쟁을 교묘히 이용해 다른 나라에서는 찾아보기 힘든 디스카운트 오퍼(입찰을 할 때 입찰가 외에 만약 낙찰이 어려울 때는 이 가격까지라도 디스카운트를 해서 공사를 하겠다는 액수를 적어내는 일)라는 새로운 방식을 만들어 출혈경쟁을 유도하고 있다.",
+      "marker": 35,
+      "marker_form": "라는",
+      "content": 13,
+      "content_form": "오퍼",
+      "external": 37,
+      "external_form": "방식을",
+      "apply": true,
+      "type": "name_or_nominal_modifier",
+      "reason": "원본의 명칭·설명 명사구와 후행 명사를 대조했다. 괄호 풀이가 사이에 있어도 뒤 표지가 앞 명칭을 중개한다.",
+      "selected_frame_evidence": [],
+      "lookup_normalizations": [],
+      "dictionary_frame_status": "no_lexical_selector_applicable",
+      "current_chain": [
+        37,
+        35,
+        13
+      ],
+      "actual_rows": [
+        {
+          "id": 37,
+          "form": "방식을",
+          "head": 38,
+          "deprel": "obj"
+        },
+        {
+          "id": 35,
+          "form": "라는",
+          "head": 37,
+          "deprel": "nmod"
+        },
+        {
+          "id": 13,
+          "form": "오퍼",
+          "head": 35,
+          "deprel": "nmod"
+        }
+      ],
+      "dictionary_references": [
+        {
+          "query": "라는",
+          "status": "verified_entries",
+          "references": [
+            {
+              "word_no": 100481,
+              "headword": "-라는",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=100481&searchKeywordTo=3",
+              "sense_example_id": 724,
+              "pos": ""
+            },
+            {
+              "word_no": 100481,
+              "headword": "-라는",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=100481&searchKeywordTo=3",
+              "sense_example_id": 39190,
+              "pos": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_sent_id": "303004.fid.utf8-s00023",
+      "sent_id": "penn-train-s416",
+      "split": "train",
+      "text": "이는 시공간을 초월해 어떠한 수단을 통해서도 유니텔을 만날 수 있도록 하겠다는 `차세대 미디어'로서의 유니텔과 임직원 모두가 자신의 꿈을 실현할 수 있다는 `백만장자 고용인', `건강한 사이버 사회' 등이다.",
+      "marker": 16,
+      "marker_form": "로서의",
+      "content": 14,
+      "content_form": "미디어",
+      "external": 17,
+      "external_form": "유니텔과",
+      "apply": true,
+      "type": "name_or_nominal_modifier",
+      "reason": "차세대 미디어로서의는 유니텔의 자격을 한정하는 명사 수식 구성이다. 로서·의를 조회하고 원본 명사구 범위를 유지해 유니텔과→로서의→미디어로 연결한다.",
+      "selected_frame_evidence": [],
+      "lookup_normalizations": [],
+      "dictionary_frame_status": "no_lexical_selector_applicable",
+      "current_chain": [
+        17,
+        16,
+        14
+      ],
+      "actual_rows": [
+        {
+          "id": 17,
+          "form": "유니텔과",
+          "head": 27,
+          "deprel": "conj"
+        },
+        {
+          "id": 16,
+          "form": "로서의",
+          "head": 17,
+          "deprel": "nmod"
+        },
+        {
+          "id": 14,
+          "form": "미디어",
+          "head": 16,
+          "deprel": "nmod"
+        }
+      ],
+      "dictionary_references": [
+        {
+          "query": "로서",
+          "status": "verified_entries",
+          "references": [
+            {
+              "word_no": 421558,
+              "headword": "로서",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421558&searchKeywordTo=3",
+              "sense_example_id": 440825,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 421558,
+              "headword": "로서",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421558&searchKeywordTo=3",
+              "sense_example_id": 445195,
+              "pos": "「조사」"
+            }
+          ]
+        },
+        {
+          "query": "로서의",
+          "status": "no_exact_entry_on_search_page",
+          "references": []
+        },
+        {
+          "query": "의",
+          "status": "verified_entries",
+          "references": [
+            {
+              "word_no": 266960,
+              "headword": "의 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=266960&searchKeywordTo=3",
+              "sense_example_id": null,
+              "pos": "「명사」"
+            },
+            {
+              "word_no": 266961,
+              "headword": "의 2",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=266961&searchKeywordTo=3",
+              "sense_example_id": null,
+              "pos": "「명사」"
+            },
+            {
+              "word_no": 266962,
+              "headword": "의 3",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=266962&searchKeywordTo=3",
+              "sense_example_id": null,
+              "pos": ""
+            },
+            {
+              "word_no": 266963,
+              "headword": "의 4",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=266963&searchKeywordTo=3",
+              "sense_example_id": null,
+              "pos": "「명사」"
+            },
+            {
+              "word_no": 267233,
+              "headword": "의 5",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=267233&searchKeywordTo=3",
+              "sense_example_id": 19683,
+              "pos": "「명사」"
+            },
+            {
+              "word_no": 267233,
+              "headword": "의 5",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=267233&searchKeywordTo=3",
+              "sense_example_id": 51708,
+              "pos": "「명사」"
+            },
+            {
+              "word_no": 267233,
+              "headword": "의 5",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=267233&searchKeywordTo=3",
+              "sense_example_id": null,
+              "pos": "「명사」"
+            },
+            {
+              "word_no": 267233,
+              "headword": "의 5",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=267233&searchKeywordTo=3",
+              "sense_example_id": 70388,
+              "pos": "「명사」"
+            },
+            {
+              "word_no": 267233,
+              "headword": "의 5",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=267233&searchKeywordTo=3",
+              "sense_example_id": 71475,
+              "pos": "「명사」"
+            },
+            {
+              "word_no": 267233,
+              "headword": "의 5",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=267233&searchKeywordTo=3",
+              "sense_example_id": null,
+              "pos": "「명사」"
+            },
+            {
+              "word_no": 469210,
+              "headword": "의 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=469210&searchKeywordTo=3",
+              "sense_example_id": null,
+              "pos": "「명사」"
+            },
+            {
+              "word_no": 469210,
+              "headword": "의 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=469210&searchKeywordTo=3",
+              "sense_example_id": null,
+              "pos": "「명사」"
+            },
+            {
+              "word_no": 267234,
+              "headword": "의 7",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=267234&searchKeywordTo=3",
+              "sense_example_id": null,
+              "pos": ""
+            },
+            {
+              "word_no": 469211,
+              "headword": "의 8",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=469211&searchKeywordTo=3",
+              "sense_example_id": 578680,
+              "pos": "「명사」"
+            },
+            {
+              "word_no": 267236,
+              "headword": "의 9",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=267236&searchKeywordTo=3",
+              "sense_example_id": null,
+              "pos": "「명사」"
+            },
+            {
+              "word_no": 267237,
+              "headword": "의 10",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=267237&searchKeywordTo=3",
+              "sense_example_id": 369551,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 267237,
+              "headword": "의 10",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=267237&searchKeywordTo=3",
+              "sense_example_id": 373094,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 267237,
+              "headword": "의 10",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=267237&searchKeywordTo=3",
+              "sense_example_id": 374753,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 267237,
+              "headword": "의 10",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=267237&searchKeywordTo=3",
+              "sense_example_id": 375150,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 267237,
+              "headword": "의 10",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=267237&searchKeywordTo=3",
+              "sense_example_id": 375262,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 267237,
+              "headword": "의 10",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=267237&searchKeywordTo=3",
+              "sense_example_id": 375342,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 267237,
+              "headword": "의 10",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=267237&searchKeywordTo=3",
+              "sense_example_id": 375311,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 267237,
+              "headword": "의 10",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=267237&searchKeywordTo=3",
+              "sense_example_id": 375391,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 267237,
+              "headword": "의 10",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=267237&searchKeywordTo=3",
+              "sense_example_id": 375437,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 267237,
+              "headword": "의 10",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=267237&searchKeywordTo=3",
+              "sense_example_id": 375406,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 267237,
+              "headword": "의 10",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=267237&searchKeywordTo=3",
+              "sense_example_id": 375426,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 267237,
+              "headword": "의 10",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=267237&searchKeywordTo=3",
+              "sense_example_id": 375439,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 267237,
+              "headword": "의 10",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=267237&searchKeywordTo=3",
+              "sense_example_id": 375450,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 267237,
+              "headword": "의 10",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=267237&searchKeywordTo=3",
+              "sense_example_id": 375455,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 267237,
+              "headword": "의 10",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=267237&searchKeywordTo=3",
+              "sense_example_id": 375384,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 267237,
+              "headword": "의 10",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=267237&searchKeywordTo=3",
+              "sense_example_id": 375385,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 267237,
+              "headword": "의 10",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=267237&searchKeywordTo=3",
+              "sense_example_id": 375394,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 267237,
+              "headword": "의 10",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=267237&searchKeywordTo=3",
+              "sense_example_id": 375395,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 267237,
+              "headword": "의 10",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=267237&searchKeywordTo=3",
+              "sense_example_id": 375396,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 267237,
+              "headword": "의 10",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=267237&searchKeywordTo=3",
+              "sense_example_id": 375397,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 267237,
+              "headword": "의 10",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=267237&searchKeywordTo=3",
+              "sense_example_id": 375401,
+              "pos": "「조사」"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_sent_id": "303006.fid.utf8-s00002",
+      "sent_id": "penn-train-s485",
+      "split": "train",
+      "text": "모건스탠리 증권 서울지점은 3 일 모건스탠리 딘위터 증권이 지난 2 일자 '아시아 태평양 투자 보고서'에서 삼성전자와 현대전자의 투자등급을 '실적호전(Outperform)'에서 '적극 매수(Strong buy)'로 높였다고 밝혔다.",
+      "marker": 37,
+      "marker_form": "로",
+      "content": 34,
+      "content_form": "buy",
+      "external": 38,
+      "external_form": "높였다고",
+      "apply": true,
+      "type": "category_result",
+      "reason": "적극 매수는 투자등급의 새 범주명이다. 원본 NP-ADV와 기존 목적지·결과 범위를 보존해 외부 obl을 유지하고 표지가 범주명 내용을 nmod로 취한다. 수치·비율의 일반 변화량과 구별한다.",
+      "selected_frame_evidence": [],
+      "lookup_normalizations": [],
+      "dictionary_frame_status": "possible_frames_checked_source_scope_selected",
+      "current_chain": [
+        38,
+        37,
+        34
+      ],
+      "actual_rows": [
+        {
+          "id": 38,
+          "form": "높였다고",
+          "head": 39,
+          "deprel": "ccomp"
+        },
+        {
+          "id": 37,
+          "form": "로",
+          "head": 38,
+          "deprel": "obl"
+        },
+        {
+          "id": 34,
+          "form": "buy",
+          "head": 37,
+          "deprel": "nmod"
+        }
+      ],
+      "dictionary_references": [
+        {
+          "query": "높이다",
+          "status": "verified_entries",
+          "references": [
+            {
+              "word_no": 68572,
+              "headword": "높-이다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=68572&searchKeywordTo=3",
+              "sense_example_id": 334036,
+              "pos": "「동사」"
+            },
+            {
+              "word_no": 68572,
+              "headword": "높-이다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=68572&searchKeywordTo=3",
+              "sense_example_id": 337412,
+              "pos": "「동사」"
+            },
+            {
+              "word_no": 68572,
+              "headword": "높-이다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=68572&searchKeywordTo=3",
+              "sense_example_id": 338201,
+              "pos": "「동사」"
+            },
+            {
+              "word_no": 68572,
+              "headword": "높-이다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=68572&searchKeywordTo=3",
+              "sense_example_id": 338469,
+              "pos": "「동사」"
+            },
+            {
+              "word_no": 68572,
+              "headword": "높-이다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=68572&searchKeywordTo=3",
+              "sense_example_id": 338649,
+              "pos": "「동사」"
+            },
+            {
+              "word_no": 68572,
+              "headword": "높-이다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=68572&searchKeywordTo=3",
+              "sense_example_id": 338600,
+              "pos": "「동사」"
+            },
+            {
+              "word_no": 68572,
+              "headword": "높-이다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=68572&searchKeywordTo=3",
+              "sense_example_id": 338711,
+              "pos": "「동사」"
+            },
+            {
+              "word_no": 68572,
+              "headword": "높-이다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=68572&searchKeywordTo=3",
+              "sense_example_id": 338701,
+              "pos": "「동사」"
+            },
+            {
+              "word_no": 68572,
+              "headword": "높-이다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=68572&searchKeywordTo=3",
+              "sense_example_id": 338764,
+              "pos": "「동사」"
+            },
+            {
+              "word_no": 68572,
+              "headword": "높-이다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=68572&searchKeywordTo=3",
+              "sense_example_id": 338710,
+              "pos": "「동사」"
+            },
+            {
+              "word_no": 68572,
+              "headword": "높-이다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=68572&searchKeywordTo=3",
+              "sense_example_id": 338731,
+              "pos": "「동사」"
+            },
+            {
+              "word_no": 68572,
+              "headword": "높-이다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=68572&searchKeywordTo=3",
+              "sense_example_id": 338751,
+              "pos": "「동사」"
+            },
+            {
+              "word_no": 68572,
+              "headword": "높-이다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=68572&searchKeywordTo=3",
+              "sense_example_id": 338768,
+              "pos": "「동사」"
+            },
+            {
+              "word_no": 68572,
+              "headword": "높-이다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=68572&searchKeywordTo=3",
+              "sense_example_id": 1329069,
+              "pos": "「동사」"
+            },
+            {
+              "word_no": 68572,
+              "headword": "높-이다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=68572&searchKeywordTo=3",
+              "sense_example_id": 343787,
+              "pos": "「동사」"
+            }
+          ]
+        },
+        {
+          "query": "로",
+          "status": "verified_entries",
+          "references": [
+            {
+              "word_no": 103850,
+              "headword": "로 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=103850&searchKeywordTo=3",
+              "sense_example_id": null,
+              "pos": "「명사」"
+            },
+            {
+              "word_no": 103852,
+              "headword": "로 2",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=103852&searchKeywordTo=3",
+              "sense_example_id": null,
+              "pos": "「명사」"
+            },
+            {
+              "word_no": 421432,
+              "headword": "로 3",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421432&searchKeywordTo=3",
+              "sense_example_id": null,
+              "pos": "「명사」"
+            },
+            {
+              "word_no": 103853,
+              "headword": "로 4",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=103853&searchKeywordTo=3",
+              "sense_example_id": null,
+              "pos": "「명사」"
+            },
+            {
+              "word_no": 104103,
+              "headword": "로 5",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=104103&searchKeywordTo=3",
+              "sense_example_id": null,
+              "pos": "「명사」"
+            },
+            {
+              "word_no": 421619,
+              "headword": "로 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421619&searchKeywordTo=3",
+              "sense_example_id": 440824,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 421619,
+              "headword": "로 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421619&searchKeywordTo=3",
+              "sense_example_id": 445194,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 421619,
+              "headword": "로 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421619&searchKeywordTo=3",
+              "sense_example_id": 448127,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 421619,
+              "headword": "로 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421619&searchKeywordTo=3",
+              "sense_example_id": 448754,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 421619,
+              "headword": "로 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421619&searchKeywordTo=3",
+              "sense_example_id": 448967,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 421619,
+              "headword": "로 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421619&searchKeywordTo=3",
+              "sense_example_id": 449040,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 421619,
+              "headword": "로 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421619&searchKeywordTo=3",
+              "sense_example_id": 449027,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 421619,
+              "headword": "로 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421619&searchKeywordTo=3",
+              "sense_example_id": 449117,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 421619,
+              "headword": "로 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421619&searchKeywordTo=3",
+              "sense_example_id": 449100,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 421619,
+              "headword": "로 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421619&searchKeywordTo=3",
+              "sense_example_id": 449070,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 421619,
+              "headword": "로 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421619&searchKeywordTo=3",
+              "sense_example_id": 449094,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 421619,
+              "headword": "로 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421619&searchKeywordTo=3",
+              "sense_example_id": 449108,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 421619,
+              "headword": "로 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421619&searchKeywordTo=3",
+              "sense_example_id": 589967,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 104106,
+              "headword": "-로 7",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=104106&searchKeywordTo=3",
+              "sense_example_id": 688,
+              "pos": "「접사」"
+            },
+            {
+              "word_no": 104106,
+              "headword": "-로 7",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=104106&searchKeywordTo=3",
+              "sense_example_id": 38936,
+              "pos": "「접사」"
+            },
+            {
+              "word_no": 104107,
+              "headword": "-로 8",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=104107&searchKeywordTo=3",
+              "sense_example_id": 143648,
+              "pos": "「접사」"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_sent_id": "320005.fid.utf8-s00040",
+      "sent_id": "penn-train-s3725",
+      "split": "train",
+      "text": "그는 북한의 현 정부를 \"구세대와 신세대 지도자들의 조화가 잘된 정부\"로, 정치체제에 대해서는 \"내용적으로는 1 인 독재체제이나 구조상으로는 집단지도 또는 집체적 지도정치로 볼 수 있다\"고 말했다.",
+      "marker": 13,
+      "marker_form": "로",
+      "content": 11,
+      "content_form": "정부",
+      "external": 4,
+      "external_form": "정부를",
+      "apply": true,
+      "type": "source_preserved_gapping",
+      "reason": "사용자 확정 원본 보존 문장이다. 원본의 목적어 정부를과 명사 보충어 정부로를 유지한다. 생략절 대표 정부를 아래 로를 orphan으로 두고 로→정부는 xcomp로 연결한다. 구구조·문법 기능·계층을 바꾸거나 빈 술어를 추가하지 않는다.",
+      "selected_frame_evidence": [],
+      "lookup_normalizations": [],
+      "dictionary_frame_status": "no_lexical_selector_applicable",
+      "current_chain": [
+        4,
+        13,
+        11
+      ],
+      "actual_rows": [
+        {
+          "id": 4,
+          "form": "정부를",
+          "head": 31,
+          "deprel": "conj"
+        },
+        {
+          "id": 13,
+          "form": "로",
+          "head": 4,
+          "deprel": "orphan"
+        },
+        {
+          "id": 11,
+          "form": "정부",
+          "head": 13,
+          "deprel": "xcomp"
+        }
+      ],
+      "dictionary_references": [
+        {
+          "query": "로",
+          "status": "verified_entries",
+          "references": [
+            {
+              "word_no": 103850,
+              "headword": "로 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=103850&searchKeywordTo=3",
+              "sense_example_id": null,
+              "pos": "「명사」"
+            },
+            {
+              "word_no": 103852,
+              "headword": "로 2",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=103852&searchKeywordTo=3",
+              "sense_example_id": null,
+              "pos": "「명사」"
+            },
+            {
+              "word_no": 421432,
+              "headword": "로 3",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421432&searchKeywordTo=3",
+              "sense_example_id": null,
+              "pos": "「명사」"
+            },
+            {
+              "word_no": 103853,
+              "headword": "로 4",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=103853&searchKeywordTo=3",
+              "sense_example_id": null,
+              "pos": "「명사」"
+            },
+            {
+              "word_no": 104103,
+              "headword": "로 5",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=104103&searchKeywordTo=3",
+              "sense_example_id": null,
+              "pos": "「명사」"
+            },
+            {
+              "word_no": 421619,
+              "headword": "로 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421619&searchKeywordTo=3",
+              "sense_example_id": 440824,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 421619,
+              "headword": "로 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421619&searchKeywordTo=3",
+              "sense_example_id": 445194,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 421619,
+              "headword": "로 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421619&searchKeywordTo=3",
+              "sense_example_id": 448127,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 421619,
+              "headword": "로 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421619&searchKeywordTo=3",
+              "sense_example_id": 448754,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 421619,
+              "headword": "로 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421619&searchKeywordTo=3",
+              "sense_example_id": 448967,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 421619,
+              "headword": "로 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421619&searchKeywordTo=3",
+              "sense_example_id": 449040,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 421619,
+              "headword": "로 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421619&searchKeywordTo=3",
+              "sense_example_id": 449027,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 421619,
+              "headword": "로 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421619&searchKeywordTo=3",
+              "sense_example_id": 449117,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 421619,
+              "headword": "로 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421619&searchKeywordTo=3",
+              "sense_example_id": 449100,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 421619,
+              "headword": "로 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421619&searchKeywordTo=3",
+              "sense_example_id": 449070,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 421619,
+              "headword": "로 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421619&searchKeywordTo=3",
+              "sense_example_id": 449094,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 421619,
+              "headword": "로 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421619&searchKeywordTo=3",
+              "sense_example_id": 449108,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 421619,
+              "headword": "로 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421619&searchKeywordTo=3",
+              "sense_example_id": 589967,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 104106,
+              "headword": "-로 7",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=104106&searchKeywordTo=3",
+              "sense_example_id": 688,
+              "pos": "「접사」"
+            },
+            {
+              "word_no": 104106,
+              "headword": "-로 7",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=104106&searchKeywordTo=3",
+              "sense_example_id": 38936,
+              "pos": "「접사」"
+            },
+            {
+              "word_no": 104107,
+              "headword": "-로 8",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=104107&searchKeywordTo=3",
+              "sense_example_id": 143648,
+              "pos": "「접사」"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_sent_id": "302001.fid.utf8-s00033",
+      "sent_id": "penn-train-s33",
+      "split": "train",
+      "text": "한-일 양국은 이와 함께 지난해 각국이 철강제품 반덤핑 문제와 관련, 미국을 상대로 WTO에 제소한 것에 대해 상호 `제 3 자'로 참여, 공동보조를 맞추면서 측면 지원키로 했다.",
+      "marker": 26,
+      "marker_form": "로",
+      "content": 24,
+      "content_form": "자",
+      "external": 27,
+      "external_form": "참여",
+      "apply": false,
+      "type": "ordinary_case_preserved",
+      "reason": "제3자로는 참여의 자격·방식을 나타내는 원본 NP-ADV이다. 명명·평가가 선택하는 이차 서술과 구별하여 일반 사격 case와 외부 obl을 보존한다.",
+      "selected_frame_evidence": [],
+      "lookup_normalizations": [],
+      "dictionary_frame_status": "possible_frames_checked_source_scope_selected",
+      "current_chain": [
+        27,
+        24,
+        26
+      ],
+      "actual_rows": [
+        {
+          "id": 27,
+          "form": "참여",
+          "head": 30,
+          "deprel": "conj"
+        },
+        {
+          "id": 26,
+          "form": "로",
+          "head": 24,
+          "deprel": "case"
+        },
+        {
+          "id": 24,
+          "form": "자",
+          "head": 27,
+          "deprel": "obl"
+        }
+      ],
+      "dictionary_references": [
+        {
+          "query": "로",
+          "status": "verified_entries",
+          "references": [
+            {
+              "word_no": 103850,
+              "headword": "로 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=103850&searchKeywordTo=3",
+              "sense_example_id": null,
+              "pos": "「명사」"
+            },
+            {
+              "word_no": 103852,
+              "headword": "로 2",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=103852&searchKeywordTo=3",
+              "sense_example_id": null,
+              "pos": "「명사」"
+            },
+            {
+              "word_no": 421432,
+              "headword": "로 3",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421432&searchKeywordTo=3",
+              "sense_example_id": null,
+              "pos": "「명사」"
+            },
+            {
+              "word_no": 103853,
+              "headword": "로 4",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=103853&searchKeywordTo=3",
+              "sense_example_id": null,
+              "pos": "「명사」"
+            },
+            {
+              "word_no": 104103,
+              "headword": "로 5",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=104103&searchKeywordTo=3",
+              "sense_example_id": null,
+              "pos": "「명사」"
+            },
+            {
+              "word_no": 421619,
+              "headword": "로 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421619&searchKeywordTo=3",
+              "sense_example_id": 440824,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 421619,
+              "headword": "로 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421619&searchKeywordTo=3",
+              "sense_example_id": 445194,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 421619,
+              "headword": "로 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421619&searchKeywordTo=3",
+              "sense_example_id": 448127,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 421619,
+              "headword": "로 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421619&searchKeywordTo=3",
+              "sense_example_id": 448754,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 421619,
+              "headword": "로 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421619&searchKeywordTo=3",
+              "sense_example_id": 448967,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 421619,
+              "headword": "로 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421619&searchKeywordTo=3",
+              "sense_example_id": 449040,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 421619,
+              "headword": "로 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421619&searchKeywordTo=3",
+              "sense_example_id": 449027,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 421619,
+              "headword": "로 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421619&searchKeywordTo=3",
+              "sense_example_id": 449117,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 421619,
+              "headword": "로 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421619&searchKeywordTo=3",
+              "sense_example_id": 449100,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 421619,
+              "headword": "로 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421619&searchKeywordTo=3",
+              "sense_example_id": 449070,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 421619,
+              "headword": "로 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421619&searchKeywordTo=3",
+              "sense_example_id": 449094,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 421619,
+              "headword": "로 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421619&searchKeywordTo=3",
+              "sense_example_id": 449108,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 421619,
+              "headword": "로 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421619&searchKeywordTo=3",
+              "sense_example_id": 589967,
+              "pos": "「조사」"
+            },
+            {
+              "word_no": 104106,
+              "headword": "-로 7",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=104106&searchKeywordTo=3",
+              "sense_example_id": 688,
+              "pos": "「접사」"
+            },
+            {
+              "word_no": 104106,
+              "headword": "-로 7",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=104106&searchKeywordTo=3",
+              "sense_example_id": 38936,
+              "pos": "「접사」"
+            },
+            {
+              "word_no": 104107,
+              "headword": "-로 8",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=104107&searchKeywordTo=3",
+              "sense_example_id": 143648,
+              "pos": "「접사」"
+            }
+          ]
+        },
+        {
+          "query": "참여하다",
+          "status": "verified_entries",
+          "references": [
+            {
+              "word_no": 487666,
+              "headword": "참여-하다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=487666&searchKeywordTo=3",
+              "sense_example_id": 24285,
+              "pos": "「동사」"
+            },
+            {
+              "word_no": 487666,
+              "headword": "참여-하다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=487666&searchKeywordTo=3",
+              "sense_example_id": 56165,
+              "pos": "「동사」"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "same_form_inventory": {
+    "all": 119,
+    "reviewed": 66,
+    "previously_mediated": 53
+  },
+  "scope": "Separated nominal predicative/name/content markers; ordinary case retained after dictionary and source review",
+  "before_original_to_revised_HEAD_differences": 14015,
+  "current_original_to_revised_HEAD_differences": 14093
+}

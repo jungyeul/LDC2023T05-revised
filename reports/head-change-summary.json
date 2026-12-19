@@ -3,8 +3,8 @@
   "files": 112,
   "sentences": 5010,
   "tokens": 132041,
-  "changed_tokens": 14015,
-  "changed_sentences": 3541,
+  "changed_tokens": 14093,
+  "changed_sentences": 3550,
   "groups": [
     {
       "id": "auxiliary",
@@ -232,16 +232,16 @@
       "id": "punctuation-head",
       "label": "문장부호를 거친 연결",
       "description": "어휘·기능 토큰이 문장부호를 HEAD로 삼은 경우, 원본 구구조가 지지하는 표현의 핵에 직접 연결합니다.",
-      "changed_tokens": 34,
-      "changed_sentences": 26,
+      "changed_tokens": 33,
+      "changed_sentences": 25,
       "subtypes": [
         {
           "id": "punctuation-bypass",
           "group": "punctuation-head",
           "label": "부호 대신 표현의 핵에 연결",
           "description": "닫는 부호나 구분 기호를 지배소로 삼은 토큰을 그 부호가 속한 표현의 실제 핵에 연결합니다.",
-          "changed_tokens": 34,
-          "changed_sentences": 26,
+          "changed_tokens": 33,
+          "changed_sentences": 25,
           "example_ids": [
             "punctuation-bypass-302001-fid-utf8-s00025"
           ]
@@ -307,7 +307,7 @@
       "id": "source-review",
       "label": "사전·원본에 따른 연결 재판정",
       "description": "직전 미부착 사례의 HEAD와 필요한 동반 연결을 사전·Penn 원본·기존 의미역으로 판정합니다.",
-      "changed_tokens": 129,
+      "changed_tokens": 128,
       "changed_sentences": 97,
       "subtypes": [
         {
@@ -403,10 +403,74 @@
           "group": "source-review",
           "label": "원본 보존 생략절",
           "description": "사전과 원본의 실제 범위에 따른 HEAD 판정입니다. 전체 기준과 근거는 마지막 113건의 재판정 문서에 기록합니다.",
-          "changed_tokens": 2,
+          "changed_tokens": 1,
           "changed_sentences": 1,
           "example_ids": [
             "reviewed-gapping_preserved_source-320005-fid-utf8-s00040"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detached-marker",
+      "label": "분리 표지의 중개 구조",
+      "description": "서술 보어·명칭 표지를 거치는 연결과 일반 격조사를 사전·원본에 따라 구별합니다.",
+      "changed_tokens": 80,
+      "changed_sentences": 40,
+      "subtypes": [
+        {
+          "id": "marker-nominal_predication",
+          "group": "detached-marker",
+          "label": "명사 이차 서술의 로·으로",
+          "description": "외부 핵 → 표지 → 내용 핵으로 연결하며 일반 격조사와 원본의 내부 관계는 구별합니다.",
+          "changed_tokens": 60,
+          "changed_sentences": 30,
+          "example_ids": [
+            "marker-nominal_predication-302002-fid-utf8-s00029"
+          ]
+        },
+        {
+          "id": "marker-name_or_nominal_modifier",
+          "group": "detached-marker",
+          "label": "명칭·자격 수식의 분리 표지",
+          "description": "외부 핵 → 표지 → 내용 핵으로 연결하며 일반 격조사와 원본의 내부 관계는 구별합니다.",
+          "changed_tokens": 12,
+          "changed_sentences": 6,
+          "example_ids": [
+            "marker-name_or_nominal_modifier-308004-fid-utf8-s00050"
+          ]
+        },
+        {
+          "id": "marker-quoted_content",
+          "group": "detached-marker",
+          "label": "분리 표지의 인용 내용",
+          "description": "외부 핵 → 표지 → 내용 핵으로 연결하며 일반 격조사와 원본의 내부 관계는 구별합니다.",
+          "changed_tokens": 4,
+          "changed_sentences": 2,
+          "example_ids": [
+            "marker-quoted_content-306006-fid-utf8-s00005"
+          ]
+        },
+        {
+          "id": "marker-category_result",
+          "group": "detached-marker",
+          "label": "범주명 결과의 분리 표지",
+          "description": "외부 핵 → 표지 → 내용 핵으로 연결하며 일반 격조사와 원본의 내부 관계는 구별합니다.",
+          "changed_tokens": 2,
+          "changed_sentences": 1,
+          "example_ids": [
+            "marker-category_result-303006-fid-utf8-s00002"
+          ]
+        },
+        {
+          "id": "marker-source_preserved_gapping",
+          "group": "detached-marker",
+          "label": "원본 보존 생략절의 분리 표지",
+          "description": "외부 핵 → 표지 → 내용 핵으로 연결하며 일반 격조사와 원본의 내부 관계는 구별합니다.",
+          "changed_tokens": 2,
+          "changed_sentences": 1,
+          "example_ids": [
+            "marker-source_preserved_gapping-320005-fid-utf8-s00040"
           ]
         }
       ]
@@ -416,17 +480,17 @@
     "train": {
       "sentences": 3877,
       "tokens": 102613,
-      "changed_tokens": 10765
+      "changed_tokens": 10825
     },
     "test": {
       "sentences": 685,
       "tokens": 17354,
-      "changed_tokens": 1832
+      "changed_tokens": 1846
     },
     "dev": {
       "sentences": 428,
       "tokens": 11435,
-      "changed_tokens": 1328
+      "changed_tokens": 1332
     },
     "additional": {
       "sentences": 20,
@@ -434,7 +498,7 @@
       "changed_tokens": 90
     }
   },
-  "examples": 35,
+  "examples": 40,
   "preserved_fields": [
     "original HEAD",
     "UPOS",

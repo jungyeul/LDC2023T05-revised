@@ -14,17 +14,17 @@
     "has_review": 0
   },
   "supported_labels": {
-    "nmod": 15743,
+    "nmod": 15750,
     "compound": 11488,
     "nsubj": 11642,
     "obl": 15953,
     "flat": 2339,
     "obj": 9331,
-    "ccomp": 8272,
+    "ccomp": 8276,
     "nummod": 7460,
     "root": 5010,
     "punct": 13785,
-    "xcomp": 1159,
+    "xcomp": 1204,
     "acl": 7206,
     "iobj": 153,
     "acl:relcl": 2966,
@@ -32,12 +32,12 @@
     "det": 2276,
     "fixed": 571,
     "conj": 5679,
-    "obl:arg": 479,
+    "obl:arg": 463,
     "advmod": 3577,
     "amod": 1004,
     "cc": 346,
     "csubj": 70,
-    "case": 802,
+    "case": 762,
     "appos": 239,
     "compound:lvc": 18,
     "orphan": 22,
@@ -46,8 +46,8 @@
     "vocative": 1
   },
   "supported_vs_original": {
-    "label_retained": 91986,
-    "label_changed": 40055
+    "label_retained": 91985,
+    "label_changed": 40056
   },
   "original_labels": {
     "nmod": 5501,
@@ -234,7 +234,7 @@
       "label": "nmod",
       "group": "구를 이루는 명사 수식",
       "reason": "원본과 현행 구조가 명사류 수식구를 보존하며 술어의 논항이 아니다.",
-      "tokens": 157
+      "tokens": 156
     },
     {
       "id": "numeral_modifier",
@@ -482,7 +482,7 @@
       "label": "case",
       "group": "분리된 실제 조사",
       "reason": "명사·인용 표현 뒤에 분리된 순수 격·관형·화제·접속 조사가 자신의 명사류 핵에 연결된다. 파생 접사와 인용 표지는 제외한다.",
-      "tokens": 415
+      "tokens": 380
     },
     {
       "id": "separated_copula_audit",
@@ -530,7 +530,7 @@
       "label": "obl:arg",
       "group": "사전 문형의 선택된 사격 논항",
       "reason": "실제 조사 또는 같은 명사구에 붙은 분리 조사를 사전 논항 자리와 대조했다. 원본 NP-COMP와 기존 의미역의 범위를 함께 확인한다.",
-      "tokens": 354
+      "tokens": 339
     },
     {
       "id": "predicative_complement_audit",
@@ -538,7 +538,7 @@
       "label": "xcomp",
       "group": "통제되는 이차 서술",
       "reason": "사전의 결과·서술 보충어 자리와 원본 NP/S-COMP를 확인하고, 현재 상위 주어·목적어가 그 서술의 대상을 정하는 경우에만 적용한다.",
-      "tokens": 18
+      "tokens": 3
     },
     {
       "id": "selected_clause_audit",
@@ -746,7 +746,7 @@
       "label": "nmod",
       "group": "원본 명사 관계",
       "reason": "현재 명사 핵과 원본의 명사 성분 범위가 확인된다. 병렬·수량·인명·동격이 아닌 기본 명사 수식 관계를 기록한다.",
-      "tokens": 371
+      "tokens": 366
     },
     {
       "id": "residual_nominal_quantity__nummod",
@@ -874,7 +874,7 @@
       "label": "xcomp",
       "group": "무표지 명사 이차 서술",
       "reason": "사전의 서술·결과 자리와 원본 NP-COMP 및 외부 서술 대상을 대조했다. 표면에 격이 없는 명사 서술을 위한 원본 대응이며 격의 문자 일치를 주장하지 않는다.",
-      "tokens": 5
+      "tokens": 4
     },
     {
       "id": "residual_experiential_bound_nominal__nsubj",
@@ -954,7 +954,7 @@
       "label": "obl",
       "group": "원본 사격·명사 수식",
       "reason": "원본의 비절 명사구 부가 범위와 현재 술어/명사 핵을 구별했다.",
-      "tokens": 32
+      "tokens": 31
     },
     {
       "id": "residual_symbolic_expression__flat",
@@ -994,7 +994,7 @@
       "label": "obl:arg",
       "group": "격 미실현·분리된 선택 논항",
       "reason": "원본의 선택된 명사 보충어와 사전의 가능한 명사 논항 자리를 대조했다. 격 미실현·분리 표지를 유일 문형의 문자 일치로 취급하지 않는다.",
-      "tokens": 9
+      "tokens": 8
     },
     {
       "id": "residual_auxiliary_complement__ccomp",
@@ -1090,7 +1090,7 @@
       "label": "case",
       "group": "분리된 조사·관형 표지",
       "reason": "내용 핵이 실제 분리된 조사·관형 표지를 지배한다. 현재 내용어 핵 방향에서 그 기능을 기록한다.",
-      "tokens": 7
+      "tokens": 2
     },
     {
       "id": "residual_source_predicate_ellipsis__conj",
@@ -1442,7 +1442,7 @@
       "label": "orphan",
       "group": "원본 보존 생략절",
       "reason": "사용자가 확정한 원본 보존 문장이다. 원본 첫 S에는 정부를과 정부로가 남고 보다에 대응하는 VV가 비어 있다. 명시된 목적어 정부를을 대표로 승격하고 명사 서술 보충어 정부를 orphan으로 연결한다. 원본 범주·기능·계층과 빈 노드 비추가를 유지한다.",
-      "tokens": 1
+      "tokens": 0
     },
     {
       "id": "open_head_gapping_preserved_source__conj",
@@ -1466,6 +1466,62 @@
       "label": "cc",
       "group": "원본의 술어 생략",
       "reason": "그리고는 원본에서 두 S를 잇는 접속 표지이다. 마지막 접속항의 핵 전하는에 연결해 실제 대등관계를 표시한다.",
+      "tokens": 1
+    },
+    {
+      "id": "separated_marker_nominal_predication__xcomp",
+      "status": "supported",
+      "label": "xcomp",
+      "group": "명사 이차 서술",
+      "reason": "두 사전의 명사 보충·표지 용법과 원본의 명사 술어 및 서술 대상, 기존 의미역을 대조했다. 표지의 외부 선택과 내부 명사 서술을 구별해 중개 경로로 연결한다.",
+      "tokens": 60
+    },
+    {
+      "id": "separated_marker_name_or_nominal_modifier__nmod",
+      "status": "supported",
+      "label": "nmod",
+      "group": "명칭·자격 수식",
+      "reason": "원본의 명칭·설명 명사구와 후행 명사를 대조했다. 괄호 풀이가 사이에 있어도 뒤 표지가 앞 명칭을 중개한다.",
+      "tokens": 12
+    },
+    {
+      "id": "separated_marker_category_result__obl",
+      "status": "supported",
+      "label": "obl",
+      "group": "범주명 결과",
+      "reason": "적극 매수는 투자등급의 새 범주명이다. 원본 NP-ADV와 기존 목적지·결과 범위를 보존해 외부 obl을 유지하고 표지가 범주명 내용을 nmod로 취한다. 수치·비율의 일반 변화량과 구별한다.",
+      "tokens": 1
+    },
+    {
+      "id": "separated_marker_category_result__nmod",
+      "status": "supported",
+      "label": "nmod",
+      "group": "범주명 결과",
+      "reason": "적극 매수는 투자등급의 새 범주명이다. 원본 NP-ADV와 기존 목적지·결과 범위를 보존해 외부 obl을 유지하고 표지가 범주명 내용을 nmod로 취한다. 수치·비율의 일반 변화량과 구별한다.",
+      "tokens": 1
+    },
+    {
+      "id": "separated_marker_quoted_content__ccomp",
+      "status": "supported",
+      "label": "ccomp",
+      "group": "인용 내용",
+      "reason": "인용 안 이들 대화는과 두 철로와 같은 것이라는 내용의 자체 주어·서술을 원본에서 확인했다. 비유하다 문형과 기존 A2를 대조하되 실현되지 않은 통제 목적어를 새로 만들지 않고 인용 발화 내용 ccomp로 판정한다.",
+      "tokens": 4
+    },
+    {
+      "id": "separated_marker_source_preserved_gapping__orphan",
+      "status": "supported",
+      "label": "orphan",
+      "group": "원본 보존 생략절",
+      "reason": "사용자 확정 원본 보존 문장이다. 원본의 목적어 정부를과 명사 보충어 정부로를 유지한다. 생략절 대표 정부를 아래 로를 orphan으로 두고 로→정부는 xcomp로 연결한다. 구구조·문법 기능·계층을 바꾸거나 빈 술어를 추가하지 않는다.",
+      "tokens": 1
+    },
+    {
+      "id": "separated_marker_source_preserved_gapping__xcomp",
+      "status": "supported",
+      "label": "xcomp",
+      "group": "원본 보존 생략절",
+      "reason": "사용자 확정 원본 보존 문장이다. 원본의 목적어 정부를과 명사 보충어 정부로를 유지한다. 생략절 대표 정부를 아래 로를 orphan으로 두고 로→정부는 xcomp로 연결한다. 구구조·문법 기능·계층을 바꾸거나 빈 술어를 추가하지 않는다.",
       "tokens": 1
     }
   ],
@@ -2816,5 +2872,39 @@
     ],
     "current_original_to_revised_HEAD_differences": 14015,
     "current_changed_sentences": 3541
+  },
+  "separated_marker_revision": {
+    "reviewed_markers": 66,
+    "revised_markers": 40,
+    "retained_ordinary_case_markers": 26,
+    "changed_rows": 80,
+    "affected_sentences": 40,
+    "by_type": {
+      "nominal_predication": 30,
+      "ordinary_case_preserved": 26,
+      "name_or_nominal_modifier": 6,
+      "category_result": 1,
+      "quoted_content": 2,
+      "source_preserved_gapping": 1
+    },
+    "raw_Penn_constituency_verification": {
+      "raw_penn_constituency_sentences_verified": 5010,
+      "raw_penn_constituency_files_verified": 112
+    },
+    "all_dictionary_queries_retrieved": true,
+    "original_10_fields_preserved": true,
+    "new_empty_nodes": 0,
+    "new_PropBank_roles": 0,
+    "protected_Penn_source_analyses_preserved": true,
+    "existing_public_k_ud_guideline_modified": false,
+    "head_output_relative_to_deprel": "../penn-dependency-heads",
+    "new_dictionary_link_keys": [
+      [
+        "303004.fid.utf8-s00023",
+        14
+      ]
+    ],
+    "current_original_to_revised_HEAD_differences": 14093,
+    "current_changed_sentences": 3550
   }
 }

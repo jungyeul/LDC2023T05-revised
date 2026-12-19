@@ -87,11 +87,15 @@ TYPES = [
 REVIEWED_TYPE_NAMES = {'adverbial_clause': '부가절의 지배 범위', 'oblique_scope': '명사형 부가어의 지배 범위', 'coordination': '대등·상관접속', 'gapping': '원본의 술어 생략', 'nominal_predication': '실제 명사 술어', 'relative_nominal': '관형절과 명사 핵', 'range_expression': '범위 표현', 'name_scope': '인명·직함·약칭', 'gapping_preserved_source': '원본 보존 생략절', 'reported_coordination': '인용 내용의 병렬'}
 GROUPS.append(('source-review', '사전·원본에 따른 연결 재판정', '직전 미부착 사례의 HEAD와 필요한 동반 연결을 사전·Penn 원본·기존 의미역으로 판정합니다.'))
 TYPES += [('reviewed-'+kind, 'source-review', name, '사전과 원본의 실제 범위에 따른 HEAD 판정입니다. 전체 기준과 근거는 마지막 113건의 재판정 문서에 기록합니다.', None) for kind,name in REVIEWED_TYPE_NAMES.items()]
+GROUPS.append(('detached-marker','분리 표지의 중개 구조','서술 보어·명칭 표지를 거치는 연결과 일반 격조사를 사전·원본에 따라 구별합니다.'))
+MARKER_TYPES={'nominal_predication':'명사 이차 서술의 로·으로','name_or_nominal_modifier':'명칭·자격 수식의 분리 표지','quoted_content':'분리 표지의 인용 내용','category_result':'범주명 결과의 분리 표지','source_preserved_gapping':'원본 보존 생략절의 분리 표지'}
+TYPES += [('marker-'+k,'detached-marker',v,'외부 핵 → 표지 → 내용 핵으로 연결하며 일반 격조사와 원본의 내부 관계는 구별합니다.','302002.fid.utf8-s00029' if k=='nominal_predication' else None) for k,v in MARKER_TYPES.items()]
 TYPE_BY_ID = {t[0]: t for t in TYPES}
 
 
 def classify(edit):
     b = edit['basis']; rule = b['rule']
+    if rule == 'source_reviewed_separated_marker': return 'marker-'+b['kind']
     if rule == 'source_reviewed_head_and_deprel_repair': return 'reviewed-'+b['kind']
     if rule == 'enumeration_comma_following_conjunct': return 'comma-enumeration'
     if rule == 'auxiliary_internal_edge': return 'aux-internal'
@@ -218,6 +222,7 @@ def case_for(seed, subtype, sentences, by_sentence, db, suffix=''):
         pair = b.get('pair') or next((p for p in paired_marks(rows) if seed['token_id'] in p),None)
         if pair: chosen = [e for e in edits if e['token_id'] in pair and classify(e) == subtype]
         else: chosen = [seed]
+    elif group == 'detached-marker': chosen = [e for e in edits if classify(e)==subtype]
     elif subtype == 'year-apostrophe': chosen = [e for e in edits if classify(e) == subtype]
     else: chosen = [seed]
     chosen = sorted(chosen, key=lambda e:e['token_id'])
@@ -345,7 +350,7 @@ def main(result, out):
     new_guide_section = '<section><h2>새로운 UD 가이드라인</h2><p>앞으로 새로 정의하거나 기존 한국어 UD 지침에서 구분하지 못해 제시하는 내용을 모으는 문서입니다. 채택한 HEAD 기준, 현재 DEPREL 판정, 미적용 제안과 미정 항목을 구별합니다.</p><p><a href="new-ud-guidelines.html">가이드라인과 현재 미부착 항목</a> · <a href="NEW_UD_GUIDELINES.md">GitHub 문서</a></p></section>' if (out/'reports/new-ud-guidelines.json').exists() else ''
     if (out/'reports/open-head-rejudgment.json').exists():
         residual_section='<section><h2>HEAD·DEPREL 최종 판정</h2><p>마지막 113건 모두에 관계표지를 부착하여 현재 미부착은 0건입니다. 대상 HEAD 99건과 필요한 동반 HEAD 30건을 수정했습니다. 원래 10열·형태·품사·기존 의미역은 보존했습니다.</p><p><a href="OPEN_HEAD_DEPREL_REJUDGMENT.md">유형별 판정과 실제 근거</a> · <a href="new-ud-guidelines.html">새로운 UD 가이드라인</a></p></section>'
-    page(out,'index.html','Penn Korean HEAD 변경',lead+intro+counting+overview_table+proposal_section+quote_section+residual_section+new_guide_section+'<section><h2>공개 UD 지침과 현재 HEAD 기준</h2><p>보조용언·대등접속·인용 표지의 핵 방향 차이와 열거 쉼표의 UD 기준 일치를 실제 Penn 예문과 논거로 설명합니다. 지침의 기본 정의와의 차이, 수록 예문과의 차이, 일치하는 기준을 구별합니다.</p><p><a href="guideline-comparison.html">공개 UD 지침과의 비교 웹 문서</a> · <a href="GUIDELINE_COMPARISON.md">비교 GitHub 문서</a></p></section><section><h2>펜 한국어 관계표지 부착</h2><p>확정 HEAD를 유지하면서 세종사전·수정 PropBank·원본 및 통합 구구조로 관계표지를 검토했습니다. 부착 가능한 제안과 문맥 검토, 표기 원칙이 필요한 간선을 구별합니다.</p><p><a href="deprel-assessment.html">관계표지 분류와 실제 예문</a> · <a href="DEPREL_ASSESSMENT.md">GitHub 문서</a> · <a href="deprel-reassessment.html">초기 재판정 결과</a> · <a href="auxiliary-rejudgment.html">보조용언 최신 재판정</a></p></section><p class="button-row"><a class="button" href="changes.html">유형별 설명과 실제 예문</a><a href="HEAD_CHANGES.md">GitHub Markdown 문서</a></p><section><h2>자료의 범위</h2><p>112개 원래 파일을 유지합니다. 통합 Penn에 대응하는 4,990문장과 추가 보존 20문장을 구분하며, 분할은 문장 헤더에 기록합니다.</p><h2>검증</h2><p>모든 변경 토큰을 실제 7열·11열과 대조하고, 원본 주석 보존·단일 루트·순환 부재·문장부호 범위를 확인했습니다.</p><p><a href="reports/head-change-summary.json">유형별 집계 JSON</a> · <a href="reports/validation.json">전체 검증 JSON</a> · <a href="INPUTS.md">입력·출력 형식과 재현</a></p></section>')
+    page(out,'index.html','Penn Korean HEAD 변경',lead+intro+counting+overview_table+proposal_section+quote_section+residual_section+new_guide_section+('<section><h2>분리 표지의 중개 구조</h2><p>보고 → 로 → 이단자: 같은 구성 40건을 수정하고 일반 격조사 26건은 보존했습니다. <a href="SEPARATED_MARKER_REVISION.md">기준과 실제 예문</a> · <a href="reports/separated-marker-revision.json">집계와 검증</a></p></section>' if (out/'reports/separated-marker-revision.json').exists() else '')+'<section><h2>공개 UD 지침과 현재 HEAD 기준</h2><p>보조용언·대등접속·인용 표지의 핵 방향 차이와 열거 쉼표의 UD 기준 일치를 실제 Penn 예문과 논거로 설명합니다. 지침의 기본 정의와의 차이, 수록 예문과의 차이, 일치하는 기준을 구별합니다.</p><p><a href="guideline-comparison.html">공개 UD 지침과의 비교 웹 문서</a> · <a href="GUIDELINE_COMPARISON.md">비교 GitHub 문서</a></p></section><section><h2>펜 한국어 관계표지 부착</h2><p>확정 HEAD를 유지하면서 세종사전·수정 PropBank·원본 및 통합 구구조로 관계표지를 검토했습니다. 부착 가능한 제안과 문맥 검토, 표기 원칙이 필요한 간선을 구별합니다.</p><p><a href="deprel-assessment.html">관계표지 분류와 실제 예문</a> · <a href="DEPREL_ASSESSMENT.md">GitHub 문서</a> · <a href="deprel-reassessment.html">초기 재판정 결과</a> · <a href="auxiliary-rejudgment.html">보조용언 최신 재판정</a></p></section><p class="button-row"><a class="button" href="changes.html">유형별 설명과 실제 예문</a><a href="HEAD_CHANGES.md">GitHub Markdown 문서</a></p><section><h2>자료의 범위</h2><p>112개 원래 파일을 유지합니다. 통합 Penn에 대응하는 4,990문장과 추가 보존 20문장을 구분하며, 분할은 문장 헤더에 기록합니다.</p><h2>검증</h2><p>모든 변경 토큰을 실제 7열·11열과 대조하고, 원본 주석 보존·단일 루트·순환 부재·문장부호 범위를 확인했습니다.</p><p><a href="reports/head-change-summary.json">유형별 집계 JSON</a> · <a href="reports/validation.json">전체 검증 JSON</a> · <a href="INPUTS.md">입력·출력 형식과 재현</a></p></section>')
     html_doc='<div class="hero"><h1>HEAD 변경 유형과 실제 예문</h1><p>표와 그림은 최종 자료에서 실제 HEAD가 바뀐 토큰을 보여줍니다.</p></div>'+counting+overview_table
     html_doc+='<p class="reading">화살표는 <strong>핵 → 의존소</strong>입니다. 그림은 변경 간선과 필요한 토큰을 발췌합니다. ⋯은 생략한 토큰 구간이며 정수 번호는 원본 그대로입니다. 사전 문형은 가능한 후보로 제시하며 특정 어의의 확정과 구별합니다.</p>'
     md_doc=['# Penn Korean HEAD 변경 유형과 실제 예문','',f'원래 HEAD와 최종 수정 HEAD가 다른 **{len(actual):,}개 토큰**을 **{len(groups)}개 유형·{len(TYPES)}개 세부 유형**으로 구분합니다.','', '7열과 11열이 다른 토큰만 세고, 각 토큰은 최종 근거에 따라 한 번만 분류합니다. 문장 수는 유형 간에 겹칠 수 있습니다.','',*rows_md,'','화살표는 **핵 → 의존소**입니다. 그림은 변경 간선과 필요한 토큰을 발췌하며, 정수는 원본 토큰 번호입니다. 사전 문형 후보와 특정 어의의 확정은 구별합니다.','']
@@ -395,6 +400,8 @@ def main(result, out):
         rr=json.loads((out/'reports/residual-rejudgment.json').read_text());where=readme.index('## 재현')
         readme[where:where]=['남은 DEPREL 3,773건을 두 사전·Penn 원본·수정 PropBank와 대조해 '+f'{rr["supported"]:,}'+'건에 표지를 부착했습니다. 미부착 '+str(rr['remaining'])+'건은 현재 HEAD와 원본 범위의 대응 사유를 보존했습니다. [유형별 판정과 대표 예문](RESIDUAL_DEPREL_REJUDGMENT.md) · [집계와 검증](reports/residual-rejudgment.json)','']
         readme=[x.replace('현재 이 집합의 부착은 2,783건이며 한 어절 내부 171건과 추가 판정 14건은 남아 있습니다.', '후속 사전·원본 재판정으로 나머지 185건도 부착하여 현재 이 집합 2,968건의 미부착은 0입니다.') for x in readme]
+    if (out/'reports/separated-marker-revision.json').exists():
+        where=readme.index('## 재현');readme[where:where]=['## 분리 표지의 중개 구조','', '분리된 로·으로와 명칭 표지 66건을 재검토해 40건(80행)을 수정하고 일반 격조사 26건은 보존했습니다. [수정 기준과 실제 예문](SEPARATED_MARKER_REVISION.md) · [집계와 검증](reports/separated-marker-revision.json)','']
     if (out/'reports/open-head-rejudgment.json').exists():
         where=readme.index('## 재현')
         readme[where:where]=['## 마지막 미부착의 HEAD·DEPREL 판정','', '남은 113건 모두에 부착하여 현재 미부착은 **0건**입니다. 대상 HEAD 99건과 동반 HEAD 30건을 수정했고 동반 표지 판정까지 147건을 기록했습니다. 원래 10열·토큰·품사·기존 의미역은 보존했습니다. [전체 판정과 대표 예문](OPEN_HEAD_DEPREL_REJUDGMENT.md) · [집계와 검증](reports/open-head-rejudgment.json) · [새로운 UD 가이드라인](NEW_UD_GUIDELINES.md)','']
