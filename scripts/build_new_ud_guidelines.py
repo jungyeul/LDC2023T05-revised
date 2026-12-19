@@ -53,7 +53,7 @@ STATIC = [
     ("보조용언의 HEAD와 관계표지", [
         "채택한 HEAD 방향은 마지막 보조용언 → 하위 서술이다. 반면 기존 aux는 내용 술어에 종속된 보조 성분을 나타내므로 이 간선의 내용 술어에 aux를 역방향으로 붙이지 않는다. 보조동사·보조형용사 또는 진행·완료의 의미만으로 DEPREL을 결정하지 않는다.",
         "표준국어대사전의 있다 진행·결과 상태 용법은 보조동사이고 입력 세종사전은 해당 보조 문형을 Aaux로 기술한다. 보이다도 세종의 보조 문형과 표준국어대사전의 평가 의미 본동사 기술을 구별한다. 이 차이를 이유로 native 품사를 자동 변경하지 않는다.",
-        "보조용언 후보 2,968건을 재검토하여 한 어절 내부 171건, 어절 사이 2,797건을 구별했다. 하다의 본동사 결정·질문 내용 용법 9건은 사전과 현재 주어 연결을 근거로 ccomp를 부착했다. 이후 사용자가 기능핵 ccomp 확장안을 채택하여 2,774건에 추가 적용했다. 후속 사전·원본 재판정에서는 한 어절 내부 171건과 선택절·구성 대응 14건에도 현재 기능핵 기준의 ccomp를 부착했다. 두 행의 토큰과 모든 HEAD를 유지한 판정이며 독립적인 주석 정확도와 구별한다.",
+        "DEPREL 재판정 대상이었던 보조용언 연결 2,968건을 재검토하여 한 어절 내부 171건, 어절 사이 2,797건을 구별했다. 하다의 본동사 결정·질문 내용 용법 9건은 사전과 현재 주어 연결을 근거로 ccomp를 부착했다. 이후 사용자가 기능핵 ccomp 확장안을 채택하여 2,774건에 추가 적용했다. 후속 사전·원본 재판정에서는 한 어절 내부 171건과 선택절·구성 대응 14건에도 현재 기능핵 기준의 ccomp를 부착했다. 두 행의 토큰과 모든 HEAD를 유지한 판정이며 독립적인 주석 정확도와 구별한다.",
         "보조 구성 2,193건과 수 있다 433건·수 없다 132건·것 같다 16건, 합계 2,774건에는 ccomp를 기능핵이 취하는 서술 보충부까지 확장하는 기준을 사용자가 채택했고 현재 12열에 적용했다. 원본 VP를 S로 바꾸거나 모든 보조 구성이 독립된 두 절이라고 주장하는 안이 아니다.",
         "24개 세부 구성과 각 사전 근거·대안은 별도 보조용언 논의안에 보존했다. 만하다 12건의 세종 X=S0-을 A와 Penn VP+VX 사이에서 csubj 대안을, -으면 되다 3건과 -어도 되다 1건에서 조건·양보 부가절 대안을 별도 논의한다. 의미 유형마다 새로운 표지를 만들지 않는다.",
         "현재 12열로 세면 하위 보조 사슬에 nsubj/csubj 연결이 있는 제안 대상은 2,200건이고 없는 것은 574건이다. 이전 2,223건은 원래 표지도 참조한 보수적 집계였다. 23건의 차이를 보존하며, 현재 주어 연결 부재를 외부 필수 통제의 증명으로 취급하지 않는다.",
@@ -229,6 +229,8 @@ def collect(result, proposals, out, site):
     if previous.get("open_head_rejudgment"):
         summary["open_head_rejudgment"] = json.loads((site / "reports/open-head-rejudgment.json").read_text())
         summary["HEAD_changes_authorized_in_adjudication"] = True
+    if (site / "reports/auxiliary-corpus-correspondence.json").exists():
+        summary["auxiliary_corpus_correspondence"] = json.loads((site / "reports/auxiliary-corpus-correspondence.json").read_text())
     assert sum(g["count"] for g in summary["groups"]) == len(selected)
     assert {p.name: digest(p) for p in files} == before
     validation = {"passed": True, "all_unassigned_edges_read_from_actual_column_12": len(keys), "exact_review_coverage": True, "discussion_proposal_coverage": len(pending_proposals), "adopted_auxiliary_ccomp_verified": 2774 if adoption else 0, "existing_corpus_files_byte_identical": len(files), "no_new_HEAD_or_DEPREL_changes": True, "new_original_guideline_definitions_applied": bool(adoption), "guideline_builder_changes_corpus": False}
@@ -289,6 +291,17 @@ def render(summary, site):
     ])
     for heading, paragraphs in STATIC:
         section(heading, paragraphs)
+    if summary.get("auxiliary_corpus_correspondence"):
+        a = summary["auxiliary_corpus_correspondence"]
+        section("보조용언 전체와 ccomp 채택 집합의 구별", [
+            '현재 HEAD에서 확인된 보조용언 전체는 4,058쌍입니다. 앞서 DEPREL을 재판정한 2,968쌍은 이 전체와 같은 집합이 아닙니다. 실제 전체 표지는 ccomp 2,968쌍과 기존 xcomp 1,090쌍입니다.',
+            '1,090쌍은 미부착이 아니라 현행 기능핵 ccomp 기준과 대응을 확인할 집합입니다. 기존 xcomp만으로 필수 통제를 확정하지 않으며, 1,090쌍 전체를 독립적으로 확인한 오류 건수로 해석하지 않습니다. 사전 어의·문형·원본의 보조 범위·기존 논항과 의미역을 대조한 뒤 개별 판정해야 합니다.',
+            '이 차이는 새 지침과 실제 자료의 추가 대조에서 확인했습니다. 이번 문서 정리는 자료의 HEAD·DEPREL·토큰·기존 의미역을 변경하지 않습니다. 미부착 0건이라는 집계와 자료 전체의 현행 기준 일치를 구별합니다.'])
+        table(["현재 표지", "쌍 수", "상태"], [["ccomp",2968,"채택 기준 적용"],["xcomp",1090,"기존 표지와 현행 기준의 대응 점검"],["미부착",0,"없음"]])
+        for e in a["examples"]:
+            section(e["head_form"]+'_'+str(e["head"])+" → "+e["form"]+'_'+str(e["token_id"])+" · 기존 xcomp", [e["text"],e["source_sent_id"],e["interpretation"]])
+        lines += ["[보조용언 전체 대조 근거](reports/auxiliary-corpus-correspondence.json)", ""]
+        body += '<p><a href="reports/auxiliary-corpus-correspondence.json">보조용언 전체 대조 근거</a></p>'
     if summary.get("residual_rejudgment"):
         r = summary["residual_rejudgment"]
         section("HEAD를 유지한 앞선 3,773건의 판정 기록", [f'세종사전의 가능한 술어·문형을 먼저 조회한 뒤 표준국어대사전, Penn 원본, 수정 PropBank의 기존 주석을 대조했습니다. {r["supported"]:,}건에 표지를 부착했고 {r["remaining"]:,}건은 그 단계의 HEAD 유지 조건에서 원본 관계를 확정하기 어려워 _로 보존했습니다. 후속 HEAD 재판정이 적용된 경우 현재 상태는 다음 절을 따릅니다. 그 단계의 범위 검사는 서로 다른 논항·부가어를 일반 nmod로 채우지 않도록 제한합니다.',

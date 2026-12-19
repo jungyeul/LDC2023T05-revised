@@ -1,0 +1,64 @@
+{
+  "scope": "현재 source-confirmed auxiliary pairs and their actual recorded labels; no annotation changes",
+  "auxiliary_pairs": 4058,
+  "relations": {
+    "xcomp": 1090,
+    "ccomp": 2968
+  },
+  "unassigned_in_this_set": 0,
+  "guideline": "Confirmed functional-head predicative complements use ccomp in the adopted extension. An existing xcomp is not by itself evidence for obligatory control.",
+  "adopted_ccomp_applied": 2968,
+  "existing_xcomp_correspondence_review": 1090,
+  "interpretation": "1090 is a criterion-correspondence audit set, not unassigned DEPREL and not 1090 independently confirmed annotation errors. Review dictionary, original Penn and existing roles before a new application.",
+  "sejong_frame_evidence": [
+    {
+      "frame_id": "va:있다:3.1.1.1",
+      "pattern": "V-고 Aaux"
+    },
+    {
+      "frame_id": "va:있다:3.2.1.1",
+      "pattern": "V-고 Aaux"
+    }
+  ],
+  "stdict_references": [
+    {
+      "word_no": 275069,
+      "headword": "있다 1",
+      "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=275069&searchKeywordTo=3"
+    },
+    {
+      "word_no": 275070,
+      "headword": "있다 2",
+      "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=275070&searchKeywordTo=3"
+    }
+  ],
+  "HEAD_changed": false,
+  "DEPREL_changed": false,
+  "old_guideline_modified": false,
+  "examples": [
+    {
+      "source_sent_id": "307008.fid.utf8-s00029",
+      "sent_id": "penn-train-s1409",
+      "split": "train",
+      "text": "이미 프랑스 기업들 상당수가 한국에 진출해 성공하고 있다.",
+      "token_id": 7,
+      "form": "성공하고",
+      "head": 8,
+      "head_form": "있다",
+      "current_deprel": "xcomp",
+      "interpretation": "기존 xcomp의 현행 기능핵 ccomp 기준 대응 점검; 오류 확정·표지 변경 아님"
+    },
+    {
+      "source_sent_id": "306010.fid.utf8-s00043",
+      "sent_id": "penn-test-s251",
+      "split": "test",
+      "text": "66 년에 결혼한 김영희씨와의 사이에 2 남을 두고 있다.",
+      "token_id": 8,
+      "form": "두고",
+      "head": 9,
+      "head_form": "있다",
+      "current_deprel": "xcomp",
+      "interpretation": "기존 xcomp의 현행 기능핵 ccomp 기준 대응 점검; 오류 확정·표지 변경 아님"
+    }
+  ]
+}
