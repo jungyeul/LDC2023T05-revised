@@ -61,6 +61,11 @@ def verify_raw_constituency(penn_trees,propbank,stats):
 
 
 def validate(source,harmonised,propbank,dictionary,output,penn_trees=None):
+    if (output/'enumeration-comma-revision-summary.json').exists():
+        from apply_enumeration_commas import validate as validate_comma_revision
+        spec=json.loads((output/'summary.json').read_text())['enumeration_comma_revision']
+        validate_comma_revision(output,output/spec['deprel_output_relative_to_heads'])
+        result=json.loads((output/'validation.json').read_text());print(json.dumps(result,ensure_ascii=False,indent=2));return result
     stats=collections.Counter();public=set();index={};harm={};targets=set();source_fingerprints={}
     for split in ['train','dev','test']:
         for h,r in records(harmonised/(split+'.conll9')):

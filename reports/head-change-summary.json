@@ -3,8 +3,8 @@
   "files": 112,
   "sentences": 5010,
   "tokens": 132041,
-  "changed_tokens": 12064,
-  "changed_sentences": 3005,
+  "changed_tokens": 13893,
+  "changed_sentences": 3517,
   "groups": [
     {
       "id": "auxiliary",
@@ -169,19 +169,30 @@
     {
       "id": "comma",
       "label": "쉼표의 구문 범위",
-      "description": "쉼표가 닫는 명사적 성분과 절 경계를 구별해 국소 지배소를 정합니다.",
-      "changed_tokens": 69,
-      "changed_sentences": 67,
+      "description": "열거 구분 쉼표는 뒤 접속항의 핵에 연결하고 부가절·동격·상술의 쉼표는 해당 범위를 보존합니다.",
+      "changed_tokens": 1898,
+      "changed_sentences": 1192,
       "subtypes": [
+        {
+          "id": "comma-enumeration",
+          "group": "comma",
+          "label": "열거를 구분하는 쉼표",
+          "description": "UD 구분 문장부호 원칙에 따라 뒤 접속항의 현재 핵에 연결합니다. 마지막 접속항 대표 핵과 모든 내용어 간선은 유지합니다.",
+          "changed_tokens": 1875,
+          "changed_sentences": 1178,
+          "example_ids": [
+            "comma-enumeration-302005-fid-utf8-s00004"
+          ]
+        },
         {
           "id": "comma-constituent",
           "group": "comma",
           "label": "닫히는 명사적 성분의 쉼표",
-          "description": "쉼표가 닫는 명사구·열거 성분의 국소 범위를 유지하며 해당 성분의 핵에 연결합니다.",
-          "changed_tokens": 38,
-          "changed_sentences": 37,
+          "description": "열거가 아닌 명사구·상술 표현의 국소 범위를 유지하며 해당 성분의 핵에 연결합니다.",
+          "changed_tokens": 4,
+          "changed_sentences": 4,
           "example_ids": [
-            "comma-constituent-307010-fid-utf8-s00021"
+            "comma-constituent-310007-fid-utf8-s00024"
           ]
         },
         {
@@ -189,8 +200,8 @@
           "group": "comma",
           "label": "절 경계의 쉼표",
           "description": "쉼표가 앞절을 닫는 경우 그 절의 핵에 연결합니다. 상위 보고 술어와 앞절 술어를 구별합니다.",
-          "changed_tokens": 31,
-          "changed_sentences": 30,
+          "changed_tokens": 19,
+          "changed_sentences": 18,
           "example_ids": [
             "comma-clause-320008-fid-utf8-s00001"
           ]
@@ -297,25 +308,25 @@
     "train": {
       "sentences": 3877,
       "tokens": 102613,
-      "changed_tokens": 9185
+      "changed_tokens": 10668
     },
     "test": {
       "sentences": 685,
       "tokens": 17354,
-      "changed_tokens": 1621
+      "changed_tokens": 1819
     },
     "dev": {
       "sentences": 428,
       "tokens": 11435,
-      "changed_tokens": 1176
+      "changed_tokens": 1316
     },
     "additional": {
       "sentences": 20,
       "tokens": 639,
-      "changed_tokens": 82
+      "changed_tokens": 90
     }
   },
-  "examples": 25,
+  "examples": 26,
   "preserved_fields": [
     "original HEAD",
     "UPOS",

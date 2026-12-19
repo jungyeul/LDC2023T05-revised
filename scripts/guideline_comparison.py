@@ -25,10 +25,10 @@ SECTIONS = [
         '원본의 명사 보어와 이름을 절로 바꾸거나 빈 계사를 넣지 않습니다. 원래 명사구의 내부 핵과 수식 범위도 유지합니다. 이라고·라는처럼 계사·어미·인용 기능이 한 표면 토큰에 결합된 경우에는 이를 다시 분절하지 않고 현재 토큰 단위에서 연결합니다. 반면 단순 화제 조사 9건은 인용 표지 사슬로 바꾸지 않고 보존했습니다.',
         '공개 지침의 mark·case·cop는 기능 요소를 내용 핵에 붙이는 원칙을 설명하지만, 이 복합 표지들 전체에 대한 관계표지를 확정하지는 않습니다. 따라서 여기의 왼쪽 그림은 그 일반 방향을 적용한 비교안이며, 지침이 해당 Penn 구문을 직접 분석한 결과가 아닙니다. 이름이라는 이유만으로 flat의 첫 요소 핵 원칙을 강제하지도 않습니다. flat은 내부 핵을 판별하기 어려운 표현에 대한 원칙이고, 현재 예문의 원본에는 명사 핵과 수식 관계가 있습니다.'
     ], ['nominal-content', 'nominal-complement', 'name-modifier']),
-    ('comma', '열거 내부 쉼표의 범위', '특정 수록 예문과 차이, 일반 범위 원칙과 양립', ['punct'], [
-        '공개 지침의 열거 예문 사과, 배, 그리고 수박이는 쉼표를 뒤 접속항에 붙입니다. 현재의 법무장관 및 재무, 공보장관은 예문에서는 원본 HEAD를 유지하여 재무 (3) → 쉼표 (4)로 둡니다. 이 예문의 차이는 접속 대표 핵이 아니라 쉼표가 표시하는 국소 경계에 관한 것입니다.',
-        '원본의 접속 명사구와 표면 경계를 대조하여 쉼표가 앞 성분 재무를 닫는 것으로 판정했습니다. 이에 따라 구 전체의 대표 핵 공보장관은 (5)과 그 내부 쉼표의 지배소 재무 (3)를 구별합니다. 모든 쉼표를 앞 단어에 붙이는 일반 규칙은 아닙니다. 절 경계·삽입·인용의 쉼표는 각 구문 범위를 따로 판정합니다.',
-        '따라서 아래는 지침의 뒤 접속항 부착 예문과의 차이입니다. 문장부호를 그 구문 범위에 맞는 핵에 연결한다는 punct의 일반 정의 자체와는 양립할 수 있습니다. 이 예문의 원래 HEAD와 최종 HEAD가 같다는 점도 표에 표시합니다.'
+    ('comma', '열거 내부 쉼표의 범위', 'UD 구분 문장부호 원칙과 일치', ['punct'], [
+        '열거 구분 쉼표는 뒤 접속항의 핵에 붙입니다. 법무장관 및 재무, 공보장관은 예문에서도 이제 공보장관은 (5) → 쉼표 (4)입니다. 원래 HEAD 재무 (3)는 7열에 보존합니다.',
+        '마지막 접속항을 대표 핵으로 삼는 원칙은 별개로 유지합니다. 명사 접속항의 공보장관은 → 재무 → 법무장관 경로는 그대로이며 쉼표의 국소 연결만 수정했습니다.',
+        'Penn의 쉼표 2,242건을 대조해 열거 1,889건을 확인했습니다. 1,886건을 수정하고 이미 맞는 3건과 비열거 353건은 보존했습니다. 부가절·동격·상술·인용의 쉼표를 다음 단어에 일괄 연결하지 않습니다.'
     ], ['enumeration-comma']),
 ]
 
@@ -40,7 +40,7 @@ CASE_NOTES = {
     'nominal-content': '계획이라는 명사적 핵을 가진 내용 인용입니다. 현재 원본의 명사적 구성과 그 내부 수식은 유지하며 표지를 외부 연결점으로 삼습니다.',
     'nominal-complement': '명명·평가의 명사 보어입니다. 음모를 새 절이나 빈 계사를 가진 표현으로 바꾸지 않고 표지 라고를 통해 규정하고에 연결합니다.',
     'name-modifier': '이름 수식 구성입니다. ‘쿨리오’가 ‘라는’을 통해 명사 ‘이름을’을 수식합니다. 새 관계표지나 절 구조를 부여한 것이 아닙니다.',
-    'enumeration-comma': '지침에 수록된 열거 예문의 뒤 접속항 부착을 이 문장에 적용한 비교안입니다. 현재 HEAD는 원본과 동일한 재무 (3)입니다.',
+    'enumeration-comma': '열거 쉼표의 현재 HEAD는 공보장관은 (5)이며 지침의 뒤 접속항 부착과 일치합니다. 원래 재무 (3)는 7열에 보존합니다. 접속항 사이의 기존 연결은 변경하지 않았습니다.',
 }
 
 
@@ -61,7 +61,7 @@ def build(result, out, sentences, ui):
         p.unlink()
     title = '공개 UD 지침과 현재 HEAD 기준의 차이'
     intro = '같은 표면 토큰에서 공개 지침의 핵 선정 원칙과 현재 11열 자료의 HEAD를 비교합니다. 핵 방향의 차이, 특정 수록 예문과의 차이, 일치하는 범위를 구분합니다.'
-    reading = '화살표는 핵 → 의존소입니다. 왼쪽 그림은 지침의 해당 원칙만 현재 Penn 예문에 적용한 설명용 비교안이며, 공개 지침의 정답 자료나 원래 HEAD가 아닙니다. 오른쪽은 실제 11열 HEAD입니다. 비교하지 않는 연결은 현재대로 두고 그림에는 필요한 간선만 발췌합니다. 새 HEAD·DEPREL은 이 작업에서 코퍼스에 쓰지 않습니다.'
+    reading = '화살표는 핵 → 의존소입니다. 왼쪽 그림은 지침의 해당 원칙만 현재 Penn 예문에 적용한 비교이며, 공개 지침이 제공한 정답 자료나 원래 HEAD가 아닙니다. 열거 쉼표는 이 기준을 이미 채택하여 현재 자료와 일치합니다. 오른쪽은 실제 11열 HEAD입니다. 비교하지 않는 연결은 현재대로 두고 그림에는 필요한 간선만 발췌합니다. 새 HEAD·DEPREL은 이 작업에서 코퍼스에 쓰지 않습니다.'
     body = '<div class="hero"><p class="eyebrow">KOREAN UD GUIDE · HEAD CONVENTIONS</p><h1>'+title+'</h1><p>'+intro+'</p></div><p>비교 기준은 <a href="'+GUIDE+'">다시 쓰는 한국어 UD 주석 지침</a>의 공개 정의와 수록 예문입니다. 그 사이트에는 서로 다른 한국어 연구의 분석도 함께 실려 있으므로, 기본 정의와 개별 예문의 분석을 구별합니다.</p><p class="reading">'+reading+'</p>'
     lines = ['# '+title, '', intro, '', '[공개 지침]('+GUIDE+')의 기본 정의와 연구별 수록 예문을 구별합니다.', '', reading, '', '## 차이의 범위', '', '| 구성 | 비교 결과 |', '| --- | --- |']
     table = '<div class="table-scroll"><table><thead><tr><th>구성</th><th>비교 결과</th></tr></thead><tbody>'
@@ -88,12 +88,14 @@ def build(result, out, sentences, ui):
                 display_rows[i-1][6] = str(token['guide_projection_head'])
             focus = [{'token_id': x['id']} for x in case['tokens']]
             prefix = 'assets/comparison/'+case_id
-            captions = [('guide', 6, '지침 원칙의 국소 적용 · 설명용 비교안'), ('current', 10, '현재 HEAD · 실제 11열')]
+            guide_heading = 'UD 기준 HEAD · 현재 자료에 적용' if case_id == 'enumeration-comma' else '지침 비교안 · 자료에 없음'
+            guide_caption = 'UD punct 원칙 · 현재 자료와 일치' if case_id == 'enumeration-comma' else '지침 원칙의 국소 적용 · 설명용 비교안'
+            captions = [('guide', 6, guide_caption), ('current', 10, '현재 HEAD · 실제 11열')]
             for name, column, caption in captions:
                 (out/(prefix+'-'+name+'.svg')).write_text(ui.graph_svg(display_rows, focus, column, caption+' · '+case['source_sent_id'], 'comparison-'+case_id+'-'+name))
             body += '<article class="example" id="example-'+case_id+'"><p class="sentence">'+ui.esc(case['text'])+'</p><p class="meta"><code>'+case['source_sent_id']+'</code> · '+case['sent_id']+' · '+case['split']+'</p><p>'+CASE_NOTES[case_id]+'</p>'
-            body += '<div class="table-scroll"><table><thead><tr><th>토큰</th><th>원래 HEAD · 7열</th><th>지침 비교안 · 자료에 없음</th><th>현재 HEAD · 11열</th></tr></thead><tbody>'
-            lines += ['', '### 예문', '', case['text'], '', '`'+case['source_sent_id']+'` · '+case['sent_id']+' · '+case['split'], '', CASE_NOTES[case_id], '', '| 토큰 | 원래 HEAD · 7열 | 지침 비교안 · 자료에 없음 | 현재 HEAD · 11열 |', '| --- | --- | --- | --- |']
+            body += '<div class="table-scroll"><table><thead><tr><th>토큰</th><th>원래 HEAD · 7열</th><th>'+guide_heading+'</th><th>현재 HEAD · 11열</th></tr></thead><tbody>'
+            lines += ['', '### 예문', '', case['text'], '', '`'+case['source_sent_id']+'` · '+case['sent_id']+' · '+case['split'], '', CASE_NOTES[case_id], '', '| 토큰 | 원래 HEAD · 7열 | '+guide_heading+' | 현재 HEAD · 11열 |', '| --- | --- | --- | --- |']
             for token in case['tokens']:
                 values = [token['form']+' ('+str(token['id'])+')'] + [ui.head_label(rows, token[k]) for k in ('original_head', 'guide_projection_head', 'revised_head')]
                 body += '<tr>'+''.join('<td>'+ui.esc(v)+'</td>' for v in values)+'</tr>'
@@ -142,14 +144,14 @@ def build(result, out, sentences, ui):
     for label, count, meaning in scopes:
         body += '<tr><th>'+label+'</th><td>'+format(count, ',')+'</td><td>'+meaning+'</td></tr>'
         lines.append('| '+label+' | '+format(count, ',')+' | '+meaning+' |')
-    count_note = '이 표는 기존에 판정·기록된 구성의 검사 수입니다. 구성은 서로 겹치며 변경 토큰 수도 아닙니다. 원래 자료가 이미 현재 기준을 따르는 예문도 포함합니다. 전체 HEAD 변경 12,064토큰을 이 구성 수로 대체하거나 지침과의 일치율로 해석하지 않습니다.'
+    count_note = '이 표는 기존에 판정·기록된 구성의 검사 수입니다. 구성은 서로 겹치며 변경 토큰 수도 아닙니다. 원래 자료가 이미 현재 기준을 따르는 예문도 포함합니다. 전체 HEAD 변경 '+format(c['changed_heads'], ',')+'토큰을 이 구성 수로 대체하거나 지침과의 일치율로 해석하지 않습니다.'
     body += '</tbody></table></div><p>'+count_note+'</p></section>'
     lines += ['', count_note]
     body += '<section class="change-group" id="interpretation"><h2>차이의 해석</h2>'
     lines += ['', '## 차이의 해석']
     for text in [
         '이 비교는 HEAD의 방향과 구문 범위에 한정합니다. aux·conj·mark·punct는 참조한 공개 지침의 항목명이며, 현재 자료에 새 DEPREL을 부여하거나 기존 DEPREL의 적합성을 판정하지 않습니다.',
-        '보조용언과 인용 표지의 핵 선택은 공개 지침의 기본 방향을 의도적으로 바꾼 것입니다. 대등접속은 기본 정의와 다르지만 그 페이지에 수록된 핵 후행 분석과는 일치합니다. 열거 쉼표는 특정 예문과 다른 범위 판정입니다. 이를 하나의 지침 일치 점수로 합치거나 모든 선택이 보편 UD와 같다고 기술하지 않습니다.'
+        '보조용언과 인용 표지의 핵 선택은 공개 지침의 기본 방향을 의도적으로 바꾼 것입니다. 대등접속은 기본 정의와 다르지만 그 페이지에 수록된 핵 후행 분석과는 일치합니다. 열거 쉼표는 뒤 접속항 부착 원칙을 채택하여 공개 지침과 일치합니다. 이를 하나의 지침 일치 점수로 합치거나 모든 선택이 보편 UD와 같다고 기술하지 않습니다.'
     ]:
         body += '<p>'+text+'</p>'
         lines += ['', text]

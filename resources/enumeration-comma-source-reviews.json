@@ -1,0 +1,6008 @@
+{
+  "scope": "Source-reviewed commas outside the previously validated coordination inventory; token IDs and heads only, no corpus export.",
+  "records": [
+    {
+      "source_sent_id": "302000.fid.utf8-s00020",
+      "token_id": 6,
+      "expected_previous_head": 5,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "302001.fid.utf8-s00027",
+      "token_id": 5,
+      "expected_original_head": 4,
+      "expected_previous_head": 4,
+      "decision": "enumeration",
+      "revised_head": 10,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          2,
+          10
+        ],
+        "following_branch": "S",
+        "following_span": [
+          6,
+          10
+        ]
+      }
+    },
+    {
+      "source_sent_id": "302001.fid.utf8-s00030",
+      "token_id": 14,
+      "expected_previous_head": 13,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "302001.fid.utf8-s00033",
+      "token_id": 13,
+      "expected_previous_head": 12,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "302001.fid.utf8-s00047",
+      "token_id": 8,
+      "expected_original_head": 7,
+      "expected_previous_head": 7,
+      "decision": "enumeration",
+      "revised_head": 14,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "VP",
+        "parent_span": [
+          2,
+          14
+        ],
+        "following_branch": "VP",
+        "following_span": [
+          9,
+          14
+        ]
+      }
+    },
+    {
+      "source_sent_id": "302002.fid.utf8-s00002",
+      "token_id": 6,
+      "expected_previous_head": 24,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "302002.fid.utf8-s00007",
+      "token_id": 10,
+      "expected_original_head": 9,
+      "expected_previous_head": 9,
+      "decision": "enumeration",
+      "revised_head": 24,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          2,
+          24
+        ],
+        "following_branch": "S",
+        "following_span": [
+          11,
+          24
+        ]
+      }
+    },
+    {
+      "source_sent_id": "302002.fid.utf8-s00014",
+      "token_id": 4,
+      "expected_previous_head": 3,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "302002.fid.utf8-s00022",
+      "token_id": 12,
+      "expected_original_head": 11,
+      "expected_previous_head": 11,
+      "decision": "enumeration",
+      "revised_head": 17,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "VP",
+        "parent_span": [
+          1,
+          19
+        ],
+        "following_branch": "NP-ADV",
+        "following_span": [
+          13,
+          17
+        ]
+      }
+    },
+    {
+      "source_sent_id": "302002.fid.utf8-s00033",
+      "token_id": 9,
+      "expected_original_head": 8,
+      "expected_previous_head": 8,
+      "decision": "enumeration",
+      "revised_head": 16,
+      "source_review": {
+        "reason": "이에 앞서는 다음 명사 접속항을 수식하는 부사구이다. 이를 접속항 핵으로 삼지 않고 뒤 명사 접속항 케네디-존슨의의 핵 존슨의에 쉼표를 연결한다.",
+        "parent": "NP",
+        "parent_span": [
+          3,
+          16
+        ],
+        "following_branch": "NP",
+        "following_span": [
+          12,
+          16
+        ],
+        "intervening_modifier_span": [
+          10,
+          11
+        ]
+      }
+    },
+    {
+      "source_sent_id": "302003.fid.utf8-s00005",
+      "token_id": 20,
+      "expected_previous_head": 33,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "302003.fid.utf8-s00021",
+      "token_id": 16,
+      "expected_original_head": 15,
+      "expected_previous_head": 15,
+      "decision": "enumeration",
+      "revised_head": 19,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "NP-COMP",
+        "parent_span": [
+          13,
+          19
+        ],
+        "following_branch": "NP",
+        "following_span": [
+          18,
+          19
+        ]
+      }
+    },
+    {
+      "source_sent_id": "302003.fid.utf8-s00052",
+      "token_id": 13,
+      "expected_previous_head": 12,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "302004.fid.utf8-s00062",
+      "token_id": 13,
+      "expected_previous_head": 12,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "302005.fid.utf8-s00017",
+      "token_id": 15,
+      "expected_previous_head": 14,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 동격·상술·괄호 속성·수식 범위이며 독립 접속항의 열거가 아니다. 기존 국소 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "302005.fid.utf8-s00018",
+      "token_id": 18,
+      "expected_original_head": 16,
+      "expected_previous_head": 17,
+      "decision": "enumeration",
+      "revised_head": 24,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          5,
+          24
+        ],
+        "following_branch": "S",
+        "following_span": [
+          19,
+          24
+        ]
+      }
+    },
+    {
+      "source_sent_id": "303000.fid.utf8-s00006",
+      "token_id": 13,
+      "expected_original_head": 11,
+      "expected_previous_head": 12,
+      "decision": "enumeration",
+      "revised_head": 23,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S-COMP",
+        "parent_span": [
+          5,
+          23
+        ],
+        "following_branch": "S",
+        "following_span": [
+          14,
+          23
+        ]
+      }
+    },
+    {
+      "source_sent_id": "303000.fid.utf8-s00008",
+      "token_id": 26,
+      "expected_previous_head": 30,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "303000.fid.utf8-s00010",
+      "token_id": 5,
+      "expected_previous_head": 9,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "303000.fid.utf8-s00051",
+      "token_id": 6,
+      "expected_original_head": 5,
+      "expected_previous_head": 5,
+      "decision": "enumeration",
+      "revised_head": 10,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          3,
+          10
+        ],
+        "following_branch": "S",
+        "following_span": [
+          7,
+          10
+        ]
+      }
+    },
+    {
+      "source_sent_id": "303000.fid.utf8-s00055",
+      "token_id": 9,
+      "expected_previous_head": 8,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "303000.fid.utf8-s00058",
+      "token_id": 25,
+      "expected_previous_head": 24,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "303001.fid.utf8-s00032",
+      "token_id": 15,
+      "expected_previous_head": 19,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 동격·상술·괄호 속성·수식 범위이며 독립 접속항의 열거가 아니다. 기존 국소 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "303001.fid.utf8-s00032",
+      "token_id": 34,
+      "expected_previous_head": 33,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "303001.fid.utf8-s00038",
+      "token_id": 11,
+      "expected_original_head": 10,
+      "expected_previous_head": 10,
+      "decision": "enumeration",
+      "revised_head": 19,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          6,
+          19
+        ],
+        "following_branch": "S",
+        "following_span": [
+          12,
+          19
+        ]
+      }
+    },
+    {
+      "source_sent_id": "303002.fid.utf8-s00015",
+      "token_id": 9,
+      "expected_previous_head": 8,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "303002.fid.utf8-s00015",
+      "token_id": 27,
+      "expected_previous_head": 26,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "303002.fid.utf8-s00020",
+      "token_id": 26,
+      "expected_original_head": 24,
+      "expected_previous_head": 25,
+      "decision": "enumeration",
+      "revised_head": 30,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S-COMP",
+        "parent_span": [
+          13,
+          32
+        ],
+        "following_branch": "S",
+        "following_span": [
+          27,
+          30
+        ]
+      }
+    },
+    {
+      "source_sent_id": "303003.fid.utf8-s00006",
+      "token_id": 9,
+      "expected_previous_head": 20,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "303003.fid.utf8-s00007",
+      "token_id": 13,
+      "expected_previous_head": 12,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "303003.fid.utf8-s00031",
+      "token_id": 5,
+      "expected_original_head": 4,
+      "expected_previous_head": 4,
+      "decision": "enumeration",
+      "revised_head": 11,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          1,
+          11
+        ],
+        "following_branch": "S",
+        "following_span": [
+          6,
+          11
+        ]
+      }
+    },
+    {
+      "source_sent_id": "303003.fid.utf8-s00038",
+      "token_id": 11,
+      "expected_previous_head": 10,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "303003.fid.utf8-s00040",
+      "token_id": 12,
+      "expected_original_head": 11,
+      "expected_previous_head": 11,
+      "decision": "enumeration",
+      "revised_head": 20,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "VP",
+        "parent_span": [
+          3,
+          22
+        ],
+        "following_branch": "VP",
+        "following_span": [
+          13,
+          20
+        ]
+      }
+    },
+    {
+      "source_sent_id": "303003.fid.utf8-s00044",
+      "token_id": 11,
+      "expected_original_head": 10,
+      "expected_previous_head": 10,
+      "decision": "enumeration",
+      "revised_head": 20,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          1,
+          21
+        ],
+        "following_branch": "S",
+        "following_span": [
+          12,
+          20
+        ]
+      }
+    },
+    {
+      "source_sent_id": "303003.fid.utf8-s00046",
+      "token_id": 17,
+      "expected_original_head": 15,
+      "expected_previous_head": 16,
+      "decision": "enumeration",
+      "revised_head": 25,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          5,
+          27
+        ],
+        "following_branch": "S",
+        "following_span": [
+          18,
+          25
+        ]
+      }
+    },
+    {
+      "source_sent_id": "303003.fid.utf8-s00046",
+      "token_id": 21,
+      "expected_original_head": 23,
+      "expected_previous_head": 23,
+      "decision": "enumeration",
+      "revised_head": 23,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "ADVP",
+        "parent_span": [
+          20,
+          23
+        ],
+        "following_branch": "ADVP",
+        "following_span": [
+          23,
+          23
+        ]
+      }
+    },
+    {
+      "source_sent_id": "303003.fid.utf8-s00047",
+      "token_id": 14,
+      "expected_original_head": 12,
+      "expected_previous_head": 13,
+      "decision": "enumeration",
+      "revised_head": 20,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          5,
+          20
+        ],
+        "following_branch": "S",
+        "following_span": [
+          15,
+          20
+        ]
+      }
+    },
+    {
+      "source_sent_id": "303004.fid.utf8-s00004",
+      "token_id": 39,
+      "expected_original_head": 38,
+      "expected_previous_head": 38,
+      "decision": "enumeration",
+      "revised_head": 43,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "NP",
+        "parent_span": [
+          37,
+          43
+        ],
+        "following_branch": "NP",
+        "following_span": [
+          40,
+          43
+        ]
+      }
+    },
+    {
+      "source_sent_id": "303004.fid.utf8-s00034",
+      "token_id": 25,
+      "expected_previous_head": 27,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 동격·상술·괄호 속성·수식 범위이며 독립 접속항의 열거가 아니다. 기존 국소 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "303005.fid.utf8-s00002",
+      "token_id": 12,
+      "expected_previous_head": 11,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "303005.fid.utf8-s00016",
+      "token_id": 8,
+      "expected_original_head": 7,
+      "expected_previous_head": 7,
+      "decision": "enumeration",
+      "revised_head": 11,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          1,
+          12
+        ],
+        "following_branch": "S",
+        "following_span": [
+          9,
+          11
+        ]
+      }
+    },
+    {
+      "source_sent_id": "303005.fid.utf8-s00019",
+      "token_id": 19,
+      "expected_original_head": 18,
+      "expected_previous_head": 18,
+      "decision": "enumeration",
+      "revised_head": 26,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          15,
+          36
+        ],
+        "following_branch": "S",
+        "following_span": [
+          20,
+          26
+        ]
+      }
+    },
+    {
+      "source_sent_id": "303005.fid.utf8-s00019",
+      "token_id": 27,
+      "expected_original_head": 26,
+      "expected_previous_head": 26,
+      "decision": "enumeration",
+      "revised_head": 30,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          15,
+          36
+        ],
+        "following_branch": "S",
+        "following_span": [
+          28,
+          30
+        ]
+      }
+    },
+    {
+      "source_sent_id": "303005.fid.utf8-s00019",
+      "token_id": 31,
+      "expected_original_head": 30,
+      "expected_previous_head": 30,
+      "decision": "enumeration",
+      "revised_head": 36,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          15,
+          36
+        ],
+        "following_branch": "S",
+        "following_span": [
+          32,
+          36
+        ]
+      }
+    },
+    {
+      "source_sent_id": "303005.fid.utf8-s00034",
+      "token_id": 16,
+      "expected_original_head": 14,
+      "expected_previous_head": 15,
+      "decision": "enumeration",
+      "revised_head": 24,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "VP",
+        "parent_span": [
+          2,
+          24
+        ],
+        "following_branch": "VP",
+        "following_span": [
+          17,
+          24
+        ]
+      }
+    },
+    {
+      "source_sent_id": "303005.fid.utf8-s00040",
+      "token_id": 6,
+      "expected_original_head": 2,
+      "expected_previous_head": 2,
+      "decision": "enumeration",
+      "revised_head": 8,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "NP",
+        "parent_span": [
+          2,
+          8
+        ],
+        "following_branch": "NP",
+        "following_span": [
+          7,
+          8
+        ]
+      }
+    },
+    {
+      "source_sent_id": "303006.fid.utf8-s00004",
+      "token_id": 23,
+      "expected_original_head": 38,
+      "expected_previous_head": 38,
+      "decision": "enumeration",
+      "revised_head": 36,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "VP",
+        "parent_span": [
+          9,
+          38
+        ],
+        "following_branch": "NP-ADV",
+        "following_span": [
+          24,
+          36
+        ]
+      }
+    },
+    {
+      "source_sent_id": "303006.fid.utf8-s00005",
+      "token_id": 12,
+      "expected_original_head": 11,
+      "expected_previous_head": 11,
+      "decision": "enumeration",
+      "revised_head": 16,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          1,
+          16
+        ],
+        "following_branch": "S",
+        "following_span": [
+          13,
+          16
+        ]
+      }
+    },
+    {
+      "source_sent_id": "303007.fid.utf8-s00004",
+      "token_id": 28,
+      "expected_original_head": 22,
+      "expected_previous_head": 22,
+      "decision": "enumeration",
+      "revised_head": 29,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "NP",
+        "parent_span": [
+          22,
+          48
+        ],
+        "following_branch": "NP",
+        "following_span": [
+          29,
+          34
+        ]
+      }
+    },
+    {
+      "source_sent_id": "303007.fid.utf8-s00004",
+      "token_id": 35,
+      "expected_original_head": 29,
+      "expected_previous_head": 29,
+      "decision": "enumeration",
+      "revised_head": 36,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "NP",
+        "parent_span": [
+          22,
+          48
+        ],
+        "following_branch": "NP",
+        "following_span": [
+          36,
+          41
+        ]
+      }
+    },
+    {
+      "source_sent_id": "303007.fid.utf8-s00005",
+      "token_id": 6,
+      "expected_previous_head": 8,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 동격·상술·괄호 속성·수식 범위이며 독립 접속항의 열거가 아니다. 기존 국소 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "303007.fid.utf8-s00005",
+      "token_id": 15,
+      "expected_previous_head": 17,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 동격·상술·괄호 속성·수식 범위이며 독립 접속항의 열거가 아니다. 기존 국소 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "303007.fid.utf8-s00005",
+      "token_id": 24,
+      "expected_previous_head": 26,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 동격·상술·괄호 속성·수식 범위이며 독립 접속항의 열거가 아니다. 기존 국소 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "303007.fid.utf8-s00008",
+      "token_id": 15,
+      "expected_original_head": 14,
+      "expected_previous_head": 14,
+      "decision": "enumeration",
+      "revised_head": 37,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          3,
+          37
+        ],
+        "following_branch": "S",
+        "following_span": [
+          16,
+          37
+        ]
+      }
+    },
+    {
+      "source_sent_id": "303007.fid.utf8-s00015",
+      "token_id": 14,
+      "expected_original_head": 13,
+      "expected_previous_head": 13,
+      "decision": "enumeration",
+      "revised_head": 24,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "VP",
+        "parent_span": [
+          2,
+          24
+        ],
+        "following_branch": "VP",
+        "following_span": [
+          15,
+          24
+        ]
+      }
+    },
+    {
+      "source_sent_id": "303007.fid.utf8-s00031",
+      "token_id": 14,
+      "expected_previous_head": 13,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "303007.fid.utf8-s00039",
+      "token_id": 9,
+      "expected_previous_head": 8,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "303007.fid.utf8-s00041",
+      "token_id": 7,
+      "expected_previous_head": 6,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "303008.fid.utf8-s00026",
+      "token_id": 13,
+      "expected_previous_head": 12,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "303008.fid.utf8-s00028",
+      "token_id": 8,
+      "expected_previous_head": 7,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "303008.fid.utf8-s00029",
+      "token_id": 21,
+      "expected_previous_head": 20,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "303008.fid.utf8-s00033",
+      "token_id": 23,
+      "expected_original_head": 22,
+      "expected_previous_head": 22,
+      "decision": "enumeration",
+      "revised_head": 30,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "VP",
+        "parent_span": [
+          19,
+          30
+        ],
+        "following_branch": "VP",
+        "following_span": [
+          24,
+          30
+        ]
+      }
+    },
+    {
+      "source_sent_id": "303008.fid.utf8-s00041",
+      "token_id": 33,
+      "expected_previous_head": 32,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "303008.fid.utf8-s00045",
+      "token_id": 16,
+      "expected_original_head": 15,
+      "expected_previous_head": 15,
+      "decision": "enumeration",
+      "revised_head": 22,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S-COMP",
+        "parent_span": [
+          7,
+          22
+        ],
+        "following_branch": "S",
+        "following_span": [
+          17,
+          22
+        ]
+      }
+    },
+    {
+      "source_sent_id": "303009.fid.utf8-s00006",
+      "token_id": 19,
+      "expected_original_head": 15,
+      "expected_previous_head": 18,
+      "decision": "enumeration",
+      "revised_head": 28,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          4,
+          28
+        ],
+        "following_branch": "S",
+        "following_span": [
+          20,
+          28
+        ]
+      }
+    },
+    {
+      "source_sent_id": "303010.fid.utf8-s00017",
+      "token_id": 21,
+      "expected_original_head": 20,
+      "expected_previous_head": 20,
+      "decision": "enumeration",
+      "revised_head": 28,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "VP",
+        "parent_span": [
+          17,
+          28
+        ],
+        "following_branch": "VP",
+        "following_span": [
+          22,
+          28
+        ]
+      }
+    },
+    {
+      "source_sent_id": "303010.fid.utf8-s00025",
+      "token_id": 14,
+      "expected_original_head": 13,
+      "expected_previous_head": 13,
+      "decision": "enumeration",
+      "revised_head": 21,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "VP",
+        "parent_span": [
+          7,
+          21
+        ],
+        "following_branch": "VP",
+        "following_span": [
+          15,
+          21
+        ]
+      }
+    },
+    {
+      "source_sent_id": "303010.fid.utf8-s00026",
+      "token_id": 7,
+      "expected_previous_head": 6,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "303010.fid.utf8-s00039",
+      "token_id": 7,
+      "expected_previous_head": 6,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "303010.fid.utf8-s00050",
+      "token_id": 21,
+      "expected_previous_head": 20,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "303011.fid.utf8-s00003",
+      "token_id": 11,
+      "expected_original_head": 10,
+      "expected_previous_head": 10,
+      "decision": "enumeration",
+      "revised_head": 18,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S-COMP-1",
+        "parent_span": [
+          1,
+          18
+        ],
+        "following_branch": "S",
+        "following_span": [
+          12,
+          18
+        ]
+      }
+    },
+    {
+      "source_sent_id": "306000.fid.utf8-s00025",
+      "token_id": 6,
+      "expected_previous_head": 5,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "306001.fid.utf8-s00009",
+      "token_id": 29,
+      "expected_original_head": 28,
+      "expected_previous_head": 28,
+      "decision": "enumeration",
+      "revised_head": 38,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          5,
+          38
+        ],
+        "following_branch": "S",
+        "following_span": [
+          30,
+          38
+        ]
+      }
+    },
+    {
+      "source_sent_id": "306001.fid.utf8-s00020",
+      "token_id": 5,
+      "expected_previous_head": 4,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "306001.fid.utf8-s00025",
+      "token_id": 32,
+      "expected_previous_head": 31,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "306002.fid.utf8-s00004",
+      "token_id": 11,
+      "expected_previous_head": 10,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "306002.fid.utf8-s00026",
+      "token_id": 41,
+      "expected_previous_head": 40,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 동격·상술·괄호 속성·수식 범위이며 독립 접속항의 열거가 아니다. 기존 국소 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "306002.fid.utf8-s00030",
+      "token_id": 41,
+      "expected_previous_head": 40,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "306002.fid.utf8-s00032",
+      "token_id": 16,
+      "expected_previous_head": 15,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "306002.fid.utf8-s00036",
+      "token_id": 19,
+      "expected_previous_head": 18,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "306002.fid.utf8-s00040",
+      "token_id": 10,
+      "expected_original_head": 9,
+      "expected_previous_head": 9,
+      "decision": "enumeration",
+      "revised_head": 14,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          5,
+          19
+        ],
+        "following_branch": "S",
+        "following_span": [
+          11,
+          14
+        ]
+      }
+    },
+    {
+      "source_sent_id": "306002.fid.utf8-s00040",
+      "token_id": 15,
+      "expected_original_head": 14,
+      "expected_previous_head": 14,
+      "decision": "enumeration",
+      "revised_head": 19,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          5,
+          19
+        ],
+        "following_branch": "S",
+        "following_span": [
+          16,
+          19
+        ]
+      }
+    },
+    {
+      "source_sent_id": "306002.fid.utf8-s00043",
+      "token_id": 12,
+      "expected_previous_head": 11,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "306002.fid.utf8-s00052",
+      "token_id": 9,
+      "expected_previous_head": 8,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "306002.fid.utf8-s00066",
+      "token_id": 13,
+      "expected_original_head": 11,
+      "expected_previous_head": 12,
+      "decision": "enumeration",
+      "revised_head": 25,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          1,
+          26
+        ],
+        "following_branch": "S",
+        "following_span": [
+          14,
+          25
+        ]
+      }
+    },
+    {
+      "source_sent_id": "306003.fid.utf8-s00016",
+      "token_id": 19,
+      "expected_previous_head": 18,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "306003.fid.utf8-s00018",
+      "token_id": 29,
+      "expected_previous_head": 28,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "306003.fid.utf8-s00023",
+      "token_id": 30,
+      "expected_original_head": 29,
+      "expected_previous_head": 29,
+      "decision": "enumeration",
+      "revised_head": 34,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          20,
+          34
+        ],
+        "following_branch": "S",
+        "following_span": [
+          31,
+          34
+        ]
+      }
+    },
+    {
+      "source_sent_id": "306003.fid.utf8-s00033",
+      "token_id": 19,
+      "expected_previous_head": 18,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "306004.fid.utf8-s00006",
+      "token_id": 5,
+      "expected_original_head": 11,
+      "expected_previous_head": 11,
+      "decision": "enumeration",
+      "revised_head": 8,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "VP",
+        "parent_span": [
+          1,
+          11
+        ],
+        "following_branch": "NP-ADV",
+        "following_span": [
+          6,
+          8
+        ]
+      }
+    },
+    {
+      "source_sent_id": "306004.fid.utf8-s00024",
+      "token_id": 19,
+      "expected_previous_head": 18,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "306004.fid.utf8-s00030",
+      "token_id": 13,
+      "expected_previous_head": 12,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "306004.fid.utf8-s00038",
+      "token_id": 6,
+      "expected_original_head": 5,
+      "expected_previous_head": 5,
+      "decision": "enumeration",
+      "revised_head": 10,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          1,
+          11
+        ],
+        "following_branch": "S",
+        "following_span": [
+          7,
+          10
+        ]
+      }
+    },
+    {
+      "source_sent_id": "306005.fid.utf8-s00001",
+      "token_id": 18,
+      "expected_previous_head": 17,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "306005.fid.utf8-s00022",
+      "token_id": 20,
+      "expected_previous_head": 19,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "306005.fid.utf8-s00031",
+      "token_id": 8,
+      "expected_previous_head": 10,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 동격·상술·괄호 속성·수식 범위이며 독립 접속항의 열거가 아니다. 기존 국소 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "306005.fid.utf8-s00032",
+      "token_id": 19,
+      "expected_previous_head": 18,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "306005.fid.utf8-s00033",
+      "token_id": 11,
+      "expected_previous_head": 10,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "306005.fid.utf8-s00042",
+      "token_id": 12,
+      "expected_original_head": 11,
+      "expected_previous_head": 11,
+      "decision": "enumeration",
+      "revised_head": 21,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "VP",
+        "parent_span": [
+          4,
+          21
+        ],
+        "following_branch": "VP",
+        "following_span": [
+          13,
+          21
+        ]
+      }
+    },
+    {
+      "source_sent_id": "306006.fid.utf8-s00003",
+      "token_id": 47,
+      "expected_previous_head": 46,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "306006.fid.utf8-s00020",
+      "token_id": 22,
+      "expected_previous_head": 21,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "306006.fid.utf8-s00021",
+      "token_id": 10,
+      "expected_previous_head": 9,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "306007.fid.utf8-s00003",
+      "token_id": 11,
+      "expected_previous_head": 10,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "306007.fid.utf8-s00033",
+      "token_id": 7,
+      "expected_previous_head": 6,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "306008.fid.utf8-s00003",
+      "token_id": 5,
+      "expected_previous_head": 4,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "306009.fid.utf8-s00007",
+      "token_id": 8,
+      "expected_previous_head": 9,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 동격·상술·괄호 속성·수식 범위이며 독립 접속항의 열거가 아니다. 기존 국소 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "306009.fid.utf8-s00007",
+      "token_id": 13,
+      "expected_previous_head": 12,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "306009.fid.utf8-s00019",
+      "token_id": 5,
+      "expected_previous_head": 4,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "306009.fid.utf8-s00028",
+      "token_id": 14,
+      "expected_original_head": 12,
+      "expected_previous_head": 13,
+      "decision": "enumeration",
+      "revised_head": 23,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S-COMP",
+        "parent_span": [
+          8,
+          23
+        ],
+        "following_branch": "S",
+        "following_span": [
+          15,
+          23
+        ]
+      }
+    },
+    {
+      "source_sent_id": "306010.fid.utf8-s00008",
+      "token_id": 10,
+      "expected_previous_head": 9,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "306010.fid.utf8-s00018",
+      "token_id": 10,
+      "expected_previous_head": 9,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "306010.fid.utf8-s00020",
+      "token_id": 6,
+      "expected_previous_head": 5,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "306010.fid.utf8-s00021",
+      "token_id": 7,
+      "expected_previous_head": 6,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "306010.fid.utf8-s00022",
+      "token_id": 23,
+      "expected_previous_head": 22,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "306010.fid.utf8-s00023",
+      "token_id": 9,
+      "expected_previous_head": 8,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "306010.fid.utf8-s00024",
+      "token_id": 29,
+      "expected_previous_head": 28,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "306010.fid.utf8-s00025",
+      "token_id": 21,
+      "expected_previous_head": 20,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "306010.fid.utf8-s00027",
+      "token_id": 9,
+      "expected_previous_head": 8,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "306010.fid.utf8-s00044",
+      "token_id": 13,
+      "expected_previous_head": 12,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "306011.fid.utf8-s00002",
+      "token_id": 17,
+      "expected_original_head": 16,
+      "expected_previous_head": 16,
+      "decision": "enumeration",
+      "revised_head": 26,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          3,
+          26
+        ],
+        "following_branch": "S",
+        "following_span": [
+          18,
+          26
+        ]
+      }
+    },
+    {
+      "source_sent_id": "306011.fid.utf8-s00010",
+      "token_id": 28,
+      "expected_previous_head": 27,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "306011.fid.utf8-s00013",
+      "token_id": 13,
+      "expected_original_head": 11,
+      "expected_previous_head": 12,
+      "decision": "enumeration",
+      "revised_head": 19,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S-COMP-1",
+        "parent_span": [
+          1,
+          19
+        ],
+        "following_branch": "S",
+        "following_span": [
+          14,
+          19
+        ]
+      }
+    },
+    {
+      "source_sent_id": "307000.fid.utf8-s00007",
+      "token_id": 18,
+      "expected_previous_head": 17,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307000.fid.utf8-s00016",
+      "token_id": 10,
+      "expected_previous_head": 9,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307000.fid.utf8-s00020",
+      "token_id": 9,
+      "expected_previous_head": 8,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307000.fid.utf8-s00030",
+      "token_id": 14,
+      "expected_previous_head": 13,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307000.fid.utf8-s00031",
+      "token_id": 11,
+      "expected_previous_head": 10,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307000.fid.utf8-s00034",
+      "token_id": 25,
+      "expected_previous_head": 24,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307000.fid.utf8-s00038",
+      "token_id": 15,
+      "expected_original_head": 13,
+      "expected_previous_head": 14,
+      "decision": "enumeration",
+      "revised_head": 31,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          1,
+          32
+        ],
+        "following_branch": "S",
+        "following_span": [
+          16,
+          31
+        ]
+      }
+    },
+    {
+      "source_sent_id": "307001.fid.utf8-s00010",
+      "token_id": 26,
+      "expected_previous_head": 25,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307001.fid.utf8-s00011",
+      "token_id": 14,
+      "expected_previous_head": 13,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307001.fid.utf8-s00013",
+      "token_id": 10,
+      "expected_previous_head": 9,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307001.fid.utf8-s00031",
+      "token_id": 29,
+      "expected_previous_head": 28,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307001.fid.utf8-s00034",
+      "token_id": 15,
+      "expected_previous_head": 14,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307001.fid.utf8-s00035",
+      "token_id": 25,
+      "expected_previous_head": 24,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307002.fid.utf8-s00005",
+      "token_id": 8,
+      "expected_previous_head": 7,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307002.fid.utf8-s00022",
+      "token_id": 14,
+      "expected_original_head": 13,
+      "expected_previous_head": 13,
+      "decision": "enumeration",
+      "revised_head": 27,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          1,
+          28
+        ],
+        "following_branch": "S",
+        "following_span": [
+          15,
+          27
+        ]
+      }
+    },
+    {
+      "source_sent_id": "307002.fid.utf8-s00028",
+      "token_id": 14,
+      "expected_previous_head": 13,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307002.fid.utf8-s00030",
+      "token_id": 26,
+      "expected_previous_head": 25,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307002.fid.utf8-s00035",
+      "token_id": 10,
+      "expected_previous_head": 9,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307003.fid.utf8-s00013",
+      "token_id": 27,
+      "expected_previous_head": 26,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307003.fid.utf8-s00015",
+      "token_id": 12,
+      "expected_previous_head": 11,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307003.fid.utf8-s00021",
+      "token_id": 15,
+      "expected_previous_head": 14,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307003.fid.utf8-s00022",
+      "token_id": 19,
+      "expected_previous_head": 18,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307003.fid.utf8-s00031",
+      "token_id": 20,
+      "expected_previous_head": 19,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307004.fid.utf8-s00001",
+      "token_id": 19,
+      "expected_previous_head": 18,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307004.fid.utf8-s00001",
+      "token_id": 36,
+      "expected_previous_head": 35,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307004.fid.utf8-s00002",
+      "token_id": 4,
+      "expected_previous_head": 3,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307004.fid.utf8-s00003",
+      "token_id": 3,
+      "expected_previous_head": 2,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307004.fid.utf8-s00006",
+      "token_id": 2,
+      "expected_previous_head": 1,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307004.fid.utf8-s00007",
+      "token_id": 14,
+      "expected_previous_head": 13,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307004.fid.utf8-s00008",
+      "token_id": 7,
+      "expected_original_head": 6,
+      "expected_previous_head": 6,
+      "decision": "enumeration",
+      "revised_head": 19,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          3,
+          19
+        ],
+        "following_branch": "S",
+        "following_span": [
+          8,
+          19
+        ]
+      }
+    },
+    {
+      "source_sent_id": "307004.fid.utf8-s00008",
+      "token_id": 24,
+      "expected_previous_head": 23,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307004.fid.utf8-s00013",
+      "token_id": 12,
+      "expected_original_head": 11,
+      "expected_previous_head": 11,
+      "decision": "enumeration",
+      "revised_head": 17,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          9,
+          17
+        ],
+        "following_branch": "S",
+        "following_span": [
+          13,
+          17
+        ]
+      }
+    },
+    {
+      "source_sent_id": "307004.fid.utf8-s00019",
+      "token_id": 10,
+      "expected_previous_head": 9,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307004.fid.utf8-s00024",
+      "token_id": 17,
+      "expected_previous_head": 16,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307004.fid.utf8-s00025",
+      "token_id": 17,
+      "expected_previous_head": 16,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307004.fid.utf8-s00041",
+      "token_id": 13,
+      "expected_previous_head": 12,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307004.fid.utf8-s00043",
+      "token_id": 25,
+      "expected_previous_head": 24,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307004.fid.utf8-s00054",
+      "token_id": 8,
+      "expected_original_head": 7,
+      "expected_previous_head": 7,
+      "decision": "enumeration",
+      "revised_head": 19,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "VP",
+        "parent_span": [
+          2,
+          19
+        ],
+        "following_branch": "VP",
+        "following_span": [
+          9,
+          19
+        ]
+      }
+    },
+    {
+      "source_sent_id": "307004.fid.utf8-s00060",
+      "token_id": 20,
+      "expected_previous_head": 19,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307004.fid.utf8-s00061",
+      "token_id": 10,
+      "expected_original_head": 11,
+      "expected_previous_head": 9,
+      "decision": "enumeration",
+      "revised_head": 11,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S-OBJ",
+        "parent_span": [
+          9,
+          11
+        ],
+        "following_branch": "S",
+        "following_span": [
+          11,
+          11
+        ]
+      }
+    },
+    {
+      "source_sent_id": "307004.fid.utf8-s00061",
+      "token_id": 36,
+      "expected_original_head": 35,
+      "expected_previous_head": 35,
+      "decision": "enumeration",
+      "revised_head": 37,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "NP",
+        "parent_span": [
+          35,
+          37
+        ],
+        "following_branch": "NP",
+        "following_span": [
+          37,
+          37
+        ]
+      }
+    },
+    {
+      "source_sent_id": "307005.fid.utf8-s00002",
+      "token_id": 22,
+      "expected_original_head": 21,
+      "expected_previous_head": 21,
+      "decision": "enumeration",
+      "revised_head": 34,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S-COMP",
+        "parent_span": [
+          10,
+          43
+        ],
+        "following_branch": "S",
+        "following_span": [
+          23,
+          34
+        ]
+      }
+    },
+    {
+      "source_sent_id": "307005.fid.utf8-s00002",
+      "token_id": 35,
+      "expected_original_head": 34,
+      "expected_previous_head": 34,
+      "decision": "enumeration",
+      "revised_head": 43,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S-COMP",
+        "parent_span": [
+          10,
+          43
+        ],
+        "following_branch": "S",
+        "following_span": [
+          36,
+          43
+        ]
+      }
+    },
+    {
+      "source_sent_id": "307005.fid.utf8-s00006",
+      "token_id": 16,
+      "expected_previous_head": 15,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307005.fid.utf8-s00018",
+      "token_id": 12,
+      "expected_original_head": 29,
+      "expected_previous_head": 11,
+      "decision": "enumeration",
+      "revised_head": 30,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          1,
+          31
+        ],
+        "following_branch": "S",
+        "following_span": [
+          13,
+          30
+        ]
+      }
+    },
+    {
+      "source_sent_id": "307005.fid.utf8-s00035",
+      "token_id": 10,
+      "expected_previous_head": 9,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307005.fid.utf8-s00036",
+      "token_id": 4,
+      "expected_previous_head": 3,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307005.fid.utf8-s00059",
+      "token_id": 16,
+      "expected_previous_head": 22,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307005.fid.utf8-s00060",
+      "token_id": 23,
+      "expected_previous_head": 22,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307005.fid.utf8-s00062",
+      "token_id": 16,
+      "expected_previous_head": 22,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307005.fid.utf8-s00064",
+      "token_id": 9,
+      "expected_previous_head": 8,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307005.fid.utf8-s00064",
+      "token_id": 31,
+      "expected_original_head": 30,
+      "expected_previous_head": 30,
+      "decision": "enumeration",
+      "revised_head": 38,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          26,
+          38
+        ],
+        "following_branch": "S",
+        "following_span": [
+          32,
+          38
+        ]
+      }
+    },
+    {
+      "source_sent_id": "307005.fid.utf8-s00066",
+      "token_id": 10,
+      "expected_previous_head": 9,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307006.fid.utf8-s00005",
+      "token_id": 8,
+      "expected_previous_head": 7,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307006.fid.utf8-s00010",
+      "token_id": 18,
+      "expected_original_head": 17,
+      "expected_previous_head": 17,
+      "decision": "enumeration",
+      "revised_head": 19,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "NP",
+        "parent_span": [
+          17,
+          25
+        ],
+        "following_branch": "@22",
+        "following_span": [
+          19,
+          19
+        ]
+      }
+    },
+    {
+      "source_sent_id": "307006.fid.utf8-s00012",
+      "token_id": 9,
+      "expected_previous_head": 8,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307006.fid.utf8-s00030",
+      "token_id": 19,
+      "expected_previous_head": 18,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307007.fid.utf8-s00016",
+      "token_id": 15,
+      "expected_previous_head": 14,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307007.fid.utf8-s00028",
+      "token_id": 15,
+      "expected_original_head": 13,
+      "expected_previous_head": 14,
+      "decision": "enumeration",
+      "revised_head": 37,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          1,
+          38
+        ],
+        "following_branch": "S",
+        "following_span": [
+          16,
+          37
+        ]
+      }
+    },
+    {
+      "source_sent_id": "307007.fid.utf8-s00033",
+      "token_id": 20,
+      "expected_previous_head": 19,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307007.fid.utf8-s00034",
+      "token_id": 6,
+      "expected_previous_head": 5,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307007.fid.utf8-s00034",
+      "token_id": 10,
+      "expected_previous_head": 9,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307007.fid.utf8-s00036",
+      "token_id": 15,
+      "expected_previous_head": 14,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307007.fid.utf8-s00040",
+      "token_id": 27,
+      "expected_previous_head": 26,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307007.fid.utf8-s00060",
+      "token_id": 17,
+      "expected_original_head": 16,
+      "expected_previous_head": 16,
+      "decision": "enumeration",
+      "revised_head": 23,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          13,
+          23
+        ],
+        "following_branch": "S",
+        "following_span": [
+          18,
+          23
+        ]
+      }
+    },
+    {
+      "source_sent_id": "307008.fid.utf8-s00021",
+      "token_id": 3,
+      "expected_previous_head": 19,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307008.fid.utf8-s00021",
+      "token_id": 10,
+      "expected_original_head": 8,
+      "expected_previous_head": 9,
+      "decision": "enumeration",
+      "revised_head": 18,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S-COMP",
+        "parent_span": [
+          4,
+          18
+        ],
+        "following_branch": "S",
+        "following_span": [
+          11,
+          18
+        ]
+      }
+    },
+    {
+      "source_sent_id": "307008.fid.utf8-s00041",
+      "token_id": 17,
+      "expected_previous_head": 16,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307008.fid.utf8-s00046",
+      "token_id": 9,
+      "expected_previous_head": 8,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307008.fid.utf8-s00047",
+      "token_id": 16,
+      "expected_original_head": 15,
+      "expected_previous_head": 15,
+      "decision": "enumeration",
+      "revised_head": 21,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "NP",
+        "parent_span": [
+          12,
+          27
+        ],
+        "following_branch": "NP",
+        "following_span": [
+          17,
+          21
+        ]
+      }
+    },
+    {
+      "source_sent_id": "307008.fid.utf8-s00052",
+      "token_id": 15,
+      "expected_previous_head": 14,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307008.fid.utf8-s00067",
+      "token_id": 7,
+      "expected_previous_head": 6,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307009.fid.utf8-s00003",
+      "token_id": 9,
+      "expected_previous_head": 8,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307009.fid.utf8-s00006",
+      "token_id": 13,
+      "expected_previous_head": 12,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307009.fid.utf8-s00024",
+      "token_id": 9,
+      "expected_previous_head": 8,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307009.fid.utf8-s00029",
+      "token_id": 19,
+      "expected_previous_head": 18,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307009.fid.utf8-s00036",
+      "token_id": 22,
+      "expected_previous_head": 21,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307009.fid.utf8-s00037",
+      "token_id": 15,
+      "expected_previous_head": 14,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307009.fid.utf8-s00041",
+      "token_id": 32,
+      "expected_previous_head": 31,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307010.fid.utf8-s00019",
+      "token_id": 7,
+      "expected_previous_head": 6,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307010.fid.utf8-s00021",
+      "token_id": 9,
+      "expected_original_head": 7,
+      "expected_previous_head": 8,
+      "decision": "enumeration",
+      "revised_head": 14,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          1,
+          15
+        ],
+        "following_branch": "S",
+        "following_span": [
+          10,
+          14
+        ]
+      }
+    },
+    {
+      "source_sent_id": "307011.fid.utf8-s00007",
+      "token_id": 8,
+      "expected_previous_head": 7,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307011.fid.utf8-s00017",
+      "token_id": 22,
+      "expected_original_head": 20,
+      "expected_previous_head": 21,
+      "decision": "enumeration",
+      "revised_head": 37,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          1,
+          38
+        ],
+        "following_branch": "S",
+        "following_span": [
+          23,
+          37
+        ]
+      }
+    },
+    {
+      "source_sent_id": "307011.fid.utf8-s00022",
+      "token_id": 15,
+      "expected_previous_head": 14,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307011.fid.utf8-s00025",
+      "token_id": 11,
+      "expected_previous_head": 10,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307011.fid.utf8-s00026",
+      "token_id": 12,
+      "expected_previous_head": 11,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307012.fid.utf8-s00003",
+      "token_id": 19,
+      "expected_previous_head": 22,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307012.fid.utf8-s00006",
+      "token_id": 7,
+      "expected_previous_head": 6,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "307012.fid.utf8-s00011",
+      "token_id": 5,
+      "expected_previous_head": 4,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "308000.fid.utf8-s00009",
+      "token_id": 9,
+      "expected_previous_head": 8,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "308001.fid.utf8-s00010",
+      "token_id": 23,
+      "expected_previous_head": 22,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "308001.fid.utf8-s00011",
+      "token_id": 31,
+      "expected_original_head": 28,
+      "expected_previous_head": 30,
+      "decision": "enumeration",
+      "revised_head": 34,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          24,
+          34
+        ],
+        "following_branch": "S",
+        "following_span": [
+          32,
+          34
+        ]
+      }
+    },
+    {
+      "source_sent_id": "308001.fid.utf8-s00016",
+      "token_id": 11,
+      "expected_original_head": 10,
+      "expected_previous_head": 10,
+      "decision": "enumeration",
+      "revised_head": 18,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S-COMP",
+        "parent_span": [
+          3,
+          18
+        ],
+        "following_branch": "S",
+        "following_span": [
+          12,
+          18
+        ]
+      }
+    },
+    {
+      "source_sent_id": "308001.fid.utf8-s00018",
+      "token_id": 25,
+      "expected_original_head": 23,
+      "expected_previous_head": 24,
+      "decision": "enumeration",
+      "revised_head": 33,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          5,
+          33
+        ],
+        "following_branch": "S",
+        "following_span": [
+          26,
+          33
+        ]
+      }
+    },
+    {
+      "source_sent_id": "308001.fid.utf8-s00039",
+      "token_id": 17,
+      "expected_original_head": 15,
+      "expected_previous_head": 16,
+      "decision": "enumeration",
+      "revised_head": 37,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          1,
+          38
+        ],
+        "following_branch": "S",
+        "following_span": [
+          18,
+          37
+        ]
+      }
+    },
+    {
+      "source_sent_id": "308003.fid.utf8-s00026",
+      "token_id": 11,
+      "expected_original_head": 10,
+      "expected_previous_head": 10,
+      "decision": "enumeration",
+      "revised_head": 20,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          3,
+          20
+        ],
+        "following_branch": "S",
+        "following_span": [
+          12,
+          20
+        ]
+      }
+    },
+    {
+      "source_sent_id": "308004.fid.utf8-s00027",
+      "token_id": 17,
+      "expected_previous_head": 28,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "308004.fid.utf8-s00047",
+      "token_id": 16,
+      "expected_previous_head": 29,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "308004.fid.utf8-s00050",
+      "token_id": 4,
+      "expected_previous_head": 3,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "308004.fid.utf8-s00054",
+      "token_id": 10,
+      "expected_previous_head": 9,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "308004.fid.utf8-s00058",
+      "token_id": 10,
+      "expected_previous_head": 19,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "308005.fid.utf8-s00007",
+      "token_id": 16,
+      "expected_previous_head": 15,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "308005.fid.utf8-s00015",
+      "token_id": 11,
+      "expected_previous_head": 10,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "308005.fid.utf8-s00028",
+      "token_id": 34,
+      "expected_previous_head": 33,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "308006.fid.utf8-s00002",
+      "token_id": 25,
+      "expected_previous_head": 24,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "308006.fid.utf8-s00003",
+      "token_id": 14,
+      "expected_previous_head": 13,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "308006.fid.utf8-s00004",
+      "token_id": 17,
+      "expected_previous_head": 16,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "308006.fid.utf8-s00005",
+      "token_id": 5,
+      "expected_previous_head": 4,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "308006.fid.utf8-s00007",
+      "token_id": 7,
+      "expected_original_head": 6,
+      "expected_previous_head": 6,
+      "decision": "enumeration",
+      "revised_head": 12,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "VP",
+        "parent_span": [
+          3,
+          18
+        ],
+        "following_branch": "VP",
+        "following_span": [
+          8,
+          12
+        ]
+      }
+    },
+    {
+      "source_sent_id": "308006.fid.utf8-s00007",
+      "token_id": 13,
+      "expected_original_head": 12,
+      "expected_previous_head": 12,
+      "decision": "enumeration",
+      "revised_head": 18,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "VP",
+        "parent_span": [
+          3,
+          18
+        ],
+        "following_branch": "VP",
+        "following_span": [
+          14,
+          18
+        ]
+      }
+    },
+    {
+      "source_sent_id": "308006.fid.utf8-s00008",
+      "token_id": 5,
+      "expected_original_head": 4,
+      "expected_previous_head": 4,
+      "decision": "enumeration",
+      "revised_head": 11,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          1,
+          32
+        ],
+        "following_branch": "S",
+        "following_span": [
+          6,
+          11
+        ]
+      }
+    },
+    {
+      "source_sent_id": "308006.fid.utf8-s00008",
+      "token_id": 12,
+      "expected_original_head": 11,
+      "expected_previous_head": 11,
+      "decision": "enumeration",
+      "revised_head": 16,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          1,
+          32
+        ],
+        "following_branch": "S",
+        "following_span": [
+          13,
+          16
+        ]
+      }
+    },
+    {
+      "source_sent_id": "308006.fid.utf8-s00008",
+      "token_id": 17,
+      "expected_original_head": 16,
+      "expected_previous_head": 16,
+      "decision": "enumeration",
+      "revised_head": 23,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          1,
+          32
+        ],
+        "following_branch": "S",
+        "following_span": [
+          18,
+          23
+        ]
+      }
+    },
+    {
+      "source_sent_id": "308006.fid.utf8-s00008",
+      "token_id": 24,
+      "expected_original_head": 23,
+      "expected_previous_head": 23,
+      "decision": "enumeration",
+      "revised_head": 31,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          1,
+          32
+        ],
+        "following_branch": "S",
+        "following_span": [
+          25,
+          31
+        ]
+      }
+    },
+    {
+      "source_sent_id": "308006.fid.utf8-s00009",
+      "token_id": 6,
+      "expected_original_head": 5,
+      "expected_previous_head": 5,
+      "decision": "enumeration",
+      "revised_head": 9,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "VP",
+        "parent_span": [
+          3,
+          18
+        ],
+        "following_branch": "VP",
+        "following_span": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "source_sent_id": "308006.fid.utf8-s00009",
+      "token_id": 10,
+      "expected_original_head": 9,
+      "expected_previous_head": 9,
+      "decision": "enumeration",
+      "revised_head": 13,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "VP",
+        "parent_span": [
+          3,
+          18
+        ],
+        "following_branch": "VP",
+        "following_span": [
+          11,
+          13
+        ]
+      }
+    },
+    {
+      "source_sent_id": "308006.fid.utf8-s00009",
+      "token_id": 14,
+      "expected_original_head": 13,
+      "expected_previous_head": 13,
+      "decision": "enumeration",
+      "revised_head": 18,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "VP",
+        "parent_span": [
+          3,
+          18
+        ],
+        "following_branch": "VP",
+        "following_span": [
+          15,
+          18
+        ]
+      }
+    },
+    {
+      "source_sent_id": "308006.fid.utf8-s00010",
+      "token_id": 8,
+      "expected_original_head": 7,
+      "expected_previous_head": 7,
+      "decision": "enumeration",
+      "revised_head": 14,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          1,
+          22
+        ],
+        "following_branch": "S",
+        "following_span": [
+          9,
+          14
+        ]
+      }
+    },
+    {
+      "source_sent_id": "308006.fid.utf8-s00010",
+      "token_id": 15,
+      "expected_original_head": 14,
+      "expected_previous_head": 14,
+      "decision": "enumeration",
+      "revised_head": 21,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          1,
+          22
+        ],
+        "following_branch": "S",
+        "following_span": [
+          16,
+          21
+        ]
+      }
+    },
+    {
+      "source_sent_id": "308006.fid.utf8-s00015",
+      "token_id": 18,
+      "expected_previous_head": 17,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "308007.fid.utf8-s00012",
+      "token_id": 7,
+      "expected_previous_head": 6,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "308007.fid.utf8-s00047",
+      "token_id": 15,
+      "expected_previous_head": 14,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "308008.fid.utf8-s00014",
+      "token_id": 29,
+      "expected_original_head": 28,
+      "expected_previous_head": 28,
+      "decision": "enumeration",
+      "revised_head": 39,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          17,
+          39
+        ],
+        "following_branch": "S",
+        "following_span": [
+          30,
+          39
+        ]
+      }
+    },
+    {
+      "source_sent_id": "308009.fid.utf8-s00002",
+      "token_id": 17,
+      "expected_previous_head": 16,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "308009.fid.utf8-s00003",
+      "token_id": 25,
+      "expected_previous_head": 24,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "308009.fid.utf8-s00013",
+      "token_id": 15,
+      "expected_original_head": 14,
+      "expected_previous_head": 14,
+      "decision": "enumeration",
+      "revised_head": 20,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "VP",
+        "parent_span": [
+          12,
+          20
+        ],
+        "following_branch": "VP",
+        "following_span": [
+          16,
+          20
+        ]
+      }
+    },
+    {
+      "source_sent_id": "308010.fid.utf8-s00016",
+      "token_id": 13,
+      "expected_previous_head": 12,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "308010.fid.utf8-s00026",
+      "token_id": 15,
+      "expected_original_head": 14,
+      "expected_previous_head": 14,
+      "decision": "enumeration",
+      "revised_head": 18,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          12,
+          30
+        ],
+        "following_branch": "S",
+        "following_span": [
+          16,
+          18
+        ]
+      }
+    },
+    {
+      "source_sent_id": "308010.fid.utf8-s00026",
+      "token_id": 19,
+      "expected_original_head": 18,
+      "expected_previous_head": 18,
+      "decision": "enumeration",
+      "revised_head": 22,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          12,
+          30
+        ],
+        "following_branch": "S",
+        "following_span": [
+          20,
+          22
+        ]
+      }
+    },
+    {
+      "source_sent_id": "308010.fid.utf8-s00026",
+      "token_id": 23,
+      "expected_original_head": 22,
+      "expected_previous_head": 22,
+      "decision": "enumeration",
+      "revised_head": 30,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          12,
+          30
+        ],
+        "following_branch": "S",
+        "following_span": [
+          24,
+          30
+        ]
+      }
+    },
+    {
+      "source_sent_id": "308011.fid.utf8-s00008",
+      "token_id": 19,
+      "expected_previous_head": 18,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "309000.fid.utf8-s00001",
+      "token_id": 15,
+      "expected_previous_head": 14,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "309000.fid.utf8-s00025",
+      "token_id": 9,
+      "expected_previous_head": 8,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "309000.fid.utf8-s00033",
+      "token_id": 15,
+      "expected_previous_head": 14,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "309001.fid.utf8-s00003",
+      "token_id": 14,
+      "expected_previous_head": 13,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "309002.fid.utf8-s00018",
+      "token_id": 17,
+      "expected_original_head": 16,
+      "expected_previous_head": 16,
+      "decision": "enumeration",
+      "revised_head": 19,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "NP",
+        "parent_span": [
+          15,
+          19
+        ],
+        "following_branch": "NP",
+        "following_span": [
+          19,
+          19
+        ]
+      }
+    },
+    {
+      "source_sent_id": "309003.fid.utf8-s00011",
+      "token_id": 18,
+      "expected_previous_head": 17,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "309004.fid.utf8-s00001",
+      "token_id": 29,
+      "expected_previous_head": 28,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "309004.fid.utf8-s00002",
+      "token_id": 10,
+      "expected_previous_head": 16,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "309004.fid.utf8-s00003",
+      "token_id": 23,
+      "expected_original_head": 22,
+      "expected_previous_head": 22,
+      "decision": "enumeration",
+      "revised_head": 40,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          5,
+          40
+        ],
+        "following_branch": "S",
+        "following_span": [
+          24,
+          40
+        ]
+      }
+    },
+    {
+      "source_sent_id": "309004.fid.utf8-s00006",
+      "token_id": 15,
+      "expected_previous_head": 14,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "309004.fid.utf8-s00011",
+      "token_id": 9,
+      "expected_previous_head": 8,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "309004.fid.utf8-s00015",
+      "token_id": 11,
+      "expected_previous_head": 10,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "309004.fid.utf8-s00023",
+      "token_id": 8,
+      "expected_previous_head": 7,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "309004.fid.utf8-s00031",
+      "token_id": 9,
+      "expected_previous_head": 8,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "309004.fid.utf8-s00051",
+      "token_id": 7,
+      "expected_previous_head": 6,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "309005.fid.utf8-s00021",
+      "token_id": 11,
+      "expected_previous_head": 10,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "309005.fid.utf8-s00022",
+      "token_id": 22,
+      "expected_previous_head": 21,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "309005.fid.utf8-s00025",
+      "token_id": 14,
+      "expected_previous_head": 13,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "309005.fid.utf8-s00033",
+      "token_id": 43,
+      "expected_previous_head": 42,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "309005.fid.utf8-s00035",
+      "token_id": 22,
+      "expected_original_head": 21,
+      "expected_previous_head": 21,
+      "decision": "enumeration",
+      "revised_head": 29,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          16,
+          29
+        ],
+        "following_branch": "S",
+        "following_span": [
+          23,
+          29
+        ]
+      }
+    },
+    {
+      "source_sent_id": "309005.fid.utf8-s00037",
+      "token_id": 52,
+      "expected_previous_head": 51,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "309005.fid.utf8-s00038",
+      "token_id": 16,
+      "expected_previous_head": 15,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "309006.fid.utf8-s00005",
+      "token_id": 8,
+      "expected_previous_head": 7,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "309006.fid.utf8-s00012",
+      "token_id": 39,
+      "expected_previous_head": 38,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "309006.fid.utf8-s00025",
+      "token_id": 22,
+      "expected_previous_head": 21,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "309006.fid.utf8-s00062",
+      "token_id": 11,
+      "expected_previous_head": 10,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "309007.fid.utf8-s00024",
+      "token_id": 22,
+      "expected_previous_head": 21,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "309007.fid.utf8-s00034",
+      "token_id": 25,
+      "expected_previous_head": 24,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "309007.fid.utf8-s00035",
+      "token_id": 11,
+      "expected_original_head": 14,
+      "expected_previous_head": 14,
+      "decision": "enumeration",
+      "revised_head": 14,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "PRN",
+        "parent_span": [
+          7,
+          15
+        ],
+        "following_branch": "NP",
+        "following_span": [
+          12,
+          14
+        ]
+      }
+    },
+    {
+      "source_sent_id": "309007.fid.utf8-s00042",
+      "token_id": 16,
+      "expected_original_head": 14,
+      "expected_previous_head": 15,
+      "decision": "enumeration",
+      "revised_head": 20,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          9,
+          24
+        ],
+        "following_branch": "S",
+        "following_span": [
+          17,
+          20
+        ]
+      }
+    },
+    {
+      "source_sent_id": "309007.fid.utf8-s00060",
+      "token_id": 15,
+      "expected_previous_head": 14,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "309008.fid.utf8-s00010",
+      "token_id": 19,
+      "expected_previous_head": 18,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "309008.fid.utf8-s00025",
+      "token_id": 3,
+      "expected_previous_head": 33,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "309008.fid.utf8-s00031",
+      "token_id": 11,
+      "expected_previous_head": 10,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "309008.fid.utf8-s00031",
+      "token_id": 29,
+      "expected_previous_head": 28,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "309008.fid.utf8-s00032",
+      "token_id": 7,
+      "expected_previous_head": 6,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "309009.fid.utf8-s00055",
+      "token_id": 10,
+      "expected_original_head": 19,
+      "expected_previous_head": 19,
+      "decision": "enumeration",
+      "revised_head": 13,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "VP",
+        "parent_span": [
+          2,
+          19
+        ],
+        "following_branch": "NP-ADV",
+        "following_span": [
+          11,
+          13
+        ]
+      }
+    },
+    {
+      "source_sent_id": "309009.fid.utf8-s00058",
+      "token_id": 10,
+      "expected_previous_head": 9,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "309009.fid.utf8-s00063",
+      "token_id": 8,
+      "expected_previous_head": 7,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "309009.fid.utf8-s00074",
+      "token_id": 36,
+      "expected_previous_head": 35,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "309009.fid.utf8-s00075",
+      "token_id": 22,
+      "expected_original_head": 21,
+      "expected_previous_head": 21,
+      "decision": "enumeration",
+      "revised_head": 29,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "VP",
+        "parent_span": [
+          18,
+          29
+        ],
+        "following_branch": "VP",
+        "following_span": [
+          23,
+          29
+        ]
+      }
+    },
+    {
+      "source_sent_id": "309009.fid.utf8-s00076",
+      "token_id": 6,
+      "expected_previous_head": 5,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "309009.fid.utf8-s00077",
+      "token_id": 25,
+      "expected_previous_head": 24,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "310000.fid.utf8-s00001",
+      "token_id": 13,
+      "expected_previous_head": 12,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "310000.fid.utf8-s00002",
+      "token_id": 20,
+      "expected_previous_head": 19,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "310000.fid.utf8-s00002",
+      "token_id": 28,
+      "expected_previous_head": 27,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "310001.fid.utf8-s00010",
+      "token_id": 11,
+      "expected_original_head": 6,
+      "expected_previous_head": 6,
+      "decision": "enumeration",
+      "revised_head": 13,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "NP-SBJ",
+        "parent_span": [
+          3,
+          15
+        ],
+        "following_branch": "NP",
+        "following_span": [
+          13,
+          13
+        ]
+      }
+    },
+    {
+      "source_sent_id": "310001.fid.utf8-s00010",
+      "token_id": 18,
+      "expected_original_head": 17,
+      "expected_previous_head": 17,
+      "decision": "enumeration",
+      "revised_head": 29,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S-OBJ",
+        "parent_span": [
+          3,
+          29
+        ],
+        "following_branch": "S",
+        "following_span": [
+          19,
+          29
+        ]
+      }
+    },
+    {
+      "source_sent_id": "310001.fid.utf8-s00010",
+      "token_id": 43,
+      "expected_original_head": 38,
+      "expected_previous_head": 38,
+      "decision": "enumeration",
+      "revised_head": 45,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "NP",
+        "parent_span": [
+          36,
+          73
+        ],
+        "following_branch": "NP",
+        "following_span": [
+          44,
+          49
+        ]
+      }
+    },
+    {
+      "source_sent_id": "310001.fid.utf8-s00010",
+      "token_id": 50,
+      "expected_original_head": 45,
+      "expected_previous_head": 45,
+      "decision": "enumeration",
+      "revised_head": 53,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "NP",
+        "parent_span": [
+          36,
+          73
+        ],
+        "following_branch": "NP",
+        "following_span": [
+          51,
+          57
+        ]
+      }
+    },
+    {
+      "source_sent_id": "310001.fid.utf8-s00010",
+      "token_id": 67,
+      "expected_original_head": 62,
+      "expected_previous_head": 62,
+      "decision": "enumeration",
+      "revised_head": 69,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "NP",
+        "parent_span": [
+          36,
+          73
+        ],
+        "following_branch": "NP",
+        "following_span": [
+          68,
+          73
+        ]
+      }
+    },
+    {
+      "source_sent_id": "310002.fid.utf8-s00003",
+      "token_id": 19,
+      "expected_previous_head": 18,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "310002.fid.utf8-s00009",
+      "token_id": 14,
+      "expected_previous_head": 13,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "310002.fid.utf8-s00012",
+      "token_id": 32,
+      "expected_previous_head": 31,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "310002.fid.utf8-s00047",
+      "token_id": 20,
+      "expected_original_head": 19,
+      "expected_previous_head": 19,
+      "decision": "enumeration",
+      "revised_head": 28,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "VP",
+        "parent_span": [
+          15,
+          28
+        ],
+        "following_branch": "VP",
+        "following_span": [
+          21,
+          28
+        ]
+      }
+    },
+    {
+      "source_sent_id": "310002.fid.utf8-s00062",
+      "token_id": 17,
+      "expected_original_head": 16,
+      "expected_previous_head": 16,
+      "decision": "enumeration",
+      "revised_head": 24,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          1,
+          38
+        ],
+        "following_branch": "S",
+        "following_span": [
+          18,
+          24
+        ]
+      }
+    },
+    {
+      "source_sent_id": "310002.fid.utf8-s00062",
+      "token_id": 25,
+      "expected_original_head": 24,
+      "expected_previous_head": 24,
+      "decision": "enumeration",
+      "revised_head": 37,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          1,
+          38
+        ],
+        "following_branch": "S",
+        "following_span": [
+          26,
+          37
+        ]
+      }
+    },
+    {
+      "source_sent_id": "310003.fid.utf8-s00001",
+      "token_id": 8,
+      "expected_previous_head": 7,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "310003.fid.utf8-s00002",
+      "token_id": 15,
+      "expected_previous_head": 14,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "310003.fid.utf8-s00004",
+      "token_id": 17,
+      "expected_previous_head": 16,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "310003.fid.utf8-s00011",
+      "token_id": 26,
+      "expected_previous_head": 25,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "310003.fid.utf8-s00015",
+      "token_id": 7,
+      "expected_previous_head": 6,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "310003.fid.utf8-s00019",
+      "token_id": 16,
+      "expected_previous_head": 15,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "310003.fid.utf8-s00021",
+      "token_id": 11,
+      "expected_previous_head": 10,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "310004.fid.utf8-s00002",
+      "token_id": 10,
+      "expected_previous_head": 9,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "310004.fid.utf8-s00006",
+      "token_id": 8,
+      "expected_previous_head": 7,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "310004.fid.utf8-s00033",
+      "token_id": 33,
+      "expected_previous_head": 32,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "310004.fid.utf8-s00042",
+      "token_id": 30,
+      "expected_previous_head": 29,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "310004.fid.utf8-s00051",
+      "token_id": 11,
+      "expected_previous_head": 10,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "310005.fid.utf8-s00011",
+      "token_id": 15,
+      "expected_original_head": 23,
+      "expected_previous_head": 23,
+      "decision": "enumeration",
+      "revised_head": 20,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "VP",
+        "parent_span": [
+          3,
+          23
+        ],
+        "following_branch": "S",
+        "following_span": [
+          16,
+          20
+        ]
+      }
+    },
+    {
+      "source_sent_id": "310005.fid.utf8-s00016",
+      "token_id": 31,
+      "expected_original_head": 28,
+      "expected_previous_head": 30,
+      "decision": "enumeration",
+      "revised_head": 35,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S-COMP",
+        "parent_span": [
+          20,
+          37
+        ],
+        "following_branch": "S",
+        "following_span": [
+          32,
+          35
+        ]
+      }
+    },
+    {
+      "source_sent_id": "310005.fid.utf8-s00023",
+      "token_id": 40,
+      "expected_previous_head": 39,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "310005.fid.utf8-s00033",
+      "token_id": 34,
+      "expected_original_head": 33,
+      "expected_previous_head": 33,
+      "decision": "enumeration",
+      "revised_head": 39,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S-COMP",
+        "parent_span": [
+          16,
+          39
+        ],
+        "following_branch": "S",
+        "following_span": [
+          35,
+          39
+        ]
+      }
+    },
+    {
+      "source_sent_id": "310006.fid.utf8-s00003",
+      "token_id": 11,
+      "expected_previous_head": 10,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "310006.fid.utf8-s00003",
+      "token_id": 24,
+      "expected_previous_head": 23,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "310006.fid.utf8-s00009",
+      "token_id": 16,
+      "expected_previous_head": 15,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "310006.fid.utf8-s00027",
+      "token_id": 7,
+      "expected_previous_head": 6,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "310006.fid.utf8-s00030",
+      "token_id": 10,
+      "expected_previous_head": 9,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "310006.fid.utf8-s00042",
+      "token_id": 7,
+      "expected_original_head": 6,
+      "expected_previous_head": 6,
+      "decision": "enumeration",
+      "revised_head": 16,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          2,
+          16
+        ],
+        "following_branch": "S",
+        "following_span": [
+          8,
+          16
+        ]
+      }
+    },
+    {
+      "source_sent_id": "310006.fid.utf8-s00043",
+      "token_id": 8,
+      "expected_original_head": 7,
+      "expected_previous_head": 7,
+      "decision": "enumeration",
+      "revised_head": 14,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "NP",
+        "parent_span": [
+          5,
+          14
+        ],
+        "following_branch": "NP",
+        "following_span": [
+          9,
+          14
+        ]
+      }
+    },
+    {
+      "source_sent_id": "310006.fid.utf8-s00043",
+      "token_id": 22,
+      "expected_original_head": 21,
+      "expected_previous_head": 21,
+      "decision": "enumeration",
+      "revised_head": 28,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "NP",
+        "parent_span": [
+          19,
+          28
+        ],
+        "following_branch": "NP",
+        "following_span": [
+          23,
+          28
+        ]
+      }
+    },
+    {
+      "source_sent_id": "310006.fid.utf8-s00045",
+      "token_id": 6,
+      "expected_original_head": 5,
+      "expected_previous_head": 5,
+      "decision": "enumeration",
+      "revised_head": 12,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "NP",
+        "parent_span": [
+          4,
+          12
+        ],
+        "following_branch": "NP",
+        "following_span": [
+          7,
+          12
+        ]
+      }
+    },
+    {
+      "source_sent_id": "310006.fid.utf8-s00050",
+      "token_id": 14,
+      "expected_previous_head": 13,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "310006.fid.utf8-s00053",
+      "token_id": 20,
+      "expected_previous_head": 19,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "310007.fid.utf8-s00002",
+      "token_id": 21,
+      "expected_previous_head": 20,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "310007.fid.utf8-s00004",
+      "token_id": 14,
+      "expected_previous_head": 13,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "310007.fid.utf8-s00024",
+      "token_id": 2,
+      "expected_previous_head": 1,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "310007.fid.utf8-s00036",
+      "token_id": 14,
+      "expected_previous_head": 13,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "310007.fid.utf8-s00043",
+      "token_id": 8,
+      "expected_previous_head": 7,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "310007.fid.utf8-s00046",
+      "token_id": 16,
+      "expected_original_head": 15,
+      "expected_previous_head": 15,
+      "decision": "enumeration",
+      "revised_head": 23,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          11,
+          30
+        ],
+        "following_branch": "S",
+        "following_span": [
+          17,
+          23
+        ]
+      }
+    },
+    {
+      "source_sent_id": "310007.fid.utf8-s00046",
+      "token_id": 24,
+      "expected_original_head": 23,
+      "expected_previous_head": 23,
+      "decision": "enumeration",
+      "revised_head": 30,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          11,
+          30
+        ],
+        "following_branch": "S",
+        "following_span": [
+          25,
+          30
+        ]
+      }
+    },
+    {
+      "source_sent_id": "310007.fid.utf8-s00053",
+      "token_id": 7,
+      "expected_original_head": 6,
+      "expected_previous_head": 6,
+      "decision": "enumeration",
+      "revised_head": 8,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "NP",
+        "parent_span": [
+          6,
+          9
+        ],
+        "following_branch": "@10",
+        "following_span": [
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "source_sent_id": "310007.fid.utf8-s00053",
+      "token_id": 15,
+      "expected_original_head": 14,
+      "expected_previous_head": 14,
+      "decision": "enumeration",
+      "revised_head": 16,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "NP",
+        "parent_span": [
+          6,
+          16
+        ],
+        "following_branch": "NP",
+        "following_span": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "source_sent_id": "310008.fid.utf8-s00010",
+      "token_id": 16,
+      "expected_previous_head": 15,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "310008.fid.utf8-s00010",
+      "token_id": 33,
+      "expected_original_head": 32,
+      "expected_previous_head": 32,
+      "decision": "enumeration",
+      "revised_head": 47,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S-COMP",
+        "parent_span": [
+          17,
+          49
+        ],
+        "following_branch": "S",
+        "following_span": [
+          34,
+          47
+        ]
+      }
+    },
+    {
+      "source_sent_id": "310008.fid.utf8-s00025",
+      "token_id": 28,
+      "expected_previous_head": 37,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "310008.fid.utf8-s00028",
+      "token_id": 10,
+      "expected_original_head": 7,
+      "expected_previous_head": 7,
+      "decision": "enumeration",
+      "revised_head": 18,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          5,
+          18
+        ],
+        "following_branch": "S",
+        "following_span": [
+          11,
+          18
+        ]
+      }
+    },
+    {
+      "source_sent_id": "310009.fid.utf8-s00013",
+      "token_id": 25,
+      "expected_original_head": 24,
+      "expected_previous_head": 24,
+      "decision": "enumeration",
+      "revised_head": 39,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          14,
+          41
+        ],
+        "following_branch": "S",
+        "following_span": [
+          26,
+          39
+        ]
+      }
+    },
+    {
+      "source_sent_id": "310009.fid.utf8-s00015",
+      "token_id": 12,
+      "expected_previous_head": 11,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "310009.fid.utf8-s00019",
+      "token_id": 17,
+      "expected_original_head": 16,
+      "expected_previous_head": 16,
+      "decision": "enumeration",
+      "revised_head": 30,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          1,
+          31
+        ],
+        "following_branch": "S",
+        "following_span": [
+          18,
+          30
+        ]
+      }
+    },
+    {
+      "source_sent_id": "310009.fid.utf8-s00022",
+      "token_id": 29,
+      "expected_previous_head": 28,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "310009.fid.utf8-s00027",
+      "token_id": 13,
+      "expected_original_head": 12,
+      "expected_previous_head": 12,
+      "decision": "enumeration",
+      "revised_head": 20,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          4,
+          20
+        ],
+        "following_branch": "S",
+        "following_span": [
+          14,
+          20
+        ]
+      }
+    },
+    {
+      "source_sent_id": "310009.fid.utf8-s00037",
+      "token_id": 11,
+      "expected_previous_head": 10,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "310010.fid.utf8-s00005",
+      "token_id": 22,
+      "expected_previous_head": 21,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "310010.fid.utf8-s00011",
+      "token_id": 14,
+      "expected_previous_head": 13,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "310010.fid.utf8-s00012",
+      "token_id": 8,
+      "expected_original_head": 6,
+      "expected_previous_head": 7,
+      "decision": "enumeration",
+      "revised_head": 12,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          5,
+          12
+        ],
+        "following_branch": "S",
+        "following_span": [
+          9,
+          12
+        ]
+      }
+    },
+    {
+      "source_sent_id": "310010.fid.utf8-s00013",
+      "token_id": 20,
+      "expected_previous_head": 37,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "310010.fid.utf8-s00013",
+      "token_id": 25,
+      "expected_previous_head": 24,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "310010.fid.utf8-s00037",
+      "token_id": 11,
+      "expected_previous_head": 38,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "310010.fid.utf8-s00043",
+      "token_id": 24,
+      "expected_previous_head": 23,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "310010.fid.utf8-s00049",
+      "token_id": 19,
+      "expected_previous_head": 18,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "310010.fid.utf8-s00053",
+      "token_id": 10,
+      "expected_previous_head": 9,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "310010.fid.utf8-s00054",
+      "token_id": 35,
+      "expected_previous_head": 34,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "316000.fid.utf8-s00022",
+      "token_id": 41,
+      "expected_previous_head": 40,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "316000.fid.utf8-s00025",
+      "token_id": 16,
+      "expected_original_head": 15,
+      "expected_previous_head": 15,
+      "decision": "enumeration",
+      "revised_head": 22,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          10,
+          22
+        ],
+        "following_branch": "S",
+        "following_span": [
+          17,
+          22
+        ]
+      }
+    },
+    {
+      "source_sent_id": "316000.fid.utf8-s00028",
+      "token_id": 17,
+      "expected_previous_head": 16,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "316002.fid.utf8-s00013",
+      "token_id": 8,
+      "expected_previous_head": 7,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "316003.fid.utf8-s00046",
+      "token_id": 10,
+      "expected_previous_head": 16,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "316003.fid.utf8-s00059",
+      "token_id": 16,
+      "expected_previous_head": 15,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "316004.fid.utf8-s00015",
+      "token_id": 13,
+      "expected_previous_head": 12,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "316004.fid.utf8-s00022",
+      "token_id": 18,
+      "expected_previous_head": 17,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "316004.fid.utf8-s00023",
+      "token_id": 13,
+      "expected_previous_head": 16,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 동격·상술·괄호 속성·수식 범위이며 독립 접속항의 열거가 아니다. 기존 국소 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "316005.fid.utf8-s00002",
+      "token_id": 17,
+      "expected_original_head": 14,
+      "expected_previous_head": 16,
+      "decision": "enumeration",
+      "revised_head": 23,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S-COMP",
+        "parent_span": [
+          9,
+          25
+        ],
+        "following_branch": "S",
+        "following_span": [
+          18,
+          23
+        ]
+      }
+    },
+    {
+      "source_sent_id": "316005.fid.utf8-s00006",
+      "token_id": 10,
+      "expected_previous_head": 9,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "316005.fid.utf8-s00018",
+      "token_id": 6,
+      "expected_previous_head": 5,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "316006.fid.utf8-s00023",
+      "token_id": 31,
+      "expected_original_head": 30,
+      "expected_previous_head": 30,
+      "decision": "enumeration",
+      "revised_head": 34,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          5,
+          45
+        ],
+        "following_branch": "S",
+        "following_span": [
+          32,
+          34
+        ]
+      }
+    },
+    {
+      "source_sent_id": "316006.fid.utf8-s00024",
+      "token_id": 25,
+      "expected_original_head": 24,
+      "expected_previous_head": 24,
+      "decision": "enumeration",
+      "revised_head": 27,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "NP",
+        "parent_span": [
+          22,
+          27
+        ],
+        "following_branch": "NP",
+        "following_span": [
+          26,
+          27
+        ]
+      }
+    },
+    {
+      "source_sent_id": "316006.fid.utf8-s00025",
+      "token_id": 14,
+      "expected_original_head": 13,
+      "expected_previous_head": 13,
+      "decision": "enumeration",
+      "revised_head": 18,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          11,
+          18
+        ],
+        "following_branch": "S",
+        "following_span": [
+          15,
+          18
+        ]
+      }
+    },
+    {
+      "source_sent_id": "316006.fid.utf8-s00026",
+      "token_id": 15,
+      "expected_original_head": 14,
+      "expected_previous_head": 14,
+      "decision": "enumeration",
+      "revised_head": 18,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          11,
+          18
+        ],
+        "following_branch": "S",
+        "following_span": [
+          16,
+          18
+        ]
+      }
+    },
+    {
+      "source_sent_id": "316006.fid.utf8-s00026",
+      "token_id": 24,
+      "expected_previous_head": 23,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "316006.fid.utf8-s00054",
+      "token_id": 11,
+      "expected_original_head": 10,
+      "expected_previous_head": 10,
+      "decision": "enumeration",
+      "revised_head": 21,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          1,
+          22
+        ],
+        "following_branch": "S",
+        "following_span": [
+          12,
+          21
+        ]
+      }
+    },
+    {
+      "source_sent_id": "316007.fid.utf8-s00033",
+      "token_id": 8,
+      "expected_previous_head": 7,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "316007.fid.utf8-s00033",
+      "token_id": 14,
+      "expected_original_head": 12,
+      "expected_previous_head": 12,
+      "decision": "enumeration",
+      "revised_head": 22,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          9,
+          22
+        ],
+        "following_branch": "S",
+        "following_span": [
+          15,
+          22
+        ]
+      }
+    },
+    {
+      "source_sent_id": "316007.fid.utf8-s00036",
+      "token_id": 8,
+      "expected_previous_head": 7,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "316007.fid.utf8-s00036",
+      "token_id": 23,
+      "expected_previous_head": 22,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "316007.fid.utf8-s00042",
+      "token_id": 6,
+      "expected_previous_head": 5,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "316007.fid.utf8-s00043",
+      "token_id": 5,
+      "expected_previous_head": 4,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "316008.fid.utf8-s00004",
+      "token_id": 14,
+      "expected_original_head": 13,
+      "expected_previous_head": 13,
+      "decision": "enumeration",
+      "revised_head": 25,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          1,
+          26
+        ],
+        "following_branch": "S",
+        "following_span": [
+          16,
+          25
+        ]
+      }
+    },
+    {
+      "source_sent_id": "316008.fid.utf8-s00014",
+      "token_id": 24,
+      "expected_original_head": 23,
+      "expected_previous_head": 23,
+      "decision": "enumeration",
+      "revised_head": 32,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          17,
+          32
+        ],
+        "following_branch": "S",
+        "following_span": [
+          25,
+          32
+        ]
+      }
+    },
+    {
+      "source_sent_id": "316008.fid.utf8-s00026",
+      "token_id": 36,
+      "expected_previous_head": 35,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "316008.fid.utf8-s00029",
+      "token_id": 18,
+      "expected_previous_head": 17,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "316008.fid.utf8-s00030",
+      "token_id": 10,
+      "expected_previous_head": 9,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "316008.fid.utf8-s00043",
+      "token_id": 11,
+      "expected_previous_head": 10,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "316009.fid.utf8-s00017",
+      "token_id": 13,
+      "expected_previous_head": 12,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "316009.fid.utf8-s00018",
+      "token_id": 21,
+      "expected_original_head": 34,
+      "expected_previous_head": 20,
+      "decision": "enumeration",
+      "revised_head": 34,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "VP",
+        "parent_span": [
+          9,
+          34
+        ],
+        "following_branch": "VP",
+        "following_span": [
+          22,
+          34
+        ]
+      }
+    },
+    {
+      "source_sent_id": "316009.fid.utf8-s00043",
+      "token_id": 14,
+      "expected_previous_head": 13,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "316009.fid.utf8-s00046",
+      "token_id": 9,
+      "expected_previous_head": 8,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "316009.fid.utf8-s00050",
+      "token_id": 9,
+      "expected_previous_head": 8,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "316009.fid.utf8-s00050",
+      "token_id": 17,
+      "expected_previous_head": 16,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "316009.fid.utf8-s00050",
+      "token_id": 27,
+      "expected_original_head": 42,
+      "expected_previous_head": 25,
+      "decision": "enumeration",
+      "revised_head": 39,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "VP",
+        "parent_span": [
+          4,
+          42
+        ],
+        "following_branch": "S",
+        "following_span": [
+          28,
+          39
+        ]
+      }
+    },
+    {
+      "source_sent_id": "316010.fid.utf8-s00010",
+      "token_id": 13,
+      "expected_previous_head": 12,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "316010.fid.utf8-s00011",
+      "token_id": 14,
+      "expected_previous_head": 13,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "317000.fid.utf8-s00016",
+      "token_id": 15,
+      "expected_previous_head": 14,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "317000.fid.utf8-s00017",
+      "token_id": 14,
+      "expected_original_head": 12,
+      "expected_previous_head": 13,
+      "decision": "enumeration",
+      "revised_head": 22,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          1,
+          23
+        ],
+        "following_branch": "S",
+        "following_span": [
+          15,
+          22
+        ]
+      }
+    },
+    {
+      "source_sent_id": "317000.fid.utf8-s00031",
+      "token_id": 11,
+      "expected_original_head": 10,
+      "expected_previous_head": 10,
+      "decision": "enumeration",
+      "revised_head": 16,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          9,
+          16
+        ],
+        "following_branch": "S",
+        "following_span": [
+          12,
+          16
+        ]
+      }
+    },
+    {
+      "source_sent_id": "317001.fid.utf8-s00006",
+      "token_id": 24,
+      "expected_original_head": 23,
+      "expected_previous_head": 23,
+      "decision": "enumeration",
+      "revised_head": 26,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          22,
+          30
+        ],
+        "following_branch": "S",
+        "following_span": [
+          25,
+          26
+        ]
+      }
+    },
+    {
+      "source_sent_id": "317001.fid.utf8-s00006",
+      "token_id": 27,
+      "expected_original_head": 26,
+      "expected_previous_head": 26,
+      "decision": "enumeration",
+      "revised_head": 30,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          22,
+          30
+        ],
+        "following_branch": "S",
+        "following_span": [
+          28,
+          30
+        ]
+      }
+    },
+    {
+      "source_sent_id": "317001.fid.utf8-s00009",
+      "token_id": 20,
+      "expected_original_head": 19,
+      "expected_previous_head": 19,
+      "decision": "enumeration",
+      "revised_head": 22,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "VP",
+        "parent_span": [
+          17,
+          29
+        ],
+        "following_branch": "VP",
+        "following_span": [
+          21,
+          22
+        ]
+      }
+    },
+    {
+      "source_sent_id": "317001.fid.utf8-s00009",
+      "token_id": 23,
+      "expected_original_head": 22,
+      "expected_previous_head": 22,
+      "decision": "enumeration",
+      "revised_head": 29,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "VP",
+        "parent_span": [
+          17,
+          29
+        ],
+        "following_branch": "VP",
+        "following_span": [
+          24,
+          29
+        ]
+      }
+    },
+    {
+      "source_sent_id": "317001.fid.utf8-s00031",
+      "token_id": 13,
+      "expected_previous_head": 12,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "317001.fid.utf8-s00034",
+      "token_id": 12,
+      "expected_original_head": 11,
+      "expected_previous_head": 11,
+      "decision": "enumeration",
+      "revised_head": 22,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          1,
+          23
+        ],
+        "following_branch": "S",
+        "following_span": [
+          13,
+          22
+        ]
+      }
+    },
+    {
+      "source_sent_id": "317001.fid.utf8-s00035",
+      "token_id": 18,
+      "expected_original_head": 17,
+      "expected_previous_head": 17,
+      "decision": "enumeration",
+      "revised_head": 25,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          2,
+          25
+        ],
+        "following_branch": "S",
+        "following_span": [
+          19,
+          25
+        ]
+      }
+    },
+    {
+      "source_sent_id": "317001.fid.utf8-s00036",
+      "token_id": 6,
+      "expected_original_head": 5,
+      "expected_previous_head": 5,
+      "decision": "enumeration",
+      "revised_head": 10,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "VP",
+        "parent_span": [
+          2,
+          16
+        ],
+        "following_branch": "VP",
+        "following_span": [
+          7,
+          10
+        ]
+      }
+    },
+    {
+      "source_sent_id": "317001.fid.utf8-s00036",
+      "token_id": 11,
+      "expected_original_head": 10,
+      "expected_previous_head": 10,
+      "decision": "enumeration",
+      "revised_head": 16,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "VP",
+        "parent_span": [
+          2,
+          16
+        ],
+        "following_branch": "VP",
+        "following_span": [
+          12,
+          16
+        ]
+      }
+    },
+    {
+      "source_sent_id": "317002.fid.utf8-s00005",
+      "token_id": 28,
+      "expected_previous_head": 27,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "317002.fid.utf8-s00019",
+      "token_id": 9,
+      "expected_previous_head": 8,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "317002.fid.utf8-s00020",
+      "token_id": 10,
+      "expected_previous_head": 9,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "317002.fid.utf8-s00048",
+      "token_id": 22,
+      "expected_previous_head": 55,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "317002.fid.utf8-s00050",
+      "token_id": 28,
+      "expected_previous_head": 27,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 동격·상술·괄호 속성·수식 범위이며 독립 접속항의 열거가 아니다. 기존 국소 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "317002.fid.utf8-s00053",
+      "token_id": 10,
+      "expected_previous_head": 9,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "317003.fid.utf8-s00004",
+      "token_id": 7,
+      "expected_previous_head": 6,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "317003.fid.utf8-s00010",
+      "token_id": 27,
+      "expected_previous_head": 26,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "317003.fid.utf8-s00012",
+      "token_id": 16,
+      "expected_original_head": 13,
+      "expected_previous_head": 15,
+      "decision": "enumeration",
+      "revised_head": 24,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          9,
+          26
+        ],
+        "following_branch": "S",
+        "following_span": [
+          17,
+          24
+        ]
+      }
+    },
+    {
+      "source_sent_id": "317003.fid.utf8-s00028",
+      "token_id": 12,
+      "expected_original_head": 11,
+      "expected_previous_head": 11,
+      "decision": "enumeration",
+      "revised_head": 16,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          1,
+          25
+        ],
+        "following_branch": "S",
+        "following_span": [
+          13,
+          16
+        ]
+      }
+    },
+    {
+      "source_sent_id": "317003.fid.utf8-s00028",
+      "token_id": 17,
+      "expected_original_head": 16,
+      "expected_previous_head": 16,
+      "decision": "enumeration",
+      "revised_head": 25,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          1,
+          25
+        ],
+        "following_branch": "S",
+        "following_span": [
+          18,
+          25
+        ]
+      }
+    },
+    {
+      "source_sent_id": "317003.fid.utf8-s00038",
+      "token_id": 30,
+      "expected_previous_head": 29,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "317004.fid.utf8-s00009",
+      "token_id": 19,
+      "expected_previous_head": 18,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "317004.fid.utf8-s00014",
+      "token_id": 6,
+      "expected_original_head": 5,
+      "expected_previous_head": 5,
+      "decision": "enumeration",
+      "revised_head": 7,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "NP-OBJ",
+        "parent_span": [
+          4,
+          7
+        ],
+        "following_branch": "NP",
+        "following_span": [
+          7,
+          7
+        ]
+      }
+    },
+    {
+      "source_sent_id": "317004.fid.utf8-s00022",
+      "token_id": 15,
+      "expected_previous_head": 14,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "317004.fid.utf8-s00026",
+      "token_id": 22,
+      "expected_previous_head": 28,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "317004.fid.utf8-s00034",
+      "token_id": 16,
+      "expected_previous_head": 15,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "317005.fid.utf8-s00006",
+      "token_id": 27,
+      "expected_previous_head": 26,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "317005.fid.utf8-s00027",
+      "token_id": 37,
+      "expected_original_head": 35,
+      "expected_previous_head": 36,
+      "decision": "enumeration",
+      "revised_head": 42,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          32,
+          42
+        ],
+        "following_branch": "S",
+        "following_span": [
+          38,
+          42
+        ]
+      }
+    },
+    {
+      "source_sent_id": "317006.fid.utf8-s00002",
+      "token_id": 28,
+      "expected_original_head": 27,
+      "expected_previous_head": 27,
+      "decision": "enumeration",
+      "revised_head": 30,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "NP-COMP",
+        "parent_span": [
+          28,
+          33
+        ],
+        "following_branch": "NP",
+        "following_span": [
+          29,
+          30
+        ]
+      }
+    },
+    {
+      "source_sent_id": "317006.fid.utf8-s00010",
+      "token_id": 25,
+      "expected_previous_head": 24,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "317006.fid.utf8-s00013",
+      "token_id": 10,
+      "expected_previous_head": 9,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "317006.fid.utf8-s00015",
+      "token_id": 9,
+      "expected_previous_head": 8,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "317006.fid.utf8-s00023",
+      "token_id": 5,
+      "expected_previous_head": 4,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "317006.fid.utf8-s00032",
+      "token_id": 18,
+      "expected_original_head": 14,
+      "expected_previous_head": 14,
+      "decision": "enumeration",
+      "revised_head": 19,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "NP-COMP",
+        "parent_span": [
+          13,
+          23
+        ],
+        "following_branch": "NP",
+        "following_span": [
+          19,
+          23
+        ]
+      }
+    },
+    {
+      "source_sent_id": "317006.fid.utf8-s00033",
+      "token_id": 20,
+      "expected_previous_head": 19,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "317007.fid.utf8-s00020",
+      "token_id": 16,
+      "expected_original_head": 22,
+      "expected_previous_head": 15,
+      "decision": "enumeration",
+      "revised_head": 22,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S-SBJ",
+        "parent_span": [
+          2,
+          22
+        ],
+        "following_branch": "S",
+        "following_span": [
+          17,
+          22
+        ]
+      }
+    },
+    {
+      "source_sent_id": "317007.fid.utf8-s00023",
+      "token_id": 7,
+      "expected_previous_head": 6,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "317007.fid.utf8-s00024",
+      "token_id": 13,
+      "expected_previous_head": 12,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "317007.fid.utf8-s00025",
+      "token_id": 8,
+      "expected_original_head": 7,
+      "expected_previous_head": 7,
+      "decision": "enumeration",
+      "revised_head": 9,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "NP",
+        "parent_span": [
+          7,
+          15
+        ],
+        "following_branch": "@9",
+        "following_span": [
+          9,
+          9
+        ]
+      }
+    },
+    {
+      "source_sent_id": "317007.fid.utf8-s00025",
+      "token_id": 10,
+      "expected_original_head": 9,
+      "expected_previous_head": 9,
+      "decision": "enumeration",
+      "revised_head": 11,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "NP",
+        "parent_span": [
+          7,
+          15
+        ],
+        "following_branch": "@11",
+        "following_span": [
+          11,
+          11
+        ]
+      }
+    },
+    {
+      "source_sent_id": "317007.fid.utf8-s00029",
+      "token_id": 7,
+      "expected_previous_head": 6,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "317007.fid.utf8-s00031",
+      "token_id": 10,
+      "expected_previous_head": 9,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "317007.fid.utf8-s00033",
+      "token_id": 10,
+      "expected_previous_head": 9,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "317008.fid.utf8-s00006",
+      "token_id": 9,
+      "expected_previous_head": 8,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "317008.fid.utf8-s00054",
+      "token_id": 39,
+      "expected_original_head": 36,
+      "expected_previous_head": 38,
+      "decision": "enumeration",
+      "revised_head": 50,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S-COMP",
+        "parent_span": [
+          3,
+          50
+        ],
+        "following_branch": "S",
+        "following_span": [
+          40,
+          50
+        ]
+      }
+    },
+    {
+      "source_sent_id": "317009.fid.utf8-s00001",
+      "token_id": 18,
+      "expected_previous_head": 17,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "317009.fid.utf8-s00004",
+      "token_id": 30,
+      "expected_previous_head": 29,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "317009.fid.utf8-s00044",
+      "token_id": 18,
+      "expected_previous_head": 17,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "317009.fid.utf8-s00047",
+      "token_id": 12,
+      "expected_previous_head": 11,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "317009.fid.utf8-s00048",
+      "token_id": 7,
+      "expected_original_head": 6,
+      "expected_previous_head": 6,
+      "decision": "enumeration",
+      "revised_head": 17,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          1,
+          17
+        ],
+        "following_branch": "S",
+        "following_span": [
+          8,
+          17
+        ]
+      }
+    },
+    {
+      "source_sent_id": "317009.fid.utf8-s00050",
+      "token_id": 17,
+      "expected_previous_head": 51,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "317009.fid.utf8-s00055",
+      "token_id": 6,
+      "expected_previous_head": 5,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "317009.fid.utf8-s00056",
+      "token_id": 9,
+      "expected_previous_head": 8,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "317010.fid.utf8-s00004",
+      "token_id": 8,
+      "expected_previous_head": 7,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "317010.fid.utf8-s00020",
+      "token_id": 12,
+      "expected_previous_head": 11,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "317011.fid.utf8-s00006",
+      "token_id": 9,
+      "expected_previous_head": 8,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "317013.fid.utf8-s00007",
+      "token_id": 2,
+      "expected_previous_head": 1,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "317013.fid.utf8-s00007",
+      "token_id": 9,
+      "expected_previous_head": 8,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "320000.fid.utf8-s00003",
+      "token_id": 4,
+      "expected_previous_head": 5,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 동격·상술·괄호 속성·수식 범위이며 독립 접속항의 열거가 아니다. 기존 국소 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "320000.fid.utf8-s00004",
+      "token_id": 17,
+      "expected_original_head": 16,
+      "expected_previous_head": 16,
+      "decision": "enumeration",
+      "revised_head": 24,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "VP",
+        "parent_span": [
+          15,
+          24
+        ],
+        "following_branch": "VP",
+        "following_span": [
+          19,
+          24
+        ]
+      }
+    },
+    {
+      "source_sent_id": "320000.fid.utf8-s00018",
+      "token_id": 11,
+      "expected_previous_head": 10,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "320001.fid.utf8-s00010",
+      "token_id": 14,
+      "expected_previous_head": 13,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "320001.fid.utf8-s00015",
+      "token_id": 13,
+      "expected_previous_head": 12,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "320001.fid.utf8-s00018",
+      "token_id": 18,
+      "expected_original_head": 17,
+      "expected_previous_head": 17,
+      "decision": "enumeration",
+      "revised_head": 25,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          1,
+          26
+        ],
+        "following_branch": "S",
+        "following_span": [
+          19,
+          25
+        ]
+      }
+    },
+    {
+      "source_sent_id": "320001.fid.utf8-s00021",
+      "token_id": 6,
+      "expected_previous_head": 5,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "320001.fid.utf8-s00022",
+      "token_id": 20,
+      "expected_previous_head": 27,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "320001.fid.utf8-s00025",
+      "token_id": 4,
+      "expected_previous_head": 3,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "320001.fid.utf8-s00030",
+      "token_id": 12,
+      "expected_previous_head": 11,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "320001.fid.utf8-s00040",
+      "token_id": 7,
+      "expected_previous_head": 6,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "320002.fid.utf8-s00009",
+      "token_id": 13,
+      "expected_previous_head": 12,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "320002.fid.utf8-s00017",
+      "token_id": 24,
+      "expected_previous_head": 23,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "320002.fid.utf8-s00023",
+      "token_id": 7,
+      "expected_original_head": 6,
+      "expected_previous_head": 6,
+      "decision": "enumeration",
+      "revised_head": 14,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          4,
+          14
+        ],
+        "following_branch": "S",
+        "following_span": [
+          8,
+          14
+        ]
+      }
+    },
+    {
+      "source_sent_id": "320002.fid.utf8-s00034",
+      "token_id": 19,
+      "expected_previous_head": 18,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "320002.fid.utf8-s00045",
+      "token_id": 8,
+      "expected_previous_head": 7,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "320003.fid.utf8-s00009",
+      "token_id": 21,
+      "expected_original_head": 29,
+      "expected_previous_head": 20,
+      "decision": "enumeration",
+      "revised_head": 29,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          8,
+          31
+        ],
+        "following_branch": "S",
+        "following_span": [
+          22,
+          29
+        ]
+      }
+    },
+    {
+      "source_sent_id": "320003.fid.utf8-s00022",
+      "token_id": 30,
+      "expected_previous_head": 29,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "320003.fid.utf8-s00023",
+      "token_id": 10,
+      "expected_previous_head": 9,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "320003.fid.utf8-s00027",
+      "token_id": 12,
+      "expected_original_head": 11,
+      "expected_previous_head": 11,
+      "decision": "enumeration",
+      "revised_head": 23,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          1,
+          24
+        ],
+        "following_branch": "S",
+        "following_span": [
+          13,
+          23
+        ]
+      }
+    },
+    {
+      "source_sent_id": "320003.fid.utf8-s00034",
+      "token_id": 10,
+      "expected_previous_head": 9,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "320003.fid.utf8-s00039",
+      "token_id": 24,
+      "expected_previous_head": 23,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 동격·상술·괄호 속성·수식 범위이며 독립 접속항의 열거가 아니다. 기존 국소 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "320004.fid.utf8-s00006",
+      "token_id": 11,
+      "expected_original_head": 10,
+      "expected_previous_head": 10,
+      "decision": "enumeration",
+      "revised_head": 19,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          1,
+          20
+        ],
+        "following_branch": "S",
+        "following_span": [
+          12,
+          19
+        ]
+      }
+    },
+    {
+      "source_sent_id": "320004.fid.utf8-s00030",
+      "token_id": 8,
+      "expected_original_head": 7,
+      "expected_previous_head": 7,
+      "decision": "enumeration",
+      "revised_head": 11,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          5,
+          27
+        ],
+        "following_branch": "S",
+        "following_span": [
+          9,
+          11
+        ]
+      }
+    },
+    {
+      "source_sent_id": "320004.fid.utf8-s00030",
+      "token_id": 12,
+      "expected_original_head": 11,
+      "expected_previous_head": 11,
+      "decision": "enumeration",
+      "revised_head": 15,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          5,
+          27
+        ],
+        "following_branch": "S",
+        "following_span": [
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "source_sent_id": "320004.fid.utf8-s00030",
+      "token_id": 16,
+      "expected_original_head": 15,
+      "expected_previous_head": 15,
+      "decision": "enumeration",
+      "revised_head": 19,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          5,
+          27
+        ],
+        "following_branch": "S",
+        "following_span": [
+          17,
+          19
+        ]
+      }
+    },
+    {
+      "source_sent_id": "320004.fid.utf8-s00030",
+      "token_id": 20,
+      "expected_original_head": 19,
+      "expected_previous_head": 19,
+      "decision": "enumeration",
+      "revised_head": 23,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          5,
+          27
+        ],
+        "following_branch": "S",
+        "following_span": [
+          21,
+          23
+        ]
+      }
+    },
+    {
+      "source_sent_id": "320004.fid.utf8-s00030",
+      "token_id": 24,
+      "expected_original_head": 23,
+      "expected_previous_head": 23,
+      "decision": "enumeration",
+      "revised_head": 27,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          5,
+          27
+        ],
+        "following_branch": "S",
+        "following_span": [
+          25,
+          27
+        ]
+      }
+    },
+    {
+      "source_sent_id": "320004.fid.utf8-s00038",
+      "token_id": 6,
+      "expected_previous_head": 5,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "320004.fid.utf8-s00039",
+      "token_id": 22,
+      "expected_previous_head": 35,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "320005.fid.utf8-s00010",
+      "token_id": 12,
+      "expected_previous_head": 11,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "320005.fid.utf8-s00013",
+      "token_id": 3,
+      "expected_previous_head": 2,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "320005.fid.utf8-s00032",
+      "token_id": 12,
+      "expected_previous_head": 11,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "320005.fid.utf8-s00033",
+      "token_id": 11,
+      "expected_previous_head": 10,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "320005.fid.utf8-s00036",
+      "token_id": 11,
+      "expected_previous_head": 10,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "320005.fid.utf8-s00040",
+      "token_id": 14,
+      "expected_original_head": 11,
+      "expected_previous_head": 11,
+      "decision": "enumeration",
+      "revised_head": 31,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S-COMP",
+        "parent_span": [
+          2,
+          31
+        ],
+        "following_branch": "S",
+        "following_span": [
+          15,
+          31
+        ]
+      }
+    },
+    {
+      "source_sent_id": "320005.fid.utf8-s00042",
+      "token_id": 20,
+      "expected_previous_head": 19,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "320005.fid.utf8-s00046",
+      "token_id": 20,
+      "expected_previous_head": 19,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "320005.fid.utf8-s00047",
+      "token_id": 5,
+      "expected_previous_head": 4,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "320006.fid.utf8-s00005",
+      "token_id": 26,
+      "expected_previous_head": 30,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "320006.fid.utf8-s00015",
+      "token_id": 12,
+      "expected_previous_head": 11,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "320006.fid.utf8-s00015",
+      "token_id": 24,
+      "expected_original_head": 23,
+      "expected_previous_head": 23,
+      "decision": "enumeration",
+      "revised_head": 27,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          1,
+          28
+        ],
+        "following_branch": "S",
+        "following_span": [
+          25,
+          27
+        ]
+      }
+    },
+    {
+      "source_sent_id": "320006.fid.utf8-s00022",
+      "token_id": 14,
+      "expected_previous_head": 13,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "320006.fid.utf8-s00030",
+      "token_id": 14,
+      "expected_previous_head": 13,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "320008.fid.utf8-s00001",
+      "token_id": 7,
+      "expected_previous_head": 6,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "320008.fid.utf8-s00003",
+      "token_id": 7,
+      "expected_previous_head": 6,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "320008.fid.utf8-s00003",
+      "token_id": 16,
+      "expected_previous_head": 15,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "320008.fid.utf8-s00006",
+      "token_id": 5,
+      "expected_previous_head": 4,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "320008.fid.utf8-s00008",
+      "token_id": 7,
+      "expected_previous_head": 11,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "320008.fid.utf8-s00026",
+      "token_id": 8,
+      "expected_previous_head": 11,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "320008.fid.utf8-s00035",
+      "token_id": 19,
+      "expected_previous_head": 18,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "320008.fid.utf8-s00061",
+      "token_id": 29,
+      "expected_original_head": 28,
+      "expected_previous_head": 28,
+      "decision": "enumeration",
+      "revised_head": 36,
+      "source_review": {
+        "reason": "원본의 병렬·생략·명사 나열 문맥을 확인했다. 접속항 내부 구조와 내용어 HEAD는 보존하고 쉼표만 뒤 접속항의 기존 핵에 연결한다.",
+        "parent": "S",
+        "parent_span": [
+          3,
+          36
+        ],
+        "following_branch": "S",
+        "following_span": [
+          31,
+          36
+        ]
+      }
+    },
+    {
+      "source_sent_id": "320008.fid.utf8-s00062",
+      "token_id": 15,
+      "expected_original_head": 14,
+      "expected_previous_head": 14,
+      "decision": "enumeration",
+      "revised_head": 20,
+      "source_review": {
+        "reason": "앞서 확정한 대응 수신자 conj 분석을 유지한다. 김정일에게와 총리에게의 대응 관계에서 쉼표는 뒤 수신자 핵 총리에게에 연결하고 전하는 술어와 다른 논항은 변경하지 않는다.",
+        "parent": "S",
+        "parent_span": [
+          4,
+          21
+        ],
+        "following_branch": "S",
+        "following_span": [
+          17,
+          21
+        ]
+      }
+    },
+    {
+      "source_sent_id": "320009.fid.utf8-s00004",
+      "token_id": 24,
+      "expected_previous_head": 23,
+      "decision": "retain_non_enumeration",
+      "reason": "원본의 연결형과 문맥에서 조건·원인·보고·수식·시간장소 부가 범위를 확인했다. 접속항을 구분하는 열거 쉼표로 재분류하지 않고 기존 HEAD를 보존한다."
+    },
+    {
+      "source_sent_id": "309008.fid.utf8-s00006",
+      "token_id": 38,
+      "expected_original_head": 39,
+      "expected_previous_head": 39,
+      "decision": "enumeration",
+      "revised_head": 39,
+      "source_review": {
+        "reason": "당과 정기관의 열거 쉼표는 이미 뒤 접속항 정기관들이를 핵으로 삼는다. 원래 SYM 품사와 HEAD를 보존하고 점검 대상에 포함한다.",
+        "parent": "NP-SBJ",
+        "parent_span": [
+          37,
+          39
+        ],
+        "following_branch": "NP",
+        "following_span": [
+          39,
+          39
+        ]
+      }
+    }
+  ]
+}

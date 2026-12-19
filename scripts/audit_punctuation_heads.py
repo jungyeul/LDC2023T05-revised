@@ -22,6 +22,8 @@ def main(result):
     harm={h['source_sent_id']:r for split in ['train','dev','test'] for h,r in blocks(Path(paths['harmonised'])/(split+'.conll9'))}
     pb={h['source_sent_id']:r for p in (Path(paths['propbank'])/'annotations/penn').glob('*.utf8') for h,r in blocks(p)}
     decisions={(e['source_sent_id'],e['token_id']):e for e in map(json.loads,(result/'punctuation-scope-decisions.jsonl').open())}
+    enum_path=result/'enumeration-comma-revision.jsonl'
+    enumerations={(e['source_sent_id'],e['token_id']):e for e in map(json.loads,enum_path.open())} if enum_path.exists() else {}
     dictionary=Dictionary(Path(paths['dictionary']));counts=collections.Counter();records=[];conflicts=[]
     for p in sorted((result/'data').glob('*.conllu')):
         for h,rows in blocks(p):
@@ -67,7 +69,11 @@ def main(result):
                     elif r[1]=='-':kind='hyphen_or_range'
                     inside=all(scope and scope['span'][0]<=head<=scope['span'][1] for scope in scopes.values())
                     if not inside and not item:record['status']='scope_conflict'
-                if item:
+                enumeration=enumerations.get((sid,i))
+                if enumeration:
+                    assert head==enumeration['revised_head']
+                    record['status']='scope_checked';record['enumeration_comma_revision']=enumeration;record['dictionary']=enumeration['dictionary'];counts['enumeration_commas_verified']+=1
+                elif item:
                     record['source_review']={'decision':item['decision'],'kind':item['kind'],'reason':item['reason'],'constituency':item['constituency']}
                     assert head==item['revised_head']
                     record['dictionary']=item['dictionary']

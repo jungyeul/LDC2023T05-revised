@@ -171,7 +171,7 @@
     }
   },
   "dictionary_validation": {
-    "examples_added": 78313,
+    "examples_added": 79704,
     "original_tables_and_examples_preserved": true,
     "original_table_counts": {
       "role_glossary": 19,
@@ -181,14 +181,15 @@
       "arguments": 74259,
       "examples": 67823,
       "dependency_examples": 31977,
-      "dependency_frame_candidates": 388241
+      "dependency_frame_candidates": 388241,
+      "enumeration_punctuation_examples": 1889
     },
     "new_table": "dependency_deprel_examples",
     "dictionary_copy": "sejong-valency-with-penn-deprel-examples.sqlite",
     "sense_status": "candidate_not_uniquely_assigned",
     "includes_review_examples": true,
     "source_dictionary_unchanged": true,
-    "links_match_final_token_decisions": 78313,
+    "links_match_final_token_decisions": 79704,
     "reassessed_examples_with_source_scope": 23757,
     "auxiliary_examples_match_final_audit": 2968,
     "adopted_auxiliary_ccomp_examples": 2774

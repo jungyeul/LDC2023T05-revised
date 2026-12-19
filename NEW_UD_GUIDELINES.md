@@ -101,7 +101,9 @@ dep는 더 구체적인 관계를 결정할 수 없을 때의 비특정 표지�
 
 절 인용의 짝 따옴표는 같은 내부 마지막 술어에 연결한다. 구구조에서 짝 부호가 같은 부모 아래에 있는지와 의존구조에서 같은 내부 핵에 붙는지를 각각 확인한다. 부분 인용도 실제 범위를 따지며 단순히 가장 가까운 용언에 붙이지 않는다.
 
-열거 내부 쉼표는 인접성보다 원본의 성분 범위로 판단한다. 재무, 공보장관은의 확인된 예문에서 쉼표는 앞의 재무에 연결한다. 절 경계 쉼표·괄호·명칭 내부 기호와 같은 규칙으로 일괄 처리하지 않는다. 연도 생략의 작은따옴표는 인용 쌍이 아니다.
+열거·대등접속을 구분하는 쉼표는 UD의 punct 원칙에 따라 뒤 접속항의 현재 핵에 연결한다. 재무, 공보장관은에서는 HEAD(쉼표_4)=공보장관은_5이며 이전의 재무_3 부착을 대체한다. 마지막 접속항 대표 핵과 접속항 사이의 기존 경로는 유지한다. 뒤 접속항의 핵은 단순히 다음 단어가 아니며 원본·통합 구구조와 현재 보조·인용 기능핵 분석으로 확인한다.
+
+Penn 쉼표 2,242건 가운데 열거 1,889건을 확인하여 1,886건의 HEAD를 수정했고 이미 맞는 3건은 보존했다. 이번 1,886건은 직전 자료에서 바뀐 수이며 원래 7열과 최종 11열의 전체 차이 13,893건과 구별한다. 비열거 353건의 부가절·동격·상술·관형 수식 범위와 연도 생략 부호는 유지한다. 형태·POS·DEPREL·내용어 HEAD는 바꾸지 않았다. 사전 사본의 enumeration_punctuation_examples에도 같은 용례를 출처·split·문장 ID·접속 범위와 함께 연결한다.
 
 문장부호도 실제 연결이 확인되면 punct를 사용한다. 원본/통합 구구조와 최종 보조 사슬을 대조한 근거를 남기며 문장부호 HEAD 전수 점검과 내용어의 관계 판정을 구별한다.
 
@@ -425,7 +427,7 @@ Penn 원본 보존을 확정한 310002.fid.utf8-s00035, 320002.fid.utf8-s00042, 
 
 별도 출력의 unassigned.csv에는 현재 미부착 5,147건의 원본·공개 문장 ID, split, 토큰·HEAD, 미정 사유·후보와 실제 문장을 기록했습니다. 보조용언 2,774건의 적용 원장과 최초 제안 기록은 별도로 보존합니다.
 
-이 집계는 실제 자료 12열의 모든 _와 기존 검토 기록의 일대일 일치를 확인했습니다. 기존 112개 자료 파일은 바이트 단위로 동일합니다. 문서 작성 때문에 토큰·HEAD·원래 DEPREL·현재 DEPREL을 바꾸지 않았습니다.
+이 집계는 실제 자료 12열의 모든 _와 기존 검토 기록의 일대일 일치를 확인했습니다. 열거 쉼표 HEAD 수정은 별도 적용 단계에서 검증했습니다. 이 문서 생성 단계는 입력을 읽기만 하며 토큰·HEAD·DEPREL을 추가로 변경하지 않습니다.
 
 ## 관련 문서와 참조 정의
 
@@ -441,6 +443,8 @@ Penn 원본 보존을 확정한 310002.fid.utf8-s00035, 320002.fid.utf8-s00042, 
 - [UD mark 정의](https://universaldependencies.org/u/dep/mark.html)
 - [UD xcomp 정의](https://universaldependencies.org/u/dep/xcomp.html)
 - [UD ccomp 정의](https://universaldependencies.org/u/dep/ccomp.html)
+- [UD punct 정의](https://universaldependencies.org/u/dep/punct.html)
+- [UD conj 정의](https://universaldependencies.org/u/dep/conj.html)
 - [UD parataxis 정의](https://universaldependencies.org/u/dep/parataxis.html)
 - [UD dep 정의](https://universaldependencies.org/u/dep/dep.html)
 - [UD iobj 정의](https://universaldependencies.org/u/dep/iobj.html)

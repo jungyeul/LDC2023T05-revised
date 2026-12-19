@@ -1,6 +1,6 @@
 # Penn Korean HEAD 변경 유형과 실제 예문
 
-원래 HEAD와 최종 수정 HEAD가 다른 **12,064개 토큰**을 **9개 유형·18개 세부 유형**으로 구분합니다.
+원래 HEAD와 최종 수정 HEAD가 다른 **13,893개 토큰**을 **9개 유형·19개 세부 유형**으로 구분합니다.
 
 7열과 11열이 다른 토큰만 세고, 각 토큰은 최종 근거에 따라 한 번만 분류합니다. 문장 수는 유형 간에 겹칠 수 있습니다.
 
@@ -10,12 +10,12 @@
 | [인용 표지와 내부 핵](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#quotative) | 2,741 | 1,003 |
 | [인용부호와 괄호](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#paired) | 876 | 401 |
 | [종결 문장부호](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#terminal) | 752 | 751 |
-| [쉼표의 구문 범위](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#comma) | 69 | 67 |
+| [쉼표의 구문 범위](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#comma) | 1,898 | 1,192 |
 | [연도 생략 부호](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#year) | 2 | 1 |
 | [문장부호를 거친 연결](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#punctuation-head) | 36 | 28 |
 | [논항의 지배소](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#argument) | 5 | 5 |
 | [원본 의존그래프의 오류](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#graph) | 11 | 11 |
-| **고유 변경 토큰 합계** | **12,064** | **3,005** |
+| **고유 변경 토큰 합계** | **13,893** | **3,517** |
 
 화살표는 **핵 → 의존소**입니다. 그림은 변경 간선과 필요한 토큰을 발췌하며, 정수는 원본 토큰 번호입니다. 사전 문형 후보와 특정 어의의 확정은 구별합니다.
 
@@ -587,56 +587,80 @@ native 태그의 종결형 표지만으로 확인되지 않는 경우에도 원�
 
 ## 5. 쉼표의 구문 범위
 
-쉼표가 닫는 명사적 성분과 절 경계를 구별해 국소 지배소를 정합니다.
+열거 구분 쉼표는 뒤 접속항의 핵에 연결하고 부가절·동격·상술의 쉼표는 해당 범위를 보존합니다.
 
-**변경 토큰 69개 · 변경 문장 67개**
+**변경 토큰 1,898개 · 변경 문장 1,192개**
 
-### 닫히는 명사적 성분의 쉼표
+### 열거를 구분하는 쉼표
 
-변경 토큰 **38개** · 변경 문장 37개
+변경 토큰 **1,875개** · 변경 문장 1,178개
 
-쉼표가 닫는 명사구·열거 성분의 국소 범위를 유지하며 해당 성분의 핵에 연결합니다.
+UD 구분 문장부호 원칙에 따라 뒤 접속항의 현재 핵에 연결합니다. 마지막 접속항 대표 핵과 모든 내용어 간선은 유지합니다.
 
-**원문** 대선 후보의 자격에 관한 문제는 대법원에서 다루게 되며, 2 차까지 상소할 수 있다.
+**원문** 법무장관 및 재무, 공보장관은 유임됐다.
 
-`307010.fid.utf8-s00021` · penn-test-s339 · test
+`302005.fid.utf8-s00004` · penn-train-s224 · train
 
 | HEAD가 바뀐 토큰 | 원래 HEAD · 7열 | 수정 HEAD · 11열 |
 | --- | --- | --- |
-| , (9) | 다루게 (7) | 되며 (8) |
+| , (4) | 재무 (3) | 공보장관은 (5) |
 
 **원래 HEAD**
 
-![원래 HEAD · 307010.fid.utf8-s00021](assets/changes/comma-constituent-307010-fid-utf8-s00021-original.svg)
+![원래 HEAD · 302005.fid.utf8-s00004](assets/changes/comma-enumeration-302005-fid-utf8-s00004-original.svg)
 
 **수정 HEAD**
 
-![수정 HEAD · 307010.fid.utf8-s00021](assets/changes/comma-constituent-307010-fid-utf8-s00021-revised.svg)
+![수정 HEAD · 302005.fid.utf8-s00004](assets/changes/comma-enumeration-302005-fid-utf8-s00004-revised.svg)
 
 <details>
 <summary>원본 구구조·사전 근거</summary>
 
-- 통합 구구조 `S` · 토큰 [1, 15]
-- Penn 원본 `S` · 토큰 [1, 15]
+- 통합 구구조 `NP-SBJ` · 토큰 [1, 5]
+- Penn 원본 `NP-SBJ` · 토큰 [1, 5]
 
-**관하다** · 항목·문형 있음 · 가능한 문형 1개
-- `vv:관하다:1.1.1.1` · X=N0-이 Y=N1-에 V
+**유임되다** · 항목·문형 있음 · 가능한 문형 2개
+- `vv:유임되다:1.1.1.1` · X=N0-이 V
+- `vv:유임되다:1.1.2.1` · X=N0-이 Y=N1-에\|로 V
 
-**다루다** · 항목·문형 있음 · 가능한 문형 4개
-- `vv:다루다:1.1.1.1` · X=N0-이 Y=N1-을 V
-- `vv:다루다:1.2.1.1` · X=N0-이 Y=N1-을 V
+UD의 접속 구분 문장부호 원칙에 따라 쉼표를 뒤 접속항의 현재 핵에 연결한다. 마지막 접속항 대표 핵과 모든 내용어 간선은 보존한다.
 
-**되다** · 항목·문형 있음 · 가능한 문형 50개
-- `va:되다:1.1.1.1` · Y=N1-에게\|이 X=N0-이 A
-- `va:되다:2.1.1.1` · X=N0-이 A
+</details>
 
-**상소하다** · 항목·문형 있음 · 가능한 문형 3개
-- `vv:상소하다:1.1.1.1` · X=N0-이 Z=N2-에 Y=N1-을 V
-- `vv:상소하다:2.1.1.1` · X=N0-이 Z=N2-에게 Y=N1-을 V
+### 닫히는 명사적 성분의 쉼표
 
-**있다** · 항목·문형 있음 · 가능한 문형 27개
-- `va:있다:1.1.1.1` · X=N0-이 A
-- `va:있다:1.10.1.1` · Y=N1-에\|에게\|이 X=N0-이 A
+변경 토큰 **4개** · 변경 문장 4개
+
+열거가 아닌 명사구·상술 표현의 국소 범위를 유지하며 해당 성분의 핵에 연결합니다.
+
+**원문** 물론, 다음날 리오넬 조스팽 총리와의 회담에서 이 문제가 거론되긴 했지만 정상회담을 적극 홍보해 보려는 보좌팀의 지나친 의욕이 문제를 야기시켰다는 자성의 목소리도 나왔다.
+
+`310007.fid.utf8-s00024` · penn-train-s2561 · train
+
+| HEAD가 바뀐 토큰 | 원래 HEAD · 7열 | 수정 HEAD · 11열 |
+| --- | --- | --- |
+| , (2) | 거론되긴 (10) | 물론 (1) |
+
+**원래 HEAD**
+
+![원래 HEAD · 310007.fid.utf8-s00024](assets/changes/comma-constituent-310007-fid-utf8-s00024-original.svg)
+
+**수정 HEAD**
+
+![수정 HEAD · 310007.fid.utf8-s00024](assets/changes/comma-constituent-310007-fid-utf8-s00024-revised.svg)
+
+<details>
+<summary>원본 구구조·사전 근거</summary>
+
+- 통합 구구조 `S` · 토큰 [1, 11]
+- Penn 원본 `S` · 토큰 [1, 11]
+
+**거론되다** · 항목·문형 있음 · 가능한 문형 1개
+- `vv:거론되다:1.1.1.1` · X=N0-이 Y=N1-로 V
+
+**하다** · 항목·문형 있음 · 가능한 문형 81개
+- `va:하다:1.1.1.1` · A-기는\|기야 Aaux
+- `va:하다:1.1.2.1` · A-기도 Aaux
 
 원본·통합 구구조에서 쉼표 앞의 닫힌 성분과 그 국소 핵을 확인했다. 절 경계에서는 마지막 보조용언·계사 성분을 포함한 앞절의 핵, 수식·담화 성분에서는 해당 성분의 핵에 연결한다.
 
@@ -644,7 +668,7 @@ native 태그의 종결형 표지만으로 확인되지 않는 경우에도 원�
 
 ### 절 경계의 쉼표
 
-변경 토큰 **31개** · 변경 문장 30개
+변경 토큰 **19개** · 변경 문장 18개
 
 쉼표가 앞절을 닫는 경우 그 절의 핵에 연결합니다. 상위 보고 술어와 앞절 술어를 구별합니다.
 

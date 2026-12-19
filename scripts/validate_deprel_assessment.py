@@ -6,6 +6,10 @@ from corpus_io import blocks
 
 def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def validate(source,out):
+ if (out/'enumeration-comma-revision-summary.json').exists():
+  from apply_enumeration_commas import validate as validate_comma_revision
+  validate_comma_revision(source,out)
+  result=json.loads((out/'validation.json').read_text());print(json.dumps(result,ensure_ascii=False,indent=2));return result
  summary=json.loads((out/'summary.json').read_text());allowed={x['label'] for x in summary['guide_inventory']}
  stats=collections.Counter();proposed=collections.Counter();states=collections.Counter();index={}
  for path in sorted((source/'data').glob('*.conllu')):

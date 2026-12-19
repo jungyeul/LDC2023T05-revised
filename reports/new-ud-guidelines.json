@@ -1597,6 +1597,17 @@
       "posterior_completion": 2
     }
   },
+  "enumeration_comma_revision": {
+    "rule": "enumeration_comma_following_conjunct",
+    "definition": "열거·대등접속을 구분하는 쉼표는 뒤 접속항의 현재 핵에 punct로 연결한다. 마지막 접속항 대표 핵과 내부 내용어 연결은 유지한다.",
+    "all_commas": 2242,
+    "enumeration": 1889,
+    "HEAD_changes": 1886,
+    "already_correct": 3,
+    "other_commas_preserved": 353,
+    "head_output_relative_to_deprel": "../penn-dependency-heads",
+    "deprel_output_relative_to_heads": "../penn-dependency-deprel"
+  },
   "validation": {
     "passed": true,
     "all_unassigned_edges_read_from_actual_column_12": 5147,

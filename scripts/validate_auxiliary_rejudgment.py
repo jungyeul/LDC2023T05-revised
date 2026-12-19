@@ -6,6 +6,11 @@ from corpus_io import blocks
 from snapshot_stdict_entries import parse_entry
 
 def validate(result,work,dictionary):
+ if (result/'enumeration-comma-revision-summary.json').exists():
+  from apply_enumeration_commas import validate as validate_comma_revision
+  spec=json.loads((result/'summary.json').read_text())['enumeration_comma_revision'];validate_comma_revision(result/spec['head_output_relative_to_deprel'],result)
+  old=json.loads((result/'auxiliary-validation.json').read_text());assert old['passed'];old['later_enumeration_HEAD_revision_preserves_auxiliary_targets']=True
+  (result/'auxiliary-validation.json').write_text(json.dumps(old,ensure_ascii=False,indent=2)+'\n');print(json.dumps(old,ensure_ascii=False,indent=2));return old
  report=json.loads((result/'auxiliary-rejudgment-summary.json').read_text())
  original={(x['source_sent_id'],x['token_id']):x for x in map(json.loads,(work/'targets-initial.jsonl').open())}
  plan={(x['source_sent_id'],x['token_id']):x for x in map(json.loads,(result/'auxiliary-rejudgment.jsonl').open())}

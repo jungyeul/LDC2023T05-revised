@@ -13,7 +13,7 @@
     "quotation_pairs_nonauxiliary_head": 1028,
     "quotative_markers_nonauxiliary_head": 1027,
     "terminal_punctuation_final_auxiliary_verified": 745,
-    "changed_heads": 12064,
+    "changed_heads": 13893,
     "changed_edges_with_punctuation_governor": 0,
     "auxiliary_convention_changed_tokens": 7572
   },
@@ -21,10 +21,11 @@
     "auxiliary_internal_edge": 4058,
     "auxiliary_external_edge": 3514,
     "terminal_punctuation_to_final_auxiliary": 745,
+    "enumeration_comma_following_conjunct": 1875,
     "quotation_predicate_under_marker": 1369,
     "quotation_marker_to_external_governor": 1372,
     "quotation_marks_to_final_predicate": 706,
-    "punctuation_scope_source_review": 242,
+    "punctuation_scope_source_review": 196,
     "content_head_bypasses_punctuation": 36,
     "joint_source_constituency_PB_dictionary_repair": 5,
     "source_graph_error_constituency_repair": 11,
@@ -116,20 +117,20 @@
       "qualification": "The guide also presents head-final analyses from earlier Korean studies."
     },
     {
-      "construction": "enumeration_comma",
-      "guide_example": "following_conjunct_head",
-      "current": "preceding_conjunct_head_in_user_confirmed_example",
-      "source_sent_id": "302005.fid.utf8-s00004",
-      "dependent": 4,
-      "current_head": 3,
-      "guide_example_head": 5
-    },
-    {
       "construction": "detached_quotative",
       "guide_default": "marker_dependent_of_quoted_predicate",
       "current": "external_governor_to_marker_to_quoted_predicate",
       "units": 1374,
       "unit": "licensed_quotation_chain"
+    }
+  ],
+  "agreements": [
+    {
+      "construction": "enumeration_comma",
+      "guide_rule": "following_conjunct_head",
+      "current_rule": "following_conjunct_head",
+      "verified_units": 1889,
+      "HEADs_revised": 1886
     }
   ],
   "scope_checks": {
@@ -1183,12 +1184,31 @@
           "id": 4,
           "form": ",",
           "original_head": 3,
-          "revised_head": 3,
+          "revised_head": 5,
           "guide_projection_head": 5
         }
       ],
       "evidence": {
-        "constituency": [],
+        "constituency": [
+          {
+            "source": "harmonised",
+            "domain": "NP-SBJ",
+            "span": [
+              1,
+              5
+            ],
+            "quotation_branch": ""
+          },
+          {
+            "source": "original_penn",
+            "domain": "NP-SBJ",
+            "span": [
+              1,
+              5
+            ],
+            "quotation_branch": ""
+          }
+        ],
         "dictionary": [
           {
             "lemma": "유임되다",
@@ -1208,7 +1228,9 @@
             ]
           }
         ],
-        "recorded_reasons": []
+        "recorded_reasons": [
+          "UD의 접속 구분 문장부호 원칙에 따라 쉼표를 뒤 접속항의 현재 핵에 연결한다. 마지막 접속항 대표 핵과 모든 내용어 간선은 보존한다."
+        ]
       },
       "original_argument_scopes": [
         {

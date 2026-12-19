@@ -1312,21 +1312,88 @@
     "revised_diagram": "assets/changes/terminal-scope-316004-fid-utf8-s00022-revised.svg"
   },
   {
-    "id": "comma-constituent-307010-fid-utf8-s00021",
-    "subtype": "comma-constituent",
-    "source_sent_id": "307010.fid.utf8-s00021",
-    "sent_id": "penn-test-s339",
-    "source_file": "307010.fid.conllu",
-    "split": "test",
-    "text": "대선 후보의 자격에 관한 문제는 대법원에서 다루게 되며, 2 차까지 상소할 수 있다.",
+    "id": "comma-enumeration-302005-fid-utf8-s00004",
+    "subtype": "comma-enumeration",
+    "source_sent_id": "302005.fid.utf8-s00004",
+    "sent_id": "penn-train-s224",
+    "source_file": "302005.fid.conllu",
+    "split": "train",
+    "text": "법무장관 및 재무, 공보장관은 유임됐다.",
     "changes": [
       {
-        "token_id": 9,
+        "token_id": 4,
         "form": ",",
-        "original_head": 7,
-        "original_governor": "다루게 (7)",
-        "revised_head": 8,
-        "revised_governor": "되며 (8)",
+        "original_head": 3,
+        "original_governor": "재무 (3)",
+        "revised_head": 5,
+        "revised_governor": "공보장관은 (5)",
+        "subtype": "comma-enumeration"
+      }
+    ],
+    "evidence": {
+      "constituency": [
+        {
+          "source": "harmonised",
+          "domain": "NP-SBJ",
+          "span": [
+            1,
+            5
+          ],
+          "quotation_branch": ""
+        },
+        {
+          "source": "original_penn",
+          "domain": "NP-SBJ",
+          "span": [
+            1,
+            5
+          ],
+          "quotation_branch": ""
+        }
+      ],
+      "dictionary": [
+        {
+          "lemma": "유임되다",
+          "statuses": [
+            "entry_with_frames"
+          ],
+          "candidate_count": 2,
+          "example_frame_candidates": [
+            {
+              "frame_id": "vv:유임되다:1.1.1.1",
+              "pattern": "X=N0-이 V"
+            },
+            {
+              "frame_id": "vv:유임되다:1.1.2.1",
+              "pattern": "X=N0-이 Y=N1-에|로 V"
+            }
+          ]
+        }
+      ],
+      "recorded_reasons": [
+        "UD의 접속 구분 문장부호 원칙에 따라 쉼표를 뒤 접속항의 현재 핵에 연결한다. 마지막 접속항 대표 핵과 모든 내용어 간선은 보존한다."
+      ]
+    },
+    "original_cycle": [],
+    "original_diagram": "assets/changes/comma-enumeration-302005-fid-utf8-s00004-original.svg",
+    "revised_diagram": "assets/changes/comma-enumeration-302005-fid-utf8-s00004-revised.svg"
+  },
+  {
+    "id": "comma-constituent-310007-fid-utf8-s00024",
+    "subtype": "comma-constituent",
+    "source_sent_id": "310007.fid.utf8-s00024",
+    "sent_id": "penn-train-s2561",
+    "source_file": "310007.fid.conllu",
+    "split": "train",
+    "text": "물론, 다음날 리오넬 조스팽 총리와의 회담에서 이 문제가 거론되긴 했지만 정상회담을 적극 홍보해 보려는 보좌팀의 지나친 의욕이 문제를 야기시켰다는 자성의 목소리도 나왔다.",
+    "changes": [
+      {
+        "token_id": 2,
+        "form": ",",
+        "original_head": 10,
+        "original_governor": "거론되긴 (10)",
+        "revised_head": 1,
+        "revised_governor": "물론 (1)",
         "subtype": "comma-constituent"
       }
     ],
@@ -1337,7 +1404,7 @@
           "domain": "S",
           "span": [
             1,
-            15
+            11
           ],
           "quotation_branch": ""
         },
@@ -1346,90 +1413,39 @@
           "domain": "S",
           "span": [
             1,
-            15
+            11
           ],
           "quotation_branch": ""
         }
       ],
       "dictionary": [
         {
-          "lemma": "관하다",
+          "lemma": "거론되다",
           "statuses": [
             "entry_with_frames"
           ],
           "candidate_count": 1,
           "example_frame_candidates": [
             {
-              "frame_id": "vv:관하다:1.1.1.1",
-              "pattern": "X=N0-이 Y=N1-에 V"
+              "frame_id": "vv:거론되다:1.1.1.1",
+              "pattern": "X=N0-이 Y=N1-로 V"
             }
           ]
         },
         {
-          "lemma": "다루다",
+          "lemma": "하다",
           "statuses": [
             "entry_with_frames"
           ],
-          "candidate_count": 4,
+          "candidate_count": 81,
           "example_frame_candidates": [
             {
-              "frame_id": "vv:다루다:1.1.1.1",
-              "pattern": "X=N0-이 Y=N1-을 V"
+              "frame_id": "va:하다:1.1.1.1",
+              "pattern": "A-기는|기야 Aaux"
             },
             {
-              "frame_id": "vv:다루다:1.2.1.1",
-              "pattern": "X=N0-이 Y=N1-을 V"
-            }
-          ]
-        },
-        {
-          "lemma": "되다",
-          "statuses": [
-            "entry_with_frames"
-          ],
-          "candidate_count": 50,
-          "example_frame_candidates": [
-            {
-              "frame_id": "va:되다:1.1.1.1",
-              "pattern": "Y=N1-에게|이 X=N0-이 A"
-            },
-            {
-              "frame_id": "va:되다:2.1.1.1",
-              "pattern": "X=N0-이 A"
-            }
-          ]
-        },
-        {
-          "lemma": "상소하다",
-          "statuses": [
-            "entry_with_frames"
-          ],
-          "candidate_count": 3,
-          "example_frame_candidates": [
-            {
-              "frame_id": "vv:상소하다:1.1.1.1",
-              "pattern": "X=N0-이 Z=N2-에 Y=N1-을 V"
-            },
-            {
-              "frame_id": "vv:상소하다:2.1.1.1",
-              "pattern": "X=N0-이 Z=N2-에게 Y=N1-을 V"
-            }
-          ]
-        },
-        {
-          "lemma": "있다",
-          "statuses": [
-            "entry_with_frames"
-          ],
-          "candidate_count": 27,
-          "example_frame_candidates": [
-            {
-              "frame_id": "va:있다:1.1.1.1",
-              "pattern": "X=N0-이 A"
-            },
-            {
-              "frame_id": "va:있다:1.10.1.1",
-              "pattern": "Y=N1-에|에게|이 X=N0-이 A"
+              "frame_id": "va:하다:1.1.2.1",
+              "pattern": "A-기도 Aaux"
             }
           ]
         }
@@ -1439,8 +1455,8 @@
       ]
     },
     "original_cycle": [],
-    "original_diagram": "assets/changes/comma-constituent-307010-fid-utf8-s00021-original.svg",
-    "revised_diagram": "assets/changes/comma-constituent-307010-fid-utf8-s00021-revised.svg"
+    "original_diagram": "assets/changes/comma-constituent-310007-fid-utf8-s00024-original.svg",
+    "revised_diagram": "assets/changes/comma-constituent-310007-fid-utf8-s00024-revised.svg"
   },
   {
     "id": "comma-clause-320008-fid-utf8-s00001",

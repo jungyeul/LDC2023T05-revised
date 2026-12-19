@@ -56,7 +56,7 @@ GROUPS = [
     ('quotative', '인용 표지와 내부 핵', '분리된 인용 표지가 외부 핵과 인용 내부 핵을 연결합니다. 절 인용, 명사 보어, 이름 수식의 범주는 각각 유지합니다.'),
     ('paired', '인용부호와 괄호', '짝 부호가 둘러싼 표현의 내부 핵과 부호의 지배 범위를 일치시킵니다.'),
     ('terminal', '종결 문장부호', '해당 문장 또는 인용 내부 문장의 끝을 표시하는 부호를 그 범위의 핵에 연결합니다.'),
-    ('comma', '쉼표의 구문 범위', '쉼표가 닫는 명사적 성분과 절 경계를 구별해 국소 지배소를 정합니다.'),
+    ('comma', '쉼표의 구문 범위', '열거 구분 쉼표는 뒤 접속항의 핵에 연결하고 부가절·동격·상술의 쉼표는 해당 범위를 보존합니다.'),
     ('year', '연도 생략 부호', '연도를 줄여 쓴 작은따옴표를 인용부호와 구별합니다.'),
     ('punctuation-head', '문장부호를 거친 연결', '어휘·기능 토큰이 문장부호를 HEAD로 삼은 경우, 원본 구구조가 지지하는 표현의 핵에 직접 연결합니다.'),
     ('argument', '논항의 지배소', '세종사전 문형 후보, Penn 원본·통합 구구조와 기존 PropBank를 대조해 논항의 지배 범위를 판정합니다.'),
@@ -75,7 +75,8 @@ TYPES = [
     ('paired-scope', 'paired', '명사 인용·부분 인용·괄호의 범위', '부호가 둘러싼 표현과 원본·통합 구구조의 범위를 대조해 그 내부 핵을 선택합니다.', '302001.fid.utf8-s00023'),
     ('terminal-auxiliary', 'terminal', '마지막 유한 보조용언과 종결부호', '보조용언 사슬로 끝나는 절의 종결부호를 마지막 유한 보조용언에 연결합니다.', '303002.fid.utf8-s00031'),
     ('terminal-scope', 'terminal', '문장 전체와 인용 내부의 문장 경계', '내부 수식절, 문장 전체, 인용 안 독립 문장의 범위를 구별해 종결부호의 지배소를 정합니다.', '316004.fid.utf8-s00022'),
-    ('comma-constituent', 'comma', '닫히는 명사적 성분의 쉼표', '쉼표가 닫는 명사구·열거 성분의 국소 범위를 유지하며 해당 성분의 핵에 연결합니다.', None),
+    ('comma-enumeration', 'comma', '열거를 구분하는 쉼표', 'UD 구분 문장부호 원칙에 따라 뒤 접속항의 현재 핵에 연결합니다. 마지막 접속항 대표 핵과 모든 내용어 간선은 유지합니다.', '302005.fid.utf8-s00004'),
+    ('comma-constituent', 'comma', '닫히는 명사적 성분의 쉼표', '열거가 아닌 명사구·상술 표현의 국소 범위를 유지하며 해당 성분의 핵에 연결합니다.', None),
     ('comma-clause', 'comma', '절 경계의 쉼표', '쉼표가 앞절을 닫는 경우 그 절의 핵에 연결합니다. 상위 보고 술어와 앞절 술어를 구별합니다.', '307007.fid.utf8-s00028'),
     ('year-apostrophe', 'year', '연도 앞 작은따옴표', '연도 생략을 나타내는 두 작은따옴표를 인용 쌍으로 묶지 않고 각 연도에 연결합니다.', '307004.fid.utf8-s00039'),
     ('punctuation-bypass', 'punctuation-head', '부호 대신 표현의 핵에 연결', '닫는 부호나 구분 기호를 지배소로 삼은 토큰을 그 부호가 속한 표현의 실제 핵에 연결합니다.', '302001.fid.utf8-s00025'),
@@ -88,6 +89,7 @@ TYPE_BY_ID = {t[0]: t for t in TYPES}
 
 def classify(edit):
     b = edit['basis']; rule = b['rule']
+    if rule == 'enumeration_comma_following_conjunct': return 'comma-enumeration'
     if rule == 'auxiliary_internal_edge': return 'aux-internal'
     if rule == 'auxiliary_external_edge': return 'aux-external'
     if rule in {'quotation_predicate_under_marker', 'quotation_marker_to_external_governor'}:
@@ -331,7 +333,7 @@ def main(result, out):
     if (out/'reports/auxiliary-policy-adoption.json').exists():
         proposal_section='<section><h2>보조용언 ccomp 확장과 적용</h2><p>사용자가 채택한 기능핵 서술 보충부 기준을 2,774건에 적용했습니다. 모든 HEAD와 원래 11열을 보존했으며 인용 내부 1,374건은 별도 미정입니다.</p><p><a href="auxiliary-policy-proposals.html">적용 기준과 구성별 근거</a> · <a href="AUXILIARY_POLICY_PROPOSALS.md">GitHub 문서</a></p></section>'
     new_guide_section = '<section><h2>새로운 UD 가이드라인</h2><p>앞으로 새로 정의하거나 기존 한국어 UD 지침에서 구분하지 못해 제시하는 내용을 모으는 문서입니다. 채택한 HEAD 기준, 현재 DEPREL 판정, 미적용 제안과 미정 항목을 구별합니다.</p><p><a href="new-ud-guidelines.html">가이드라인과 현재 미부착 항목</a> · <a href="NEW_UD_GUIDELINES.md">GitHub 문서</a></p></section>' if (out/'reports/new-ud-guidelines.json').exists() else ''
-    page(out,'index.html','Penn Korean HEAD 변경',lead+intro+counting+overview_table+proposal_section+new_guide_section+'<section><h2>공개 UD 지침과 현재 HEAD 기준</h2><p>보조용언·대등접속·인용 표지의 핵 방향, 열거 쉼표의 범위에서 나타나는 차이를 실제 Penn 예문과 논거로 설명합니다. 지침의 기본 정의와의 차이, 수록 예문과의 차이, 일치하는 기준을 구별합니다.</p><p><a href="guideline-comparison.html">공개 UD 지침과의 비교 웹 문서</a> · <a href="GUIDELINE_COMPARISON.md">비교 GitHub 문서</a></p></section><section><h2>펜 한국어 관계표지 부착</h2><p>확정 HEAD를 유지하면서 세종사전·수정 PropBank·원본 및 통합 구구조로 관계표지를 검토했습니다. 부착 가능한 제안과 문맥 검토, 표기 원칙이 필요한 간선을 구별합니다.</p><p><a href="deprel-assessment.html">관계표지 분류와 실제 예문</a> · <a href="DEPREL_ASSESSMENT.md">GitHub 문서</a> · <a href="deprel-reassessment.html">초기 재판정 결과</a> · <a href="auxiliary-rejudgment.html">보조용언 최신 재판정</a></p></section><p class="button-row"><a class="button" href="changes.html">유형별 설명과 실제 예문</a><a href="HEAD_CHANGES.md">GitHub Markdown 문서</a></p><section><h2>자료의 범위</h2><p>112개 원래 파일을 유지합니다. 통합 Penn에 대응하는 4,990문장과 추가 보존 20문장을 구분하며, 분할은 문장 헤더에 기록합니다.</p><h2>검증</h2><p>모든 변경 토큰을 실제 7열·11열과 대조하고, 원본 주석 보존·단일 루트·순환 부재·문장부호 범위를 확인했습니다.</p><p><a href="reports/head-change-summary.json">유형별 집계 JSON</a> · <a href="reports/validation.json">전체 검증 JSON</a> · <a href="INPUTS.md">입력·출력 형식과 재현</a></p></section>')
+    page(out,'index.html','Penn Korean HEAD 변경',lead+intro+counting+overview_table+proposal_section+new_guide_section+'<section><h2>공개 UD 지침과 현재 HEAD 기준</h2><p>보조용언·대등접속·인용 표지의 핵 방향 차이와 열거 쉼표의 UD 기준 일치를 실제 Penn 예문과 논거로 설명합니다. 지침의 기본 정의와의 차이, 수록 예문과의 차이, 일치하는 기준을 구별합니다.</p><p><a href="guideline-comparison.html">공개 UD 지침과의 비교 웹 문서</a> · <a href="GUIDELINE_COMPARISON.md">비교 GitHub 문서</a></p></section><section><h2>펜 한국어 관계표지 부착</h2><p>확정 HEAD를 유지하면서 세종사전·수정 PropBank·원본 및 통합 구구조로 관계표지를 검토했습니다. 부착 가능한 제안과 문맥 검토, 표기 원칙이 필요한 간선을 구별합니다.</p><p><a href="deprel-assessment.html">관계표지 분류와 실제 예문</a> · <a href="DEPREL_ASSESSMENT.md">GitHub 문서</a> · <a href="deprel-reassessment.html">초기 재판정 결과</a> · <a href="auxiliary-rejudgment.html">보조용언 최신 재판정</a></p></section><p class="button-row"><a class="button" href="changes.html">유형별 설명과 실제 예문</a><a href="HEAD_CHANGES.md">GitHub Markdown 문서</a></p><section><h2>자료의 범위</h2><p>112개 원래 파일을 유지합니다. 통합 Penn에 대응하는 4,990문장과 추가 보존 20문장을 구분하며, 분할은 문장 헤더에 기록합니다.</p><h2>검증</h2><p>모든 변경 토큰을 실제 7열·11열과 대조하고, 원본 주석 보존·단일 루트·순환 부재·문장부호 범위를 확인했습니다.</p><p><a href="reports/head-change-summary.json">유형별 집계 JSON</a> · <a href="reports/validation.json">전체 검증 JSON</a> · <a href="INPUTS.md">입력·출력 형식과 재현</a></p></section>')
     html_doc='<div class="hero"><h1>HEAD 변경 유형과 실제 예문</h1><p>표와 그림은 최종 자료에서 실제 HEAD가 바뀐 토큰을 보여줍니다.</p></div>'+counting+overview_table
     html_doc+='<p class="reading">화살표는 <strong>핵 → 의존소</strong>입니다. 그림은 변경 간선과 필요한 토큰을 발췌합니다. ⋯은 생략한 토큰 구간이며 정수 번호는 원본 그대로입니다. 사전 문형은 가능한 후보로 제시하며 특정 어의의 확정과 구별합니다.</p>'
     md_doc=['# Penn Korean HEAD 변경 유형과 실제 예문','',f'원래 HEAD와 최종 수정 HEAD가 다른 **{len(actual):,}개 토큰**을 **{len(groups)}개 유형·{len(TYPES)}개 세부 유형**으로 구분합니다.','', '7열과 11열이 다른 토큰만 세고, 각 토큰은 최종 근거에 따라 한 번만 분류합니다. 문장 수는 유형 간에 겹칠 수 있습니다.','',*rows_md,'','화살표는 **핵 → 의존소**입니다. 그림은 변경 간선과 필요한 토큰을 발췌하며, 정수는 원본 토큰 번호입니다. 사전 문형 후보와 특정 어의의 확정은 구별합니다.','']
@@ -371,6 +373,9 @@ def main(result, out):
     if (out/'reports/new-ud-guidelines.json').exists():
         where=readme.index('## 재현')
         readme[where:where]=['## 새로운 UD 가이드라인','', '앞으로 새로 정의하거나 기존 「다시 쓰는 한국어 UD 주석 지침」에서 구분하지 못해 새로 제시하는 내용은 [새로운 UD 가이드라인](NEW_UD_GUIDELINES.md)에 누적합니다. [웹 문서](new-ud-guidelines.html)는 채택 기준과 미적용 제안, 현재 12열 미부착 5,147건을 구별해 보여 줍니다.','']
+    if (out/'reports/enumeration-commas.json').exists():
+        where=readme.index('## 재현')
+        readme[where:where]=['열거 쉼표 1,889건을 확인해 1,886건을 뒤 접속항 핵으로 수정했고, 이미 맞는 3건과 비열거 353건은 보존했습니다. 마지막 접속항 대표 핵과 모든 내용어 HEAD·DEPREL은 유지합니다. 이번 수정 건수와 원래 HEAD 대비 최종 차이 13,893건은 구별합니다. [집계와 적용 검증](reports/enumeration-commas.json)','']
     (out/'README.md').write_text(markdown_document_links('\n'.join(readme)))
     if (out/'INPUTS.md').exists():
         inputs=out/'INPUTS.md'

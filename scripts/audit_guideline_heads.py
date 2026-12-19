@@ -55,7 +55,7 @@ def comparison_examples(sentences, evidence, by_sentence, db):
         ('nominal-content', '317006.fid.utf8-s00029', [18, 20], {18: 21, 20: 18}, {18: 20, 20: 21}),
         ('nominal-complement', '307000.fid.utf8-s00013', [27, 29], {27: 30, 29: 27}, {27: 29, 29: 30}),
         ('name-modifier', '303006.fid.utf8-s00030', [17, 19], {17: 21, 19: 17}, {17: 19, 19: 21}),
-        ('enumeration-comma', '302005.fid.utf8-s00004', [4], {4: 5}, {4: 3}),
+        ('enumeration-comma', '302005.fid.utf8-s00004', [4], {4: 5}, {4: 5}),
     ]
     result = []
     for case_id, sid, focus, projection, expected in specs:
@@ -223,12 +223,8 @@ def main(result, guide, out):
              'units': counts['conjunction_groups_with_final_conjunct_head'],
              'unit': 'recorded_coordination_group',
              'qualification': 'The guide also presents head-final analyses from earlier Korean studies.'},
-            {'construction': 'enumeration_comma',
-             'guide_example': 'following_conjunct_head',
-             'current': 'preceding_conjunct_head_in_user_confirmed_example',
-             'source_sent_id': '302005.fid.utf8-s00004', 'dependent': 4,
-             'current_head': 3, 'guide_example_head': 5},
             {'construction': 'detached_quotative', 'guide_default': 'marker_dependent_of_quoted_predicate', 'current': 'external_governor_to_marker_to_quoted_predicate', 'units': counts['quotative_marker_head_chains'], 'unit': 'licensed_quotation_chain'}],
+        'agreements': [{'construction':'enumeration_comma','guide_rule':'following_conjunct_head','current_rule':'following_conjunct_head','verified_units':1889,'HEADs_revised':1886}],
         'scope_checks': {
             'clausal_quotes_same_internal_predicate': 'passed',
             'external_governor_to_marker_to_quoted_predicate': 'passed',

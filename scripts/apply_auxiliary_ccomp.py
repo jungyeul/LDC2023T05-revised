@@ -25,6 +25,11 @@ def sha(path):
 
 
 def validate(result, work):
+    if (result / 'enumeration-comma-revision-summary.json').exists():
+        from apply_enumeration_commas import validate as validate_comma_revision
+        spec=json.loads((result/'summary.json').read_text())['enumeration_comma_revision'];validate_comma_revision(result/spec['head_output_relative_to_deprel'],result)
+        old=json.loads((result/'auxiliary-policy-adoption-validation.json').read_text());assert old['passed'];old['later_enumeration_HEAD_revision_preserves_adopted_targets']=True
+        write_json(result/'auxiliary-policy-adoption-validation.json',old);return old
     report = json.loads((result / "auxiliary-policy-adoption-summary.json").read_text())
     adopted = {key(e): e for e in map(json.loads, (result / "auxiliary-policy-adoption.jsonl").open())}
     before = {key(e): e for e in map(json.loads, (work / "target-before.jsonl").open())}

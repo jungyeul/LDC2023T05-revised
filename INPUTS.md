@@ -243,3 +243,41 @@ python3 scripts/build_site.py --result output/penn-dependency-heads
 ```
 
 적용 결과는 `auxiliary-policy-adoption.jsonl`, 집계는 `auxiliary-policy-adoption-summary.json`, 보존 검사는 `auxiliary-policy-adoption-validation.json`입니다. `output/penn-auxiliary-ccomp-application/applied.csv`에서 전체 적용 목록을 확인할 수 있습니다. 같은 용례 2,774건의 적용 상태·정의·근거는 사전 사본에도 연결합니다. 원래 사전과 기존 의미역은 변경하지 않습니다.
+
+
+## 열거 쉼표의 뒤 접속항 HEAD
+
+이 단계는 앞선 HEAD·DEPREL 및 ccomp 적용 뒤에 실행합니다. 마지막 접속항 대표 핵과 모든 내용어 간선·형태·품사·DEPREL은 유지하고, 열거 구분 쉼표의 11열만 뒤 접속항 핵으로 바꿉니다. `head_changes` 헤더는 원래 HEAD와의 실제 차이 수로 갱신합니다.
+
+```sh
+python3 scripts/revise_enumeration_commas.py \
+  --result output/penn-dependency-heads --work output/penn-enumeration-commas
+python3 scripts/apply_enumeration_commas.py \
+  --heads output/penn-dependency-heads --deprel output/penn-dependency-deprel \
+  --work output/penn-enumeration-commas
+python3 scripts/link_deprel_dictionary.py \
+  --source output/penn-dependency-heads/sejong-valency-with-penn-dependency-examples.sqlite \
+  --result output/penn-dependency-deprel
+python3 scripts/apply_enumeration_commas.py \
+  --heads output/penn-dependency-heads --deprel output/penn-dependency-deprel --validate
+python3 scripts/audit_punctuation_heads.py --result output/penn-dependency-heads
+python3 scripts/audit_guideline_heads.py \
+  --result output/penn-dependency-heads --guide "$K_UD_GUIDE_HTML"
+python3 scripts/build_enumeration_comma_report.py \
+  --heads output/penn-dependency-heads --work output/penn-enumeration-commas
+python3 scripts/build_deprel_assessment.py --result output/penn-dependency-deprel
+python3 scripts/build_auxiliary_rejudgment.py --result output/penn-dependency-deprel
+python3 scripts/build_auxiliary_adoption.py \
+  --result output/penn-dependency-deprel --work output/penn-auxiliary-ccomp-application
+python3 scripts/build_new_ud_guidelines.py \
+  --result output/penn-dependency-deprel \
+  --proposals output/penn-auxiliary-policy-proposals/proposals.jsonl \
+  --out output/penn-new-ud-guidelines
+python3 scripts/build_site.py --result output/penn-dependency-heads
+```
+
+전수 점검은 `comma-audit.jsonl`, 접속 범위와 사전 근거는 `enumeration-plan.jsonl`에 기록합니다. `resources/enumeration-comma-source-reviews.json`에는 기존 접속 목록 밖의 521개 원본 검토를 문장 ID·토큰·범위·HEAD 보호 조건으로 보존합니다. 전체 문장 목록은 Git에 포함하지 않습니다.
+
+적용 원장은 두 자료 폴더의 `enumeration-comma-revision.jsonl`입니다. `enumeration-all.csv`는 열거 1,889건, `HEAD-changes.csv`는 실제 수정 1,886건입니다. 이미 맞는 3건과 비열거 353건은 보존합니다. 원래 SYM으로 표기되었지만 이미 뒤 핵에 연결된 당, 정기관들이의 쉼표도 품사·HEAD를 그대로 두고 확인한 집합에 포함합니다.
+
+검증은 수정 HEAD를 되돌렸을 때 이전 두 코퍼스 파일과 전체 판정 기록이 정확히 복원되는지 확인하고, 현재 그래프·두 자료의 동일성·모든 DEPREL 보존을 별도로 확인합니다. 이전 단계의 동결 HEAD 검증은 그 단계의 증거로 보존하며 이후 검증 호출은 이 허가된 수정의 보존 증명과 결합합니다. 사전 사본의 `enumeration_punctuation_examples`에 같은 용례를 추가하고 원래 사전 항목·예문·PropBank는 유지합니다.

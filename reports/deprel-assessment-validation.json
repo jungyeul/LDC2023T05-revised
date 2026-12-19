@@ -71,5 +71,28 @@
     "existing_PropBank_roles_preserved": true,
     "adopted_definition": "어휘 술어 또는 기능핵이 취하는 서술 보충부의 핵을 해당 상위 핵에 ccomp로 연결한다.",
     "standard_UD_definition_extension": true
+  },
+  "enumeration_comma_revision": {
+    "passed": true,
+    "enumeration_commas": 1889,
+    "HEAD_changes": 1886,
+    "already_correct": 3,
+    "other_commas_preserved": 353,
+    "all_noncomma_HEADs_preserved": true,
+    "all_non_enumeration_comma_HEADs_preserved": true,
+    "final_conjunct_HEAD_paths_preserved": true,
+    "all_DEPREL_values_preserved": true,
+    "original_ten_columns_and_sentence_metadata_preserved_except_HEAD_change_count": true,
+    "both_annotation_layers_aligned": true,
+    "source_constituency_and_PropBank_preserved": true,
+    "dictionary_examples_linked": 1889,
+    "current_unassigned": 5147,
+    "counts": {
+      "files": 112,
+      "sentences": 5010,
+      "tokens": 132041,
+      "changed_heads_from_original": 13893
+    },
+    "proof": "Previous full source/dictionary audits plus exact reconstruction of both pre-revision corpora and all pre-revision decision records; current graph and layer checks."
   }
 }
