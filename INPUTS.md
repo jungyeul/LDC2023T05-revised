@@ -89,6 +89,9 @@ python3 scripts/assess_deprels.py \
   --harmonised "$PENN_HARMONISED" --propbank "$PENN_PROPBANK" \
   --dictionary "$SEJONG_DICTIONARY" --guide "$K_UD_GUIDE_HTML" \
   --out output/penn-dependency-deprel
+python3 scripts/rejudge_recipient_deprels.py \
+  --source output/penn-dependency-heads --result output/penn-dependency-deprel \
+  --dictionary "$SEJONG_DICTIONARY" --propbank "$PENN_PROPBANK"
 python3 scripts/validate_deprel_assessment.py \
   --source output/penn-dependency-heads --out output/penn-dependency-deprel
 python3 scripts/link_deprel_dictionary.py \
@@ -112,3 +115,9 @@ python3 scripts/build_deprel_assessment.py --result output/penn-dependency-depre
 - `dictionary-validation.json`: 기존 사전 표·용례 보존과 추가 용례의 검사.
 
 전체 코퍼스와 사전 사본은 Git에 포함하지 않습니다. [관계표지 웹 문서](https://jungyeul.github.io/LDC2023T05-revised/deprel-assessment.html)와 [GitHub 문서](https://github.com/jungyeul/LDC2023T05-revised/blob/main/DEPREL_ASSESSMENT.md)는 집계·대표 예문·정확한 재현 조건을 제공합니다. 공개 저장소에 보존한 검증 보고서에서 웹 문서만 다시 만들 때는 `python3 scripts/build_deprel_assessment.py`를 실행합니다.
+
+## 수신자·사격 216건 재판정
+
+`resources/recipient-deprel-adjudications.json`에는 기존 `recipient_review` 216건의 문장·토큰·현재 HEAD 보호 조건, 판정, 후보 문형과 원본 근거를 기록했습니다. 위 재현 순서에서 `assess_deprels.py` 다음에 `rejudge_recipient_deprels.py`를 실행합니다. 최초 판정을 다시 생성해도 동일한 216건에만 적용됩니다. 그 외 토큰 판정은 바이트 단위로 보존하며 기존 11열·HEAD·PropBank 주석은 변경하지 않습니다.
+
+출력에는 `recipient-rejudgment.jsonl`, `recipient-rejudgment.csv`, `recipient-rejudgment-summary.json`이 추가됩니다. 원본의 국소 트리·다른 논항과 기존 의미역, 사전 조회 상태와 실제 후보 문형을 포함합니다. 명사형 술어는 원본의 술어 용법을 확인하고 관련 용언 항목을 조회하며, 사전 부재와 항목은 있으나 해당 문형이 미기재인 경우를 구별합니다. 적용된 213건과 실제로 남은 3건의 예문은 [관계표지 문서](https://jungyeul.github.io/LDC2023T05-revised/deprel-assessment.html#recipient-rejudgment)에 있습니다. 전체 원문 자료는 Git에 포함하지 않습니다.

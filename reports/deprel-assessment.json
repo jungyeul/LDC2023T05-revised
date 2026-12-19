@@ -2,29 +2,29 @@
   "status": "evidence_based_assessment_not_independent_gold",
   "scope": "Penn Korean only; existing final HEAD has priority; public UD guide unchanged.",
   "counts": {
-    "supported": 108060,
     "tokens": 132041,
-    "context_review": 17820,
-    "sentences": 5010,
+    "supported": 108273,
+    "context_review": 17607,
     "policy_review": 6161,
+    "sentences": 5010,
     "files": 112
   },
   "sentence_status": {
-    "has_review": 4818,
-    "fully_supported": 192
+    "has_review": 4815,
+    "fully_supported": 195
   },
   "supported_labels": {
     "nmod": 5429,
     "compound": 11138,
     "nsubj": 11599,
-    "obl": 15770,
+    "obl": 15773,
     "obj": 9293,
     "ccomp": 3166,
     "nummod": 7248,
     "root": 5010,
     "punct": 13785,
     "acl": 5998,
-    "iobj": 21,
+    "iobj": 153,
     "acl:relcl": 2965,
     "advcl": 3502,
     "det": 2264,
@@ -33,13 +33,16 @@
     "amod": 1001,
     "cc": 334,
     "csubj": 69,
+    "obl:arg": 71,
     "appos": 170,
     "case": 377,
+    "orphan": 3,
+    "obl:agent": 4,
     "vocative": 1
   },
   "supported_vs_original": {
-    "label_retained": 88160,
-    "label_changed": 19900
+    "label_retained": 88163,
+    "label_changed": 20110
   },
   "original_labels": {
     "nmod": 5501,
@@ -146,7 +149,7 @@
       "label": null,
       "group": "수신자·도착점·경험자",
       "reason": "에게/한테의 격만으로 obj·iobj·obl을 구별하지 않는다. 실제 수령·전달 관계와 다른 목적어 실현을 확인해야 한다.",
-      "tokens": 216
+      "tokens": 0
     },
     {
       "id": "clausal_complement",
@@ -371,6 +374,54 @@
       "group": "범위·기능 재검토",
       "reason": "현재 HEAD를 유지하면서 원본·현행 구성 범위와 어휘 기능을 추가 대조해야 한다.",
       "tokens": 3250
+    },
+    {
+      "id": "recipient_rechecked",
+      "status": "supported",
+      "label": "iobj",
+      "group": "수신자 재판정",
+      "reason": "사전 수여·소통 문형을 먼저 조회한 뒤 원본의 수신자와 별도 대상·내용 논항을 확인했다. 사전 미기재 확장·관계 선행사·공유 논항은 개별 근거에 구별해 기록한다.",
+      "tokens": 132
+    },
+    {
+      "id": "recipient_selected_oblique",
+      "status": "supported",
+      "label": "obl:arg",
+      "group": "선택된 사격 논항 재판정",
+      "reason": "출처·목표·경험자·경쟁 상대·피해 대상·피사동자 또는 별도 목적어가 없는 청자를 선택된 사격 논항으로 구별한다. 의미역 번호나 에게만으로 판정하지 않는다.",
+      "tokens": 71
+    },
+    {
+      "id": "recipient_passive_agent",
+      "status": "supported",
+      "label": "obl:agent",
+      "group": "피동 행위자 재판정",
+      "reason": "파생 피동 형태와 사전 문형, 원본 및 기존 의미역이 피동 사건의 사격 행위자를 지지한다.",
+      "tokens": 4
+    },
+    {
+      "id": "recipient_base_oblique",
+      "status": "supported",
+      "label": "obl",
+      "group": "복합 술어 범위의 사격 성분",
+      "reason": "현재 계사·본용언 HEAD를 유지하면서 사격 성분이라는 관계를 확인했다. 어휘 술어의 직접 선택이나 iobj를 강제하지 않고 기본 obl을 제안한다.",
+      "tokens": 3
+    },
+    {
+      "id": "recipient_ellipsis",
+      "status": "supported",
+      "label": "orphan",
+      "group": "생략 잔여 성분 재판정",
+      "reason": "원본의 빈 술어가 제거되어 현재 명사 HEAD와 함께 남은 성분이다. 생략된 술어를 추가하지 않고 실제 간선에 orphan을 부착한다.",
+      "tokens": 3
+    },
+    {
+      "id": "recipient_remaining",
+      "status": "context_review",
+      "label": null,
+      "group": "재판정 후 남은 범위·역할 충돌",
+      "reason": "사전·원본·기존 의미역의 실질적 충돌 또는 동결 HEAD의 간선 범위 때문에 하나의 표지를 확정할 수 없다. 개별 예문과 후보를 기록한다.",
+      "tokens": 3
     }
   ],
   "guide_inventory": [
@@ -1025,5 +1076,20 @@
   "unknown_label": "_",
   "extended_dependency_DEPS": "preserved_as_original_not_relabelled",
   "subtype_policy": "Only supported subtypes are assigned. Base labels do not imply subtype distinctions are resolved. Passive subjects use nsubj per the guide Korean application.",
-  "dictionary_sense_policy": "Frame candidates and structural role agreement are distinct from a uniquely resolved dictionary sense."
+  "dictionary_sense_policy": "Frame candidates and structural role agreement are distinct from a uniquely resolved dictionary sense.",
+  "recipient_rejudgment": {
+    "targets": 216,
+    "supported": 213,
+    "remaining": 3,
+    "labels": {
+      "iobj": 132,
+      "obl:arg": 71,
+      "orphan": 3,
+      "_": 3,
+      "obl:agent": 4,
+      "obl": 3
+    },
+    "HEAD_unchanged": true,
+    "non_target_decisions_unchanged": true
+  }
 }

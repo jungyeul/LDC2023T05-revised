@@ -8,12 +8,46 @@ GUIDE='https://jungyeul.github.io/k-ud-deprel/'
 STATUS={'supported':'근거 일치로 부착 가능한 제안','context_review':'문맥·구조 검토 필요','policy_review':'현재 핵 방향에 맞는 표기 원칙 필요'}
 REFS={'auxiliary_functional_head':['aux','xcomp','ccomp'],'quotation_functional_head':['mark','ccomp'],
  'nominal_subject':['nsubj'],'clausal_subject':['csubj'],'nominal_object':['obj'],'oblique':['obl','obl:arg'],
- 'recipient':['iobj'],'recipient_review':['obj','iobj','obl'],'clausal_complement':['ccomp'],
+ 'recipient':['iobj'],'recipient_review':['obj','iobj','obl'],
+ 'recipient_rechecked':['iobj'],'recipient_selected_oblique':['obl:arg'],'recipient_passive_agent':['obl:agent'],
+ 'recipient_base_oblique':['obl'],'recipient_ellipsis':['orphan'],'recipient_remaining':['nsubj','obl:arg','obl:agent','conj','orphan'],'clausal_complement':['ccomp'],
  'control_review':['ccomp','xcomp'],'nominal_predicative_complement':['xcomp','obl'],
  'light_verb_review':['compound:lvc','obj','obl'],
  'nominal_structure_review':['compound','nmod','flat','appos'],'flat_head_policy':['flat'],
  'fixed_expression_review':['fixed','nmod','compound'],'function_word_review':['case','cop','mark','goeswith'],
  'ellipsis_review':['orphan','parataxis','appos'],'scope_review':['dep']}
+
+def recipient_section(report):
+ title='수신자·사격 후보 216건의 재판정'
+ intro=f"기존 iobj/obl 검토 216건을 다시 대조하여 {report['supported']}건에 표지를 제안하고 {report['remaining']}건을 미확정으로 남겼습니다. 이 수는 코퍼스 전체의 검토 수가 아니라 해당 후보 집합의 재판정 결과입니다. 모든 현재 HEAD와 기존 11열·PropBank 주석을 보존했습니다."
+ body='<section id="recipient-rejudgment"><h2>'+title+'</h2><p>'+intro+'</p>'
+ lines=['## '+title,'',intro,'','| 제안 표지 | 건수 |','| --- | ---: |']
+ body+='<div class="table-scroll"><table><thead><tr><th>제안 표지</th><th>건수</th></tr></thead><tbody>'
+ for label in ['iobj','obl:arg','obl:agent','obl','orphan','_']:
+  n=report['labels'].get(label,0);body+='<tr><th><code>'+label+'</code></th><td>'+str(n)+'</td></tr>';lines.append('| `'+label+'` | '+str(n)+' |')
+ body+='</tbody></table></div>'
+ policy='사전의 논항이라는 사실만으로 iobj가 되지 않습니다. 현재 한국어 지침의 수신자와 별도 목적어·내용절 조건을 따르며, 출처·목표·경험자·경쟁 상대 등은 obl:arg로 구별했습니다. 관계절 선행사와 원본에서 확인한 공유 대상은 표면의 내용 논항으로 인정했습니다. 피동의 주어가 된 대상을 능동 목적어로 세지 않았으며, 별도 내용 목적어가 없는 청자는 선택된 사격 논항으로 기록했습니다. 이 정책은 의미역의 존재와 핵심 목적어 지위를 구별합니다.'
+ body+='<p>'+policy+'</p>';lines+=['',policy,'']
+ body+='<h3>해결된 대표 사례</h3>';lines+=['### 해결된 대표 사례','']
+ for x in report['representatives']:
+  if x['recipient_rejudgment']['case_index'] not in {2,39,45,18,179}:continue
+  arrow=f"{x['head_form']} ({x['head']}) → {x['form']} ({x['token_id']})"
+  body+='<article class="example"><p><strong>'+ui.esc(arrow)+'</strong> · <code>'+x['proposed_deprel']+'</code></p><p>'+ui.esc(x['reason'])+'</p><p class="meta">'+x['source_sent_id']+'</p></article>'
+  lines += ['**'+arrow+'** · `'+x['proposed_deprel']+'`','',x['reason'],'','`'+x['source_sent_id']+'`','']
+ body+='<h3>실제로 남은 세 사례</h3>';lines+=['### 실제로 남은 세 사례','']
+ for x in report['remaining_cases']:
+  arrow=f"{x['head_form']} ({x['head']}) → {x['form']} ({x['token_id']})"
+  body+='<article class="example"><p class="sentence">'+ui.esc(x['text'])+'</p><p class="meta">'+x['source_sent_id']+'</p><p><strong>'+ui.esc(arrow)+'</strong> · 후보 '+', '.join('<code>'+v+'</code>' for v in x['candidates'])+'</p><p>'+ui.esc(x['reason'])+'</p>'
+  lines += [x['text'],'','`'+x['source_sent_id']+'`','','**'+arrow+'** · 후보 '+', '.join('`'+v+'`' for v in x['candidates']),'',x['reason'],'']
+  for f in x['recipient_rejudgment']['construction_frames']:
+   text=f['frame_id']+' · '+f['pattern'];body+='<p>'+ui.esc(text)+'</p>';lines += ['- '+text]
+  for p in x['recipient_rejudgment']['existing_propbank_role_definitions']:
+   text='기존 PropBank '+p['roleset']+' '+p['role']+' · '+(', '.join(p['published_role_descriptions']) or '역할 정의 미기재');body+='<p>'+ui.esc(text)+'</p>';lines += ['- '+text]
+  body+='</article>';lines+=['']
+ note='사전과 역할명의 불일치는 원문을 고쳐 숨기지 않았습니다. 지불하다·발송되다의 논항 변수 불일치, 안기다·보이다·알리다의 기저 동사 역할명과 파생 술어의 차이를 개별 근거에 남겼습니다. 공수하다 및 회람시키다/회람하다는 사전 부재를 확인한 후 원본·문맥으로 예측했다고 표시했습니다. 추가 PropBank 주석은 0건입니다.'
+ body+='<p>'+note+'</p><p><a href="reports/recipient-rejudgment.json">재판정 집계와 예문 근거</a></p></section>'
+ lines += [note,'','[재판정 집계와 예문 근거](reports/recipient-rejudgment.json)','']
+ return body,lines
 
 def build(result,out):
  reports=out/'reports';reports.mkdir(exist_ok=True)
@@ -32,6 +66,9 @@ def build(result,out):
    e=json.loads(l)
    if e['source_sent_id']=='302002.fid.utf8-s00014' and e['token_id'] in [1,9,10,12,13,14,15]:
     highlights.append({k:e[k] for k in ['source_sent_id','sent_id','token_id','form','head','head_form','original_deprel','proposed_deprel','status','rule']})
+ rejudgment_path=(result/'recipient-rejudgment-summary.json') if result is not None else (reports/'recipient-rejudgment.json')
+ rejudgment=json.loads(rejudgment_path.read_text()) if rejudgment_path.exists() else None
+ if rejudgment is not None:write_rejudgment=reports/'recipient-rejudgment.json';write_rejudgment.write_text(json.dumps(rejudgment,ensure_ascii=False,indent=2)+'\n')
  assert validation['passed']
  counts=summary['counts'];rules=[r for r in summary['rules'] if r['tokens']]
  relations={r['label']:r for r in summary['guide_inventory']}
@@ -63,7 +100,7 @@ def build(result,out):
   '사전에서 술어 원형·가능한 항목·문형·논항을 먼저 조회합니다. 어의 후보가 여러 개여도 구문 기능이 같으면 기본 관계표지를 제안할 수 있습니다. 어의의 유일한 확정과 관계표지의 부착 가능성을 구별합니다.',
   '현행 NP-SBJ와 S-SBJ를 구별하여 nsubj와 csubj를 제안합니다. 명사화된 어절의 NOUN 표시만으로 주어절을 명사구 주어로 바꾸지 않습니다. 은/는이나 PropBank A0만으로 주어를 정하지 않습니다.',
   'NP-OBJ는 명사구 목적어로, S-OBJ·S-COMP는 절의 내부 구조와 통제 조건을 따져 판정합니다. 독립 서술이나 자체 주어가 확인되는 선택된 절에는 ccomp를 제안하고, 내포 주어의 필수 통제가 불명확하면 ccomp/xcomp 검토 대상으로 남깁니다.',
-  '명사구의 선택된 사격 논항과 부가어에는 기본 obl을 사용할 수 있습니다. 수신자는 격조사만으로 iobj로 정하지 않습니다. 수여·소통 문형, 인간 GOL 논항, 다른 목적어·내용절 및 기존 의미역이 함께 확인되는 경우에만 iobj를 제안합니다.',
+  '명사구의 선택된 사격 논항과 부가어에는 기본 obl을 사용할 수 있습니다. 수신자는 격조사만으로 iobj로 정하지 않습니다. 수여·소통 문형과 원본의 수신자 및 별도 대상·내용 논항을 대조하여 iobj를 제안합니다. 사전 미기재 문형 확장이나 기존 역할명의 파생 술어 불일치는 개별 판정에 명시합니다. 의미역 번호를 직접 변환하지 않습니다.',
   '원본·현행 구조가 일치하는 일반명사 결합과 고유명사·동격·격 명사구를 구별합니다. 이름이라는 사실만으로 flat, 나란히 놓였다는 이유만으로 compound를 확정하지 않습니다. 기본 표지를 제안한 경우에도 모든 세부 하위 표지가 확정되었다는 뜻은 아닙니다.',
   '현재 HEAD는 보조용언·인용 기능핵을 대표로 삼습니다. 기능핵이 본용언·인용 내용을 지배하는 내부 간선에 aux·mark를 방향만 뒤집어 붙이지 않습니다. 이들 간선은 기존 정의로 확정할 표지가 없어 별도 원칙 결정으로 분리합니다. 외부 기능이 명확한 인용절의 표지 어절에는 그 절을 대표하는 ccomp를 제안할 수 있습니다.',
   '마지막 접속항을 대표로 삼는 기존 접속 사슬에는 conj를 제안하되 공개 지침의 첫 접속항 기본 정의와 다른 방향임을 명시합니다. 명사 수식·계사·조사·인용 표지가 한 표면 토큰에 결합되어도 토큰을 나누거나 새 빈 노드를 만들지 않습니다.'
@@ -71,6 +108,8 @@ def build(result,out):
  body+='<section><h2>판정 기준</h2>';lines+=['## 판정 기준','']
  for p in principles:body+='<p>'+p+'</p>';lines += [p,'']
  body+='</section>'
+ if rejudgment:
+  rb,rl=recipient_section(rejudgment);body+=rb;lines+=rl
  for status in STATUS:
   body+='<section class="change-group" id="'+status+'"><h2>'+STATUS[status]+'</h2>'
   lines += ['## '+STATUS[status],'','| 유형 | 토큰 수 | 제안 표지 |','| --- | ---: | --- |']
