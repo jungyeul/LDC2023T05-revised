@@ -2791,88 +2791,6 @@
         ]
       }
     ],
-    "quotation_functional_head": [
-      {
-        "source_sent_id": "307005.fid.utf8-s00016",
-        "sent_id": "penn-train-s1225",
-        "token_id": 6,
-        "form": "박물관",
-        "head": 8,
-        "head_form": "이란",
-        "original_deprel": "acl",
-        "proposed_deprel": "_",
-        "candidates": [],
-        "status": "policy_review",
-        "rule": "quotation_functional_head",
-        "reason": "현재 인용 표지가 내용 핵을 지배한다. 원본의 인용 범위는 확인했으나 내용어에 mark를 역방향으로 붙일 수 없고, 표지와 내용 사이의 관계를 따로 정해야 한다.",
-        "constituency": {
-          "original_penn": {
-            "branch": "@6",
-            "branch_category": "@6",
-            "span": [
-              6
-            ],
-            "function": null,
-            "function_category": null,
-            "function_span": [],
-            "parent": "NP",
-            "parent_category": "NP",
-            "parent_span": [
-              3,
-              4,
-              5,
-              6,
-              7,
-              8
-            ],
-            "branch_is_preterminal": false,
-            "source_light_verb": false,
-            "unique_scope_head": true,
-            "own_overt_subject": false,
-            "contains_clause": false
-          },
-          "harmonised": {
-            "branch": "NOUN",
-            "branch_category": "NOUN",
-            "span": [
-              6
-            ],
-            "function": null,
-            "function_category": null,
-            "function_span": [],
-            "parent": "NP",
-            "parent_category": "NP",
-            "parent_span": [
-              3,
-              4,
-              5,
-              6,
-              7,
-              8
-            ],
-            "branch_is_preterminal": true,
-            "source_light_verb": false,
-            "unique_scope_head": true,
-            "own_overt_subject": false,
-            "contains_clause": false
-          }
-        },
-        "dictionary": [
-          {
-            "lemma": null,
-            "status": "grammatical_predicate_or_unrecovered_stem",
-            "entry_ids": [],
-            "candidate_frame_ids": [],
-            "example_frames": [],
-            "sense_status": "candidate_not_uniquely_assigned"
-          }
-        ],
-        "dictionary_case_bindings": [],
-        "propbank": [],
-        "text": "뉴욕에 최근 \"향기 향수 박물관\"이란 새로운 박물관이 개관했다.",
-        "tokens_in_sentence": 8
-      }
-    ],
     "recipient_selected_oblique": [
       {
         "source_sent_id": "320005.fid.utf8-s00015",
@@ -10614,6 +10532,2224 @@
           "new_PropBank_roles": 0
         }
       }
+    ],
+    "quote_content_ccomp": [
+      {
+        "source_sent_id": "310004.fid.utf8-s00012",
+        "sent_id": "penn-train-s2384",
+        "source_file": "310004.fid.conllu",
+        "split": "train",
+        "dataset_group": "harmonised",
+        "token_id": 8,
+        "form": "있다",
+        "head": 10,
+        "head_form": "고",
+        "original_deprel": "aux",
+        "proposed_deprel": "ccomp",
+        "status": "supported",
+        "rule": "quote_content_ccomp",
+        "group": "인용 기능핵의 내용절",
+        "reason": "세종사전의 가능한 문형, 표준국어대사전의 인용 기능, Penn 원본의 서술 범위를 대조한 내용절이다. 현재 표지가 지배하는 서술 보충부에 채택한 ccomp 확장 기준을 적용한다.",
+        "candidates": [
+          "ccomp"
+        ],
+        "constituency": {
+          "original_penn": {
+            "branch": "VP",
+            "branch_category": "VP",
+            "span": [
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "S-COMP",
+            "parent_category": "S",
+            "parent_span": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          },
+          "harmonised": {
+            "branch": "ADJP",
+            "branch_category": "ADJP",
+            "span": [
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "S-COMP",
+            "parent_category": "S",
+            "parent_span": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          }
+        },
+        "dictionary": [
+          {
+            "lemma": "덧붙이다",
+            "status": "entry_with_frames",
+            "entry_ids": [
+              "vv:덧붙이다:1"
+            ],
+            "candidate_frame_ids": [
+              "vv:덧붙이다:1.1.1.1",
+              "vv:덧붙이다:1.2.1.1",
+              "vv:덧붙이다:1.2.2.1"
+            ],
+            "example_frames": [
+              {
+                "frame_id": "vv:덧붙이다:1.1.1.1",
+                "pattern": "X=N0-이 Z=N2-에 Y=N1-을 V",
+                "sem_class": "증가행위"
+              },
+              {
+                "frame_id": "vv:덧붙이다:1.2.1.1",
+                "pattern": "X=N0-이 Z=N2-에 Y=N1-을 V",
+                "sem_class": "증가행위"
+              }
+            ],
+            "sense_status": "candidate_not_uniquely_assigned"
+          }
+        ],
+        "dictionary_case_bindings": [],
+        "effective_original_external_label": "advcl",
+        "considered_existing_labels": [
+          "mark",
+          "ccomp",
+          "nmod"
+        ],
+        "propbank": [],
+        "native_analysis": {
+          "lemma": "있+다",
+          "xpos": "VX+EFN",
+          "upos": "AUX"
+        },
+        "head_native_analysis": {
+          "lemma": "고",
+          "xpos": "PAD",
+          "upos": "ADP"
+        },
+        "predicate_lookup_status": "not_a_recovered_lexical_predicate",
+        "text": "대변인은 \"EU가 협상 재개 준비를 갖추고 있다\"고 덧붙였다.",
+        "initial_deprel_review": {
+          "status": "policy_review",
+          "rule": "quotation_functional_head",
+          "proposed_deprel": "_",
+          "candidates": [],
+          "reason": "표지가 내부 핵을 지배한다. mark를 내용 술어에 그대로 붙이는 것은 공개 정의와 맞지 않아 내부 간선의 표기 원칙이 필요하다."
+        },
+        "unresolved_reassessment": {
+          "source_sent_id": "310004.fid.utf8-s00012",
+          "sent_id": "penn-train-s2384",
+          "source_file": "310004.fid.conllu",
+          "split": "train",
+          "token_id": 8,
+          "form": "있다",
+          "head": 10,
+          "head_form": "고",
+          "initial_rule": "quotation_functional_head",
+          "initial_status": "policy_review",
+          "proposed_deprel": "_",
+          "resolution_rule": null,
+          "reason": "현재 인용 표지가 내용 핵을 지배한다. 원본의 인용 범위는 확인했으나 내용어에 mark를 역방향으로 붙일 수 없고, 표지와 내용 사이의 관계를 따로 정해야 한다.",
+          "facts": {
+            "original_branch": "VP",
+            "original_span": [
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "original_parent": "S-COMP",
+            "own_source_subject": false,
+            "case_markers": [],
+            "separated_case_tokens": [],
+            "own_graph_subject": true,
+            "external_subject_or_object_tokens": [],
+            "matched_frame_ids": [],
+            "quotation_kind": "verbal_finite",
+            "remaining_type": "quote_verbal_finite"
+          },
+          "dictionary_first": true,
+          "direct_dictionary": [],
+          "governing_predicate_token": 11,
+          "governing_dictionary": [
+            {
+              "lemma": "덧붙이다",
+              "status": "entry_with_frames",
+              "entry_ids": [
+                "vv:덧붙이다:1"
+              ],
+              "candidate_frame_ids": [
+                "vv:덧붙이다:1.1.1.1",
+                "vv:덧붙이다:1.2.1.1",
+                "vv:덧붙이다:1.2.2.1"
+              ],
+              "example_frames": [
+                {
+                  "frame_id": "vv:덧붙이다:1.1.1.1",
+                  "pattern": "X=N0-이 Z=N2-에 Y=N1-을 V",
+                  "sem_class": "증가행위"
+                },
+                {
+                  "frame_id": "vv:덧붙이다:1.2.1.1",
+                  "pattern": "X=N0-이 Z=N2-에 Y=N1-을 V",
+                  "sem_class": "증가행위"
+                }
+              ],
+              "sense_status": "candidate_not_uniquely_assigned"
+            }
+          ],
+          "propbank": [],
+          "constituency": {
+            "original_penn": {
+              "branch": "VP",
+              "branch_category": "VP",
+              "span": [
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "function": null,
+              "function_category": null,
+              "function_span": [],
+              "parent": "S-COMP",
+              "parent_category": "S",
+              "parent_span": [
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ],
+              "branch_is_preterminal": false,
+              "source_light_verb": false,
+              "unique_scope_head": true,
+              "own_overt_subject": false,
+              "contains_clause": false
+            },
+            "harmonised": {
+              "branch": "ADJP",
+              "branch_category": "ADJP",
+              "span": [
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "function": null,
+              "function_category": null,
+              "function_span": [],
+              "parent": "S-COMP",
+              "parent_category": "S",
+              "parent_span": [
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ],
+              "branch_is_preterminal": false,
+              "source_light_verb": false,
+              "unique_scope_head": true,
+              "own_overt_subject": false,
+              "contains_clause": false
+            }
+          },
+          "text": "대변인은 \"EU가 협상 재개 준비를 갖추고 있다\"고 덧붙였다.",
+          "selected_frame_evidence": []
+        },
+        "initial_quotation_assessment": {
+          "status": "policy_review",
+          "rule": "quotation_functional_head",
+          "group": "인용 기능핵 내부",
+          "reason": "현재 인용 표지가 내용 핵을 지배한다. 원본의 인용 범위는 확인했으나 내용어에 mark를 역방향으로 붙일 수 없고, 표지와 내용 사이의 관계를 따로 정해야 한다.",
+          "candidates": [],
+          "proposed_deprel": "_",
+          "dictionary": []
+        },
+        "quotation_rejudgment": {
+          "source_sent_id": "310004.fid.utf8-s00012",
+          "sent_id": "penn-train-s2384",
+          "source_file": "310004.fid.conllu",
+          "split": "train",
+          "token_id": 8,
+          "form": "있다",
+          "head": 10,
+          "head_form": "고",
+          "outer_head": 11,
+          "outer_form": "덧붙였다",
+          "source_quotation_kind": "verbal_finite",
+          "semantic_category": "quoted_predication",
+          "status": "supported",
+          "proposed_deprel": "ccomp",
+          "rule": "quote_content_ccomp",
+          "group": "인용 기능핵의 내용절",
+          "reason": "세종사전의 가능한 문형, 표준국어대사전의 인용 기능, Penn 원본의 서술 범위를 대조한 내용절이다. 현재 표지가 지배하는 서술 보충부에 채택한 ccomp 확장 기준을 적용한다.",
+          "dictionary_first": true,
+          "prediction_due_to_Sejong_entry_absence": false,
+          "governing_dictionary_statuses": [
+            "entry_with_frames"
+          ],
+          "construction_component_dictionary": [],
+          "stdict_construction_component_references": [],
+          "governing_dictionary": [
+            {
+              "lemma": "덧붙이다",
+              "status": "entry_with_frames",
+              "entry_ids": [
+                "vv:덧붙이다:1"
+              ],
+              "candidate_frame_ids": [
+                "vv:덧붙이다:1.1.1.1",
+                "vv:덧붙이다:1.2.1.1",
+                "vv:덧붙이다:1.2.2.1"
+              ],
+              "example_frames": [
+                {
+                  "frame_id": "vv:덧붙이다:1.1.1.1",
+                  "pattern": "X=N0-이 Z=N2-에 Y=N1-을 V",
+                  "sem_class": "증가행위"
+                },
+                {
+                  "frame_id": "vv:덧붙이다:1.2.1.1",
+                  "pattern": "X=N0-이 Z=N2-에 Y=N1-을 V",
+                  "sem_class": "증가행위"
+                }
+              ],
+              "sense_status": "candidate_not_uniquely_assigned"
+            }
+          ],
+          "external_predicate_chain": [
+            {
+              "token_id": 11,
+              "form": "덧붙였다",
+              "lemma": "덧붙이+었+다",
+              "xpos": "VV+EPF+EFN",
+              "lookups": [
+                {
+                  "lemma": "덧붙이다",
+                  "status": "entry_with_frames",
+                  "entry_ids": [
+                    "vv:덧붙이다:1"
+                  ],
+                  "candidate_frame_ids": [
+                    "vv:덧붙이다:1.1.1.1",
+                    "vv:덧붙이다:1.2.1.1",
+                    "vv:덧붙이다:1.2.2.1"
+                  ],
+                  "example_frames": [
+                    {
+                      "frame_id": "vv:덧붙이다:1.1.1.1",
+                      "pattern": "X=N0-이 Z=N2-에 Y=N1-을 V",
+                      "sem_class": "증가행위"
+                    },
+                    {
+                      "frame_id": "vv:덧붙이다:1.2.1.1",
+                      "pattern": "X=N0-이 Z=N2-에 Y=N1-을 V",
+                      "sem_class": "증가행위"
+                    }
+                  ],
+                  "sense_status": "candidate_not_uniquely_assigned"
+                }
+              ],
+              "normalizations": []
+            }
+          ],
+          "sejong_frame_correspondence": "clausal_frame_candidates_present",
+          "selected_frame_evidence": [],
+          "clausal_frame_candidates": [
+            {
+              "frame_id": "vv:덧붙이다:1.2.2.1",
+              "pattern": "X=N0-이 Y=S1-고 V"
+            }
+          ],
+          "stdict_marker_references": [
+            {
+              "query": "고",
+              "word_no": 22665,
+              "headword": "고 23",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=22665&searchKeywordTo=3",
+              "sense_index_in_snapshot": 0,
+              "sense_example_id": 87308,
+              "pos": "「조사」",
+              "context_sense_status": "candidate_read_with_source_not_uniquely_assigned"
+            }
+          ],
+          "stdict_governing_predicate_references": [
+            {
+              "query": "덧붙이다",
+              "word_no": 415071,
+              "headword": "덧붙-이다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=415071&searchKeywordTo=3",
+              "sense_index_in_snapshot": 0,
+              "sense_example_id": 478687,
+              "pos": "「동사」",
+              "context_sense_status": "candidate_read_with_source_not_uniquely_assigned"
+            },
+            {
+              "query": "덧붙이다",
+              "word_no": 415071,
+              "headword": "덧붙-이다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=415071&searchKeywordTo=3",
+              "sense_index_in_snapshot": 1,
+              "sense_example_id": 482025,
+              "pos": "「동사」",
+              "context_sense_status": "candidate_read_with_source_not_uniquely_assigned"
+            }
+          ],
+          "stdict_governing_lookup_terms": [
+            "덧붙이다"
+          ],
+          "stdict_governing_lookup_statuses": {
+            "덧붙이다": "verified_entries"
+          },
+          "original_content_span": [
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "original_content_category": "VP",
+          "original_quoted_domain": "S-COMP",
+          "original_local_projection": {
+            "label": "VP",
+            "children": [
+              {
+                "label": "S-COMP",
+                "children": [
+                  {
+                    "tokens": [
+                      2
+                    ]
+                  },
+                  {
+                    "label": "NP-SBJ",
+                    "children": [
+                      {
+                        "tokens": [
+                          3
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "label": "VP",
+                    "children": [
+                      {
+                        "label": "VP",
+                        "children": [
+                          {
+                            "label": "NP-OBJ",
+                            "children": [
+                              {
+                                "tokens": [
+                                  4
+                                ]
+                              },
+                              {
+                                "tokens": [
+                                  5
+                                ]
+                              },
+                              {
+                                "tokens": [
+                                  6
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "tokens": [
+                              7
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tokens": [
+                          8
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "tokens": [
+                      9
+                    ]
+                  },
+                  {
+                    "tokens": [
+                      10
+                    ]
+                  }
+                ]
+              },
+              {
+                "tokens": [
+                  11
+                ]
+              }
+            ]
+          },
+          "existing_quotation_scope": {
+            "original_penn": {
+              "domain": "S-COMP",
+              "span": [
+                2,
+                10
+              ]
+            },
+            "source_aligned": {
+              "domain": "S-COMP",
+              "span": [
+                2,
+                10
+              ]
+            },
+            "harmonised": {
+              "domain": "S-COMP",
+              "span": [
+                2,
+                10
+              ]
+            }
+          },
+          "controller": null,
+          "existing_PropBank": [],
+          "text": "대변인은 \"EU가 협상 재개 준비를 갖추고 있다\"고 덧붙였다.",
+          "new_empty_nodes": 0,
+          "new_PropBank_roles": 0,
+          "HEAD_changed": false,
+          "unique_dictionary_sense_claimed": false,
+          "standard_UD_functional_HEAD_extension": true
+        }
+      }
+    ],
+    "quote_fragment_ccomp": [
+      {
+        "source_sent_id": "310007.fid.utf8-s00017",
+        "sent_id": "penn-train-s2554",
+        "source_file": "310007.fid.conllu",
+        "split": "train",
+        "dataset_group": "harmonised",
+        "token_id": 21,
+        "form": "아버지",
+        "head": 23,
+        "head_form": "라고",
+        "original_deprel": "conj",
+        "proposed_deprel": "ccomp",
+        "status": "supported",
+        "rule": "quote_fragment_ccomp",
+        "group": "명사형 인용 발화 단편",
+        "reason": "한국 민주주의의 아버지는 원본 NP-COMP의 인용 발화 단편이다. 표현하다의 S-다고 문형과 대조하되 현재 VP에 명시적 목적어가 없으므로 문맥의 김 대통령을 통제 목적어로 새로 만들지 않는다.",
+        "candidates": [
+          "ccomp"
+        ],
+        "constituency": {
+          "original_penn": {
+            "branch": "NP",
+            "branch_category": "NP",
+            "span": [
+              21
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "NP-COMP",
+            "parent_category": "NP",
+            "parent_span": [
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "branch_is_preterminal": true,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          },
+          "harmonised": {
+            "branch": "NP",
+            "branch_category": "NP",
+            "span": [
+              21
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "NP-COMP",
+            "parent_category": "NP",
+            "parent_span": [
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          }
+        },
+        "dictionary": [
+          {
+            "lemma": "표현하다",
+            "status": "entry_with_frames",
+            "entry_ids": [
+              "vv:표현하다:1"
+            ],
+            "candidate_frame_ids": [
+              "vv:표현하다:1.1.1.1",
+              "vv:표현하다:1.1.2.1",
+              "vv:표현하다:1.1.3.1",
+              "vv:표현하다:1.2.1.1",
+              "vv:표현하다:1.2.2.1"
+            ],
+            "example_frames": [
+              {
+                "frame_id": "vv:표현하다:1.1.1.1",
+                "pattern": "X=N0-이 Z=N2-에게|에 Y=N1-을 V",
+                "sem_class": "행위"
+              },
+              {
+                "frame_id": "vv:표현하다:1.1.2.1",
+                "pattern": "X=N0-이 Y=N1-을 ADV V",
+                "sem_class": "행위"
+              }
+            ],
+            "sense_status": "candidate_not_uniquely_assigned"
+          }
+        ],
+        "dictionary_case_bindings": [],
+        "effective_original_external_label": "conj",
+        "considered_existing_labels": [
+          "mark",
+          "ccomp",
+          "nmod"
+        ],
+        "propbank": [],
+        "native_analysis": {
+          "lemma": "아버지",
+          "xpos": "NNC",
+          "upos": "NOUN"
+        },
+        "head_native_analysis": {
+          "lemma": "이라고",
+          "xpos": "PAD",
+          "upos": "ADP"
+        },
+        "predicate_lookup_status": "not_a_recovered_lexical_predicate",
+        "text": "프랑스의 시라크 총리는 김 대통령에게 \"도덕적 스승이자 길잡이\"라고 했고, 요하네스 라우 독일 대통령은 \"한국 민주주의의 아버지\"라고 표현했다.",
+        "initial_deprel_review": {
+          "status": "policy_review",
+          "rule": "quotation_functional_head",
+          "proposed_deprel": "_",
+          "candidates": [],
+          "reason": "표지가 내부 핵을 지배한다. mark를 내용 술어에 그대로 붙이는 것은 공개 정의와 맞지 않아 내부 간선의 표기 원칙이 필요하다."
+        },
+        "unresolved_reassessment": {
+          "source_sent_id": "310007.fid.utf8-s00017",
+          "sent_id": "penn-train-s2554",
+          "source_file": "310007.fid.conllu",
+          "split": "train",
+          "token_id": 21,
+          "form": "아버지",
+          "head": 23,
+          "head_form": "라고",
+          "initial_rule": "quotation_functional_head",
+          "initial_status": "policy_review",
+          "proposed_deprel": "_",
+          "resolution_rule": null,
+          "reason": "현재 인용 표지가 내용 핵을 지배한다. 원본의 인용 범위는 확인했으나 내용어에 mark를 역방향으로 붙일 수 없고, 표지와 내용 사이의 관계를 따로 정해야 한다.",
+          "facts": {
+            "original_branch": "NP",
+            "original_span": [
+              21
+            ],
+            "original_parent": "NP-COMP",
+            "own_source_subject": false,
+            "case_markers": [],
+            "separated_case_tokens": [],
+            "own_graph_subject": false,
+            "external_subject_or_object_tokens": [],
+            "matched_frame_ids": [],
+            "quotation_kind": "nominal_complement",
+            "remaining_type": "quote_nominal_complement"
+          },
+          "dictionary_first": true,
+          "direct_dictionary": [],
+          "governing_predicate_token": 24,
+          "governing_dictionary": [
+            {
+              "lemma": "표현하다",
+              "status": "entry_with_frames",
+              "entry_ids": [
+                "vv:표현하다:1"
+              ],
+              "candidate_frame_ids": [
+                "vv:표현하다:1.1.1.1",
+                "vv:표현하다:1.1.2.1",
+                "vv:표현하다:1.1.3.1",
+                "vv:표현하다:1.2.1.1",
+                "vv:표현하다:1.2.2.1"
+              ],
+              "example_frames": [
+                {
+                  "frame_id": "vv:표현하다:1.1.1.1",
+                  "pattern": "X=N0-이 Z=N2-에게|에 Y=N1-을 V",
+                  "sem_class": "행위"
+                },
+                {
+                  "frame_id": "vv:표현하다:1.1.2.1",
+                  "pattern": "X=N0-이 Y=N1-을 ADV V",
+                  "sem_class": "행위"
+                }
+              ],
+              "sense_status": "candidate_not_uniquely_assigned"
+            }
+          ],
+          "propbank": [],
+          "constituency": {
+            "original_penn": {
+              "branch": "NP",
+              "branch_category": "NP",
+              "span": [
+                21
+              ],
+              "function": null,
+              "function_category": null,
+              "function_span": [],
+              "parent": "NP-COMP",
+              "parent_category": "NP",
+              "parent_span": [
+                18,
+                19,
+                20,
+                21,
+                22,
+                23
+              ],
+              "branch_is_preterminal": true,
+              "source_light_verb": false,
+              "unique_scope_head": true,
+              "own_overt_subject": false,
+              "contains_clause": false
+            },
+            "harmonised": {
+              "branch": "NP",
+              "branch_category": "NP",
+              "span": [
+                21
+              ],
+              "function": null,
+              "function_category": null,
+              "function_span": [],
+              "parent": "NP-COMP",
+              "parent_category": "NP",
+              "parent_span": [
+                18,
+                19,
+                20,
+                21,
+                22,
+                23
+              ],
+              "branch_is_preterminal": false,
+              "source_light_verb": false,
+              "unique_scope_head": true,
+              "own_overt_subject": false,
+              "contains_clause": false
+            }
+          },
+          "text": "프랑스의 시라크 총리는 김 대통령에게 \"도덕적 스승이자 길잡이\"라고 했고, 요하네스 라우 독일 대통령은 \"한국 민주주의의 아버지\"라고 표현했다.",
+          "selected_frame_evidence": []
+        },
+        "initial_quotation_assessment": {
+          "status": "policy_review",
+          "rule": "quotation_functional_head",
+          "group": "인용 기능핵 내부",
+          "reason": "현재 인용 표지가 내용 핵을 지배한다. 원본의 인용 범위는 확인했으나 내용어에 mark를 역방향으로 붙일 수 없고, 표지와 내용 사이의 관계를 따로 정해야 한다.",
+          "candidates": [],
+          "proposed_deprel": "_",
+          "dictionary": []
+        },
+        "quotation_rejudgment": {
+          "source_sent_id": "310007.fid.utf8-s00017",
+          "sent_id": "penn-train-s2554",
+          "source_file": "310007.fid.conllu",
+          "split": "train",
+          "token_id": 21,
+          "form": "아버지",
+          "head": 23,
+          "head_form": "라고",
+          "outer_head": 24,
+          "outer_form": "표현했다",
+          "source_quotation_kind": "nominal_complement",
+          "semantic_category": "quoted_nominal_content_fragment",
+          "status": "supported",
+          "proposed_deprel": "ccomp",
+          "rule": "quote_fragment_ccomp",
+          "group": "명사형 인용 발화 단편",
+          "reason": "한국 민주주의의 아버지는 원본 NP-COMP의 인용 발화 단편이다. 표현하다의 S-다고 문형과 대조하되 현재 VP에 명시적 목적어가 없으므로 문맥의 김 대통령을 통제 목적어로 새로 만들지 않는다.",
+          "dictionary_first": true,
+          "prediction_due_to_Sejong_entry_absence": false,
+          "governing_dictionary_statuses": [
+            "entry_with_frames"
+          ],
+          "construction_component_dictionary": [],
+          "stdict_construction_component_references": [],
+          "governing_dictionary": [
+            {
+              "lemma": "표현하다",
+              "status": "entry_with_frames",
+              "entry_ids": [
+                "vv:표현하다:1"
+              ],
+              "candidate_frame_ids": [
+                "vv:표현하다:1.1.1.1",
+                "vv:표현하다:1.1.2.1",
+                "vv:표현하다:1.1.3.1",
+                "vv:표현하다:1.2.1.1",
+                "vv:표현하다:1.2.2.1"
+              ],
+              "example_frames": [
+                {
+                  "frame_id": "vv:표현하다:1.1.1.1",
+                  "pattern": "X=N0-이 Z=N2-에게|에 Y=N1-을 V",
+                  "sem_class": "행위"
+                },
+                {
+                  "frame_id": "vv:표현하다:1.1.2.1",
+                  "pattern": "X=N0-이 Y=N1-을 ADV V",
+                  "sem_class": "행위"
+                }
+              ],
+              "sense_status": "candidate_not_uniquely_assigned"
+            }
+          ],
+          "external_predicate_chain": [
+            {
+              "token_id": 24,
+              "form": "표현했다",
+              "lemma": "표현+하+었+다",
+              "xpos": "NNC+XSV+EPF+EFN",
+              "lookups": [
+                {
+                  "lemma": "표현하다",
+                  "status": "entry_with_frames",
+                  "entry_ids": [
+                    "vv:표현하다:1"
+                  ],
+                  "candidate_frame_ids": [
+                    "vv:표현하다:1.1.1.1",
+                    "vv:표현하다:1.1.2.1",
+                    "vv:표현하다:1.1.3.1",
+                    "vv:표현하다:1.2.1.1",
+                    "vv:표현하다:1.2.2.1"
+                  ],
+                  "example_frames": [
+                    {
+                      "frame_id": "vv:표현하다:1.1.1.1",
+                      "pattern": "X=N0-이 Z=N2-에게|에 Y=N1-을 V",
+                      "sem_class": "행위"
+                    },
+                    {
+                      "frame_id": "vv:표현하다:1.1.2.1",
+                      "pattern": "X=N0-이 Y=N1-을 ADV V",
+                      "sem_class": "행위"
+                    }
+                  ],
+                  "sense_status": "candidate_not_uniquely_assigned"
+                }
+              ],
+              "normalizations": []
+            }
+          ],
+          "sejong_frame_correspondence": "clausal_frame_candidates_present",
+          "selected_frame_evidence": [],
+          "clausal_frame_candidates": [
+            {
+              "frame_id": "vv:표현하다:1.1.3.1",
+              "pattern": "X=N0-이 Y=S1-다고 V"
+            }
+          ],
+          "stdict_marker_references": [
+            {
+              "query": "라고",
+              "word_no": 415352,
+              "headword": "라고 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=415352&searchKeywordTo=3",
+              "sense_index_in_snapshot": 0,
+              "sense_example_id": 140147,
+              "pos": "「조사」",
+              "context_sense_status": "candidate_read_with_source_not_uniquely_assigned"
+            },
+            {
+              "query": "라고",
+              "word_no": 415361,
+              "headword": "라고 2",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=415361&searchKeywordTo=3",
+              "sense_index_in_snapshot": 1,
+              "sense_example_id": 445218,
+              "pos": "「조사」",
+              "context_sense_status": "candidate_read_with_source_not_uniquely_assigned"
+            },
+            {
+              "query": "라고",
+              "word_no": 415361,
+              "headword": "라고 2",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=415361&searchKeywordTo=3",
+              "sense_index_in_snapshot": 3,
+              "sense_example_id": 448753,
+              "pos": "「조사」",
+              "context_sense_status": "candidate_read_with_source_not_uniquely_assigned"
+            },
+            {
+              "query": "라고",
+              "word_no": 100496,
+              "headword": "-라고 3",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=100496&searchKeywordTo=3",
+              "sense_index_in_snapshot": 1,
+              "sense_example_id": 408226,
+              "pos": "「어미」",
+              "context_sense_status": "candidate_read_with_source_not_uniquely_assigned"
+            },
+            {
+              "query": "라고",
+              "word_no": 421253,
+              "headword": "-라고 4",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421253&searchKeywordTo=3",
+              "sense_index_in_snapshot": 2,
+              "sense_example_id": 558787,
+              "pos": "「어미」",
+              "context_sense_status": "candidate_read_with_source_not_uniquely_assigned"
+            },
+            {
+              "query": "라고",
+              "word_no": 100651,
+              "headword": "-라고 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=100651&searchKeywordTo=3",
+              "sense_index_in_snapshot": 0,
+              "sense_example_id": 708,
+              "pos": "",
+              "context_sense_status": "candidate_read_with_source_not_uniquely_assigned"
+            },
+            {
+              "query": "라고",
+              "word_no": 535750,
+              "headword": "-라고 7",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=535750&searchKeywordTo=3",
+              "sense_index_in_snapshot": 0,
+              "sense_example_id": 1396757,
+              "pos": "",
+              "context_sense_status": "candidate_read_with_source_not_uniquely_assigned"
+            }
+          ],
+          "stdict_governing_predicate_references": [
+            {
+              "query": "표현하다",
+              "word_no": 499247,
+              "headword": "표현-하다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=499247&searchKeywordTo=3",
+              "sense_index_in_snapshot": 0,
+              "sense_example_id": 475515,
+              "pos": "「동사」",
+              "context_sense_status": "candidate_read_with_source_not_uniquely_assigned"
+            }
+          ],
+          "stdict_governing_lookup_terms": [
+            "표현하다"
+          ],
+          "stdict_governing_lookup_statuses": {
+            "표현하다": "verified_entries"
+          },
+          "original_content_span": [
+            21
+          ],
+          "original_content_category": "NP",
+          "original_quoted_domain": "NP-COMP",
+          "original_local_projection": {
+            "label": "VP",
+            "children": [
+              {
+                "label": "NP-COMP",
+                "children": [
+                  {
+                    "tokens": [
+                      18
+                    ]
+                  },
+                  {
+                    "label": "NP",
+                    "children": [
+                      {
+                        "tokens": [
+                          19
+                        ]
+                      },
+                      {
+                        "tokens": [
+                          20
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "label": "NP",
+                    "children": [
+                      {
+                        "tokens": [
+                          21
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "tokens": [
+                      22
+                    ]
+                  },
+                  {
+                    "tokens": [
+                      23
+                    ]
+                  }
+                ]
+              },
+              {
+                "label": "VV",
+                "children": [
+                  {
+                    "tokens": [
+                      24
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "existing_quotation_scope": {
+            "original_penn": {
+              "domain": "NP-COMP",
+              "span": [
+                18,
+                23
+              ]
+            },
+            "source_aligned": {
+              "domain": "NP-COMP",
+              "span": [
+                18,
+                23
+              ]
+            },
+            "harmonised": {
+              "domain": "NP-COMP",
+              "span": [
+                18,
+                23
+              ]
+            }
+          },
+          "controller": null,
+          "existing_PropBank": [],
+          "text": "프랑스의 시라크 총리는 김 대통령에게 \"도덕적 스승이자 길잡이\"라고 했고, 요하네스 라우 독일 대통령은 \"한국 민주주의의 아버지\"라고 표현했다.",
+          "new_empty_nodes": 0,
+          "new_PropBank_roles": 0,
+          "HEAD_changed": false,
+          "unique_dictionary_sense_claimed": false,
+          "standard_UD_functional_HEAD_extension": true
+        }
+      }
+    ],
+    "quote_nominal_xcomp": [
+      {
+        "source_sent_id": "316009.fid.utf8-s00046",
+        "sent_id": "penn-dev-s308",
+        "source_file": "316009.fid.conllu",
+        "split": "dev",
+        "dataset_group": "harmonised",
+        "token_id": 24,
+        "form": "야당",
+        "head": 26,
+        "head_form": "이라고",
+        "original_deprel": "conj",
+        "proposed_deprel": "xcomp",
+        "status": "supported",
+        "rule": "quote_nominal_xcomp",
+        "group": "명명·평가의 명사 이차 서술",
+        "reason": "자민련을이라는 원본 NP-OBJ를 사이비 야당이라고 평가하는 NP-COMP이다. 외부 목적어와 명사 서술 대상의 일치를 확인한다. 세종사전의 N2-라고 명사 평가 문형이 별도 수록되지 않은 점과 원본의 명사 이차 서술 근거를 함께 보존한다.",
+        "candidates": [
+          "xcomp"
+        ],
+        "constituency": {
+          "original_penn": {
+            "branch": "@25",
+            "branch_category": "@25",
+            "span": [
+              24
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "NP-COMP",
+            "parent_category": "NP",
+            "parent_span": [
+              22,
+              23,
+              24,
+              25,
+              26
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          },
+          "harmonised": {
+            "branch": "NOUN",
+            "branch_category": "NOUN",
+            "span": [
+              24
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "NP-COMP",
+            "parent_category": "NP",
+            "parent_span": [
+              22,
+              23,
+              24,
+              25,
+              26
+            ],
+            "branch_is_preterminal": true,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          }
+        },
+        "dictionary": [
+          {
+            "lemma": "비난하다",
+            "status": "entry_with_frames",
+            "entry_ids": [
+              "vv:비난하다:1"
+            ],
+            "candidate_frame_ids": [
+              "vv:비난하다:1.1.1.1",
+              "vv:비난하다:1.1.2.1",
+              "vv:비난하다:1.1.3.1"
+            ],
+            "example_frames": [
+              {
+                "frame_id": "vv:비난하다:1.1.1.1",
+                "pattern": "X=N0-이 Y=N1-을|에대해 V",
+                "sem_class": "비난욕설"
+              },
+              {
+                "frame_id": "vv:비난하다:1.1.2.1",
+                "pattern": "X=N0-이 Y=N1-을|에대해 V",
+                "sem_class": "비난욕설"
+              }
+            ],
+            "sense_status": "candidate_not_uniquely_assigned"
+          }
+        ],
+        "dictionary_case_bindings": [],
+        "effective_original_external_label": "conj",
+        "considered_existing_labels": [
+          "mark",
+          "ccomp",
+          "nmod"
+        ],
+        "propbank": [],
+        "native_analysis": {
+          "lemma": "야당",
+          "xpos": "NNC",
+          "upos": "NOUN"
+        },
+        "head_native_analysis": {
+          "lemma": "이라고",
+          "xpos": "PAD",
+          "upos": "ADP"
+        },
+        "predicate_lookup_status": "not_a_recovered_lexical_predicate",
+        "text": "한나라당 이회창 총재는 이날 대전동구 지구당 정기대회에 참석, \"이번 선거가 끝나면 민주당과 자민련은 다시 손잡을 것\"이라며 자민련을 `사이비 야당'이라고 비난했다.",
+        "initial_deprel_review": {
+          "status": "policy_review",
+          "rule": "quotation_functional_head",
+          "proposed_deprel": "_",
+          "candidates": [],
+          "reason": "표지가 내부 핵을 지배한다. mark를 내용 술어에 그대로 붙이는 것은 공개 정의와 맞지 않아 내부 간선의 표기 원칙이 필요하다."
+        },
+        "unresolved_reassessment": {
+          "source_sent_id": "316009.fid.utf8-s00046",
+          "sent_id": "penn-dev-s308",
+          "source_file": "316009.fid.conllu",
+          "split": "dev",
+          "token_id": 24,
+          "form": "야당",
+          "head": 26,
+          "head_form": "이라고",
+          "initial_rule": "quotation_functional_head",
+          "initial_status": "policy_review",
+          "proposed_deprel": "_",
+          "resolution_rule": null,
+          "reason": "현재 인용 표지가 내용 핵을 지배한다. 원본의 인용 범위는 확인했으나 내용어에 mark를 역방향으로 붙일 수 없고, 표지와 내용 사이의 관계를 따로 정해야 한다.",
+          "facts": {
+            "original_branch": "@25",
+            "original_span": [
+              24
+            ],
+            "original_parent": "NP-COMP",
+            "own_source_subject": false,
+            "case_markers": [],
+            "separated_case_tokens": [],
+            "own_graph_subject": false,
+            "external_subject_or_object_tokens": [],
+            "matched_frame_ids": [],
+            "quotation_kind": "nominal_complement",
+            "remaining_type": "quote_nominal_complement"
+          },
+          "dictionary_first": true,
+          "direct_dictionary": [],
+          "governing_predicate_token": 27,
+          "governing_dictionary": [
+            {
+              "lemma": "비난하다",
+              "status": "entry_with_frames",
+              "entry_ids": [
+                "vv:비난하다:1"
+              ],
+              "candidate_frame_ids": [
+                "vv:비난하다:1.1.1.1",
+                "vv:비난하다:1.1.2.1",
+                "vv:비난하다:1.1.3.1"
+              ],
+              "example_frames": [
+                {
+                  "frame_id": "vv:비난하다:1.1.1.1",
+                  "pattern": "X=N0-이 Y=N1-을|에대해 V",
+                  "sem_class": "비난욕설"
+                },
+                {
+                  "frame_id": "vv:비난하다:1.1.2.1",
+                  "pattern": "X=N0-이 Y=N1-을|에대해 V",
+                  "sem_class": "비난욕설"
+                }
+              ],
+              "sense_status": "candidate_not_uniquely_assigned"
+            }
+          ],
+          "propbank": [],
+          "constituency": {
+            "original_penn": {
+              "branch": "@25",
+              "branch_category": "@25",
+              "span": [
+                24
+              ],
+              "function": null,
+              "function_category": null,
+              "function_span": [],
+              "parent": "NP-COMP",
+              "parent_category": "NP",
+              "parent_span": [
+                22,
+                23,
+                24,
+                25,
+                26
+              ],
+              "branch_is_preterminal": false,
+              "source_light_verb": false,
+              "unique_scope_head": true,
+              "own_overt_subject": false,
+              "contains_clause": false
+            },
+            "harmonised": {
+              "branch": "NOUN",
+              "branch_category": "NOUN",
+              "span": [
+                24
+              ],
+              "function": null,
+              "function_category": null,
+              "function_span": [],
+              "parent": "NP-COMP",
+              "parent_category": "NP",
+              "parent_span": [
+                22,
+                23,
+                24,
+                25,
+                26
+              ],
+              "branch_is_preterminal": true,
+              "source_light_verb": false,
+              "unique_scope_head": true,
+              "own_overt_subject": false,
+              "contains_clause": false
+            }
+          },
+          "text": "한나라당 이회창 총재는 이날 대전동구 지구당 정기대회에 참석, \"이번 선거가 끝나면 민주당과 자민련은 다시 손잡을 것\"이라며 자민련을 `사이비 야당'이라고 비난했다.",
+          "selected_frame_evidence": []
+        },
+        "initial_quotation_assessment": {
+          "status": "policy_review",
+          "rule": "quotation_functional_head",
+          "group": "인용 기능핵 내부",
+          "reason": "현재 인용 표지가 내용 핵을 지배한다. 원본의 인용 범위는 확인했으나 내용어에 mark를 역방향으로 붙일 수 없고, 표지와 내용 사이의 관계를 따로 정해야 한다.",
+          "candidates": [],
+          "proposed_deprel": "_",
+          "dictionary": []
+        },
+        "quotation_rejudgment": {
+          "source_sent_id": "316009.fid.utf8-s00046",
+          "sent_id": "penn-dev-s308",
+          "source_file": "316009.fid.conllu",
+          "split": "dev",
+          "token_id": 24,
+          "form": "야당",
+          "head": 26,
+          "head_form": "이라고",
+          "outer_head": 27,
+          "outer_form": "비난했다",
+          "source_quotation_kind": "nominal_complement",
+          "semantic_category": "nominal_secondary_predicate",
+          "status": "supported",
+          "proposed_deprel": "xcomp",
+          "rule": "quote_nominal_xcomp",
+          "group": "명명·평가의 명사 이차 서술",
+          "reason": "자민련을이라는 원본 NP-OBJ를 사이비 야당이라고 평가하는 NP-COMP이다. 외부 목적어와 명사 서술 대상의 일치를 확인한다. 세종사전의 N2-라고 명사 평가 문형이 별도 수록되지 않은 점과 원본의 명사 이차 서술 근거를 함께 보존한다.",
+          "dictionary_first": true,
+          "prediction_due_to_Sejong_entry_absence": false,
+          "governing_dictionary_statuses": [
+            "entry_with_frames"
+          ],
+          "construction_component_dictionary": [],
+          "stdict_construction_component_references": [],
+          "governing_dictionary": [
+            {
+              "lemma": "비난하다",
+              "status": "entry_with_frames",
+              "entry_ids": [
+                "vv:비난하다:1"
+              ],
+              "candidate_frame_ids": [
+                "vv:비난하다:1.1.1.1",
+                "vv:비난하다:1.1.2.1",
+                "vv:비난하다:1.1.3.1"
+              ],
+              "example_frames": [
+                {
+                  "frame_id": "vv:비난하다:1.1.1.1",
+                  "pattern": "X=N0-이 Y=N1-을|에대해 V",
+                  "sem_class": "비난욕설"
+                },
+                {
+                  "frame_id": "vv:비난하다:1.1.2.1",
+                  "pattern": "X=N0-이 Y=N1-을|에대해 V",
+                  "sem_class": "비난욕설"
+                }
+              ],
+              "sense_status": "candidate_not_uniquely_assigned"
+            }
+          ],
+          "external_predicate_chain": [
+            {
+              "token_id": 27,
+              "form": "비난했다",
+              "lemma": "비난+하+었+다",
+              "xpos": "NNC+XSV+EPF+EFN",
+              "lookups": [
+                {
+                  "lemma": "비난하다",
+                  "status": "entry_with_frames",
+                  "entry_ids": [
+                    "vv:비난하다:1"
+                  ],
+                  "candidate_frame_ids": [
+                    "vv:비난하다:1.1.1.1",
+                    "vv:비난하다:1.1.2.1",
+                    "vv:비난하다:1.1.3.1"
+                  ],
+                  "example_frames": [
+                    {
+                      "frame_id": "vv:비난하다:1.1.1.1",
+                      "pattern": "X=N0-이 Y=N1-을|에대해 V",
+                      "sem_class": "비난욕설"
+                    },
+                    {
+                      "frame_id": "vv:비난하다:1.1.2.1",
+                      "pattern": "X=N0-이 Y=N1-을|에대해 V",
+                      "sem_class": "비난욕설"
+                    }
+                  ],
+                  "sense_status": "candidate_not_uniquely_assigned"
+                }
+              ],
+              "normalizations": []
+            }
+          ],
+          "sejong_frame_correspondence": "source_predicative_slot_not_separately_listed_in_dictionary",
+          "selected_frame_evidence": [],
+          "clausal_frame_candidates": [
+            {
+              "frame_id": "vv:비난하다:1.1.3.1",
+              "pattern": "X=N0-이 Z=N2-에게 Y=S1-고 V"
+            }
+          ],
+          "stdict_marker_references": [
+            {
+              "query": "라고",
+              "word_no": 415352,
+              "headword": "라고 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=415352&searchKeywordTo=3",
+              "sense_index_in_snapshot": 0,
+              "sense_example_id": 140147,
+              "pos": "「조사」",
+              "context_sense_status": "candidate_read_with_source_not_uniquely_assigned"
+            },
+            {
+              "query": "라고",
+              "word_no": 415361,
+              "headword": "라고 2",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=415361&searchKeywordTo=3",
+              "sense_index_in_snapshot": 1,
+              "sense_example_id": 445218,
+              "pos": "「조사」",
+              "context_sense_status": "candidate_read_with_source_not_uniquely_assigned"
+            },
+            {
+              "query": "라고",
+              "word_no": 415361,
+              "headword": "라고 2",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=415361&searchKeywordTo=3",
+              "sense_index_in_snapshot": 3,
+              "sense_example_id": 448753,
+              "pos": "「조사」",
+              "context_sense_status": "candidate_read_with_source_not_uniquely_assigned"
+            },
+            {
+              "query": "라고",
+              "word_no": 100496,
+              "headword": "-라고 3",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=100496&searchKeywordTo=3",
+              "sense_index_in_snapshot": 1,
+              "sense_example_id": 408226,
+              "pos": "「어미」",
+              "context_sense_status": "candidate_read_with_source_not_uniquely_assigned"
+            },
+            {
+              "query": "라고",
+              "word_no": 421253,
+              "headword": "-라고 4",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421253&searchKeywordTo=3",
+              "sense_index_in_snapshot": 2,
+              "sense_example_id": 558787,
+              "pos": "「어미」",
+              "context_sense_status": "candidate_read_with_source_not_uniquely_assigned"
+            },
+            {
+              "query": "라고",
+              "word_no": 100651,
+              "headword": "-라고 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=100651&searchKeywordTo=3",
+              "sense_index_in_snapshot": 0,
+              "sense_example_id": 708,
+              "pos": "",
+              "context_sense_status": "candidate_read_with_source_not_uniquely_assigned"
+            },
+            {
+              "query": "라고",
+              "word_no": 535750,
+              "headword": "-라고 7",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=535750&searchKeywordTo=3",
+              "sense_index_in_snapshot": 0,
+              "sense_example_id": 1396757,
+              "pos": "",
+              "context_sense_status": "candidate_read_with_source_not_uniquely_assigned"
+            }
+          ],
+          "stdict_governing_predicate_references": [
+            {
+              "query": "비난하다",
+              "word_no": 159069,
+              "headword": "비난-하다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=159069&searchKeywordTo=3",
+              "sense_index_in_snapshot": 0,
+              "sense_example_id": 12228,
+              "pos": "「동사」",
+              "context_sense_status": "candidate_read_with_source_not_uniquely_assigned"
+            }
+          ],
+          "stdict_governing_lookup_terms": [
+            "비난하다"
+          ],
+          "stdict_governing_lookup_statuses": {
+            "비난하다": "verified_entries"
+          },
+          "original_content_span": [
+            24
+          ],
+          "original_content_category": "@25",
+          "original_quoted_domain": "NP-COMP",
+          "original_local_projection": {
+            "label": "VP",
+            "children": [
+              {
+                "label": "NP-OBJ",
+                "children": [
+                  {
+                    "tokens": [
+                      21
+                    ]
+                  }
+                ]
+              },
+              {
+                "label": "NP-COMP",
+                "children": [
+                  {
+                    "tokens": [
+                      22
+                    ]
+                  },
+                  {
+                    "tokens": [
+                      23
+                    ]
+                  },
+                  {
+                    "tokens": [
+                      24
+                    ]
+                  },
+                  {
+                    "tokens": [
+                      25
+                    ]
+                  },
+                  {
+                    "tokens": [
+                      26
+                    ]
+                  }
+                ]
+              },
+              {
+                "label": "VV",
+                "children": [
+                  {
+                    "tokens": [
+                      27
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "existing_quotation_scope": {
+            "original_penn": {
+              "domain": "NP-COMP",
+              "span": [
+                22,
+                26
+              ]
+            },
+            "source_aligned": {
+              "domain": "NP-COMP",
+              "span": [
+                22,
+                26
+              ]
+            },
+            "harmonised": {
+              "domain": "NP-COMP",
+              "span": [
+                22,
+                26
+              ]
+            }
+          },
+          "controller": {
+            "token_id": 21,
+            "form": "자민련을",
+            "kind": "overt_source_object",
+            "source_object_span": [
+              21
+            ]
+          },
+          "existing_PropBank": [],
+          "text": "한나라당 이회창 총재는 이날 대전동구 지구당 정기대회에 참석, \"이번 선거가 끝나면 민주당과 자민련은 다시 손잡을 것\"이라며 자민련을 `사이비 야당'이라고 비난했다.",
+          "new_empty_nodes": 0,
+          "new_PropBank_roles": 0,
+          "HEAD_changed": false,
+          "unique_dictionary_sense_claimed": false,
+          "standard_UD_functional_HEAD_extension": true
+        }
+      }
+    ],
+    "quote_name_nmod": [
+      {
+        "source_sent_id": "307005.fid.utf8-s00016",
+        "sent_id": "penn-train-s1225",
+        "source_file": "307005.fid.conllu",
+        "split": "train",
+        "dataset_group": "harmonised",
+        "token_id": 6,
+        "form": "박물관",
+        "head": 8,
+        "head_form": "이란",
+        "original_deprel": "acl",
+        "proposed_deprel": "nmod",
+        "status": "supported",
+        "rule": "quote_name_nmod",
+        "group": "인용된 이름·제목의 명사 관계",
+        "reason": "원본은 이름·제목을 포함하는 명사 수식 구성이다. 현재 인용 표지가 명사구를 대표하는 방향을 유지하여 내부 이름 핵을 nmod로 연결한다. 표지를 명사로 재태깅하거나 이름 전체를 절로 만들지 않는다.",
+        "candidates": [
+          "nmod"
+        ],
+        "constituency": {
+          "original_penn": {
+            "branch": "@6",
+            "branch_category": "@6",
+            "span": [
+              6
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "NP",
+            "parent_category": "NP",
+            "parent_span": [
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          },
+          "harmonised": {
+            "branch": "NOUN",
+            "branch_category": "NOUN",
+            "span": [
+              6
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "NP",
+            "parent_category": "NP",
+            "parent_span": [
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "branch_is_preterminal": true,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          }
+        },
+        "dictionary": [
+          {
+            "lemma": "개관하다",
+            "status": "entry_with_frames",
+            "entry_ids": [
+              "vv:개관하다:1",
+              "vv:개관하다:2"
+            ],
+            "candidate_frame_ids": [
+              "vv:개관하다:1.1.1.1",
+              "vv:개관하다:1.1.2.1",
+              "vv:개관하다:2.1.1.1",
+              "vv:개관하다:2.2.1.1"
+            ],
+            "example_frames": [
+              {
+                "frame_id": "vv:개관하다:1.1.1.1",
+                "pattern": "X=N0-이 Y=N1-을|에대해 V",
+                "sem_class": "인지적행위"
+              },
+              {
+                "frame_id": "vv:개관하다:1.1.2.1",
+                "pattern": "X=N0-이 Y=N1-을|에대해 Z=S2-고 V",
+                "sem_class": "인지적행위"
+              }
+            ],
+            "sense_status": "candidate_not_uniquely_assigned"
+          }
+        ],
+        "dictionary_case_bindings": [],
+        "effective_original_external_label": "acl",
+        "considered_existing_labels": [
+          "mark",
+          "ccomp",
+          "nmod"
+        ],
+        "propbank": [],
+        "native_analysis": {
+          "lemma": "박물관",
+          "xpos": "NNC",
+          "upos": "NOUN"
+        },
+        "head_native_analysis": {
+          "lemma": "이라는",
+          "xpos": "PAN",
+          "upos": "VERB"
+        },
+        "predicate_lookup_status": "available",
+        "text": "뉴욕에 최근 \"향기 향수 박물관\"이란 새로운 박물관이 개관했다.",
+        "initial_deprel_review": {
+          "status": "policy_review",
+          "rule": "quotation_functional_head",
+          "proposed_deprel": "_",
+          "candidates": [],
+          "reason": "표지가 내부 핵을 지배한다. mark를 내용 술어에 그대로 붙이는 것은 공개 정의와 맞지 않아 내부 간선의 표기 원칙이 필요하다."
+        },
+        "unresolved_reassessment": {
+          "source_sent_id": "307005.fid.utf8-s00016",
+          "sent_id": "penn-train-s1225",
+          "source_file": "307005.fid.conllu",
+          "split": "train",
+          "token_id": 6,
+          "form": "박물관",
+          "head": 8,
+          "head_form": "이란",
+          "initial_rule": "quotation_functional_head",
+          "initial_status": "policy_review",
+          "proposed_deprel": "_",
+          "resolution_rule": null,
+          "reason": "현재 인용 표지가 내용 핵을 지배한다. 원본의 인용 범위는 확인했으나 내용어에 mark를 역방향으로 붙일 수 없고, 표지와 내용 사이의 관계를 따로 정해야 한다.",
+          "facts": {
+            "original_branch": "@6",
+            "original_span": [
+              6
+            ],
+            "original_parent": "NP",
+            "own_source_subject": false,
+            "case_markers": [],
+            "separated_case_tokens": [],
+            "own_graph_subject": false,
+            "external_subject_or_object_tokens": [],
+            "matched_frame_ids": [],
+            "quotation_kind": "nominal_name",
+            "remaining_type": "quote_nominal_name"
+          },
+          "dictionary_first": true,
+          "direct_dictionary": [
+            {
+              "lemma": null,
+              "status": "grammatical_predicate_or_unrecovered_stem",
+              "entry_ids": [],
+              "candidate_frame_ids": [],
+              "example_frames": [],
+              "sense_status": "candidate_not_uniquely_assigned"
+            }
+          ],
+          "governing_predicate_token": 8,
+          "governing_dictionary": [
+            {
+              "lemma": null,
+              "status": "grammatical_predicate_or_unrecovered_stem",
+              "entry_ids": [],
+              "candidate_frame_ids": [],
+              "example_frames": [],
+              "sense_status": "candidate_not_uniquely_assigned"
+            }
+          ],
+          "propbank": [],
+          "constituency": {
+            "original_penn": {
+              "branch": "@6",
+              "branch_category": "@6",
+              "span": [
+                6
+              ],
+              "function": null,
+              "function_category": null,
+              "function_span": [],
+              "parent": "NP",
+              "parent_category": "NP",
+              "parent_span": [
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "branch_is_preterminal": false,
+              "source_light_verb": false,
+              "unique_scope_head": true,
+              "own_overt_subject": false,
+              "contains_clause": false
+            },
+            "harmonised": {
+              "branch": "NOUN",
+              "branch_category": "NOUN",
+              "span": [
+                6
+              ],
+              "function": null,
+              "function_category": null,
+              "function_span": [],
+              "parent": "NP",
+              "parent_category": "NP",
+              "parent_span": [
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "branch_is_preterminal": true,
+              "source_light_verb": false,
+              "unique_scope_head": true,
+              "own_overt_subject": false,
+              "contains_clause": false
+            }
+          },
+          "text": "뉴욕에 최근 \"향기 향수 박물관\"이란 새로운 박물관이 개관했다.",
+          "selected_frame_evidence": []
+        },
+        "initial_quotation_assessment": {
+          "status": "policy_review",
+          "rule": "quotation_functional_head",
+          "group": "인용 기능핵 내부",
+          "reason": "현재 인용 표지가 내용 핵을 지배한다. 원본의 인용 범위는 확인했으나 내용어에 mark를 역방향으로 붙일 수 없고, 표지와 내용 사이의 관계를 따로 정해야 한다.",
+          "candidates": [],
+          "proposed_deprel": "_",
+          "dictionary": [
+            {
+              "lemma": null,
+              "status": "grammatical_predicate_or_unrecovered_stem",
+              "entry_ids": [],
+              "candidate_frame_ids": [],
+              "example_frames": [],
+              "sense_status": "candidate_not_uniquely_assigned"
+            }
+          ]
+        },
+        "quotation_rejudgment": {
+          "source_sent_id": "307005.fid.utf8-s00016",
+          "sent_id": "penn-train-s1225",
+          "source_file": "307005.fid.conllu",
+          "split": "train",
+          "token_id": 6,
+          "form": "박물관",
+          "head": 8,
+          "head_form": "이란",
+          "outer_head": 10,
+          "outer_form": "박물관이",
+          "source_quotation_kind": "nominal_name",
+          "semantic_category": "nominal_name_modifier",
+          "status": "supported",
+          "proposed_deprel": "nmod",
+          "rule": "quote_name_nmod",
+          "group": "인용된 이름·제목의 명사 관계",
+          "reason": "원본은 이름·제목을 포함하는 명사 수식 구성이다. 현재 인용 표지가 명사구를 대표하는 방향을 유지하여 내부 이름 핵을 nmod로 연결한다. 표지를 명사로 재태깅하거나 이름 전체를 절로 만들지 않는다.",
+          "dictionary_first": true,
+          "prediction_due_to_Sejong_entry_absence": false,
+          "governing_dictionary_statuses": [
+            "entry_with_frames"
+          ],
+          "construction_component_dictionary": [],
+          "stdict_construction_component_references": [],
+          "governing_dictionary": [
+            {
+              "lemma": "개관하다",
+              "status": "entry_with_frames",
+              "entry_ids": [
+                "vv:개관하다:1",
+                "vv:개관하다:2"
+              ],
+              "candidate_frame_ids": [
+                "vv:개관하다:1.1.1.1",
+                "vv:개관하다:1.1.2.1",
+                "vv:개관하다:2.1.1.1",
+                "vv:개관하다:2.2.1.1"
+              ],
+              "example_frames": [
+                {
+                  "frame_id": "vv:개관하다:1.1.1.1",
+                  "pattern": "X=N0-이 Y=N1-을|에대해 V",
+                  "sem_class": "인지적행위"
+                },
+                {
+                  "frame_id": "vv:개관하다:1.1.2.1",
+                  "pattern": "X=N0-이 Y=N1-을|에대해 Z=S2-고 V",
+                  "sem_class": "인지적행위"
+                }
+              ],
+              "sense_status": "candidate_not_uniquely_assigned"
+            }
+          ],
+          "external_predicate_chain": [
+            {
+              "token_id": 10,
+              "form": "박물관이",
+              "lemma": "박물관+이",
+              "xpos": "NNC+PCA",
+              "lookups": [],
+              "normalizations": []
+            },
+            {
+              "token_id": 11,
+              "form": "개관했다",
+              "lemma": "개관+하+었+다",
+              "xpos": "NNC+XSV+EPF+EFN",
+              "lookups": [
+                {
+                  "lemma": "개관하다",
+                  "status": "entry_with_frames",
+                  "entry_ids": [
+                    "vv:개관하다:1",
+                    "vv:개관하다:2"
+                  ],
+                  "candidate_frame_ids": [
+                    "vv:개관하다:1.1.1.1",
+                    "vv:개관하다:1.1.2.1",
+                    "vv:개관하다:2.1.1.1",
+                    "vv:개관하다:2.2.1.1"
+                  ],
+                  "example_frames": [
+                    {
+                      "frame_id": "vv:개관하다:1.1.1.1",
+                      "pattern": "X=N0-이 Y=N1-을|에대해 V",
+                      "sem_class": "인지적행위"
+                    },
+                    {
+                      "frame_id": "vv:개관하다:1.1.2.1",
+                      "pattern": "X=N0-이 Y=N1-을|에대해 Z=S2-고 V",
+                      "sem_class": "인지적행위"
+                    }
+                  ],
+                  "sense_status": "candidate_not_uniquely_assigned"
+                }
+              ],
+              "normalizations": []
+            }
+          ],
+          "sejong_frame_correspondence": "nominal_scope_not_a_predicate_selected_clause",
+          "selected_frame_evidence": [],
+          "clausal_frame_candidates": [
+            {
+              "frame_id": "vv:개관하다:1.1.2.1",
+              "pattern": "X=N0-이 Y=N1-을|에대해 Z=S2-고 V"
+            }
+          ],
+          "stdict_marker_references": [
+            {
+              "query": "라는",
+              "word_no": 100481,
+              "headword": "-라는",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=100481&searchKeywordTo=3",
+              "sense_index_in_snapshot": 0,
+              "sense_example_id": 724,
+              "pos": "",
+              "context_sense_status": "candidate_read_with_source_not_uniquely_assigned"
+            },
+            {
+              "query": "라는",
+              "word_no": 100481,
+              "headword": "-라는",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=100481&searchKeywordTo=3",
+              "sense_index_in_snapshot": 1,
+              "sense_example_id": 39190,
+              "pos": "",
+              "context_sense_status": "candidate_read_with_source_not_uniquely_assigned"
+            }
+          ],
+          "stdict_governing_predicate_references": [
+            {
+              "query": "개관하다",
+              "word_no": 8947,
+              "headword": "개관-하다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=8947&searchKeywordTo=3",
+              "sense_index_in_snapshot": 0,
+              "sense_example_id": null,
+              "pos": "「동사」",
+              "context_sense_status": "candidate_read_with_source_not_uniquely_assigned"
+            },
+            {
+              "query": "개관하다",
+              "word_no": 10751,
+              "headword": "개관-하다 2",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=10751&searchKeywordTo=3",
+              "sense_index_in_snapshot": 0,
+              "sense_example_id": null,
+              "pos": "「동사」",
+              "context_sense_status": "candidate_read_with_source_not_uniquely_assigned"
+            },
+            {
+              "query": "개관하다",
+              "word_no": 10802,
+              "headword": "개관-하다 3",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=10802&searchKeywordTo=3",
+              "sense_index_in_snapshot": 0,
+              "sense_example_id": 404214,
+              "pos": "「동사」",
+              "context_sense_status": "candidate_read_with_source_not_uniquely_assigned"
+            },
+            {
+              "query": "개관하다",
+              "word_no": 10802,
+              "headword": "개관-하다 3",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=10802&searchKeywordTo=3",
+              "sense_index_in_snapshot": 1,
+              "sense_example_id": 407499,
+              "pos": "「동사」",
+              "context_sense_status": "candidate_read_with_source_not_uniquely_assigned"
+            },
+            {
+              "query": "개관하다",
+              "word_no": 10803,
+              "headword": "개관-하다 4",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=10803&searchKeywordTo=3",
+              "sense_index_in_snapshot": 0,
+              "sense_example_id": null,
+              "pos": "「동사」",
+              "context_sense_status": "candidate_read_with_source_not_uniquely_assigned"
+            },
+            {
+              "query": "개관하다",
+              "word_no": 10805,
+              "headword": "개관-하다 5",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=10805&searchKeywordTo=3",
+              "sense_index_in_snapshot": 0,
+              "sense_example_id": null,
+              "pos": "「동사」",
+              "context_sense_status": "candidate_read_with_source_not_uniquely_assigned"
+            },
+            {
+              "query": "개관하다",
+              "word_no": 10806,
+              "headword": "개관-하다 6",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=10806&searchKeywordTo=3",
+              "sense_index_in_snapshot": 0,
+              "sense_example_id": null,
+              "pos": "「동사」",
+              "context_sense_status": "candidate_read_with_source_not_uniquely_assigned"
+            },
+            {
+              "query": "개관하다",
+              "word_no": 10808,
+              "headword": "개관-하다 7",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=10808&searchKeywordTo=3",
+              "sense_index_in_snapshot": 0,
+              "sense_example_id": 560052,
+              "pos": "「동사」",
+              "context_sense_status": "candidate_read_with_source_not_uniquely_assigned"
+            }
+          ],
+          "stdict_governing_lookup_terms": [
+            "개관하다"
+          ],
+          "stdict_governing_lookup_statuses": {
+            "개관하다": "verified_entries"
+          },
+          "original_content_span": [
+            6
+          ],
+          "original_content_category": "@6",
+          "original_quoted_domain": "NP",
+          "original_local_projection": {
+            "label": "NP-SBJ",
+            "children": [
+              {
+                "label": "NP",
+                "children": [
+                  {
+                    "tokens": [
+                      3
+                    ]
+                  },
+                  {
+                    "tokens": [
+                      4
+                    ]
+                  },
+                  {
+                    "tokens": [
+                      5
+                    ]
+                  },
+                  {
+                    "tokens": [
+                      6
+                    ]
+                  },
+                  {
+                    "tokens": [
+                      7
+                    ]
+                  },
+                  {
+                    "tokens": [
+                      8
+                    ]
+                  }
+                ]
+              },
+              {
+                "label": "NP",
+                "children": [
+                  {
+                    "label": "S",
+                    "children": [
+                      {
+                        "label": "WHNP-1",
+                        "children": [
+                          {
+                            "original_empty_terminal": true
+                          }
+                        ]
+                      },
+                      {
+                        "label": "S",
+                        "children": [
+                          {
+                            "label": "NP-SBJ",
+                            "children": [
+                              {
+                                "original_empty_terminal": true
+                              }
+                            ]
+                          },
+                          {
+                            "label": "ADJP",
+                            "children": [
+                              {
+                                "tokens": [
+                                  9
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "label": "NP",
+                    "children": [
+                      {
+                        "tokens": [
+                          10
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "existing_quotation_scope": {
+            "original_penn": {
+              "domain": "NP",
+              "span": [
+                3,
+                8
+              ]
+            },
+            "source_aligned": {
+              "domain": "NP",
+              "span": [
+                3,
+                8
+              ]
+            },
+            "harmonised": {
+              "domain": "NP",
+              "span": [
+                3,
+                8
+              ]
+            }
+          },
+          "controller": null,
+          "existing_PropBank": [],
+          "text": "뉴욕에 최근 \"향기 향수 박물관\"이란 새로운 박물관이 개관했다.",
+          "new_empty_nodes": 0,
+          "new_PropBank_roles": 0,
+          "HEAD_changed": false,
+          "unique_dictionary_sense_claimed": false,
+          "standard_UD_functional_HEAD_extension": true
+        }
+      }
     ]
   },
   "quotation_highlights": [
@@ -10649,9 +12785,9 @@
       "head": 12,
       "head_form": "고",
       "original_deprel": "aux",
-      "proposed_deprel": "_",
-      "status": "policy_review",
-      "rule": "quotation_functional_head"
+      "proposed_deprel": "ccomp",
+      "status": "supported",
+      "rule": "quote_content_ccomp"
     },
     {
       "source_sent_id": "302002.fid.utf8-s00014",

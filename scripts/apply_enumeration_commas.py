@@ -14,6 +14,16 @@ def write(p,x):p.write_text(json.dumps(x,ensure_ascii=False,indent=2)+'\n')
 def encoded(e):return json.dumps(e,ensure_ascii=False,separators=(',',':'))+'\n'
 
 def validate(heads,deprel):
+    if (deprel/'quotation-rejudgment-summary.json').exists():
+        from rejudge_quotation_deprels import validate as validate_quotes
+        current=validate_quotes(deprel,heads)
+        historic=json.loads((heads/'enumeration-comma-validation.json').read_text())
+        assert historic['passed']
+        historic=dict(historic)
+        historic['proof_scope']='Enumeration stage preserved every DEPREL; later authorized quotation labels are verified separately.'
+        historic['subsequent_quotation_rejudgment']=current
+        historic['current_unassigned']=current['current_unassigned']
+        return historic
     report=json.loads((heads/'enumeration-comma-revision-summary.json').read_text())
     plan={key(e):e for e in map(json.loads,(heads/'enumeration-comma-revision.jsonl').open())}
     changed={k:e for k,e in plan.items() if e['changed']}

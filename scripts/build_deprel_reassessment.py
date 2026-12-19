@@ -28,7 +28,7 @@ def build(result,out):
  body='<div class="hero"><p class="eyebrow">PENN KOREAN · DEPREL REASSESSMENT</p><h1>'+title+'</h1><p>'+intro+'</p></div>'
  lines=['# '+title,'',intro,'']
  if (reports/'auxiliary-rejudgment.json').exists():
-  note='이 문서는 보조용언 추가 재판정 이전 단계의 23,765건 처리 기록입니다. 이후 보조용언 2,968건을 재판정하여 9건을 추가 반영했으므로 현재 전체 미확정은 7,921건입니다. 최신 단위 구분·사전 대조는 보조용언 재판정 문서를 참조하세요.'
+  note='이 문서는 보조용언 추가 재판정 이전 단계의 23,765건 처리 기록입니다. 이후 보조용언과 인용 내부 관계를 추가 판정했습니다. 아래 잔여 유형·예문은 초기 단계의 기록이며 현재 미부착 수와 목록은 새로운 UD 가이드라인을 참조하세요.'
   body+='<p>'+note+' <a href="auxiliary-rejudgment.html">최신 보조용언 결과</a></p>';lines +=[note,'','[최신 보조용언 결과](AUXILIARY_REJUDGMENT.md)','']
  texts=[
  f"현재 HEAD와 기존 11열을 모두 보존했습니다. 이전에 확정한 {r['validation']['unchanged_confirmed_records']:,}건의 판정 기록도 바이트 단위로 동일합니다. 원래 DEPREL은 8열, 제안은 12열 DEPREL_PROPOSED에 두며 원본 파일명·분할·토큰·PropBank·빈 범주는 변경하지 않았습니다.",
@@ -58,8 +58,8 @@ def build(result,out):
  body+='</section>'
  note='flat과 fixed의 첫 요소를 기술적 HEAD로 삼는 공개 기본값은 현재 확정 HEAD보다 우선하지 않습니다. 원본의 이름·호칭 또는 VX의 문법화 단위를 확인한 경우에 한해 현재 HEAD로 그 관계를 기록했습니다. 생산적 명사 수식과 자유로운 의존명사는 제외했습니다. aux·mark를 내용어에 역방향으로 붙이지 않았고, 주어가 남은 본용언을 무조건 xcomp로 바꾸지도 않았습니다.'
  body+='<p>'+note+'</p>';lines += [note,'']
- body+='<section id="remaining"><h2>현재 남은 유형과 실제 예문</h2>'
- lines +=['## 현재 남은 유형과 실제 예문','','| 유형 | 건수 | 대표 연결 — 핵 → 의존소 |','| --- | ---: | --- |']
+ body+='<section id="remaining"><h2>초기 재판정 직후의 잔여 유형과 예문</h2>'
+ lines +=['## 초기 재판정 직후의 잔여 유형과 예문','','| 유형 | 건수 | 대표 연결 — 핵 → 의존소 |','| --- | ---: | --- |']
  body+='<div class="table-scroll"><table><thead><tr><th>유형</th><th>건수</th><th>대표 연결 — 핵 → 의존소</th></tr></thead><tbody>'
  groups=sorted(r['remaining_by_initial_type'].items(),key=lambda z:-z[1]['tokens'])
  for k,g in groups:

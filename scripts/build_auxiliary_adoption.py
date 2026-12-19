@@ -24,7 +24,7 @@ def build(result,work,site):
     with (work/'applied.csv').open('w',encoding='utf-8-sig',newline='') as f:
         w=csv.DictWriter(f,fieldnames=fields);w.writeheader()
         for e in records:w.writerow({k:e[k] for k in fields})
-    print(json.dumps({'applied_edges':2774,'dictionary_examples_linked':2774,'remaining':5147,'documentation_updated':True},ensure_ascii=False))
+    print(json.dumps({'applied_edges':2774,'dictionary_examples_linked':2774,'remaining':json.loads((result/'summary.json').read_text())['counts']['context_review']+json.loads((result/'summary.json').read_text())['counts']['policy_review'],'documentation_updated':True},ensure_ascii=False))
 
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)

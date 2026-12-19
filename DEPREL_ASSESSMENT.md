@@ -20,11 +20,11 @@
 
 | 상태 | 토큰 수 | 비율 |
 | --- | ---: | ---: |
-| 근거 일치로 부착 가능한 제안 | 126,894 | 96.10% |
+| 근거 일치로 부착 가능한 제안 | 128,268 | 97.14% |
 | 문맥·구조 검토 필요 | 3,773 | 2.86% |
-| 현재 핵 방향에 맞는 표기 원칙 필요 | 1,374 | 1.04% |
+| 현재 핵 방향에 맞는 표기 원칙 필요 | 0 | 0.00% |
 
-근거 일치 제안 중 90,424개는 기존 표지를 유지하고, 36,470개는 다른 표지를 제안합니다. 모든 토큰은 위 세 상태 중 하나에만 속합니다. 문장 전체의 모든 토큰이 근거 일치인 경우는 2,342문장입니다.
+근거 일치 제안 중 91,157개는 기존 표지를 유지하고, 37,111개는 다른 표지를 제안합니다. 모든 토큰은 위 세 상태 중 하나에만 속합니다. 문장 전체의 모든 토큰이 근거 일치인 경우는 2,684문장입니다.
 
 ## 판정 기준
 
@@ -206,6 +206,10 @@ NP-OBJ는 명사구 목적어로, S-OBJ·S-COMP는 절의 내부 구조와 통�
 | 원본의 비선택 부가절 | 21 | advcl |
 | 사전으로 확인한 본동사의 선택절 | 9 | ccomp |
 | 채택한 기능핵의 서술 보충부 | 2,774 | ccomp |
+| 인용 기능핵의 내용절 | 1,312 | ccomp |
+| 명사형 인용 발화 단편 | 3 | ccomp |
+| 명명·평가의 명사 이차 서술 | 6 | xcomp |
+| 인용된 이름·제목의 명사 관계 | 53 | nmod |
 
 ### 문장 루트
 
@@ -1345,6 +1349,102 @@ native 형용사·관형형과 통합 ADJP, 명사류 핵을 확인한다. 자�
 
 </details>
 
+
+### 인용 기능핵의 내용절
+
+세종사전의 가능한 문형, 표준국어대사전의 인용 기능, Penn 원본의 서술 범위를 대조한 내용절이다. 현재 표지가 지배하는 서술 보충부에 채택한 ccomp 확장 기준을 적용한다.
+
+[ccomp](https://jungyeul.github.io/k-ud-deprel/ccomp.html)
+
+대변인은 "EU가 협상 재개 준비를 갖추고 있다"고 덧붙였다.
+
+`310004.fid.utf8-s00012` · penn-train-s2384
+
+**고 (10) → 있다 (8)** · ccomp · 기존 `aux`
+
+<details>
+<summary>구구조·사전·기존 의미역 근거</summary>
+
+- Penn 원본 · VP · 범위 [4, 5, 6, 7, 8]
+- 현행 구구조 · ADJP · 범위 [4, 5, 6, 7, 8]
+- 덧붙이다 · 항목·문형 있음 · 후보 문형 3개
+- vv:덧붙이다:1.1.1.1 · X=N0-이 Z=N2-에 Y=N1-을 V
+- vv:덧붙이다:1.2.1.1 · X=N0-이 Z=N2-에 Y=N1-을 V
+
+</details>
+
+
+### 명사형 인용 발화 단편
+
+원본 NP-COMP를 보존하는 명사형 발화 단편이다. 외부 술어의 내용 인용 용법을 확인하며 필수 통제나 빈 계사를 가정하지 않는다. 인용 발화 단편을 포함하는 ccomp와 현재 기능핵 방향을 함께 적용한다.
+
+[ccomp](https://jungyeul.github.io/k-ud-deprel/ccomp.html)
+
+프랑스의 시라크 총리는 김 대통령에게 "도덕적 스승이자 길잡이"라고 했고, 요하네스 라우 독일 대통령은 "한국 민주주의의 아버지"라고 표현했다.
+
+`310007.fid.utf8-s00017` · penn-train-s2554
+
+**라고 (23) → 아버지 (21)** · ccomp · 기존 `conj`
+
+<details>
+<summary>구구조·사전·기존 의미역 근거</summary>
+
+- Penn 원본 · NP · 범위 [21]
+- 현행 구구조 · NP · 범위 [21]
+- 표현하다 · 항목·문형 있음 · 후보 문형 5개
+- vv:표현하다:1.1.1.1 · X=N0-이 Z=N2-에게\|에 Y=N1-을 V
+- vv:표현하다:1.1.2.1 · X=N0-이 Y=N1-을 ADV V
+
+</details>
+
+
+### 명명·평가의 명사 이차 서술
+
+원본 목적어 또는 원본 관계절의 목적어 공백에 대응하는 대상을 확인한 명사 이차 서술이다. 명사 보어를 독립 절로 바꾸지 않고 현재 중개 표지 아래에서 xcomp로 기록한다.
+
+[xcomp](https://jungyeul.github.io/k-ud-deprel/xcomp.html)
+
+한나라당 이회창 총재는 이날 대전동구 지구당 정기대회에 참석, "이번 선거가 끝나면 민주당과 자민련은 다시 손잡을 것"이라며 자민련을 `사이비 야당'이라고 비난했다.
+
+`316009.fid.utf8-s00046` · penn-dev-s308
+
+**이라고 (26) → 야당 (24)** · xcomp · 기존 `conj`
+
+<details>
+<summary>구구조·사전·기존 의미역 근거</summary>
+
+- Penn 원본 · 어절 · 범위 [24]
+- 현행 구구조 · NOUN · 범위 [24]
+- 비난하다 · 항목·문형 있음 · 후보 문형 3개
+- vv:비난하다:1.1.1.1 · X=N0-이 Y=N1-을\|에대해 V
+- vv:비난하다:1.1.2.1 · X=N0-이 Y=N1-을\|에대해 V
+
+</details>
+
+
+### 인용된 이름·제목의 명사 관계
+
+원본은 이름·제목을 포함하는 명사 수식 구성이다. 현재 인용 표지가 명사구를 대표하는 방향을 유지하여 내부 이름 핵을 nmod로 연결한다. 표지를 명사로 재태깅하거나 이름 전체를 절로 만들지 않는다.
+
+[nmod](https://jungyeul.github.io/k-ud-deprel/nmod.html)
+
+뉴욕에 최근 "향기 향수 박물관"이란 새로운 박물관이 개관했다.
+
+`307005.fid.utf8-s00016` · penn-train-s1225
+
+**이란 (8) → 박물관 (6)** · nmod · 기존 `acl`
+
+<details>
+<summary>구구조·사전·기존 의미역 근거</summary>
+
+- Penn 원본 · 어절 · 범위 [6]
+- 현행 구구조 · NOUN · 범위 [6]
+- 개관하다 · 항목·문형 있음 · 후보 문형 4개
+- vv:개관하다:1.1.1.1 · X=N0-이 Y=N1-을\|에대해 V
+- vv:개관하다:1.1.2.1 · X=N0-이 Y=N1-을\|에대해 Z=S2-고 V
+
+</details>
+
 ## 문맥·구조 검토 필요
 
 | 유형 | 토큰 수 | 제안 표지 |
@@ -1613,31 +1713,6 @@ IMF 총재는 전통적으로 유럽인사가 맡아왔다.
 
 | 유형 | 토큰 수 | 제안 표지 |
 | --- | ---: | --- |
-| 인용 기능핵 내부 | 1,374 | 미확정 |
-
-### 인용 기능핵 내부
-
-표지가 내부 핵을 지배한다. mark를 내용 술어에 그대로 붙이는 것은 공개 정의와 맞지 않아 내부 간선의 표기 원칙이 필요하다.
-
-[mark](https://jungyeul.github.io/k-ud-deprel/mark.html) · [ccomp](https://jungyeul.github.io/k-ud-deprel/ccomp.html)
-
-뉴욕에 최근 "향기 향수 박물관"이란 새로운 박물관이 개관했다.
-
-`307005.fid.utf8-s00016` · penn-train-s1225
-
-**이란 (8) → 박물관 (6)** · 미확정 · 기존 `acl`
-
-기존 정의에서 자동 선택할 후보를 확정하지 않았습니다. 현재 HEAD는 유지합니다.
-
-<details>
-<summary>구구조·사전·기존 의미역 근거</summary>
-
-- Penn 원본 · 어절 · 범위 [6]
-- 현행 구구조 · NOUN · 범위 [6]
-- None · 기능형태 또는 원형 미복원 · 후보 문형 0개
-
-</details>
-
 ## 확정 HEAD와 표지 미결의 구별
 
 아래 HEAD는 모두 확정되어 있습니다. 미확정은 관계표지에 한정합니다.
@@ -1646,7 +1721,7 @@ IMF 총재는 전통적으로 유럽인사가 맡아왔다.
 | --- | --- | --- | --- |
 | 북한당국은 (1) | 인식하고 (9) | nsubj | 근거 일치로 부착 가능한 제안 |
 | 인식하고 (9) | 있다 (10) | ccomp | 근거 일치로 부착 가능한 제안 |
-| 있다 (10) | 고 (12) | _ | 현재 핵 방향에 맞는 표기 원칙 필요 |
+| 있다 (10) | 고 (12) | ccomp | 근거 일치로 부착 가능한 제안 |
 | 고 (12) | 설명했다 (14) | ccomp | 근거 일치로 부착 가능한 제안 |
 | 보고서는 (13) | 설명했다 (14) | nsubj | 근거 일치로 부착 가능한 제안 |
 | 설명했다 (14) | ROOT (0) | root | 근거 일치로 부착 가능한 제안 |
@@ -1672,7 +1747,7 @@ IMF 총재는 전통적으로 유럽인사가 맡아왔다.
 | [case](https://jungyeul.github.io/k-ud-deprel/case.html) | 792 | 예 |
 | [cc](https://jungyeul.github.io/k-ud-deprel/cc.html) | 334 | 별도 확정 없음 |
 | [cc:preconj](https://jungyeul.github.io/k-ud-deprel/cc-preconj.html) | 0 | 별도 확정 없음 |
-| [ccomp](https://jungyeul.github.io/k-ud-deprel/ccomp.html) | 6,494 | 예 |
+| [ccomp](https://jungyeul.github.io/k-ud-deprel/ccomp.html) | 7,809 | 예 |
 | [clf](https://jungyeul.github.io/k-ud-deprel/clf.html) | 0 | 별도 확정 없음 |
 | [compound](https://jungyeul.github.io/k-ud-deprel/compound.html) | 11,448 | 예 |
 | [compound:lvc](https://jungyeul.github.io/k-ud-deprel/compound-lvc.html) | 16 | 별도 확정 없음 |
@@ -1703,7 +1778,7 @@ IMF 총재는 전통적으로 유럽인사가 맡아왔다.
 | [iobj](https://jungyeul.github.io/k-ud-deprel/iobj.html) | 153 | 별도 확정 없음 |
 | [list](https://jungyeul.github.io/k-ud-deprel/list.html) | 0 | 별도 확정 없음 |
 | [mark](https://jungyeul.github.io/k-ud-deprel/mark.html) | 0 | 예 |
-| [nmod](https://jungyeul.github.io/k-ud-deprel/nmod.html) | 15,152 | 예 |
+| [nmod](https://jungyeul.github.io/k-ud-deprel/nmod.html) | 15,205 | 예 |
 | [nmod:poss](https://jungyeul.github.io/k-ud-deprel/nmod-poss.html) | 0 | 별도 확정 없음 |
 | [nmod:tmod](https://jungyeul.github.io/k-ud-deprel/nmod-tmod.html) | 0 | 별도 확정 없음 |
 | [nsubj](https://jungyeul.github.io/k-ud-deprel/nsubj.html) | 11,601 | 별도 확정 없음 |
@@ -1723,7 +1798,7 @@ IMF 총재는 전통적으로 유럽인사가 맡아왔다.
 | [reparandum](https://jungyeul.github.io/k-ud-deprel/reparandum.html) | 0 | 별도 확정 없음 |
 | [root](https://jungyeul.github.io/k-ud-deprel/root.html) | 5,010 | 별도 확정 없음 |
 | [vocative](https://jungyeul.github.io/k-ud-deprel/vocative.html) | 1 | 별도 확정 없음 |
-| [xcomp](https://jungyeul.github.io/k-ud-deprel/xcomp.html) | 1,141 | 예 |
+| [xcomp](https://jungyeul.github.io/k-ud-deprel/xcomp.html) | 1,147 | 예 |
 
 ## 출력과 검증
 

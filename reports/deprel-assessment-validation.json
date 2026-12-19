@@ -6,9 +6,9 @@
     "sentences": 5010
   },
   "states": {
-    "supported": 126894,
+    "supported": 128268,
     "context_review": 3773,
-    "policy_review": 1374
+    "policy_review": 0
   },
   "all_11_input_fields_preserved": true,
   "original_headers_preserved_except_columns_extension": true,
@@ -58,7 +58,7 @@
     "stage": "historical_auxiliary_rejudgment_with_later_user_adopted_ccomp",
     "later_adopted_ccomp_edges": 2774
   },
-  "current_remaining": 5147,
+  "current_remaining": 3773,
   "auxiliary_policy_adoption": {
     "passed": true,
     "applied_edges": 2774,
@@ -93,6 +93,34 @@
       "tokens": 132041,
       "changed_heads_from_original": 13893
     },
-    "proof": "Previous full source/dictionary audits plus exact reconstruction of both pre-revision corpora and all pre-revision decision records; current graph and layer checks."
+    "proof": "Previous full source/dictionary audits plus exact reconstruction of both pre-revision corpora and all pre-revision decision records; current graph and layer checks.",
+    "stage": "enumeration_HEAD_revision_before_quotation_DEPREL_rejudgment"
+  },
+  "quotation_rejudgment": {
+    "passed": true,
+    "targets": 1374,
+    "relations_applied": {
+      "ccomp": 1315,
+      "nmod": 53,
+      "xcomp": 6
+    },
+    "all_HEADs_and_original_11_fields_preserved": true,
+    "all_headers_and_non_target_labels_preserved": true,
+    "pre_application_data_and_decision_records_exactly_reconstructed": true,
+    "raw_Penn_source_verified": {
+      "raw_penn_constituency_sentences_verified": 5010,
+      "raw_penn_constituency_files_verified": 112
+    },
+    "all_targets_have_actual_stdict_marker_evidence": true,
+    "existing_PropBank_and_constituency_preserved": true,
+    "new_empty_nodes": 0,
+    "new_PropBank_roles": 0,
+    "current_unassigned": 3773
+  },
+  "current_unassigned": 3773,
+  "states_before_quotation_rejudgment": {
+    "supported": 126894,
+    "context_review": 3773,
+    "policy_review": 1374
   }
 }

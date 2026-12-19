@@ -1,0 +1,86 @@
+[
+  {
+    "source_sent_id": "306002.fid.utf8-s00055",
+    "token_id": 7,
+    "label": "ccomp",
+    "category": "quoted_nominal_content_fragment",
+    "reason": "원본은 NP-COMP이며 외부 대상은 푸틴에 대해이다. 비난하다의 S-고 내용 문형과 인용 발화 용법을 따른 명사형 발화 단편이다. 외부 대상에 대한 필수 통제를 추가로 가정하거나 빈 계사를 넣지 않는다."
+  },
+  {
+    "source_sent_id": "306002.fid.utf8-s00078",
+    "token_id": 33,
+    "label": "xcomp",
+    "category": "nominal_secondary_predicate",
+    "controller_token": 39,
+    "controller_kind": "source_relative_object_gap",
+    "frame_ids": [
+      "vv:하다:2.32.1.1"
+    ],
+    "reason": "원본 NP-OBJ의 빈 논항과 이를 포함하는 관계절의 명사 핵 사람들이가 명명 대상이다. 하다의 N1-을 N2-라고 문형에 대응하는 명사 이차 서술이다. 원본의 빈 논항은 근거로만 읽고 새 토큰을 추가하지 않는다."
+  },
+  {
+    "source_sent_id": "306004.fid.utf8-s00049",
+    "token_id": 14,
+    "label": "xcomp",
+    "category": "nominal_secondary_predicate",
+    "controller_token": 11,
+    "controller_kind": "overt_source_object",
+    "frame_ids": [
+      "vv:하다:2.32.1.1"
+    ],
+    "reason": "대구를은 원본 NP-OBJ이며 마음의 고향은 같은 VP의 NP-COMP이다. 하다의 N1-을 N2-라고 문형과 함께 명명 대상을 확인한다."
+  },
+  {
+    "source_sent_id": "307000.fid.utf8-s00013",
+    "token_id": 27,
+    "label": "xcomp",
+    "category": "nominal_secondary_predicate",
+    "controller_token": 25,
+    "controller_kind": "overt_source_object",
+    "frame_ids": [
+      "vv:규정하다:1.2.1.1"
+    ],
+    "reason": "이번 사건을이라는 원본 목적어에 대한 음모라는 평가가 NP-COMP로 실현된다. 규정하다의 N1-을 N2-로 문형과 표준국어대사전의 성격·내용 결정 용법을 대조한다. 명사 보어를 독립 절로 바꾸지 않는다."
+  },
+  {
+    "source_sent_id": "309007.fid.utf8-s00061",
+    "token_id": 24,
+    "label": "xcomp",
+    "category": "nominal_secondary_predicate",
+    "controller_token": 13,
+    "controller_kind": "overt_source_coordinated_object",
+    "reason": "자민련과 민국당을이라는 원본 병렬 목적어에 대한 사이비 정당·포말 정당의 명사 평가이다. 원본 NP-OBJ와 NP-COMP의 대응으로 이차 서술의 대상을 확인한다. 세종사전에 N2-라고 평가 자리가 별도 문형으로 없다는 사실을 보존한다."
+  },
+  {
+    "source_sent_id": "310007.fid.utf8-s00017",
+    "token_id": 21,
+    "label": "ccomp",
+    "category": "quoted_nominal_content_fragment",
+    "reason": "한국 민주주의의 아버지는 원본 NP-COMP의 인용 발화 단편이다. 표현하다의 S-다고 문형과 대조하되 현재 VP에 명시적 목적어가 없으므로 문맥의 김 대통령을 통제 목적어로 새로 만들지 않는다."
+  },
+  {
+    "source_sent_id": "316009.fid.utf8-s00031",
+    "token_id": 12,
+    "label": "ccomp",
+    "category": "quoted_nominal_content_fragment",
+    "reason": "총선용 수사는 원본 NP-COMP의 인용 발화 단편이고 외부 수사착수에 대해와 구별된다. 반발하다의 N1-에대해 S2-고 문형을 대조하며 원본에 없는 통제 목적어·계사를 추가하지 않는다."
+  },
+  {
+    "source_sent_id": "316009.fid.utf8-s00042",
+    "token_id": 24,
+    "label": "xcomp",
+    "category": "nominal_secondary_predicate",
+    "controller_token": 16,
+    "controller_kind": "overt_source_object",
+    "reason": "한나라당을은 원본 NP-OBJ이며 목적을 가진 세력은 원본 NP-COMP이다. 이 명사 보어의 서술 대상을 원본의 목적어로 확인한다. 세종사전 비난하다의 일반 대상 문형과 인용 내용 문형을 구별하고 실제 명사 평가 자리는 원본 근거로 기록한다."
+  },
+  {
+    "source_sent_id": "316009.fid.utf8-s00046",
+    "token_id": 24,
+    "label": "xcomp",
+    "category": "nominal_secondary_predicate",
+    "controller_token": 21,
+    "controller_kind": "overt_source_object",
+    "reason": "자민련을이라는 원본 NP-OBJ를 사이비 야당이라고 평가하는 NP-COMP이다. 외부 목적어와 명사 서술 대상의 일치를 확인한다. 세종사전의 N2-라고 명사 평가 문형이 별도 수록되지 않은 점과 원본의 명사 이차 서술 근거를 함께 보존한다."
+  }
+]

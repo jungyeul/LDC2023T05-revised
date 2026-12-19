@@ -1,0 +1,1222 @@
+{
+  "targets": 1374,
+  "by_relation": {
+    "ccomp": 1315,
+    "nmod": 53,
+    "xcomp": 6
+  },
+  "by_rule": {
+    "quote_content_ccomp": 1312,
+    "quote_name_nmod": 53,
+    "quote_fragment_ccomp": 3,
+    "quote_nominal_xcomp": 6
+  },
+  "source_types": {
+    "verbal_finite": 860,
+    "copular_nominal": 448,
+    "nominal_name": 53,
+    "source_supported_predication": 4,
+    "nominal_complement": 9
+  },
+  "frame_correspondence": {
+    "clausal_frame_candidates_present": 1201,
+    "nominal_scope_not_a_predicate_selected_clause": 53,
+    "entry_present_but_specific_clausal_frame_not_listed": 109,
+    "nominal_frame_source_correspondence": 3,
+    "source_predicative_slot_not_separately_listed_in_dictionary": 3,
+    "no_lexical_frame_on_local_external_predicate": 5
+  },
+  "raw_Penn_constituency_verification": {
+    "raw_penn_constituency_sentences_verified": 5010,
+    "raw_penn_constituency_files_verified": 112
+  },
+  "all_targets_have_stdict_marker_evidence": true,
+  "all_HEADs_preserved": true,
+  "new_empty_nodes": 0,
+  "new_PropBank_roles": 0,
+  "status": "user_authorized_and_applied",
+  "counts_before": {
+    "tokens": 132041,
+    "supported": 126894,
+    "context_review": 3773,
+    "policy_review": 1374,
+    "files": 112,
+    "sentences": 5010
+  },
+  "counts_after": {
+    "tokens": 132041,
+    "supported": 128268,
+    "context_review": 3773,
+    "files": 112,
+    "sentences": 5010,
+    "policy_review": 0
+  },
+  "validation": {
+    "passed": true,
+    "targets": 1374,
+    "relations_applied": {
+      "ccomp": 1315,
+      "nmod": 53,
+      "xcomp": 6
+    },
+    "all_HEADs_and_original_11_fields_preserved": true,
+    "all_headers_and_non_target_labels_preserved": true,
+    "pre_application_data_and_decision_records_exactly_reconstructed": true,
+    "raw_Penn_source_verified": {
+      "raw_penn_constituency_sentences_verified": 5010,
+      "raw_penn_constituency_files_verified": 112
+    },
+    "all_targets_have_actual_stdict_marker_evidence": true,
+    "existing_PropBank_and_constituency_preserved": true,
+    "new_empty_nodes": 0,
+    "new_PropBank_roles": 0,
+    "current_unassigned": 3773
+  },
+  "dictionary_examples_linked": 1374,
+  "examples": [
+    {
+      "source_sent_id": "302002.fid.utf8-s00014",
+      "sent_id": "penn-train-s68",
+      "split": "train",
+      "token_id": 10,
+      "form": "있다",
+      "head": 12,
+      "head_form": "고",
+      "outer_head": 14,
+      "outer_form": "설명했다",
+      "source_quotation_kind": "verbal_finite",
+      "semantic_category": "quoted_predication",
+      "proposed_deprel": "ccomp",
+      "rule": "quote_content_ccomp",
+      "group": "인용 기능핵의 내용절",
+      "reason": "세종사전의 가능한 문형, 표준국어대사전의 인용 기능, Penn 원본의 서술 범위를 대조한 내용절이다. 현재 표지가 지배하는 서술 보충부에 채택한 ccomp 확장 기준을 적용한다.",
+      "sejong_frame_correspondence": "clausal_frame_candidates_present",
+      "selected_frame_evidence": [],
+      "clausal_frame_candidates": [
+        {
+          "frame_id": "vv:설명하다:1.1.2.1",
+          "pattern": "X=N0-이 Z=N2-에게 Y=S1-고 V"
+        }
+      ],
+      "original_content_span": [
+        10
+      ],
+      "original_content_category": "@12",
+      "original_quoted_domain": "VP",
+      "text": "북한당국은 농민시장과 관련, \"사회주의 계획경제의 필요악으로 인식하고 있다\"고 보고서는 설명했다.",
+      "controller": null,
+      "prediction_due_to_Sejong_entry_absence": false,
+      "stdict_marker_references": [
+        {
+          "query": "고",
+          "word_no": 22665,
+          "headword": "고 23",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=22665&searchKeywordTo=3",
+          "sense_index_in_snapshot": 0,
+          "sense_example_id": 87308,
+          "pos": "「조사」"
+        }
+      ],
+      "stdict_governing_predicate_references": [
+        {
+          "query": "설명하다",
+          "word_no": 443122,
+          "headword": "설명-하다",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=443122&searchKeywordTo=3",
+          "sense_index_in_snapshot": 0,
+          "sense_example_id": 197850,
+          "pos": "「동사」"
+        }
+      ]
+    },
+    {
+      "source_sent_id": "307000.fid.utf8-s00013",
+      "sent_id": "penn-test-s279",
+      "split": "test",
+      "token_id": 27,
+      "form": "음모",
+      "head": 29,
+      "head_form": "라고",
+      "outer_head": 30,
+      "outer_form": "규정하고",
+      "source_quotation_kind": "nominal_complement",
+      "semantic_category": "nominal_secondary_predicate",
+      "proposed_deprel": "xcomp",
+      "rule": "quote_nominal_xcomp",
+      "group": "명명·평가의 명사 이차 서술",
+      "reason": "이번 사건을이라는 원본 목적어에 대한 음모라는 평가가 NP-COMP로 실현된다. 규정하다의 N1-을 N2-로 문형과 표준국어대사전의 성격·내용 결정 용법을 대조한다. 명사 보어를 독립 절로 바꾸지 않는다.",
+      "sejong_frame_correspondence": "nominal_frame_source_correspondence",
+      "selected_frame_evidence": [
+        {
+          "frame_id": "vv:규정하다:1.2.1.1",
+          "pattern": "X=N0-이 Y=N1-을|에대해 Z=N2-로 V"
+        }
+      ],
+      "clausal_frame_candidates": [],
+      "original_content_span": [
+        27
+      ],
+      "original_content_category": "@29",
+      "original_quoted_domain": "NP-COMP",
+      "text": "이란 국가안보최고위원회는 벨기에가 \"이란 혁명과 정부의 기둥인 라프산자니를 공격하고있다\"고 \"격렬히 규탄\" 했으며 의회에서도 보수파와 온건파가 한 목소리로 이번 사건을 \"음모\"라고 규정하고 단교까지 위협하는 등 크게 반발하고 있다.",
+      "controller": {
+        "token_id": 25,
+        "form": "사건을",
+        "kind": "overt_source_object",
+        "source_object_span": [
+          24,
+          25
+        ]
+      },
+      "prediction_due_to_Sejong_entry_absence": false,
+      "stdict_marker_references": [
+        {
+          "query": "라고",
+          "word_no": 415352,
+          "headword": "라고 1",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=415352&searchKeywordTo=3",
+          "sense_index_in_snapshot": 0,
+          "sense_example_id": 140147,
+          "pos": "「조사」"
+        },
+        {
+          "query": "라고",
+          "word_no": 415361,
+          "headword": "라고 2",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=415361&searchKeywordTo=3",
+          "sense_index_in_snapshot": 1,
+          "sense_example_id": 445218,
+          "pos": "「조사」"
+        },
+        {
+          "query": "라고",
+          "word_no": 415361,
+          "headword": "라고 2",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=415361&searchKeywordTo=3",
+          "sense_index_in_snapshot": 3,
+          "sense_example_id": 448753,
+          "pos": "「조사」"
+        },
+        {
+          "query": "라고",
+          "word_no": 100496,
+          "headword": "-라고 3",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=100496&searchKeywordTo=3",
+          "sense_index_in_snapshot": 1,
+          "sense_example_id": 408226,
+          "pos": "「어미」"
+        },
+        {
+          "query": "라고",
+          "word_no": 421253,
+          "headword": "-라고 4",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421253&searchKeywordTo=3",
+          "sense_index_in_snapshot": 2,
+          "sense_example_id": 558787,
+          "pos": "「어미」"
+        },
+        {
+          "query": "라고",
+          "word_no": 100651,
+          "headword": "-라고 6",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=100651&searchKeywordTo=3",
+          "sense_index_in_snapshot": 0,
+          "sense_example_id": 708,
+          "pos": ""
+        },
+        {
+          "query": "라고",
+          "word_no": 535750,
+          "headword": "-라고 7",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=535750&searchKeywordTo=3",
+          "sense_index_in_snapshot": 0,
+          "sense_example_id": 1396757,
+          "pos": ""
+        }
+      ],
+      "stdict_governing_predicate_references": [
+        {
+          "query": "규정하다",
+          "word_no": 400569,
+          "headword": "규정-하다 1",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=400569&searchKeywordTo=3",
+          "sense_index_in_snapshot": 0,
+          "sense_example_id": null,
+          "pos": "「동사」"
+        },
+        {
+          "query": "규정하다",
+          "word_no": 400172,
+          "headword": "규정-하다 2",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=400172&searchKeywordTo=3",
+          "sense_index_in_snapshot": 0,
+          "sense_example_id": null,
+          "pos": "「동사」"
+        },
+        {
+          "query": "규정하다",
+          "word_no": 43989,
+          "headword": "규정-하다 3",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=43989&searchKeywordTo=3",
+          "sense_index_in_snapshot": 0,
+          "sense_example_id": 30329,
+          "pos": "「동사」"
+        },
+        {
+          "query": "규정하다",
+          "word_no": 43989,
+          "headword": "규정-하다 3",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=43989&searchKeywordTo=3",
+          "sense_index_in_snapshot": 1,
+          "sense_example_id": 61503,
+          "pos": "「동사」"
+        },
+        {
+          "query": "규정하다",
+          "word_no": 43989,
+          "headword": "규정-하다 3",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=43989&searchKeywordTo=3",
+          "sense_index_in_snapshot": 2,
+          "sense_example_id": 102362,
+          "pos": "「동사」"
+        },
+        {
+          "query": "규정하다",
+          "word_no": 43991,
+          "headword": "규정-하다 4",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=43991&searchKeywordTo=3",
+          "sense_index_in_snapshot": 0,
+          "sense_example_id": null,
+          "pos": "「동사」"
+        }
+      ]
+    },
+    {
+      "source_sent_id": "310007.fid.utf8-s00017",
+      "sent_id": "penn-train-s2554",
+      "split": "train",
+      "token_id": 21,
+      "form": "아버지",
+      "head": 23,
+      "head_form": "라고",
+      "outer_head": 24,
+      "outer_form": "표현했다",
+      "source_quotation_kind": "nominal_complement",
+      "semantic_category": "quoted_nominal_content_fragment",
+      "proposed_deprel": "ccomp",
+      "rule": "quote_fragment_ccomp",
+      "group": "명사형 인용 발화 단편",
+      "reason": "한국 민주주의의 아버지는 원본 NP-COMP의 인용 발화 단편이다. 표현하다의 S-다고 문형과 대조하되 현재 VP에 명시적 목적어가 없으므로 문맥의 김 대통령을 통제 목적어로 새로 만들지 않는다.",
+      "sejong_frame_correspondence": "clausal_frame_candidates_present",
+      "selected_frame_evidence": [],
+      "clausal_frame_candidates": [
+        {
+          "frame_id": "vv:표현하다:1.1.3.1",
+          "pattern": "X=N0-이 Y=S1-다고 V"
+        }
+      ],
+      "original_content_span": [
+        21
+      ],
+      "original_content_category": "NP",
+      "original_quoted_domain": "NP-COMP",
+      "text": "프랑스의 시라크 총리는 김 대통령에게 \"도덕적 스승이자 길잡이\"라고 했고, 요하네스 라우 독일 대통령은 \"한국 민주주의의 아버지\"라고 표현했다.",
+      "controller": null,
+      "prediction_due_to_Sejong_entry_absence": false,
+      "stdict_marker_references": [
+        {
+          "query": "라고",
+          "word_no": 415352,
+          "headword": "라고 1",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=415352&searchKeywordTo=3",
+          "sense_index_in_snapshot": 0,
+          "sense_example_id": 140147,
+          "pos": "「조사」"
+        },
+        {
+          "query": "라고",
+          "word_no": 415361,
+          "headword": "라고 2",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=415361&searchKeywordTo=3",
+          "sense_index_in_snapshot": 1,
+          "sense_example_id": 445218,
+          "pos": "「조사」"
+        },
+        {
+          "query": "라고",
+          "word_no": 415361,
+          "headword": "라고 2",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=415361&searchKeywordTo=3",
+          "sense_index_in_snapshot": 3,
+          "sense_example_id": 448753,
+          "pos": "「조사」"
+        },
+        {
+          "query": "라고",
+          "word_no": 100496,
+          "headword": "-라고 3",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=100496&searchKeywordTo=3",
+          "sense_index_in_snapshot": 1,
+          "sense_example_id": 408226,
+          "pos": "「어미」"
+        },
+        {
+          "query": "라고",
+          "word_no": 421253,
+          "headword": "-라고 4",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421253&searchKeywordTo=3",
+          "sense_index_in_snapshot": 2,
+          "sense_example_id": 558787,
+          "pos": "「어미」"
+        },
+        {
+          "query": "라고",
+          "word_no": 100651,
+          "headword": "-라고 6",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=100651&searchKeywordTo=3",
+          "sense_index_in_snapshot": 0,
+          "sense_example_id": 708,
+          "pos": ""
+        },
+        {
+          "query": "라고",
+          "word_no": 535750,
+          "headword": "-라고 7",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=535750&searchKeywordTo=3",
+          "sense_index_in_snapshot": 0,
+          "sense_example_id": 1396757,
+          "pos": ""
+        }
+      ],
+      "stdict_governing_predicate_references": [
+        {
+          "query": "표현하다",
+          "word_no": 499247,
+          "headword": "표현-하다",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=499247&searchKeywordTo=3",
+          "sense_index_in_snapshot": 0,
+          "sense_example_id": 475515,
+          "pos": "「동사」"
+        }
+      ]
+    },
+    {
+      "source_sent_id": "303006.fid.utf8-s00030",
+      "sent_id": "penn-train-s512",
+      "split": "train",
+      "token_id": 17,
+      "form": "쿨리오",
+      "head": 19,
+      "head_form": "라는",
+      "outer_head": 21,
+      "outer_form": "이름을",
+      "source_quotation_kind": "nominal_name",
+      "semantic_category": "nominal_name_modifier",
+      "proposed_deprel": "nmod",
+      "rule": "quote_name_nmod",
+      "group": "인용된 이름·제목의 명사 관계",
+      "reason": "원본은 이름·제목을 포함하는 명사 수식 구성이다. 현재 인용 표지가 명사구를 대표하는 방향을 유지하여 내부 이름 핵을 nmod로 연결한다. 표지를 명사로 재태깅하거나 이름 전체를 절로 만들지 않는다.",
+      "sejong_frame_correspondence": "nominal_scope_not_a_predicate_selected_clause",
+      "selected_frame_evidence": [],
+      "clausal_frame_candidates": [],
+      "original_content_span": [
+        17
+      ],
+      "original_content_category": "@20",
+      "original_quoted_domain": "NP",
+      "text": "미국 로스앤젤레스 경찰은 야후, 아마존 등 유명 인터넷 사이트의 해킹 용의자 중 하나로 지목된 `쿨리오'라는 인터넷 이름을 사용하는 10 대 해커를 신문했다고 2 일 밝혔다.",
+      "controller": null,
+      "prediction_due_to_Sejong_entry_absence": false,
+      "stdict_marker_references": [
+        {
+          "query": "라는",
+          "word_no": 100481,
+          "headword": "-라는",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=100481&searchKeywordTo=3",
+          "sense_index_in_snapshot": 0,
+          "sense_example_id": 724,
+          "pos": ""
+        },
+        {
+          "query": "라는",
+          "word_no": 100481,
+          "headword": "-라는",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=100481&searchKeywordTo=3",
+          "sense_index_in_snapshot": 1,
+          "sense_example_id": 39190,
+          "pos": ""
+        }
+      ],
+      "stdict_governing_predicate_references": [
+        {
+          "query": "사용하다",
+          "word_no": 169547,
+          "headword": "사용-하다 1",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=169547&searchKeywordTo=3",
+          "sense_index_in_snapshot": 0,
+          "sense_example_id": 185470,
+          "pos": "「동사」"
+        },
+        {
+          "query": "사용하다",
+          "word_no": 169548,
+          "headword": "사용-하다 2",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=169548&searchKeywordTo=3",
+          "sense_index_in_snapshot": 0,
+          "sense_example_id": null,
+          "pos": "「동사」"
+        },
+        {
+          "query": "사용하다",
+          "word_no": 438844,
+          "headword": "사용-하다 3",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=438844&searchKeywordTo=3",
+          "sense_index_in_snapshot": 0,
+          "sense_example_id": 442248,
+          "pos": "「동사」"
+        },
+        {
+          "query": "사용하다",
+          "word_no": 438844,
+          "headword": "사용-하다 3",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=438844&searchKeywordTo=3",
+          "sense_index_in_snapshot": 1,
+          "sense_example_id": 445832,
+          "pos": "「동사」"
+        }
+      ]
+    },
+    {
+      "source_sent_id": "306002.fid.utf8-s00078",
+      "sent_id": "penn-train-s739",
+      "split": "train",
+      "token_id": 33,
+      "form": "탈남자",
+      "head": 35,
+      "head_form": "라고",
+      "outer_head": 36,
+      "outer_form": "할",
+      "source_quotation_kind": "nominal_complement",
+      "semantic_category": "nominal_secondary_predicate",
+      "proposed_deprel": "xcomp",
+      "rule": "quote_nominal_xcomp",
+      "group": "명명·평가의 명사 이차 서술",
+      "reason": "원본 NP-OBJ의 빈 논항과 이를 포함하는 관계절의 명사 핵 사람들이가 명명 대상이다. 하다의 N1-을 N2-라고 문형에 대응하는 명사 이차 서술이다. 원본의 빈 논항은 근거로만 읽고 새 토큰을 추가하지 않는다.",
+      "sejong_frame_correspondence": "nominal_frame_source_correspondence",
+      "selected_frame_evidence": [
+        {
+          "frame_id": "vv:하다:2.32.1.1",
+          "pattern": "X=N0-이 Y=N1-을 Z=N2-라고 V"
+        }
+      ],
+      "clausal_frame_candidates": [
+        {
+          "frame_id": "vv:하다:3.2.1.1",
+          "pattern": "X=N0-이 Z=N2-에게 Y=S1-고 V"
+        },
+        {
+          "frame_id": "vv:하다:3.2.2.1",
+          "pattern": "X=N0-이 Z=N2-에게 Y=S1-고 V"
+        },
+        {
+          "frame_id": "vv:하다:4.1.1.1",
+          "pattern": "X=N0-이 Y=S기1-로 V"
+        },
+        {
+          "frame_id": "vv:하다:4.2.1.1",
+          "pattern": "X=N0-이 Y=S1-려고|고자|을까 V"
+        },
+        {
+          "frame_id": "vv:하다:4.3.1.1",
+          "pattern": "X=N0-이 Y=S1-었으면 V"
+        },
+        {
+          "frame_id": "vv:하다:4.4.1.1",
+          "pattern": "X=N0-이 Y=S1-려니|거니 V"
+        },
+        {
+          "frame_id": "vv:하다:4.4.2.1",
+          "pattern": "X=N0-이 Y=Q1 V"
+        },
+        {
+          "frame_id": "vv:하다:4.5.1.1",
+          "pattern": "X=N0-이 Y=S1-고 Z=S2-고 V"
+        },
+        {
+          "frame_id": "vv:하다:4.5.2.1",
+          "pattern": "X=N0-이 Y=S1-다 Z=S2-다 V"
+        },
+        {
+          "frame_id": "vv:하다:5.1.1.1",
+          "pattern": "X=N0-이 Y=S1-게|도록 V"
+        },
+        {
+          "frame_id": "vv:하다:5.1.2.1",
+          "pattern": "X=N0-이 Y=N1-을 Z=S2-게|도록 V"
+        },
+        {
+          "frame_id": "vv:하다:5.1.3.1",
+          "pattern": "X=N0-이 Y=N1-에게 Z=S2-게|도록 V"
+        },
+        {
+          "frame_id": "vv:하다:5.2.1.1",
+          "pattern": "X=N0-이 Y=N1-을 Z=S2-게 V"
+        },
+        {
+          "frame_id": "vv:하다:6.1.11.1",
+          "pattern": "X=N0-이 Y=N2-에|에게 Z=S3-고 Npr1-을 V"
+        },
+        {
+          "frame_id": "vv:하다:6.1.12.1",
+          "pattern": "X=N0-이 Y=S2-고 Npr1-을 V"
+        },
+        {
+          "frame_id": "vv:하다:6.1.13.1",
+          "pattern": "X=N0-이 Y=S기2-로 Npr1-을 V"
+        }
+      ],
+      "original_content_span": [
+        33
+      ],
+      "original_content_category": "@42",
+      "original_quoted_domain": "NP-COMP",
+      "text": "한 민간단체 관계자는 \"북한 사람 7 명이 러시아로 탈출했다 지난 1 월 북한으로 송환되면서 탈북자 문제에 지나친 관심이 쏠리고 있다\"며 \"우리의 경우도 남한을 떠난 사람, 즉 '탈남자'라고 할 수 있는 사람들이 다수임을 상기할 필요가 있다\"고 말했다.",
+      "controller": {
+        "token_id": 39,
+        "form": "사람들이",
+        "kind": "source_relative_object_gap",
+        "source_relative_projection": {
+          "label": "NP",
+          "children": [
+            {
+              "label": "S",
+              "children": [
+                {
+                  "label": "WHNP-4",
+                  "children": [
+                    {
+                      "original_empty_terminal": true
+                    }
+                  ]
+                },
+                {
+                  "label": "S",
+                  "children": [
+                    {
+                      "label": "NP-SBJ",
+                      "children": [
+                        {
+                          "original_empty_terminal": true
+                        }
+                      ]
+                    },
+                    {
+                      "label": "VP",
+                      "children": [
+                        {
+                          "label": "VP",
+                          "children": [
+                            {
+                              "label": "NP-COMP",
+                              "children": [
+                                {
+                                  "tokens": [
+                                    32
+                                  ]
+                                },
+                                {
+                                  "tokens": [
+                                    33
+                                  ]
+                                },
+                                {
+                                  "tokens": [
+                                    34
+                                  ]
+                                },
+                                {
+                                  "tokens": [
+                                    35
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "label": "NP-OBJ",
+                              "children": [
+                                {
+                                  "original_empty_terminal": true
+                                }
+                              ]
+                            },
+                            {
+                              "tokens": [
+                                36
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "label": "VX",
+                          "children": [
+                            {
+                              "tokens": [
+                                37
+                              ]
+                            },
+                            {
+                              "tokens": [
+                                38
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "label": "NP",
+              "children": [
+                {
+                  "tokens": [
+                    39
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "prediction_due_to_Sejong_entry_absence": false,
+      "stdict_marker_references": [
+        {
+          "query": "라고",
+          "word_no": 415352,
+          "headword": "라고 1",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=415352&searchKeywordTo=3",
+          "sense_index_in_snapshot": 0,
+          "sense_example_id": 140147,
+          "pos": "「조사」"
+        },
+        {
+          "query": "라고",
+          "word_no": 415361,
+          "headword": "라고 2",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=415361&searchKeywordTo=3",
+          "sense_index_in_snapshot": 1,
+          "sense_example_id": 445218,
+          "pos": "「조사」"
+        },
+        {
+          "query": "라고",
+          "word_no": 415361,
+          "headword": "라고 2",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=415361&searchKeywordTo=3",
+          "sense_index_in_snapshot": 3,
+          "sense_example_id": 448753,
+          "pos": "「조사」"
+        },
+        {
+          "query": "라고",
+          "word_no": 100496,
+          "headword": "-라고 3",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=100496&searchKeywordTo=3",
+          "sense_index_in_snapshot": 1,
+          "sense_example_id": 408226,
+          "pos": "「어미」"
+        },
+        {
+          "query": "라고",
+          "word_no": 421253,
+          "headword": "-라고 4",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=421253&searchKeywordTo=3",
+          "sense_index_in_snapshot": 2,
+          "sense_example_id": 558787,
+          "pos": "「어미」"
+        },
+        {
+          "query": "라고",
+          "word_no": 100651,
+          "headword": "-라고 6",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=100651&searchKeywordTo=3",
+          "sense_index_in_snapshot": 0,
+          "sense_example_id": 708,
+          "pos": ""
+        },
+        {
+          "query": "라고",
+          "word_no": 535750,
+          "headword": "-라고 7",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=535750&searchKeywordTo=3",
+          "sense_index_in_snapshot": 0,
+          "sense_example_id": 1396757,
+          "pos": ""
+        }
+      ],
+      "stdict_governing_predicate_references": [
+        {
+          "query": "하다",
+          "word_no": 363685,
+          "headword": "하다 1",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=363685&searchKeywordTo=3",
+          "sense_index_in_snapshot": 0,
+          "sense_example_id": 333923,
+          "pos": "[Ⅰ] 「동사」"
+        },
+        {
+          "query": "하다",
+          "word_no": 363685,
+          "headword": "하다 1",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=363685&searchKeywordTo=3",
+          "sense_index_in_snapshot": 1,
+          "sense_example_id": 337416,
+          "pos": "[Ⅰ] 「동사」"
+        },
+        {
+          "query": "하다",
+          "word_no": 363685,
+          "headword": "하다 1",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=363685&searchKeywordTo=3",
+          "sense_index_in_snapshot": 2,
+          "sense_example_id": 338162,
+          "pos": "[Ⅰ] 「동사」"
+        },
+        {
+          "query": "하다",
+          "word_no": 363685,
+          "headword": "하다 1",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=363685&searchKeywordTo=3",
+          "sense_index_in_snapshot": 3,
+          "sense_example_id": 338459,
+          "pos": "[Ⅰ] 「동사」"
+        },
+        {
+          "query": "하다",
+          "word_no": 363685,
+          "headword": "하다 1",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=363685&searchKeywordTo=3",
+          "sense_index_in_snapshot": 4,
+          "sense_example_id": 338637,
+          "pos": "[Ⅰ] 「동사」"
+        },
+        {
+          "query": "하다",
+          "word_no": 363685,
+          "headword": "하다 1",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=363685&searchKeywordTo=3",
+          "sense_index_in_snapshot": 5,
+          "sense_example_id": 338669,
+          "pos": "[Ⅰ] 「동사」"
+        },
+        {
+          "query": "하다",
+          "word_no": 363685,
+          "headword": "하다 1",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=363685&searchKeywordTo=3",
+          "sense_index_in_snapshot": 6,
+          "sense_example_id": 338623,
+          "pos": "[Ⅰ] 「동사」"
+        },
+        {
+          "query": "하다",
+          "word_no": 363685,
+          "headword": "하다 1",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=363685&searchKeywordTo=3",
+          "sense_index_in_snapshot": 7,
+          "sense_example_id": 338693,
+          "pos": "[Ⅰ] 「동사」"
+        },
+        {
+          "query": "하다",
+          "word_no": 363685,
+          "headword": "하다 1",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=363685&searchKeywordTo=3",
+          "sense_index_in_snapshot": 8,
+          "sense_example_id": 338758,
+          "pos": "[Ⅰ] 「동사」"
+        },
+        {
+          "query": "하다",
+          "word_no": 363685,
+          "headword": "하다 1",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=363685&searchKeywordTo=3",
+          "sense_index_in_snapshot": 9,
+          "sense_example_id": 338708,
+          "pos": "[Ⅰ] 「동사」"
+        },
+        {
+          "query": "하다",
+          "word_no": 363685,
+          "headword": "하다 1",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=363685&searchKeywordTo=3",
+          "sense_index_in_snapshot": 10,
+          "sense_example_id": 338728,
+          "pos": "[Ⅰ] 「동사」"
+        },
+        {
+          "query": "하다",
+          "word_no": 363685,
+          "headword": "하다 1",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=363685&searchKeywordTo=3",
+          "sense_index_in_snapshot": 11,
+          "sense_example_id": 338749,
+          "pos": "[Ⅰ] 「동사」"
+        },
+        {
+          "query": "하다",
+          "word_no": 363685,
+          "headword": "하다 1",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=363685&searchKeywordTo=3",
+          "sense_index_in_snapshot": 12,
+          "sense_example_id": 365657,
+          "pos": "[Ⅰ] 「동사」"
+        },
+        {
+          "query": "하다",
+          "word_no": 363685,
+          "headword": "하다 1",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=363685&searchKeywordTo=3",
+          "sense_index_in_snapshot": 13,
+          "sense_example_id": 334225,
+          "pos": "[Ⅰ] 「동사」"
+        },
+        {
+          "query": "하다",
+          "word_no": 363685,
+          "headword": "하다 1",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=363685&searchKeywordTo=3",
+          "sense_index_in_snapshot": 14,
+          "sense_example_id": 337560,
+          "pos": "[Ⅰ] 「동사」"
+        },
+        {
+          "query": "하다",
+          "word_no": 363685,
+          "headword": "하다 1",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=363685&searchKeywordTo=3",
+          "sense_index_in_snapshot": 15,
+          "sense_example_id": 338321,
+          "pos": "[Ⅰ] 「동사」"
+        },
+        {
+          "query": "하다",
+          "word_no": 363685,
+          "headword": "하다 1",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=363685&searchKeywordTo=3",
+          "sense_index_in_snapshot": 16,
+          "sense_example_id": 365673,
+          "pos": "[Ⅰ] 「동사」"
+        },
+        {
+          "query": "하다",
+          "word_no": 363685,
+          "headword": "하다 1",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=363685&searchKeywordTo=3",
+          "sense_index_in_snapshot": 17,
+          "sense_example_id": 334205,
+          "pos": "[Ⅰ] 「동사」"
+        },
+        {
+          "query": "하다",
+          "word_no": 363685,
+          "headword": "하다 1",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=363685&searchKeywordTo=3",
+          "sense_index_in_snapshot": 18,
+          "sense_example_id": 337616,
+          "pos": "[Ⅰ] 「동사」"
+        },
+        {
+          "query": "하다",
+          "word_no": 363685,
+          "headword": "하다 1",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=363685&searchKeywordTo=3",
+          "sense_index_in_snapshot": 19,
+          "sense_example_id": 334214,
+          "pos": "[Ⅰ] 「동사」"
+        },
+        {
+          "query": "하다",
+          "word_no": 363685,
+          "headword": "하다 1",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=363685&searchKeywordTo=3",
+          "sense_index_in_snapshot": 20,
+          "sense_example_id": 337618,
+          "pos": "[Ⅰ] 「동사」"
+        },
+        {
+          "query": "하다",
+          "word_no": 363685,
+          "headword": "하다 1",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=363685&searchKeywordTo=3",
+          "sense_index_in_snapshot": 21,
+          "sense_example_id": 1358648,
+          "pos": "[Ⅰ] 「동사」"
+        },
+        {
+          "query": "하다",
+          "word_no": 363685,
+          "headword": "하다 1",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=363685&searchKeywordTo=3",
+          "sense_index_in_snapshot": 22,
+          "sense_example_id": 334215,
+          "pos": "[Ⅰ] 「동사」"
+        },
+        {
+          "query": "하다",
+          "word_no": 363685,
+          "headword": "하다 1",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=363685&searchKeywordTo=3",
+          "sense_index_in_snapshot": 23,
+          "sense_example_id": 337622,
+          "pos": "[Ⅰ] 「동사」"
+        },
+        {
+          "query": "하다",
+          "word_no": 363685,
+          "headword": "하다 1",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=363685&searchKeywordTo=3",
+          "sense_index_in_snapshot": 24,
+          "sense_example_id": 365674,
+          "pos": "[Ⅰ] 「동사」"
+        },
+        {
+          "query": "하다",
+          "word_no": 363685,
+          "headword": "하다 1",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=363685&searchKeywordTo=3",
+          "sense_index_in_snapshot": 25,
+          "sense_example_id": 365675,
+          "pos": "[Ⅰ] 「동사」"
+        },
+        {
+          "query": "하다",
+          "word_no": 363685,
+          "headword": "하다 1",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=363685&searchKeywordTo=3",
+          "sense_index_in_snapshot": 26,
+          "sense_example_id": 334221,
+          "pos": "[Ⅰ] 「동사」"
+        },
+        {
+          "query": "하다",
+          "word_no": 363685,
+          "headword": "하다 1",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=363685&searchKeywordTo=3",
+          "sense_index_in_snapshot": 27,
+          "sense_example_id": 337549,
+          "pos": "[Ⅰ] 「동사」"
+        },
+        {
+          "query": "하다",
+          "word_no": 363685,
+          "headword": "하다 1",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=363685&searchKeywordTo=3",
+          "sense_index_in_snapshot": 28,
+          "sense_example_id": 338269,
+          "pos": "[Ⅰ] 「동사」"
+        },
+        {
+          "query": "하다",
+          "word_no": 363685,
+          "headword": "하다 1",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=363685&searchKeywordTo=3",
+          "sense_index_in_snapshot": 29,
+          "sense_example_id": 338599,
+          "pos": "[Ⅰ] 「동사」"
+        },
+        {
+          "query": "하다",
+          "word_no": 363685,
+          "headword": "하다 1",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=363685&searchKeywordTo=3",
+          "sense_index_in_snapshot": 30,
+          "sense_example_id": 338629,
+          "pos": "[Ⅰ] 「동사」"
+        },
+        {
+          "query": "하다",
+          "word_no": 363685,
+          "headword": "하다 1",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=363685&searchKeywordTo=3",
+          "sense_index_in_snapshot": 31,
+          "sense_example_id": 338631,
+          "pos": "[Ⅰ] 「동사」"
+        },
+        {
+          "query": "하다",
+          "word_no": 363685,
+          "headword": "하다 1",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=363685&searchKeywordTo=3",
+          "sense_index_in_snapshot": 32,
+          "sense_example_id": 338735,
+          "pos": "[Ⅰ] 「동사」"
+        },
+        {
+          "query": "하다",
+          "word_no": 363685,
+          "headword": "하다 1",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=363685&searchKeywordTo=3",
+          "sense_index_in_snapshot": 33,
+          "sense_example_id": 1393773,
+          "pos": "[Ⅰ] 「동사」"
+        },
+        {
+          "query": "하다",
+          "word_no": 363685,
+          "headword": "하다 1",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=363685&searchKeywordTo=3",
+          "sense_index_in_snapshot": 34,
+          "sense_example_id": 514801,
+          "pos": "[Ⅱ] 「보조 동사」"
+        },
+        {
+          "query": "하다",
+          "word_no": 363685,
+          "headword": "하다 1",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=363685&searchKeywordTo=3",
+          "sense_index_in_snapshot": 35,
+          "sense_example_id": 517988,
+          "pos": "[Ⅱ] 「보조 동사」"
+        },
+        {
+          "query": "하다",
+          "word_no": 363685,
+          "headword": "하다 1",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=363685&searchKeywordTo=3",
+          "sense_index_in_snapshot": 36,
+          "sense_example_id": 521466,
+          "pos": "[Ⅱ] 「보조 동사」"
+        },
+        {
+          "query": "하다",
+          "word_no": 363685,
+          "headword": "하다 1",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=363685&searchKeywordTo=3",
+          "sense_index_in_snapshot": 37,
+          "sense_example_id": 522173,
+          "pos": "[Ⅱ] 「보조 동사」"
+        },
+        {
+          "query": "하다",
+          "word_no": 363685,
+          "headword": "하다 1",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=363685&searchKeywordTo=3",
+          "sense_index_in_snapshot": 38,
+          "sense_example_id": 522382,
+          "pos": "[Ⅱ] 「보조 동사」"
+        },
+        {
+          "query": "하다",
+          "word_no": 363685,
+          "headword": "하다 1",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=363685&searchKeywordTo=3",
+          "sense_index_in_snapshot": 39,
+          "sense_example_id": 522472,
+          "pos": "[Ⅱ] 「보조 동사」"
+        },
+        {
+          "query": "하다",
+          "word_no": 363685,
+          "headword": "하다 1",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=363685&searchKeywordTo=3",
+          "sense_index_in_snapshot": 40,
+          "sense_example_id": 522475,
+          "pos": "[Ⅱ] 「보조 동사」"
+        },
+        {
+          "query": "하다",
+          "word_no": 363685,
+          "headword": "하다 1",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=363685&searchKeywordTo=3",
+          "sense_index_in_snapshot": 41,
+          "sense_example_id": 600389,
+          "pos": "[Ⅱ] 「보조 동사」"
+        },
+        {
+          "query": "하다",
+          "word_no": 363685,
+          "headword": "하다 1",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=363685&searchKeywordTo=3",
+          "sense_index_in_snapshot": 42,
+          "sense_example_id": 1393955,
+          "pos": "[Ⅱ] 「보조 동사」"
+        },
+        {
+          "query": "하다",
+          "word_no": 363685,
+          "headword": "하다 1",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=363685&searchKeywordTo=3",
+          "sense_index_in_snapshot": 43,
+          "sense_example_id": 2783,
+          "pos": "[Ⅲ] 「보조 형용사」"
+        },
+        {
+          "query": "하다",
+          "word_no": 363685,
+          "headword": "하다 1",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=363685&searchKeywordTo=3",
+          "sense_index_in_snapshot": 44,
+          "sense_example_id": 1393859,
+          "pos": "[Ⅲ] 「보조 형용사」"
+        },
+        {
+          "query": "하다",
+          "word_no": 498072,
+          "headword": "-하다 2",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=498072&searchKeywordTo=3",
+          "sense_index_in_snapshot": 0,
+          "sense_example_id": 28005,
+          "pos": "「접사」"
+        },
+        {
+          "query": "하다",
+          "word_no": 498072,
+          "headword": "-하다 2",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=498072&searchKeywordTo=3",
+          "sense_index_in_snapshot": 1,
+          "sense_example_id": 58971,
+          "pos": "「접사」"
+        },
+        {
+          "query": "하다",
+          "word_no": 498072,
+          "headword": "-하다 2",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=498072&searchKeywordTo=3",
+          "sense_index_in_snapshot": 2,
+          "sense_example_id": 68628,
+          "pos": "「접사」"
+        },
+        {
+          "query": "하다",
+          "word_no": 498072,
+          "headword": "-하다 2",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=498072&searchKeywordTo=3",
+          "sense_index_in_snapshot": 3,
+          "sense_example_id": 70847,
+          "pos": "「접사」"
+        },
+        {
+          "query": "하다",
+          "word_no": 498072,
+          "headword": "-하다 2",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=498072&searchKeywordTo=3",
+          "sense_index_in_snapshot": 4,
+          "sense_example_id": 71341,
+          "pos": "「접사」"
+        },
+        {
+          "query": "하다",
+          "word_no": 498072,
+          "headword": "-하다 2",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=498072&searchKeywordTo=3",
+          "sense_index_in_snapshot": 5,
+          "sense_example_id": 72500,
+          "pos": "「접사」"
+        }
+      ]
+    }
+  ]
+}

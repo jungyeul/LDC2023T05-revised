@@ -320,8 +320,8 @@ def render(summary, site):
         for old_text, new_text in replacements.items():
             text = text.replace(old_text, new_text); body = body.replace(old_text, new_text)
         lines = text.split("\n")
-        body += '<section><h2>적용 검증</h2><p>현재 부착 126,894건, 미부착 5,147건입니다. 인용 기능핵 1,374건은 이번 적용 대상이 아닙니다.</p><p><a href="reports/auxiliary-policy-adoption.json">채택 기준과 적용 검증</a></p></section>'
-        lines.extend(["", "## 적용 검증", "", "현재 부착 126,894건, 미부착 5,147건입니다. 인용 기능핵 1,374건은 이번 적용 대상이 아닙니다.", "", "[채택 기준과 적용 검증](reports/auxiliary-policy-adoption.json)", ""])
+        body += '<section><h2>적용 검증</h2><p>보조용언 적용 직후에는 부착 126,894건, 미부착 5,147건이었습니다. 이후 인용 내부 재판정을 포함한 현재 집계는 새로운 UD 가이드라인에서 확인합니다.</p><p><a href="reports/auxiliary-policy-adoption.json">채택 기준과 적용 검증</a></p></section>'
+        lines.extend(["", "## 적용 검증", "", "보조용언 적용 직후에는 부착 126,894건, 미부착 5,147건이었습니다. 이후 인용 내부 재판정을 포함한 현재 집계는 새로운 UD 가이드라인에서 확인합니다.", "", "[채택 기준과 적용 검증](reports/auxiliary-policy-adoption.json)", ""])
     (site / "AUXILIARY_POLICY_PROPOSALS.md").write_text(ui.markdown_document_links("\n".join(lines)).rstrip() + "\n")
     ui.page(site, "auxiliary-policy-proposals.html", title, body)
 

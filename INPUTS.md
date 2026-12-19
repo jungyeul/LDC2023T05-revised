@@ -209,7 +209,7 @@ python3 scripts/build_new_ud_guidelines.py \
   --out output/penn-new-ud-guidelines
 ```
 
-모든 현재 자료의 12열 `_`를 읽고 기존 검토 기록과 일대일 대조합니다. `unassigned.csv`에는 현재 미부착 5,147건을 기록합니다. 적용된 보조용언 2,774건은 미부착 목록에서 제외합니다. `summary.json`과 `validation.json`은 집계와 자료 보존 검사입니다. 기존 HEAD·DEPREL·사전·PropBank는 변경하지 않습니다.
+모든 현재 자료의 12열 `_`를 읽고 기존 검토 기록과 일대일 대조합니다. `unassigned.csv`에는 현재 미부착 3,773건을 기록합니다. 적용된 보조용언 2,774건과 인용 내부 1,374건은 미부착 목록에서 제외합니다. `summary.json`과 `validation.json`은 집계와 자료 보존 검사입니다. 기존 HEAD·DEPREL·사전·PropBank는 변경하지 않습니다.
 
 공개 집계와 대표 예문만 Git에 기록합니다. 전체 원문 목록은 별도 출력에 보존합니다. 공개 보고서로 문서를 재생성할 때는 `python3 scripts/build_new_ud_guidelines.py`를 실행합니다.
 
@@ -281,3 +281,51 @@ python3 scripts/build_site.py --result output/penn-dependency-heads
 적용 원장은 두 자료 폴더의 `enumeration-comma-revision.jsonl`입니다. `enumeration-all.csv`는 열거 1,889건, `HEAD-changes.csv`는 실제 수정 1,886건입니다. 이미 맞는 3건과 비열거 353건은 보존합니다. 원래 SYM으로 표기되었지만 이미 뒤 핵에 연결된 당, 정기관들이의 쉼표도 품사·HEAD를 그대로 두고 확인한 집합에 포함합니다.
 
 검증은 수정 HEAD를 되돌렸을 때 이전 두 코퍼스 파일과 전체 판정 기록이 정확히 복원되는지 확인하고, 현재 그래프·두 자료의 동일성·모든 DEPREL 보존을 별도로 확인합니다. 이전 단계의 동결 HEAD 검증은 그 단계의 증거로 보존하며 이후 검증 호출은 이 허가된 수정의 보존 증명과 결합합니다. 사전 사본의 `enumeration_punctuation_examples`에 같은 용례를 추가하고 원래 사전 항목·예문·PropBank는 유지합니다.
+
+## 인용 내부 관계표지의 사전·원본 재판정
+
+열거 쉼표 수정 이후의 12열 자료에서 인용 내부 미정 1,374건을 고정한다. 현재 HEAD와 원래 11열·헤더, 대상 밖 표지, 원본 Penn 및 기존 PropBank는 보존한다.
+
+```sh
+python3 scripts/rejudge_quotation_deprels.py \
+  --result output/penn-dependency-deprel --source output/penn-dependency-heads \
+  --work output/penn-quotation-rejudgment --dictionary "$SEJONG_DICTIONARY" --prepare
+python3 scripts/snapshot_stdict_entries.py \
+  --terms output/penn-quotation-rejudgment/stdict-terms.json \
+  --out output/penn-quotation-rejudgment/stdict --workers 4
+python3 scripts/snapshot_stdict_entries.py \
+  --terms output/penn-quotation-rejudgment/stdict-marker-terms.json \
+  --out output/penn-quotation-rejudgment/stdict-markers --workers 4
+python3 scripts/rejudge_quotation_deprels.py \
+  --result output/penn-dependency-deprel --source output/penn-dependency-heads \
+  --work output/penn-quotation-rejudgment --propbank "$PENN_PROPBANK" \
+  --penn "$PENN_ORIGINAL_TREES" --dictionary "$SEJONG_DICTIONARY"
+python3 scripts/rejudge_quotation_deprels.py \
+  --result output/penn-dependency-deprel --source output/penn-dependency-heads \
+  --work output/penn-quotation-rejudgment --apply
+python3 scripts/build_quotation_rejudgment.py \
+  --result output/penn-dependency-deprel --heads output/penn-dependency-heads \
+  --work output/penn-quotation-rejudgment --link
+python3 scripts/link_deprel_dictionary.py \
+  --source output/penn-dependency-heads/sejong-valency-with-penn-dependency-examples.sqlite \
+  --result output/penn-dependency-deprel
+python3 scripts/rejudge_quotation_deprels.py \
+  --result output/penn-dependency-deprel --source output/penn-dependency-heads --validate
+python3 scripts/build_quotation_rejudgment.py \
+  --result output/penn-dependency-deprel --heads output/penn-dependency-heads \
+  --work output/penn-quotation-rejudgment
+python3 scripts/build_new_ud_guidelines.py \
+  --result output/penn-dependency-deprel \
+  --proposals output/penn-auxiliary-policy-proposals/proposals.jsonl \
+  --out output/penn-new-ud-guidelines
+python3 scripts/build_deprel_assessment.py --result output/penn-dependency-deprel
+python3 scripts/build_site.py --result output/penn-dependency-heads
+```
+
+표준국어대사전 조회의 오류가 남으면 해당 조회를 재실행하고 오류가 없음을 확인한 뒤 판정한다. `고`의 기본 검색 첫 페이지에는 명사 동음이의어만 나타날 수 있으므로 판정기는 전체 검색 결과에서 인용 조사 항목을 추가 확인한다. `이다`의 어휘 동음이의어를 문법적 계사와 혼동하지 않는다. 활용 원형 복원과 복합 술어의 구성 본용언 조회는 원래 형태소열의 수정과 구별한다.
+
+`plan.jsonl`과 `decisions.csv`에 1,374건의 실제 문장·외부 지배소·원본 범위·가능 사전 문형·표준국어대사전 항목·판정 이유를 기록한다. 원본 .fid와 보존 PARSE의 일치는 112파일·5,010문장 전체에서 확인한다. 문형 후보를 조회했다는 사실과 유일 어의 확정은 구별한다. `resources/quotation-nominal-deprel-reviews.json`은 명사 보어 9건의 개별 판정과 통제 근거이다.
+
+내용절 1,312건과 명사형 인용 발화 단편 3건은 ccomp, 명사 이차 서술 6건은 xcomp, 이름·제목 수식 53건은 nmod이다. 마지막 두 관계도 현재 인용 기능핵을 중개하는 방향으로 기록하며 표준 UD의 내용어 핵 방향과 구별한다. 원본 NP를 S로 바꾸거나 빈 노드·새 의미역을 추가하지 않는다. 명사 평가 자리가 사전에 별도로 없거나 전체 복합 술어가 사전에 없으면 그 한계를 판정 근거에 남긴다.
+
+현재 자료의 `quotation-rejudgment.jsonl`과 `quotation-rejudgment-validation.json`에서 적용 원장과 보존 검사를 확인한다. 수정 전 자료와 전체 판정 기록을 정확히 복원하여 대상 밖 표지·모든 HEAD·원래 열·헤더의 보존을 검증한다. 사전 사본의 `quotation_relation_examples`와 `dependency_deprel_examples`에 같은 용례를 연결하고 기존 항목·예문은 보존한다. 전체 코퍼스·사전 페이지·전체 문장 목록은 Git에 포함하지 않는다. 현재 미부착 3,773건의 목록은 `output/penn-new-ud-guidelines/unassigned.csv`이다.

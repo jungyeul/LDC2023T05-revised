@@ -19,7 +19,10 @@ REFS={'auxiliary_functional_head':['aux','xcomp','ccomp'],'quotation_functional_
  'ellipsis_review':['orphan','parataxis','appos'],'scope_review':['dep']}
 
 def portable_dictionary_evidence(value):
- if isinstance(value,dict):return {k:portable_dictionary_evidence(v) for k,v in value.items() if k!='matched_grammar'}
+ if isinstance(value,dict):
+  excluded={'matched_grammar'}
+  if 'word_no' in value and 'sense_index_in_snapshot' in value:excluded|={'definition','common_frame','grammar'}
+  return {k:portable_dictionary_evidence(v) for k,v in value.items() if k not in excluded}
  if isinstance(value,list):return [portable_dictionary_evidence(v) for v in value]
  return value
 

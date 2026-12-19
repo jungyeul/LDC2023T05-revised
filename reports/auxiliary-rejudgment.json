@@ -182,7 +182,8 @@
       "examples": 67823,
       "dependency_examples": 31977,
       "dependency_frame_candidates": 388241,
-      "enumeration_punctuation_examples": 1889
+      "enumeration_punctuation_examples": 1889,
+      "quotation_relation_examples": 1374
     },
     "new_table": "dependency_deprel_examples",
     "dictionary_copy": "sejong-valency-with-penn-deprel-examples.sqlite",
@@ -192,7 +193,8 @@
     "links_match_final_token_decisions": 79704,
     "reassessed_examples_with_source_scope": 23757,
     "auxiliary_examples_match_final_audit": 2968,
-    "adopted_auxiliary_ccomp_examples": 2774
+    "adopted_auxiliary_ccomp_examples": 2774,
+    "quotation_examples_match_final_audit": 1374
   },
   "independent_validation": {
     "passed": true,

@@ -48,17 +48,24 @@ def main(source,result):
   e=json.loads(evidence)
   if e.get('unresolved_reassessment'):
    a=e['unresolved_reassessment']
-   if e.get('auxiliary_policy_adoption'):assert (e['auxiliary_policy_adoption']['head'],e['auxiliary_policy_adoption']['proposed_deprel'])==(head,label)
+   if e.get('quotation_rejudgment'):assert (e['quotation_rejudgment']['head'],e['quotation_rejudgment']['proposed_deprel'])==(head,label)
+   elif e.get('auxiliary_policy_adoption'):assert (e['auxiliary_policy_adoption']['head'],e['auxiliary_policy_adoption']['proposed_deprel'])==(head,label)
    elif e.get('auxiliary_rejudgment'):assert (e['auxiliary_rejudgment']['head'],e['auxiliary_rejudgment']['proposed_deprel'])==(head,label)
    else:assert (a['head'],a['proposed_deprel'])==(head,label)
-   expected_span=e['auxiliary_rejudgment']['constituency']['original_penn']['span'] if e.get('auxiliary_rejudgment') else a['facts']['original_span']
+   expected_span=e['quotation_rejudgment']['original_content_span'] if e.get('quotation_rejudgment') else e['auxiliary_rejudgment']['constituency']['original_penn']['span'] if e.get('auxiliary_rejudgment') else a['facts']['original_span']
    assert e['argument_span']==expected_span;reviewed+=1
   checked+=1
  assert checked==n
  aux_linked=verify_auxiliary_links(db,result)
+ quote_linked=0
+ if (result/'quotation-rejudgment.jsonl').exists():
+  for line in (result/'quotation-rejudgment.jsonl').open():
+   q=json.loads(line);row=db.execute('SELECT evidence_json FROM dependency_deprel_examples WHERE source_sent_id=? AND token_id=?',(q['source_sent_id'],q['token_id'])).fetchone();assert row
+   linked=json.loads(row[0]);assert linked['quotation_rejudgment']==q and linked['proposed_deprel']==q['proposed_deprel'] and linked['argument_span']==q['original_content_span'];quote_linked+=1
+  assert quote_linked==1374
  db.close();original.close()
  adopted_links=sum(1 for line in (result/'dictionary-example-links.jsonl').open() if json.loads(line).get('auxiliary_policy_adoption'))
- report={'examples_added':n,'original_tables_and_examples_preserved':True,'original_table_counts':original_counts,'new_table':'dependency_deprel_examples','dictionary_copy':target.name,'sense_status':'candidate_not_uniquely_assigned','includes_review_examples':True,'source_dictionary_unchanged':True,'links_match_final_token_decisions':checked,'reassessed_examples_with_source_scope':reviewed,'auxiliary_examples_match_final_audit':aux_linked,'adopted_auxiliary_ccomp_examples':adopted_links}
+ report={'examples_added':n,'original_tables_and_examples_preserved':True,'original_table_counts':original_counts,'new_table':'dependency_deprel_examples','dictionary_copy':target.name,'sense_status':'candidate_not_uniquely_assigned','includes_review_examples':True,'source_dictionary_unchanged':True,'links_match_final_token_decisions':checked,'reassessed_examples_with_source_scope':reviewed,'auxiliary_examples_match_final_audit':aux_linked,'adopted_auxiliary_ccomp_examples':adopted_links,'quotation_examples_match_final_audit':quote_linked}
  (result/'dictionary-validation.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
  print(json.dumps({k:v for k,v in report.items() if k!='original_table_counts'},ensure_ascii=False))
 if __name__=='__main__':

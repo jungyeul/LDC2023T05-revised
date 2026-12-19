@@ -5,24 +5,17 @@
     "files": 112,
     "sentences": 5010,
     "tokens": 132041,
-    "labels_recorded": 126894,
-    "unassigned": 5147,
-    "policy_review": 1374,
+    "labels_recorded": 128268,
+    "unassigned": 3773,
+    "policy_review": 0,
     "context_review": 3773,
     "unassigned_with_discussion_proposal": 0,
     "adopted_auxiliary_ccomp": 2774,
-    "other_unassigned": 5147,
-    "affected_sentences": 2668
+    "other_unassigned": 3773,
+    "affected_sentences": 2326,
+    "adopted_quotation_relations": 1374
   },
   "groups": [
-    {
-      "name": "인용 기능핵 내부",
-      "count": 1374,
-      "rules": [
-        "quotation_functional_head"
-      ],
-      "reason": "인용 표지에서 내부 내용 핵으로 향하는 간선의 표지 정의 미정"
-    },
     {
       "name": "연결 범위·문법 기능",
       "count": 1818,
@@ -525,83 +518,6 @@
             "unique_scope_head": true,
             "own_overt_subject": false,
             "contains_clause": true
-          }
-        }
-      }
-    },
-    {
-      "rule": "quotation_functional_head",
-      "name": "인용 기능핵 내부",
-      "count": 1374,
-      "example": {
-        "source_sent_id": "302000.fid.utf8-s00013",
-        "sent_id": "penn-test-s13",
-        "split": "test",
-        "token_id": 15,
-        "form": "분명하다",
-        "head": 17,
-        "head_form": "고",
-        "reason": "현재 인용 표지가 내용 핵을 지배한다. 원본의 인용 범위는 확인했으나 내용어에 mark를 역방향으로 붙일 수 없고, 표지와 내용 사이의 관계를 따로 정해야 한다.",
-        "candidates": [],
-        "text": "아바 마을에 정통한 정보망을 갖고 있는 한 외교소식통은 \"이 지역에서 학살이 벌어지고 있음이 분명하다\"고 전했는데 현지를 방문한 나이지리아 기자들은 최소한 300 명의 학살 희생자들을 확인했다고 전했다.",
-        "dictionary": [],
-        "existing_propbank": [],
-        "source_scope": {
-          "original_penn": {
-            "branch": "ADJP",
-            "branch_category": "ADJP",
-            "span": [
-              15
-            ],
-            "function": null,
-            "function_category": null,
-            "function_span": [],
-            "parent": "S-COMP",
-            "parent_category": "S",
-            "parent_span": [
-              9,
-              10,
-              11,
-              12,
-              13,
-              14,
-              15,
-              16,
-              17
-            ],
-            "branch_is_preterminal": false,
-            "source_light_verb": false,
-            "unique_scope_head": true,
-            "own_overt_subject": false,
-            "contains_clause": false
-          },
-          "harmonised": {
-            "branch": "ADJP",
-            "branch_category": "ADJP",
-            "span": [
-              15
-            ],
-            "function": null,
-            "function_category": null,
-            "function_span": [],
-            "parent": "S-COMP",
-            "parent_category": "S",
-            "parent_span": [
-              9,
-              10,
-              11,
-              12,
-              13,
-              14,
-              15,
-              16,
-              17
-            ],
-            "branch_is_preterminal": false,
-            "source_light_verb": false,
-            "unique_scope_head": true,
-            "own_overt_subject": false,
-            "contains_clause": false
           }
         }
       }
@@ -1413,10 +1329,10 @@
     }
   ],
   "unassigned_by_split": {
-    "test": 650,
-    "train": 3964,
-    "_": 60,
-    "dev": 473
+    "test": 483,
+    "train": 2915,
+    "_": 55,
+    "dev": 320
   },
   "existing_DEPREL_8_preserved": true,
   "current_HEAD_11_preserved": true,
@@ -1446,7 +1362,7 @@
         "token_id": 10,
         "form": "있다",
         "head": 12,
-        "current_deprel": "_"
+        "current_deprel": "ccomp"
       }
     },
     {
@@ -1470,7 +1386,7 @@
         "token_id": 21,
         "form": "계획",
         "head": 23,
-        "current_deprel": "_"
+        "current_deprel": "ccomp"
       }
     },
     {
@@ -1494,7 +1410,7 @@
         "token_id": 24,
         "form": "확인하자",
         "head": 26,
-        "current_deprel": "_"
+        "current_deprel": "ccomp"
       }
     },
     {
@@ -1518,7 +1434,7 @@
         "token_id": 27,
         "form": "음모",
         "head": 29,
-        "current_deprel": "_"
+        "current_deprel": "xcomp"
       }
     },
     {
@@ -1542,10 +1458,66 @@
         "token_id": 17,
         "form": "쿨리오",
         "head": 19,
-        "current_deprel": "_"
+        "current_deprel": "nmod"
       }
     }
   ],
+  "quotation_rejudgment": {
+    "targets": 1374,
+    "by_relation": {
+      "ccomp": 1315,
+      "nmod": 53,
+      "xcomp": 6
+    },
+    "by_rule": {
+      "quote_content_ccomp": 1312,
+      "quote_name_nmod": 53,
+      "quote_fragment_ccomp": 3,
+      "quote_nominal_xcomp": 6
+    },
+    "source_types": {
+      "verbal_finite": 860,
+      "copular_nominal": 448,
+      "nominal_name": 53,
+      "source_supported_predication": 4,
+      "nominal_complement": 9
+    },
+    "frame_correspondence": {
+      "clausal_frame_candidates_present": 1201,
+      "nominal_scope_not_a_predicate_selected_clause": 53,
+      "entry_present_but_specific_clausal_frame_not_listed": 109,
+      "nominal_frame_source_correspondence": 3,
+      "source_predicative_slot_not_separately_listed_in_dictionary": 3,
+      "no_lexical_frame_on_local_external_predicate": 5
+    },
+    "raw_Penn_constituency_verification": {
+      "raw_penn_constituency_sentences_verified": 5010,
+      "raw_penn_constituency_files_verified": 112
+    },
+    "all_targets_have_stdict_marker_evidence": true,
+    "all_HEADs_preserved": true,
+    "new_empty_nodes": 0,
+    "new_PropBank_roles": 0,
+    "status": "user_authorized_and_applied",
+    "counts_before": {
+      "tokens": 132041,
+      "supported": 126894,
+      "context_review": 3773,
+      "policy_review": 1374,
+      "files": 112,
+      "sentences": 5010
+    },
+    "counts_after": {
+      "tokens": 132041,
+      "supported": 128268,
+      "context_review": 3773,
+      "files": 112,
+      "sentences": 5010,
+      "policy_review": 0
+    },
+    "private_work_relative": "../penn-quotation-rejudgment",
+    "head_output_relative_to_deprel": "../penn-dependency-heads"
+  },
   "auxiliary_policy_adoption": {
     "status": "user_adopted_and_applied",
     "targets": 2774,
@@ -1610,13 +1582,14 @@
   },
   "validation": {
     "passed": true,
-    "all_unassigned_edges_read_from_actual_column_12": 5147,
+    "all_unassigned_edges_read_from_actual_column_12": 3773,
     "exact_review_coverage": true,
     "discussion_proposal_coverage": 0,
     "adopted_auxiliary_ccomp_verified": 2774,
     "existing_corpus_files_byte_identical": 112,
     "no_new_HEAD_or_DEPREL_changes": true,
     "new_original_guideline_definitions_applied": true,
-    "guideline_builder_changes_corpus": false
+    "guideline_builder_changes_corpus": false,
+    "adopted_quotation_relations_verified": 1374
   }
 }

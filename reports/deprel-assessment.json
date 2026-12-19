@@ -3,28 +3,28 @@
   "scope": "Penn Korean only; existing final HEAD has priority; public UD guide unchanged.",
   "counts": {
     "tokens": 132041,
-    "supported": 126894,
+    "supported": 128268,
     "context_review": 3773,
-    "policy_review": 1374,
     "files": 112,
-    "sentences": 5010
+    "sentences": 5010,
+    "policy_review": 0
   },
   "sentence_status": {
-    "fully_supported": 2342,
-    "has_review": 2668
+    "fully_supported": 2684,
+    "has_review": 2326
   },
   "supported_labels": {
-    "nmod": 15152,
+    "nmod": 15205,
     "compound": 11448,
     "nsubj": 11601,
     "obl": 15773,
     "flat": 1658,
     "obj": 9324,
-    "ccomp": 6494,
+    "ccomp": 7809,
     "nummod": 7336,
     "root": 5010,
     "punct": 13785,
-    "xcomp": 1141,
+    "xcomp": 1147,
     "acl": 6902,
     "iobj": 153,
     "acl:relcl": 2965,
@@ -46,8 +46,8 @@
     "vocative": 1
   },
   "supported_vs_original": {
-    "label_retained": 90424,
-    "label_changed": 36470
+    "label_retained": 91157,
+    "label_changed": 37111
   },
   "original_labels": {
     "nmod": 5501,
@@ -106,7 +106,7 @@
       "label": null,
       "group": "인용 기능핵 내부",
       "reason": "표지가 내부 핵을 지배한다. mark를 내용 술어에 그대로 붙이는 것은 공개 정의와 맞지 않아 내부 간선의 표기 원칙이 필요하다.",
-      "tokens": 1374
+      "tokens": 0
     },
     {
       "id": "nominal_subject",
@@ -635,6 +635,38 @@
       "group": "채택한 기능핵의 서술 보충부",
       "reason": "사용자가 채택한 기능핵 서술 보충부 기준을 적용했다. 기존 두 사전·원본 판정을 보존하고 현재 HEAD와 본용언 논항을 이동하지 않은 채 ccomp를 부착한다. 표준 UD의 aux를 역방향 부착한 것이 아니라 ccomp의 프로젝트별 정의 확장이다.",
       "tokens": 2774
+    },
+    {
+      "id": "quote_content_ccomp",
+      "status": "supported",
+      "label": "ccomp",
+      "group": "인용 기능핵의 내용절",
+      "reason": "세종사전의 가능한 문형, 표준국어대사전의 인용 기능, Penn 원본의 서술 범위를 대조한 내용절이다. 현재 표지가 지배하는 서술 보충부에 채택한 ccomp 확장 기준을 적용한다.",
+      "tokens": 1312
+    },
+    {
+      "id": "quote_fragment_ccomp",
+      "status": "supported",
+      "label": "ccomp",
+      "group": "명사형 인용 발화 단편",
+      "reason": "원본 NP-COMP를 보존하는 명사형 발화 단편이다. 외부 술어의 내용 인용 용법을 확인하며 필수 통제나 빈 계사를 가정하지 않는다. 인용 발화 단편을 포함하는 ccomp와 현재 기능핵 방향을 함께 적용한다.",
+      "tokens": 3
+    },
+    {
+      "id": "quote_nominal_xcomp",
+      "status": "supported",
+      "label": "xcomp",
+      "group": "명명·평가의 명사 이차 서술",
+      "reason": "원본 목적어 또는 원본 관계절의 목적어 공백에 대응하는 대상을 확인한 명사 이차 서술이다. 명사 보어를 독립 절로 바꾸지 않고 현재 중개 표지 아래에서 xcomp로 기록한다.",
+      "tokens": 6
+    },
+    {
+      "id": "quote_name_nmod",
+      "status": "supported",
+      "label": "nmod",
+      "group": "인용된 이름·제목의 명사 관계",
+      "reason": "원본은 이름·제목을 포함하는 명사 수식 구성이다. 현재 인용 표지가 명사구를 대표하는 방향을 유지하여 내부 이름 핵을 nmod로 연결한다. 표지를 명사로 재태깅하거나 이름 전체를 절로 만들지 않는다.",
+      "tokens": 53
     }
   ],
   "guide_inventory": [
@@ -1580,5 +1612,61 @@
     "other_commas_preserved": 353,
     "head_output_relative_to_deprel": "../penn-dependency-heads",
     "deprel_output_relative_to_heads": "../penn-dependency-deprel"
+  },
+  "quotation_rejudgment": {
+    "targets": 1374,
+    "by_relation": {
+      "ccomp": 1315,
+      "nmod": 53,
+      "xcomp": 6
+    },
+    "by_rule": {
+      "quote_content_ccomp": 1312,
+      "quote_name_nmod": 53,
+      "quote_fragment_ccomp": 3,
+      "quote_nominal_xcomp": 6
+    },
+    "source_types": {
+      "verbal_finite": 860,
+      "copular_nominal": 448,
+      "nominal_name": 53,
+      "source_supported_predication": 4,
+      "nominal_complement": 9
+    },
+    "frame_correspondence": {
+      "clausal_frame_candidates_present": 1201,
+      "nominal_scope_not_a_predicate_selected_clause": 53,
+      "entry_present_but_specific_clausal_frame_not_listed": 109,
+      "nominal_frame_source_correspondence": 3,
+      "source_predicative_slot_not_separately_listed_in_dictionary": 3,
+      "no_lexical_frame_on_local_external_predicate": 5
+    },
+    "raw_Penn_constituency_verification": {
+      "raw_penn_constituency_sentences_verified": 5010,
+      "raw_penn_constituency_files_verified": 112
+    },
+    "all_targets_have_stdict_marker_evidence": true,
+    "all_HEADs_preserved": true,
+    "new_empty_nodes": 0,
+    "new_PropBank_roles": 0,
+    "status": "user_authorized_and_applied",
+    "counts_before": {
+      "tokens": 132041,
+      "supported": 126894,
+      "context_review": 3773,
+      "policy_review": 1374,
+      "files": 112,
+      "sentences": 5010
+    },
+    "counts_after": {
+      "tokens": 132041,
+      "supported": 128268,
+      "context_review": 3773,
+      "files": 112,
+      "sentences": 5010,
+      "policy_review": 0
+    },
+    "private_work_relative": "../penn-quotation-rejudgment",
+    "head_output_relative_to_deprel": "../penn-dependency-heads"
   }
 }
