@@ -3,8 +3,8 @@
   "scope": "Penn Korean only; existing final HEAD has priority; public UD guide unchanged.",
   "counts": {
     "tokens": 132041,
-    "supported": 108273,
-    "context_review": 17607,
+    "supported": 108276,
+    "context_review": 17604,
     "policy_review": 6161,
     "sentences": 5010,
     "files": 112
@@ -28,12 +28,12 @@
     "acl:relcl": 2965,
     "advcl": 3502,
     "det": 2264,
-    "conj": 5366,
+    "conj": 5367,
     "advmod": 3554,
     "amod": 1001,
     "cc": 334,
     "csubj": 69,
-    "obl:arg": 71,
+    "obl:arg": 73,
     "appos": 170,
     "case": 377,
     "orphan": 3,
@@ -41,8 +41,8 @@
     "vocative": 1
   },
   "supported_vs_original": {
-    "label_retained": 88163,
-    "label_changed": 20110
+    "label_retained": 88164,
+    "label_changed": 20112
   },
   "original_labels": {
     "nmod": 5501,
@@ -389,7 +389,7 @@
       "label": "obl:arg",
       "group": "선택된 사격 논항 재판정",
       "reason": "출처·목표·경험자·경쟁 상대·피해 대상·피사동자 또는 별도 목적어가 없는 청자를 선택된 사격 논항으로 구별한다. 의미역 번호나 에게만으로 판정하지 않는다.",
-      "tokens": 71
+      "tokens": 73
     },
     {
       "id": "recipient_passive_agent",
@@ -416,12 +416,20 @@
       "tokens": 3
     },
     {
+      "id": "recipient_coordinated_arguments",
+      "status": "supported",
+      "label": "conj",
+      "group": "병렬 수신자 대응 간선",
+      "reason": "원본의 병렬절에서 같은 수신자 자리에 대응하는 성분들을 현재 마지막 수신자 HEAD에 연결한 간선이다. 절 내부 생략 잔여 성분의 orphan과 구별한다.",
+      "tokens": 1
+    },
+    {
       "id": "recipient_remaining",
       "status": "context_review",
       "label": null,
       "group": "재판정 후 남은 범위·역할 충돌",
       "reason": "사전·원본·기존 의미역의 실질적 충돌 또는 동결 HEAD의 간선 범위 때문에 하나의 표지를 확정할 수 없다. 개별 예문과 후보를 기록한다.",
-      "tokens": 3
+      "tokens": 0
     }
   ],
   "guide_inventory": [
@@ -1079,15 +1087,15 @@
   "dictionary_sense_policy": "Frame candidates and structural role agreement are distinct from a uniquely resolved dictionary sense.",
   "recipient_rejudgment": {
     "targets": 216,
-    "supported": 213,
-    "remaining": 3,
+    "supported": 216,
+    "remaining": 0,
     "labels": {
       "iobj": 132,
-      "obl:arg": 71,
+      "obl:arg": 73,
       "orphan": 3,
-      "_": 3,
       "obl:agent": 4,
-      "obl": 3
+      "obl": 3,
+      "conj": 1
     },
     "HEAD_unchanged": true,
     "non_target_decisions_unchanged": true

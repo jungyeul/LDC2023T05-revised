@@ -14,11 +14,11 @@
 
 | 상태 | 토큰 수 | 비율 |
 | --- | ---: | ---: |
-| 근거 일치로 부착 가능한 제안 | 108,273 | 82.00% |
-| 문맥·구조 검토 필요 | 17,607 | 13.33% |
+| 근거 일치로 부착 가능한 제안 | 108,276 | 82.00% |
+| 문맥·구조 검토 필요 | 17,604 | 13.33% |
 | 현재 핵 방향에 맞는 표기 원칙 필요 | 6,161 | 4.67% |
 
-근거 일치 제안 중 88,163개는 기존 표지를 유지하고, 20,110개는 다른 표지를 제안합니다. 모든 토큰은 위 세 상태 중 하나에만 속합니다. 문장 전체의 모든 토큰이 근거 일치인 경우는 195문장입니다.
+근거 일치 제안 중 88,164개는 기존 표지를 유지하고, 20,112개는 다른 표지를 제안합니다. 모든 토큰은 위 세 상태 중 하나에만 속합니다. 문장 전체의 모든 토큰이 근거 일치인 경우는 195문장입니다.
 
 ## 판정 기준
 
@@ -38,16 +38,17 @@ NP-OBJ는 명사구 목적어로, S-OBJ·S-COMP는 절의 내부 구조와 통�
 
 ## 수신자·사격 후보 216건의 재판정
 
-기존 iobj/obl 검토 216건을 다시 대조하여 213건에 표지를 제안하고 3건을 미확정으로 남겼습니다. 이 수는 코퍼스 전체의 검토 수가 아니라 해당 후보 집합의 재판정 결과입니다. 모든 현재 HEAD와 기존 11열·PropBank 주석을 보존했습니다.
+기존 iobj/obl 검토 216건 모두에 가장 타당한 표지를 부착했습니다. 이 후보 집합의 남은 미결은 0건입니다. 이 수는 코퍼스 전체의 검토 수가 아니라 해당 후보 집합의 판정 결과입니다. 모든 현재 HEAD와 기존 11열·PropBank 주석을 보존했습니다.
 
 | 제안 표지 | 건수 |
 | --- | ---: |
 | `iobj` | 132 |
-| `obl:arg` | 71 |
+| `obl:arg` | 73 |
 | `obl:agent` | 4 |
 | `obl` | 3 |
 | `orphan` | 3 |
-| `_` | 3 |
+| `conj` | 1 |
+| `_` | 0 |
 
 사전의 논항이라는 사실만으로 iobj가 되지 않습니다. 현재 한국어 지침의 수신자와 별도 목적어·내용절 조건을 따르며, 출처·목표·경험자·경쟁 상대 등은 obl:arg로 구별했습니다. 관계절 선행사와 원본에서 확인한 공유 대상은 표면의 내용 논항으로 인정했습니다. 피동의 주어가 된 대상을 능동 목적어로 세지 않았으며, 별도 내용 목적어가 없는 청자는 선택된 사격 논항으로 기록했습니다. 이 정책은 의미역의 존재와 핵심 목적어 지위를 구별합니다.
 
@@ -83,44 +84,64 @@ NP-OBJ는 명사구 목적어로, S-OBJ·S-COMP는 절의 내부 구조와 통�
 
 `317002.fid.utf8-s00050`
 
-### 실제로 남은 세 사례
+### 마지막 세 사례의 최종 판정
 
 이를 위해 해커들이 컴퓨터망에 접근하기 위해 어떻게 사람들을 속이는지를 보여주는 비디오 테이프를 공무원과 민간기업 직원들에게 시청하게 하는 등 보안교육을 실시해야 한다고 그는 강조했다.
 
 `303003.fid.utf8-s00016`
 
-**시청하게 (17) → 직원들에게 (16)** · 후보 `nsubj`, `obl:arg`
+**시청하게 (17) → 직원들에게 (16)** · 판정 `obl:arg`
 
-시청하다의 사전 X(AGT)는 시청하는 사람이고 Y(THM)는 비디오이다. 그러나 원본은 직원들에게를 시청하게의 NP-COMP로 두고 상위 하는과 사동을 이룬다. 기존 PropBank는 AM-DIR로 표시한다. 현재 HEAD=시청하게를 유지하면 내포 행위자 nsubj와 사동 구성의 사격 피사동자 obl:arg 가운데 하나를 확정하기 어렵다.
+시청하다의 사전 X(MAG)는 시청자이고 Y(THM)는 프로그램이다. 사동 하다 5.1.3의 X=N0-이 Y=N1-에게 Z=S2-게|도록 문형은 인간 피사동자를 별도로 선택한다. Penn 원본은 직원들에게를 시청하게 VP 내부의 NP-COMP로 두며, 수정 PropBank도 이를 시청하다의 AM-DIR로, 시청하게 전체를 사동 하다(ha.04)의 A1(impelled action)로 보존한다. 의미상 시청자라는 사실을 문법적 주어 nsubj와 동일시하지 않고 원본의 사격 피사동자 실현을 우선하여 obl:arg로 판정한다. 현재 HEAD(직원들에게_16)=시청하게_17과 상위 사동 술어 하는_18은 유지한다. AM-DIR이라는 기존 표지를 일반 방향 부가어라는 결정적 근거로 삼지 않으며 PropBank 역할을 추가하거나 바꾸지 않는다.
 
 - vv:시청하다:1.1.1.1 · X=N0-이 Y=N1-을 V
+- vv:하다:5.1.3.1 · X=N0-이 Y=N1-에게 Z=S2-게|도록 V
 - 기존 PropBank si-cheong.01 AM-DIR · 역할 정의 미기재
+
+실제 Penn .fid 원본과 보존 PARSE의 일치를 확인했습니다. 현재 HEAD를 유지한 최선의 판정이며 사전 문형의 정확한 일치나 PropBank 역할 전부의 정합성을 뜻하지 않습니다.
+
+- 배제한 nsubj · 원본은 NP-SBJ가 아니라 사동 구성의 NP-COMP이며, 의미상 행위자와 문법적 주어를 동일시하지 않는다.
+- 배제한 iobj · 물건·정보 수신자가 아니라 피사동자이다.
+- 관련 술어 17 · si-cheong.01 A1 · TV program · 해커들이 컴퓨터망에 접근하기 위해 어떻게 사람들을 속이는지를 보여 주는 비디오 테이프를
+- 관련 술어 17 · si-cheong.01 AM-DIR · 개별 역할 정의 미기재 · 공무원과 민간기업 직원들에게
+- 관련 술어 18 · ha.04 A1 · impelled action · 해커들이 컴퓨터망에 접근하기 위해 어떻게 사람들을 속이는지를 보여 주는 비디오 테이프를 공무원과 민간기업 직원들에게 시청하게
 
 라자 쿠레쉬 수석 검사는 이날 카라치 반 (반) 테러 법정에서 "법원은 피고인에게 기소된 범죄와 관련하여 법정 최고형을 선고해야 한다"고 말했다.
 
 `320008.fid.utf8-s00041`
 
-**기소된 (16) → 피고인에게 (15)** · 후보 `obl:agent`, `obl:arg`
+**기소된 (16) → 피고인에게 (15)** · 판정 `obl:arg`
 
-기소되다의 사전 문형은 기소되는 X와 혐의 -로를 제시한다. 원문 피고인에게는 피동 행위자라면 기소자이어야 하지만 기존 PropBank는 A0(prosecutor)를 이 피고인에 부착했다. 피고인이라는 표면 명사·피동 문형·의미역이 상충하여 obl:agent와 피기소 대상의 사격 해석을 확정하지 않는다. 원문·HEAD·PB는 고치지 않는다.
+세종사전 기소하다의 X(AGT)는 기소자, Y(THM)는 기소 대상인 사람, Z(INS)는 범죄·혐의이고, 기소되다의 X(THM)는 기소되는 사람이다. 원본 Penn은 피고인에게를 기소된의 NP-COMP로, 범죄를 그 관계절의 명사 핵으로 분석한다. 수정 PropBank ki-so.01은 범죄에 A2(crime)를 부여하지만 피고인에게에는 A0(prosecutor)를 남겨 두었다. 문맥의 피고인은 기소 대상이고 이를 기소자로 읽을 어휘·문맥 근거가 없으므로 A0를 피동 행위자의 증거로 채택하지 않는다. 원본의 사격 보충어 기능과 현재 HEAD를 우선하여 기소 대상의 비전형적 사격 실현에 obl:arg를 부착한다. 이것은 사전의 -이/-을 문형과 정확히 일치한다는 판정이 아니며, 피고인에게의 격 실현 및 기존 A0 역할의 충돌은 기록에 보존한다. FORM·HEAD·기존 PropBank 역할은 바꾸지 않는다.
 
 - vv:기소되다:1.1.1.1 · X=N0-이 Y=N1-로 V
 - vv:기소하다:1.1.1.1 · X=N0-이 Y=N1-을 Z=N2-로 V
 - 기존 PropBank ki-so.01 A0 · prosecutor
 
+실제 Penn .fid 원본과 보존 PARSE의 일치를 확인했습니다. 현재 HEAD를 유지한 최선의 판정이며 사전 문형의 정확한 일치나 PropBank 역할 전부의 정합성을 뜻하지 않습니다.
+
+- 배제한 obl:agent · 피고인은 이 문맥에서 기소 대상이며 기존 A0(prosecutor)와 충돌하므로 기소 행위자로 확정하지 않는다.
+- 배제한 nsubj · 실제 표면형과 원본 NP-COMP를 유지하며 주어격이나 주어 구조로 고치지 않는다.
+- 관련 술어 16 · ki-so.01 A0 · prosecutor · 피고인에게
+- 관련 술어 16 · ki-so.01 A2 · crime · 범죄와
+
 주 룽지 총리도 장 쩌민 총서기, 리 펑 전인대 상무위원장 및 자신이 김정일에게, 그리고 그가 홍성남 정무원 총리에게 전하는 정중한 안부인사를 백 외무상이 전달해달라고 요청했다.
 
 `320008.fid.utf8-s00062`
 
-**총리에게 (20) → 김정일에게 (14)** · 후보 `conj`, `orphan`
+**총리에게 (20) → 김정일에게 (14)** · 판정 `conj`
 
-원본은 앞 절의 전하는 및 목적어가 비어 있고 뒤 절에만 전하는이 있는 S 대 S 병렬이다. 현재 HEAD는 김정일에게에서 뒤 절 수신자 총리에게로 연결된다. 이 핵은 뒤 절 전체 핵이 아니므로 통상 conj라고 단정할 수 없고, 같은 생략 영역 안 잔여 성분의 orphan과도 범위가 다르다. HEAD를 유지한 채 이 교차 절 간선의 conj/orphan 표기는 미확정으로 둔다.
+세종사전 전하다 1.3.1은 X=N0-이 Z=N2-에|에게 Y=N1-을 문형으로 발신자·수신자·전달 내용을 구별한다. 원본은 [장 쩌민 총서기·리 펑 상무위원장·자신이 김정일에게 (전하는)]와 [그가 홍성남 정무원 총리에게 전하는]을 그리고로 잇는 S 대 S 병렬로 분석한다. 앞 절의 술어와 공유 목적어는 빈 범주이고 두 수신자는 같은 Z(GOL) 자리에 대응한다. 수정 PropBank ceon-ha.01은 뒤 절 그가=A0, 총리에게=A2(report to)를 보존하며 앞 수신자의 역할을 새로 주석하지 않는다. 현재 그래프는 같은 기능의 병렬 수신자들을 마지막 수신자 총리에게_20을 핵으로 연결하고 원래 DEPREL도 conj이다. 이 동결 간선에는 두 대응 접속 성분을 잇는 conj를 채택한다. orphan은 한 생략절 안의 서로 다른 잔여 논항 사이에 쓰는 표지이므로 서로 다른 두 병렬절의 대응 수신자 간선에는 적용하지 않는다. 원본의 절 병렬을 NP 병렬로 다시 쓰거나 총리에게를 뒤 절 전체의 구구조 핵이라고 주장하지 않으며, HEAD(김정일에게_14)=총리에게_20을 유지한다.
 
-- vv:전하다:1.1.1.1 · X=N0-이 Y=N1-에 V
-- vv:전하다:1.1.2.1 · X=S0-고 Y=N1-에 V
-- vv:전하다:1.2.1.1 · X=N0-이 Z=N2-에|에게 Y=N1-을 V
 - vv:전하다:1.3.1.1 · X=N0-이 Z=N2-에|에게 Y=N1-을 V
-- vv:전하다:1.3.2.1 · X=N0-이 Z=N2-에|에게 Y=S1-고 V
+
+실제 Penn .fid 원본과 보존 PARSE의 일치를 확인했습니다. 현재 HEAD를 유지한 최선의 판정이며 사전 문형의 정확한 일치나 PropBank 역할 전부의 정합성을 뜻하지 않습니다.
+
+- 배제한 orphan · 두 수신자는 하나의 생략절 안에 함께 남은 서로 다른 기능의 잔여 논항들이 아니라 서로 다른 병렬절에서 대응하는 성분들이다.
+- 배제한 iobj · 현재 HEAD는 전달 술어가 아니라 다른 수신자이므로 이 간선은 술어-논항 관계가 아니다.
+- 관련 술어 21 · ceon-ha.01 AM-DIS · 개별 역할 정의 미기재 · 그리고
+- 관련 술어 21 · ceon-ha.01 A0 · agent · 그가
+- 관련 술어 21 · ceon-ha.01 A2 · report to · 홍성남 정무원 총리에게
 
 사전과 역할명의 불일치는 원문을 고쳐 숨기지 않았습니다. 지불하다·발송되다의 논항 변수 불일치, 안기다·보이다·알리다의 기저 동사 역할명과 파생 술어의 차이를 개별 근거에 남겼습니다. 공수하다 및 회람시키다/회람하다는 사전 부재를 확인한 후 원본·문맥으로 예측했다고 표시했습니다. 추가 PropBank 주석은 0건입니다.
 
@@ -154,10 +175,11 @@ NP-OBJ는 명사구 목적어로, S-OBJ·S-COMP는 절의 내부 구조와 통�
 | 호격 | 1 | vocative |
 | 괄호 약어의 동격 | 170 | appos |
 | 수신자 재판정 | 132 | iobj |
-| 선택된 사격 논항 재판정 | 71 | obl:arg |
+| 선택된 사격 논항 재판정 | 73 | obl:arg |
 | 피동 행위자 재판정 | 4 | obl:agent |
 | 복합 술어 범위의 사격 성분 | 3 | obl |
 | 생략 잔여 성분 재판정 | 3 | orphan |
+| 병렬 수신자 대응 간선 | 1 | conj |
 
 ### 문장 루트
 
@@ -807,6 +829,30 @@ NP-OBJ는 명사구 목적어로, S-OBJ·S-COMP는 절의 내부 구조와 통�
 
 </details>
 
+
+### 병렬 수신자 대응 간선
+
+원본의 병렬절에서 같은 수신자 자리에 대응하는 성분들을 현재 마지막 수신자 HEAD에 연결한 간선이다. 절 내부 생략 잔여 성분의 orphan과 구별한다.
+
+[conj](https://jungyeul.github.io/k-ud-deprel/conj.html)
+
+주 룽지 총리도 장 쩌민 총서기, 리 펑 전인대 상무위원장 및 자신이 김정일에게, 그리고 그가 홍성남 정무원 총리에게 전하는 정중한 안부인사를 백 외무상이 전달해달라고 요청했다.
+
+`320008.fid.utf8-s00062` · penn-train-s3875
+
+**총리에게 (20) → 김정일에게 (14)** · conj · 기존 `conj`
+
+<details>
+<summary>구구조·사전·기존 의미역 근거</summary>
+
+- Penn 원본 · NP-COMP · 범위 [14]
+- 현행 구구조 · NP-COMP · 범위 [14]
+- 전하다 · 항목·문형 있음 · 후보 문형 5개
+- vv:전하다:1.1.1.1 · X=N0-이 Y=N1-에 V
+- vv:전하다:1.1.2.1 · X=S0-고 Y=N1-에 V
+
+</details>
+
 ## 문맥·구조 검토 필요
 
 | 유형 | 토큰 수 | 제안 표지 |
@@ -819,7 +865,6 @@ NP-OBJ는 명사구 목적어로, S-OBJ·S-COMP는 절의 내부 구조와 통�
 | 분리 기능어 | 442 | 미확정 |
 | 생략·단편·삽입 | 368 | 미확정 |
 | 범위·기능 재검토 | 3,250 | 미확정 |
-| 재판정 후 남은 범위·역할 충돌 | 3 | 미확정 |
 
 ### 보문과 필수 통제
 
@@ -1025,34 +1070,6 @@ A 구간의 경우 5 천만달러 이하로는 공사를 하기가 어렵다.
 
 </details>
 
-
-### 재판정 후 남은 범위·역할 충돌
-
-사전·원본·기존 의미역의 실질적 충돌 또는 동결 HEAD의 간선 범위 때문에 하나의 표지를 확정할 수 없다. 개별 예문과 후보를 기록한다.
-
-[nsubj](https://jungyeul.github.io/k-ud-deprel/nsubj.html) · [obl:arg](https://jungyeul.github.io/k-ud-deprel/obl-arg.html) · [obl:agent](https://jungyeul.github.io/k-ud-deprel/obl-agent.html) · [conj](https://jungyeul.github.io/k-ud-deprel/conj.html) · [orphan](https://jungyeul.github.io/k-ud-deprel/orphan.html)
-
-라자 쿠레쉬 수석 검사는 이날 카라치 반 (반) 테러 법정에서 "법원은 피고인에게 기소된 범죄와 관련하여 법정 최고형을 선고해야 한다"고 말했다.
-
-`320008.fid.utf8-s00041` · penn-train-s3854
-
-**기소된 (16) → 피고인에게 (15)** · 미확정 · 기존 `obl`
-
-검토 후보: `obl:agent`, `obl:arg`
-
-<details>
-<summary>구구조·사전·기존 의미역 근거</summary>
-
-- Penn 원본 · NP-COMP · 범위 [15]
-- 현행 구구조 · NP-COMP · 범위 [15]
-- 기소되다 · 항목·문형 있음 · 후보 문형 1개
-- vv:기소되다:1.1.1.1 · X=N0-이 Y=N1-로 V
-- 기소하다 · 항목·문형 있음 · 후보 문형 1개
-- vv:기소하다:1.1.1.1 · X=N0-이 Y=N1-을 Z=N2-로 V
-- PropBank ki-so.01 · A0 · 범위 [15] · newswire:23475
-
-</details>
-
 ## 현재 핵 방향에 맞는 표기 원칙 필요
 
 | 유형 | 토큰 수 | 제안 표지 |
@@ -1174,7 +1191,7 @@ IMF 총재는 전통적으로 유럽인사가 맡아왔다.
 | [compound:prt](https://jungyeul.github.io/k-ud-deprel/compound-prt.html) | 0 | 별도 확정 없음 |
 | [compound:redup](https://jungyeul.github.io/k-ud-deprel/compound-redup.html) | 0 | 별도 확정 없음 |
 | [compound:svc](https://jungyeul.github.io/k-ud-deprel/compound-svc.html) | 0 | 별도 확정 없음 |
-| [conj](https://jungyeul.github.io/k-ud-deprel/conj.html) | 5,366 | 예 |
+| [conj](https://jungyeul.github.io/k-ud-deprel/conj.html) | 5,367 | 별도 확정 없음 |
 | [cop](https://jungyeul.github.io/k-ud-deprel/cop.html) | 0 | 예 |
 | [csubj](https://jungyeul.github.io/k-ud-deprel/csubj.html) | 69 | 별도 확정 없음 |
 | [csubj:outer](https://jungyeul.github.io/k-ud-deprel/csubj-outer.html) | 0 | 별도 확정 없음 |
@@ -1201,15 +1218,15 @@ IMF 총재는 전통적으로 유럽인사가 맡아왔다.
 | [nmod](https://jungyeul.github.io/k-ud-deprel/nmod.html) | 5,429 | 예 |
 | [nmod:poss](https://jungyeul.github.io/k-ud-deprel/nmod-poss.html) | 0 | 별도 확정 없음 |
 | [nmod:tmod](https://jungyeul.github.io/k-ud-deprel/nmod-tmod.html) | 0 | 별도 확정 없음 |
-| [nsubj](https://jungyeul.github.io/k-ud-deprel/nsubj.html) | 11,599 | 예 |
+| [nsubj](https://jungyeul.github.io/k-ud-deprel/nsubj.html) | 11,599 | 별도 확정 없음 |
 | [nsubj:outer](https://jungyeul.github.io/k-ud-deprel/nsubj-outer.html) | 0 | 별도 확정 없음 |
 | [nsubj:pass](https://jungyeul.github.io/k-ud-deprel/nsubj-pass.html) | 0 | 별도 확정 없음 |
 | [nummod](https://jungyeul.github.io/k-ud-deprel/nummod.html) | 7,248 | 별도 확정 없음 |
 | [nummod:gov](https://jungyeul.github.io/k-ud-deprel/nummod-gov.html) | 0 | 별도 확정 없음 |
 | [obj](https://jungyeul.github.io/k-ud-deprel/obj.html) | 9,293 | 예 |
 | [obl](https://jungyeul.github.io/k-ud-deprel/obl.html) | 15,773 | 예 |
-| [obl:agent](https://jungyeul.github.io/k-ud-deprel/obl-agent.html) | 4 | 예 |
-| [obl:arg](https://jungyeul.github.io/k-ud-deprel/obl-arg.html) | 71 | 예 |
+| [obl:agent](https://jungyeul.github.io/k-ud-deprel/obl-agent.html) | 4 | 별도 확정 없음 |
+| [obl:arg](https://jungyeul.github.io/k-ud-deprel/obl-arg.html) | 73 | 별도 확정 없음 |
 | [obl:lmod](https://jungyeul.github.io/k-ud-deprel/obl-lmod.html) | 0 | 별도 확정 없음 |
 | [obl:tmod](https://jungyeul.github.io/k-ud-deprel/obl-tmod.html) | 0 | 별도 확정 없음 |
 | [orphan](https://jungyeul.github.io/k-ud-deprel/orphan.html) | 3 | 예 |

@@ -38,7 +38,7 @@ Penn Korean 의존구조 **112파일·5,010문장·132,041토큰**의 원래 HEA
 
 ## 펜 한국어 관계표지 분류
 
-확정 HEAD를 유지한 132,041토큰 가운데 108,273토큰은 근거 일치 제안, 17,607토큰은 문맥·구조 검토, 6,161토큰은 표기 원칙 결정으로 분류합니다. 원래 11열을 보존하고 12열 DEPREL_PROPOSED에 제안 표지 또는 미확정 표시를 둡니다. [관계표지 분류](https://github.com/jungyeul/LDC2023T05-revised/blob/main/DEPREL_ASSESSMENT.md)와 [재현 절차](https://github.com/jungyeul/LDC2023T05-revised/blob/main/INPUTS.md#관계표지-분류)를 참고하세요. 공개 한국어 UD 지침은 변경하지 않습니다.
+확정 HEAD를 유지한 132,041토큰 가운데 108,276토큰은 근거 일치 제안, 17,604토큰은 문맥·구조 검토, 6,161토큰은 표기 원칙 결정으로 분류합니다. 원래 11열을 보존하고 12열 DEPREL_PROPOSED에 제안 표지 또는 미확정 표시를 둡니다. [관계표지 분류](https://github.com/jungyeul/LDC2023T05-revised/blob/main/DEPREL_ASSESSMENT.md)와 [재현 절차](https://github.com/jungyeul/LDC2023T05-revised/blob/main/INPUTS.md#관계표지-분류)를 참고하세요. 공개 한국어 UD 지침은 변경하지 않습니다.
 
 ## 재현
 

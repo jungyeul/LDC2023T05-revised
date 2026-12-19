@@ -120,4 +120,4 @@ python3 scripts/build_deprel_assessment.py --result output/penn-dependency-depre
 
 `resources/recipient-deprel-adjudications.json`에는 기존 `recipient_review` 216건의 문장·토큰·현재 HEAD 보호 조건, 판정, 후보 문형과 원본 근거를 기록했습니다. 위 재현 순서에서 `assess_deprels.py` 다음에 `rejudge_recipient_deprels.py`를 실행합니다. 최초 판정을 다시 생성해도 동일한 216건에만 적용됩니다. 그 외 토큰 판정은 바이트 단위로 보존하며 기존 11열·HEAD·PropBank 주석은 변경하지 않습니다.
 
-출력에는 `recipient-rejudgment.jsonl`, `recipient-rejudgment.csv`, `recipient-rejudgment-summary.json`이 추가됩니다. 원본의 국소 트리·다른 논항과 기존 의미역, 사전 조회 상태와 실제 후보 문형을 포함합니다. 명사형 술어는 원본의 술어 용법을 확인하고 관련 용언 항목을 조회하며, 사전 부재와 항목은 있으나 해당 문형이 미기재인 경우를 구별합니다. 적용된 213건과 실제로 남은 3건의 예문은 [관계표지 문서](https://jungyeul.github.io/LDC2023T05-revised/deprel-assessment.html#recipient-rejudgment)에 있습니다. 전체 원문 자료는 Git에 포함하지 않습니다.
+출력에는 `recipient-rejudgment.jsonl`, `recipient-rejudgment.csv`, `recipient-rejudgment-summary.json`이 추가됩니다. 원본의 국소 트리·다른 논항과 기존 의미역, 사전 조회 상태와 실제 후보 문형을 포함합니다. 명사형 술어는 원본의 술어 용법을 확인하고 관련 용언 항목을 조회하며, 사전 부재와 항목은 있으나 해당 문형이 미기재인 경우를 구별합니다. 216건의 최종 판정과 마지막 세 사례의 선택·배제 근거는 [관계표지 문서](https://jungyeul.github.io/LDC2023T05-revised/deprel-assessment.html#recipient-rejudgment)에 있습니다. 전체 원문 자료는 Git에 포함하지 않습니다.

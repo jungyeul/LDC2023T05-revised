@@ -6,8 +6,8 @@
     "sentences": 5010
   },
   "states": {
-    "supported": 108273,
-    "context_review": 17607,
+    "supported": 108276,
+    "context_review": 17604,
     "policy_review": 6161
   },
   "all_11_input_fields_preserved": true,
@@ -21,8 +21,14 @@
   "scope": "Penn Korean only; no public guide modifications; no gold accuracy claim.",
   "recipient_rejudgment": {
     "targets": 216,
-    "supported": 213,
-    "remaining": 3,
+    "supported": 216,
+    "remaining": 0,
+    "three_final_cases_checked": true,
     "target_guards_and_non_target_bytes_verified": true
+  },
+  "final_three_only": {
+    "other_132038_decision_records_byte_identical": true,
+    "HEAD_and_first_11_fields_preserved": true,
+    "changed_proposal_fields": 3
   }
 }

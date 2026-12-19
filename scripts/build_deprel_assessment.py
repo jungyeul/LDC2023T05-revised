@@ -10,7 +10,7 @@ REFS={'auxiliary_functional_head':['aux','xcomp','ccomp'],'quotation_functional_
  'nominal_subject':['nsubj'],'clausal_subject':['csubj'],'nominal_object':['obj'],'oblique':['obl','obl:arg'],
  'recipient':['iobj'],'recipient_review':['obj','iobj','obl'],
  'recipient_rechecked':['iobj'],'recipient_selected_oblique':['obl:arg'],'recipient_passive_agent':['obl:agent'],
- 'recipient_base_oblique':['obl'],'recipient_ellipsis':['orphan'],'recipient_remaining':['nsubj','obl:arg','obl:agent','conj','orphan'],'clausal_complement':['ccomp'],
+ 'recipient_base_oblique':['obl'],'recipient_ellipsis':['orphan'],'recipient_coordinated_arguments':['conj'],'recipient_remaining':['nsubj','obl:arg','obl:agent','conj','orphan'],'clausal_complement':['ccomp'],
  'control_review':['ccomp','xcomp'],'nominal_predicative_complement':['xcomp','obl'],
  'light_verb_review':['compound:lvc','obj','obl'],
  'nominal_structure_review':['compound','nmod','flat','appos'],'flat_head_policy':['flat'],
@@ -19,11 +19,11 @@ REFS={'auxiliary_functional_head':['aux','xcomp','ccomp'],'quotation_functional_
 
 def recipient_section(report):
  title='수신자·사격 후보 216건의 재판정'
- intro=f"기존 iobj/obl 검토 216건을 다시 대조하여 {report['supported']}건에 표지를 제안하고 {report['remaining']}건을 미확정으로 남겼습니다. 이 수는 코퍼스 전체의 검토 수가 아니라 해당 후보 집합의 재판정 결과입니다. 모든 현재 HEAD와 기존 11열·PropBank 주석을 보존했습니다."
+ intro=(f"기존 iobj/obl 검토 216건 모두에 가장 타당한 표지를 부착했습니다. 이 후보 집합의 남은 미결은 {report['remaining']}건입니다." if report['remaining']==0 else f"기존 iobj/obl 검토 216건 중 {report['supported']}건에 표지를 제안하고 {report['remaining']}건을 미확정으로 남겼습니다.")+' 이 수는 코퍼스 전체의 검토 수가 아니라 해당 후보 집합의 판정 결과입니다. 모든 현재 HEAD와 기존 11열·PropBank 주석을 보존했습니다.'
  body='<section id="recipient-rejudgment"><h2>'+title+'</h2><p>'+intro+'</p>'
  lines=['## '+title,'',intro,'','| 제안 표지 | 건수 |','| --- | ---: |']
  body+='<div class="table-scroll"><table><thead><tr><th>제안 표지</th><th>건수</th></tr></thead><tbody>'
- for label in ['iobj','obl:arg','obl:agent','obl','orphan','_']:
+ for label in ['iobj','obl:arg','obl:agent','obl','orphan','conj','_']:
   n=report['labels'].get(label,0);body+='<tr><th><code>'+label+'</code></th><td>'+str(n)+'</td></tr>';lines.append('| `'+label+'` | '+str(n)+' |')
  body+='</tbody></table></div>'
  policy='사전의 논항이라는 사실만으로 iobj가 되지 않습니다. 현재 한국어 지침의 수신자와 별도 목적어·내용절 조건을 따르며, 출처·목표·경험자·경쟁 상대 등은 obl:arg로 구별했습니다. 관계절 선행사와 원본에서 확인한 공유 대상은 표면의 내용 논항으로 인정했습니다. 피동의 주어가 된 대상을 능동 목적어로 세지 않았으며, 별도 내용 목적어가 없는 청자는 선택된 사격 논항으로 기록했습니다. 이 정책은 의미역의 존재와 핵심 목적어 지위를 구별합니다.'
@@ -34,15 +34,25 @@ def recipient_section(report):
   arrow=f"{x['head_form']} ({x['head']}) → {x['form']} ({x['token_id']})"
   body+='<article class="example"><p><strong>'+ui.esc(arrow)+'</strong> · <code>'+x['proposed_deprel']+'</code></p><p>'+ui.esc(x['reason'])+'</p><p class="meta">'+x['source_sent_id']+'</p></article>'
   lines += ['**'+arrow+'** · `'+x['proposed_deprel']+'`','',x['reason'],'','`'+x['source_sent_id']+'`','']
- body+='<h3>실제로 남은 세 사례</h3>';lines+=['### 실제로 남은 세 사례','']
- for x in report['remaining_cases']:
+ finalized=report.get('finalized_cases',[])
+ heading='마지막 세 사례의 최종 판정' if finalized else '실제로 남은 사례'
+ body+='<h3>'+heading+'</h3>';lines+=['### '+heading,'']
+ for x in finalized or report['remaining_cases']:
   arrow=f"{x['head_form']} ({x['head']}) → {x['form']} ({x['token_id']})"
-  body+='<article class="example"><p class="sentence">'+ui.esc(x['text'])+'</p><p class="meta">'+x['source_sent_id']+'</p><p><strong>'+ui.esc(arrow)+'</strong> · 후보 '+', '.join('<code>'+v+'</code>' for v in x['candidates'])+'</p><p>'+ui.esc(x['reason'])+'</p>'
-  lines += [x['text'],'','`'+x['source_sent_id']+'`','','**'+arrow+'** · 후보 '+', '.join('`'+v+'`' for v in x['candidates']),'',x['reason'],'']
+  label_text=('판정 <code>'+x['proposed_deprel']+'</code>') if x['status']=='supported' else ('후보 '+', '.join('<code>'+v+'</code>' for v in x['candidates']))
+  body+='<article class="example"><p class="sentence">'+ui.esc(x['text'])+'</p><p class="meta">'+x['source_sent_id']+'</p><p><strong>'+ui.esc(arrow)+'</strong> · '+label_text+'</p><p>'+ui.esc(x['reason'])+'</p>'
+  lines += [x['text'],'','`'+x['source_sent_id']+'`','','**'+arrow+'** · '+('판정 `'+x['proposed_deprel']+'`' if x['status']=='supported' else '후보 '+', '.join('`'+v+'`' for v in x['candidates'])),'',x['reason'],'']
   for f in x['recipient_rejudgment']['construction_frames']:
    text=f['frame_id']+' · '+f['pattern'];body+='<p>'+ui.esc(text)+'</p>';lines += ['- '+text]
   for p in x['recipient_rejudgment']['existing_propbank_role_definitions']:
    text='기존 PropBank '+p['roleset']+' '+p['role']+' · '+(', '.join(p['published_role_descriptions']) or '역할 정의 미기재');body+='<p>'+ui.esc(text)+'</p>';lines += ['- '+text]
+  if x['recipient_rejudgment'].get('final_adjudication'):
+   fact='실제 Penn .fid 원본과 보존 PARSE의 일치를 확인했습니다. 현재 HEAD를 유지한 최선의 판정이며 사전 문형의 정확한 일치나 PropBank 역할 전부의 정합성을 뜻하지 않습니다.'
+   body+='<p>'+fact+'</p>';lines += ['',fact,'']
+   for label,why in x['recipient_rejudgment']['final_adjudication']['rejected_alternatives'].items():
+    fact='배제한 '+label+' · '+why;body+='<p>'+ui.esc(fact)+'</p>';lines+=['- '+fact]
+   for r in x['recipient_rejudgment'].get('related_predicate_role_evidence',[]):
+    fact='관련 술어 '+str(r['lexical_predicate'])+' · '+r['roleset']+' '+r['label']+' · '+(', '.join(r['published_role_descriptions']) or '개별 역할 정의 미기재')+' · '+r['surface'];body+='<p>'+ui.esc(fact)+'</p>';lines+=['- '+fact]
   body+='</article>';lines+=['']
  note='사전과 역할명의 불일치는 원문을 고쳐 숨기지 않았습니다. 지불하다·발송되다의 논항 변수 불일치, 안기다·보이다·알리다의 기저 동사 역할명과 파생 술어의 차이를 개별 근거에 남겼습니다. 공수하다 및 회람시키다/회람하다는 사전 부재를 확인한 후 원본·문맥으로 예측했다고 표시했습니다. 추가 PropBank 주석은 0건입니다.'
  body+='<p>'+note+'</p><p><a href="reports/recipient-rejudgment.json">재판정 집계와 예문 근거</a></p></section>'

@@ -1,14 +1,14 @@
 {
   "targets": 216,
-  "supported": 213,
-  "remaining": 3,
+  "supported": 216,
+  "remaining": 0,
   "labels": {
     "iobj": 132,
-    "obl:arg": 71,
+    "obl:arg": 73,
     "orphan": 3,
-    "_": 3,
     "obl:agent": 4,
-    "obl": 3
+    "obl": 3,
+    "conj": 1
   },
   "HEAD_unchanged": true,
   "non_target_decisions_unchanged": true,
@@ -16,11 +16,11 @@
   "guideline_policy": "Use the published Korean recipient-plus-other-object/content-clause convention; selected oblique arguments are obl:arg. Semantic selection alone does not establish a core object. Relative antecedents/shared objects require original-structure evidence.",
   "by_rule": {
     "recipient_rechecked": 132,
-    "recipient_selected_oblique": 71,
+    "recipient_selected_oblique": 73,
     "recipient_ellipsis": 3,
-    "recipient_remaining": 3,
     "recipient_passive_agent": 4,
-    "recipient_base_oblique": 3
+    "recipient_base_oblique": 3,
+    "recipient_coordinated_arguments": 1
   },
   "representatives": [
     {
@@ -8174,7 +8174,8 @@
       }
     }
   ],
-  "remaining_cases": [
+  "remaining_cases": [],
+  "finalized_cases": [
     {
       "source_sent_id": "303003.fid.utf8-s00016",
       "sent_id": "penn-train-s361",
@@ -8183,12 +8184,11 @@
       "head": 17,
       "head_form": "시청하게",
       "original_deprel": "obl",
-      "proposed_deprel": "_",
-      "status": "context_review",
-      "rule": "recipient_remaining",
-      "reason": "시청하다의 사전 X(AGT)는 시청하는 사람이고 Y(THM)는 비디오이다. 그러나 원본은 직원들에게를 시청하게의 NP-COMP로 두고 상위 하는과 사동을 이룬다. 기존 PropBank는 AM-DIR로 표시한다. 현재 HEAD=시청하게를 유지하면 내포 행위자 nsubj와 사동 구성의 사격 피사동자 obl:arg 가운데 하나를 확정하기 어렵다.",
+      "proposed_deprel": "obl:arg",
+      "status": "supported",
+      "rule": "recipient_selected_oblique",
+      "reason": "시청하다의 사전 X(MAG)는 시청자이고 Y(THM)는 프로그램이다. 사동 하다 5.1.3의 X=N0-이 Y=N1-에게 Z=S2-게|도록 문형은 인간 피사동자를 별도로 선택한다. Penn 원본은 직원들에게를 시청하게 VP 내부의 NP-COMP로 두며, 수정 PropBank도 이를 시청하다의 AM-DIR로, 시청하게 전체를 사동 하다(ha.04)의 A1(impelled action)로 보존한다. 의미상 시청자라는 사실을 문법적 주어 nsubj와 동일시하지 않고 원본의 사격 피사동자 실현을 우선하여 obl:arg로 판정한다. 현재 HEAD(직원들에게_16)=시청하게_17과 상위 사동 술어 하는_18은 유지한다. AM-DIR이라는 기존 표지를 일반 방향 부가어라는 결정적 근거로 삼지 않으며 PropBank 역할을 추가하거나 바꾸지 않는다.",
       "candidates": [
-        "nsubj",
         "obl:arg"
       ],
       "constituency": {
@@ -8291,6 +8291,116 @@
             }
           ],
           "sense_status": "candidate_not_uniquely_assigned"
+        },
+        {
+          "lemma": "하다",
+          "status": "entry_with_frames",
+          "entry_ids": [
+            "va:하다:1",
+            "vv:하다:1",
+            "vv:하다:2",
+            "vv:하다:3",
+            "vv:하다:4",
+            "vv:하다:5",
+            "vv:하다:6",
+            "vv:하다:7"
+          ],
+          "candidate_frame_ids": [
+            "va:하다:1.1.1.1",
+            "va:하다:1.1.2.1",
+            "va:하다:1.1.3.1",
+            "va:하다:1.2.1.1",
+            "vv:하다:1.1.1.1",
+            "vv:하다:1.1.2.1",
+            "vv:하다:1.1.3.1",
+            "vv:하다:1.1.4.1",
+            "vv:하다:1.1.5.1",
+            "vv:하다:1.1.6.1",
+            "vv:하다:2.1.1.1",
+            "vv:하다:2.2.1.1",
+            "vv:하다:2.3.1.1",
+            "vv:하다:2.4.1.1",
+            "vv:하다:2.5.1.1",
+            "vv:하다:2.6.1.1",
+            "vv:하다:2.7.1.1",
+            "vv:하다:2.8.1.1",
+            "vv:하다:2.9.1.1",
+            "vv:하다:2.10.1.1",
+            "vv:하다:2.11.1.1",
+            "vv:하다:2.12.1.1",
+            "vv:하다:2.13.1.1",
+            "vv:하다:2.14.1.1",
+            "vv:하다:2.15.1.1",
+            "vv:하다:2.16.1.1",
+            "vv:하다:2.17.1.1",
+            "vv:하다:2.18.1.1",
+            "vv:하다:2.19.1.1",
+            "vv:하다:2.20.1.1",
+            "vv:하다:2.21.1.1",
+            "vv:하다:2.22.1.1",
+            "vv:하다:2.23.1.1",
+            "vv:하다:2.24.1.1",
+            "vv:하다:2.25.1.1",
+            "vv:하다:2.26.1.1",
+            "vv:하다:2.27.1.1",
+            "vv:하다:2.28.1.1",
+            "vv:하다:2.29.1.1",
+            "vv:하다:2.30.1.1",
+            "vv:하다:2.31.1.1",
+            "vv:하다:2.32.1.1",
+            "vv:하다:2.33.1.1",
+            "vv:하다:2.33.2.1",
+            "vv:하다:2.33.3.1",
+            "vv:하다:3.1.1.1",
+            "vv:하다:3.2.1.1",
+            "vv:하다:3.2.2.1",
+            "vv:하다:4.1.1.1",
+            "vv:하다:4.2.1.1",
+            "vv:하다:4.3.1.1",
+            "vv:하다:4.4.1.1",
+            "vv:하다:4.4.2.1",
+            "vv:하다:4.5.1.1",
+            "vv:하다:4.5.2.1",
+            "vv:하다:5.1.1.1",
+            "vv:하다:5.1.2.1",
+            "vv:하다:5.1.3.1",
+            "vv:하다:5.2.1.1",
+            "vv:하다:6.1.1.1",
+            "vv:하다:6.1.2.1",
+            "vv:하다:6.1.3.1",
+            "vv:하다:6.1.4.1",
+            "vv:하다:6.1.5.1",
+            "vv:하다:6.1.6.1",
+            "vv:하다:6.1.7.1",
+            "vv:하다:6.1.8.1",
+            "vv:하다:6.1.9.1",
+            "vv:하다:6.1.10.1",
+            "vv:하다:6.1.11.1",
+            "vv:하다:6.1.12.1",
+            "vv:하다:6.1.13.1",
+            "vv:하다:6.1.14.1",
+            "vv:하다:7.1.1.1",
+            "vv:하다:7.2.1.1",
+            "vv:하다:7.3.1.1",
+            "vv:하다:7.4.1.1",
+            "vv:하다:7.5.1.1",
+            "vv:하다:7.6.1.1",
+            "vv:하다:7.7.1.1",
+            "vv:하다:7.8.1.1"
+          ],
+          "example_frames": [
+            {
+              "frame_id": "va:하다:1.1.1.1",
+              "pattern": "A-기는|기야 Aaux",
+              "sem_class": ""
+            },
+            {
+              "frame_id": "va:하다:1.1.2.1",
+              "pattern": "A-기도 Aaux",
+              "sem_class": ""
+            }
+          ],
+          "sense_status": "candidate_not_uniquely_assigned"
         }
       ],
       "dictionary_case_bindings": [],
@@ -8314,7 +8424,8 @@
         "initial_rule": "recipient_review",
         "dictionary_first": true,
         "dictionary_statuses": {
-          "시청하다": "entry_with_frames"
+          "시청하다": "entry_with_frames",
+          "하다": "entry_with_frames"
         },
         "construction_frames": [
           {
@@ -8352,10 +8463,54 @@
                 "selection": "(텔레비전|프로그램)"
               }
             ]
+          },
+          {
+            "frame_id": "vv:하다:5.1.3.1",
+            "archive": "vv",
+            "lemma": "하다",
+            "pos": "vv",
+            "entry_index": 5,
+            "entry_n": "5",
+            "sense_index": 1,
+            "sense_n": "01",
+            "sem_class": "",
+            "translations_json": "[\"make\"]",
+            "group_index": 3,
+            "group_attributes_json": "{\"type\":\"FIN\"}",
+            "variant": 1,
+            "pattern": "X=N0-이 Y=N1-에게 Z=S2-게|도록 V",
+            "subsenses_json": "[[[\"sel_rst\",{\"arg\":\"X\",\"tht\":\"AGT\"},\"인간|인간집단\"],[\"sel_rst\",{\"arg\":\"Y\",\"tht\":\"GOL\"},\"인간|인간집단\"],[\"sel_rst\",{\"arg\":\"Z\",\"tht\":\"FNS\"},\"\"]]]",
+            "sense_comment": "",
+            "arguments": [
+              {
+                "frame_id": "vv:하다:5.1.3.1",
+                "subsense": 1,
+                "ordinal": 1,
+                "variable": "X",
+                "role": "AGT",
+                "selection": "인간|인간집단"
+              },
+              {
+                "frame_id": "vv:하다:5.1.3.1",
+                "subsense": 1,
+                "ordinal": 2,
+                "variable": "Y",
+                "role": "GOL",
+                "selection": "인간|인간집단"
+              },
+              {
+                "frame_id": "vv:하다:5.1.3.1",
+                "subsense": 1,
+                "ordinal": 3,
+                "variable": "Z",
+                "role": "FNS",
+                "selection": ""
+              }
+            ]
           }
         ],
-        "sense_status": "source_dictionary_role_conflict_or_frozen_head_scope",
-        "frame_correspondence": "source_supported_construction_candidates",
+        "sense_status": "adjudicated_relation_with_explicit_limits_on_frame_and_role_agreement",
+        "frame_correspondence": "causative_construction_selection_with_original_oblique_realization",
         "original_scope": {
           "branch": "NP-COMP",
           "branch_category": "NP",
@@ -8869,7 +9024,440 @@
           "15": "민간기업",
           "16": "직원들에게",
           "17": "시청하게"
-        }
+        },
+        "final_adjudication": {
+          "decision": "best_supported_label_on_frozen_HEAD",
+          "previous_review": {
+            "status": "context_review",
+            "label": "_",
+            "rule": "recipient_remaining",
+            "candidates": [
+              "nsubj",
+              "obl:arg"
+            ],
+            "reason": "시청하다의 사전 X(AGT)는 시청하는 사람이고 Y(THM)는 비디오이다. 그러나 원본은 직원들에게를 시청하게의 NP-COMP로 두고 상위 하는과 사동을 이룬다. 기존 PropBank는 AM-DIR로 표시한다. 현재 HEAD=시청하게를 유지하면 내포 행위자 nsubj와 사동 구성의 사격 피사동자 obl:arg 가운데 하나를 확정하기 어렵다.",
+            "dictionary_lemmas": [
+              "시청하다"
+            ],
+            "construction_frame_candidates": [
+              "vv:시청하다:1.1.1.1"
+            ],
+            "frame_correspondence": "source_supported_construction_candidates"
+          },
+          "rejected_alternatives": {
+            "nsubj": "원본은 NP-SBJ가 아니라 사동 구성의 NP-COMP이며, 의미상 행위자와 문법적 주어를 동일시하지 않는다.",
+            "iobj": "물건·정보 수신자가 아니라 피사동자이다."
+          },
+          "evidence_predicates": [
+            17,
+            18
+          ],
+          "argument_mapping": [
+            {
+              "frame_id": "vv:시청하다:1.1.1.1",
+              "variable": "X",
+              "role": "MAG",
+              "surface_tokens": [
+                14,
+                15,
+                16
+              ],
+              "status": "semantic_watcher_not_automatic_syntactic_subject"
+            },
+            {
+              "frame_id": "vv:하다:5.1.3.1",
+              "variable": "Y",
+              "role": "GOL",
+              "surface_tokens": [
+                14,
+                15,
+                16
+              ],
+              "status": "causative_causee"
+            },
+            {
+              "frame_id": "vv:하다:5.1.3.1",
+              "variable": "Z",
+              "role": "FNS",
+              "surface_tokens": [
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17
+              ],
+              "status": "caused_action"
+            }
+          ],
+          "actual_Penn_file": "303003.fid.utf8",
+          "actual_Penn_sentence_number": 16,
+          "actual_Penn_PARSE_match_verified": true,
+          "original_empty_nodes_used_only_as_evidence": true,
+          "HEAD_preserved": true,
+          "PropBank_annotations_added_or_changed": 0
+        },
+        "related_predicate_role_evidence": [
+          {
+            "annotation_id": "newswire:2282",
+            "roleset": "si-cheong.01",
+            "label": "A1",
+            "argument_tokens": [
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "argument_head": 13,
+            "original_argument_head": 13,
+            "original_governor": 17,
+            "lexical_predicate": 17,
+            "syntactic_predicate_head": 17,
+            "dictionary_lemmas": [
+              "시청하다"
+            ],
+            "dictionary_status": [
+              "entry_with_frames"
+            ],
+            "candidate_frame_ids": [
+              "vv:시청하다:1.1.1.1"
+            ],
+            "constituency": {
+              "original_penn": {
+                "status": "explicit_constituent_domain",
+                "argument_category": "NP-OBJ",
+                "argument_span": [
+                  3,
+                  13
+                ],
+                "function": "OBJ",
+                "governing_domain": "VP",
+                "governing_span": [
+                  3,
+                  17
+                ],
+                "licensed_predicates": [
+                  17
+                ]
+              },
+              "source_aligned": {
+                "status": "explicit_constituent_domain",
+                "argument_category": "NP-OBJ",
+                "argument_span": [
+                  3,
+                  13
+                ],
+                "function": "OBJ",
+                "governing_domain": "VP",
+                "governing_span": [
+                  3,
+                  17
+                ],
+                "licensed_predicates": [
+                  17
+                ]
+              },
+              "harmonised": {
+                "status": "explicit_constituent_domain",
+                "argument_category": "NP-OBJ",
+                "argument_span": [
+                  3,
+                  13
+                ],
+                "function": "OBJ",
+                "governing_domain": "VP",
+                "governing_span": [
+                  3,
+                  17
+                ],
+                "licensed_predicates": [
+                  17
+                ]
+              }
+            },
+            "decision": "original_head_licensed_by_predication_scope",
+            "final_basic_head": 17,
+            "final_basic_arc_realised": true,
+            "surface": "해커들이 컴퓨터망에 접근하기 위해 어떻게 사람들을 속이는지를 보여 주는 비디오 테이프를",
+            "published_role_descriptions": [
+              "TV program"
+            ]
+          },
+          {
+            "annotation_id": "newswire:2282",
+            "roleset": "si-cheong.01",
+            "label": "AM-DIR",
+            "argument_tokens": [
+              14,
+              15,
+              16
+            ],
+            "argument_head": 16,
+            "original_argument_head": 16,
+            "original_governor": 17,
+            "lexical_predicate": 17,
+            "syntactic_predicate_head": 17,
+            "dictionary_lemmas": [
+              "시청하다"
+            ],
+            "dictionary_status": [
+              "entry_with_frames"
+            ],
+            "candidate_frame_ids": [
+              "vv:시청하다:1.1.1.1"
+            ],
+            "constituency": {
+              "original_penn": {
+                "status": "explicit_constituent_domain",
+                "argument_category": "NP-COMP",
+                "argument_span": [
+                  14,
+                  16
+                ],
+                "function": "COMP",
+                "governing_domain": "VP",
+                "governing_span": [
+                  3,
+                  17
+                ],
+                "licensed_predicates": [
+                  17
+                ]
+              },
+              "source_aligned": {
+                "status": "explicit_constituent_domain",
+                "argument_category": "NP-COMP",
+                "argument_span": [
+                  14,
+                  16
+                ],
+                "function": "COMP",
+                "governing_domain": "VP",
+                "governing_span": [
+                  3,
+                  17
+                ],
+                "licensed_predicates": [
+                  17
+                ]
+              },
+              "harmonised": {
+                "status": "explicit_constituent_domain",
+                "argument_category": "NP-COMP",
+                "argument_span": [
+                  14,
+                  16
+                ],
+                "function": "COMP",
+                "governing_domain": "VP",
+                "governing_span": [
+                  3,
+                  17
+                ],
+                "licensed_predicates": [
+                  17
+                ]
+              }
+            },
+            "decision": "original_head_licensed_by_predication_scope",
+            "final_basic_head": 17,
+            "final_basic_arc_realised": true,
+            "surface": "공무원과 민간기업 직원들에게",
+            "published_role_descriptions": []
+          },
+          {
+            "annotation_id": "newswire:2283",
+            "roleset": "ha.04",
+            "label": "A1",
+            "argument_tokens": [
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "argument_head": 17,
+            "original_argument_head": 17,
+            "original_governor": 18,
+            "lexical_predicate": 18,
+            "syntactic_predicate_head": 18,
+            "dictionary_lemmas": [
+              "하다"
+            ],
+            "dictionary_status": [
+              "entry_with_frames"
+            ],
+            "candidate_frame_ids": [
+              "va:하다:1.1.1.1",
+              "va:하다:1.1.2.1",
+              "va:하다:1.1.3.1",
+              "va:하다:1.2.1.1",
+              "vv:하다:1.1.1.1",
+              "vv:하다:1.1.2.1",
+              "vv:하다:1.1.3.1",
+              "vv:하다:1.1.4.1",
+              "vv:하다:1.1.5.1",
+              "vv:하다:1.1.6.1",
+              "vv:하다:2.1.1.1",
+              "vv:하다:2.10.1.1",
+              "vv:하다:2.11.1.1",
+              "vv:하다:2.12.1.1",
+              "vv:하다:2.13.1.1",
+              "vv:하다:2.14.1.1",
+              "vv:하다:2.15.1.1",
+              "vv:하다:2.16.1.1",
+              "vv:하다:2.17.1.1",
+              "vv:하다:2.18.1.1",
+              "vv:하다:2.19.1.1",
+              "vv:하다:2.2.1.1",
+              "vv:하다:2.20.1.1",
+              "vv:하다:2.21.1.1",
+              "vv:하다:2.22.1.1",
+              "vv:하다:2.23.1.1",
+              "vv:하다:2.24.1.1",
+              "vv:하다:2.25.1.1",
+              "vv:하다:2.26.1.1",
+              "vv:하다:2.27.1.1",
+              "vv:하다:2.28.1.1",
+              "vv:하다:2.29.1.1",
+              "vv:하다:2.3.1.1",
+              "vv:하다:2.30.1.1",
+              "vv:하다:2.31.1.1",
+              "vv:하다:2.32.1.1",
+              "vv:하다:2.33.1.1",
+              "vv:하다:2.33.2.1",
+              "vv:하다:2.33.3.1",
+              "vv:하다:2.4.1.1",
+              "vv:하다:2.5.1.1",
+              "vv:하다:2.6.1.1",
+              "vv:하다:2.7.1.1",
+              "vv:하다:2.8.1.1",
+              "vv:하다:2.9.1.1",
+              "vv:하다:3.1.1.1",
+              "vv:하다:3.2.1.1",
+              "vv:하다:3.2.2.1",
+              "vv:하다:4.1.1.1",
+              "vv:하다:4.2.1.1",
+              "vv:하다:4.3.1.1",
+              "vv:하다:4.4.1.1",
+              "vv:하다:4.4.2.1",
+              "vv:하다:4.5.1.1",
+              "vv:하다:4.5.2.1",
+              "vv:하다:5.1.1.1",
+              "vv:하다:5.1.2.1",
+              "vv:하다:5.1.3.1",
+              "vv:하다:5.2.1.1",
+              "vv:하다:6.1.1.1",
+              "vv:하다:6.1.10.1",
+              "vv:하다:6.1.11.1",
+              "vv:하다:6.1.12.1",
+              "vv:하다:6.1.13.1",
+              "vv:하다:6.1.14.1",
+              "vv:하다:6.1.2.1",
+              "vv:하다:6.1.3.1",
+              "vv:하다:6.1.4.1",
+              "vv:하다:6.1.5.1",
+              "vv:하다:6.1.6.1",
+              "vv:하다:6.1.7.1",
+              "vv:하다:6.1.8.1",
+              "vv:하다:6.1.9.1",
+              "vv:하다:7.1.1.1",
+              "vv:하다:7.2.1.1",
+              "vv:하다:7.3.1.1",
+              "vv:하다:7.4.1.1",
+              "vv:하다:7.5.1.1",
+              "vv:하다:7.6.1.1",
+              "vv:하다:7.7.1.1",
+              "vv:하다:7.8.1.1"
+            ],
+            "constituency": {
+              "original_penn": {
+                "status": "explicit_constituent_domain",
+                "argument_category": "VP",
+                "argument_span": [
+                  3,
+                  17
+                ],
+                "function": null,
+                "governing_domain": "VP",
+                "governing_span": [
+                  3,
+                  18
+                ],
+                "licensed_predicates": [
+                  18
+                ]
+              },
+              "source_aligned": {
+                "status": "explicit_constituent_domain",
+                "argument_category": "VP",
+                "argument_span": [
+                  3,
+                  17
+                ],
+                "function": null,
+                "governing_domain": "VP",
+                "governing_span": [
+                  3,
+                  18
+                ],
+                "licensed_predicates": [
+                  18
+                ]
+              },
+              "harmonised": {
+                "status": "explicit_constituent_domain",
+                "argument_category": "VP",
+                "argument_span": [
+                  3,
+                  17
+                ],
+                "function": null,
+                "governing_domain": "VP",
+                "governing_span": [
+                  3,
+                  18
+                ],
+                "licensed_predicates": [
+                  18
+                ]
+              }
+            },
+            "decision": "original_head_licensed_by_predication_scope",
+            "final_basic_head": 18,
+            "final_basic_arc_realised": true,
+            "surface": "해커들이 컴퓨터망에 접근하기 위해 어떻게 사람들을 속이는지를 보여 주는 비디오 테이프를 공무원과 민간기업 직원들에게 시청하게",
+            "published_role_descriptions": [
+              "impelled action"
+            ]
+          }
+        ]
       }
     },
     {
@@ -8880,12 +9468,11 @@
       "head": 16,
       "head_form": "기소된",
       "original_deprel": "obl",
-      "proposed_deprel": "_",
-      "status": "context_review",
-      "rule": "recipient_remaining",
-      "reason": "기소되다의 사전 문형은 기소되는 X와 혐의 -로를 제시한다. 원문 피고인에게는 피동 행위자라면 기소자이어야 하지만 기존 PropBank는 A0(prosecutor)를 이 피고인에 부착했다. 피고인이라는 표면 명사·피동 문형·의미역이 상충하여 obl:agent와 피기소 대상의 사격 해석을 확정하지 않는다. 원문·HEAD·PB는 고치지 않는다.",
+      "proposed_deprel": "obl:arg",
+      "status": "supported",
+      "rule": "recipient_selected_oblique",
+      "reason": "세종사전 기소하다의 X(AGT)는 기소자, Y(THM)는 기소 대상인 사람, Z(INS)는 범죄·혐의이고, 기소되다의 X(THM)는 기소되는 사람이다. 원본 Penn은 피고인에게를 기소된의 NP-COMP로, 범죄를 그 관계절의 명사 핵으로 분석한다. 수정 PropBank ki-so.01은 범죄에 A2(crime)를 부여하지만 피고인에게에는 A0(prosecutor)를 남겨 두었다. 문맥의 피고인은 기소 대상이고 이를 기소자로 읽을 어휘·문맥 근거가 없으므로 A0를 피동 행위자의 증거로 채택하지 않는다. 원본의 사격 보충어 기능과 현재 HEAD를 우선하여 기소 대상의 비전형적 사격 실현에 obl:arg를 부착한다. 이것은 사전의 -이/-을 문형과 정확히 일치한다는 판정이 아니며, 피고인에게의 격 실현 및 기존 A0 역할의 충돌은 기록에 보존한다. FORM·HEAD·기존 PropBank 역할은 바꾸지 않는다.",
       "candidates": [
-        "obl:agent",
         "obl:arg"
       ],
       "constituency": {
@@ -9078,8 +9665,8 @@
             ]
           }
         ],
-        "sense_status": "source_dictionary_role_conflict_or_frozen_head_scope",
-        "frame_correspondence": "entry_present_partial_or_unlisted_frame_extension",
+        "sense_status": "adjudicated_relation_with_explicit_limits_on_frame_and_role_agreement",
+        "frame_correspondence": "original_oblique_realization_with_dictionary_role_and_case_mismatch_explicit",
         "original_scope": {
           "branch": "NP-COMP",
           "branch_category": "NP",
@@ -9374,7 +9961,228 @@
           "15": "피고인에게",
           "16": "기소된",
           "17": "범죄와"
-        }
+        },
+        "final_adjudication": {
+          "decision": "best_supported_label_on_frozen_HEAD",
+          "previous_review": {
+            "status": "context_review",
+            "label": "_",
+            "rule": "recipient_remaining",
+            "candidates": [
+              "obl:agent",
+              "obl:arg"
+            ],
+            "reason": "기소되다의 사전 문형은 기소되는 X와 혐의 -로를 제시한다. 원문 피고인에게는 피동 행위자라면 기소자이어야 하지만 기존 PropBank는 A0(prosecutor)를 이 피고인에 부착했다. 피고인이라는 표면 명사·피동 문형·의미역이 상충하여 obl:agent와 피기소 대상의 사격 해석을 확정하지 않는다. 원문·HEAD·PB는 고치지 않는다.",
+            "dictionary_lemmas": [
+              "기소되다",
+              "기소하다"
+            ],
+            "construction_frame_candidates": [
+              "vv:기소되다:1.1.1.1",
+              "vv:기소하다:1.1.1.1"
+            ],
+            "frame_correspondence": "entry_present_partial_or_unlisted_frame_extension"
+          },
+          "rejected_alternatives": {
+            "obl:agent": "피고인은 이 문맥에서 기소 대상이며 기존 A0(prosecutor)와 충돌하므로 기소 행위자로 확정하지 않는다.",
+            "nsubj": "실제 표면형과 원본 NP-COMP를 유지하며 주어격이나 주어 구조로 고치지 않는다."
+          },
+          "evidence_predicates": [
+            16
+          ],
+          "argument_mapping": [
+            {
+              "frame_id": "vv:기소하다:1.1.1.1",
+              "variable": "Y",
+              "role": "THM",
+              "surface_tokens": [
+                15
+              ],
+              "status": "contextual_chargee_with_noncanonical_dative_not_exact_frame_match"
+            },
+            {
+              "frame_id": "vv:기소하다:1.1.1.1",
+              "variable": "Z",
+              "role": "INS",
+              "surface_tokens": [
+                17
+              ],
+              "status": "crime_relative_antecedent_agrees_with_existing_A2"
+            }
+          ],
+          "actual_Penn_file": "320008.fid.utf8",
+          "actual_Penn_sentence_number": 41,
+          "actual_Penn_PARSE_match_verified": true,
+          "original_empty_nodes_used_only_as_evidence": true,
+          "HEAD_preserved": true,
+          "PropBank_annotations_added_or_changed": 0
+        },
+        "related_predicate_role_evidence": [
+          {
+            "annotation_id": "newswire:23475",
+            "roleset": "ki-so.01",
+            "label": "A0",
+            "argument_tokens": [
+              15
+            ],
+            "argument_head": 15,
+            "original_argument_head": 15,
+            "original_governor": 16,
+            "lexical_predicate": 16,
+            "syntactic_predicate_head": 16,
+            "dictionary_lemmas": [
+              "기소되다"
+            ],
+            "dictionary_status": [
+              "entry_with_frames"
+            ],
+            "candidate_frame_ids": [
+              "vv:기소되다:1.1.1.1"
+            ],
+            "constituency": {
+              "original_penn": {
+                "status": "explicit_constituent_domain",
+                "argument_category": "NP-COMP",
+                "argument_span": [
+                  15,
+                  15
+                ],
+                "function": "COMP",
+                "governing_domain": "VP",
+                "governing_span": [
+                  15,
+                  16
+                ],
+                "licensed_predicates": [
+                  16
+                ]
+              },
+              "source_aligned": {
+                "status": "explicit_constituent_domain",
+                "argument_category": "NP-COMP",
+                "argument_span": [
+                  15,
+                  15
+                ],
+                "function": "COMP",
+                "governing_domain": "VP",
+                "governing_span": [
+                  15,
+                  16
+                ],
+                "licensed_predicates": [
+                  16
+                ]
+              },
+              "harmonised": {
+                "status": "explicit_constituent_domain",
+                "argument_category": "NP-COMP",
+                "argument_span": [
+                  15,
+                  15
+                ],
+                "function": "COMP",
+                "governing_domain": "VP",
+                "governing_span": [
+                  15,
+                  16
+                ],
+                "licensed_predicates": [
+                  16
+                ]
+              }
+            },
+            "decision": "original_head_licensed_by_predication_scope",
+            "final_basic_head": 16,
+            "final_basic_arc_realised": true,
+            "surface": "피고인에게",
+            "published_role_descriptions": [
+              "prosecutor"
+            ]
+          },
+          {
+            "annotation_id": "newswire:23475",
+            "roleset": "ki-so.01",
+            "label": "A2",
+            "argument_tokens": [
+              17
+            ],
+            "argument_head": 17,
+            "original_argument_head": 17,
+            "original_governor": 18,
+            "lexical_predicate": 16,
+            "syntactic_predicate_head": 16,
+            "dictionary_lemmas": [
+              "기소되다"
+            ],
+            "dictionary_status": [
+              "entry_with_frames"
+            ],
+            "candidate_frame_ids": [
+              "vv:기소되다:1.1.1.1"
+            ],
+            "constituency": {
+              "original_penn": {
+                "status": "explicit_constituent_domain",
+                "argument_category": "NP",
+                "argument_span": [
+                  17,
+                  17
+                ],
+                "function": null,
+                "governing_domain": "NP-COMP",
+                "governing_span": [
+                  15,
+                  17
+                ],
+                "licensed_predicates": [
+                  16
+                ]
+              },
+              "source_aligned": {
+                "status": "explicit_constituent_domain",
+                "argument_category": "NP",
+                "argument_span": [
+                  17,
+                  17
+                ],
+                "function": null,
+                "governing_domain": "NP-COMP",
+                "governing_span": [
+                  15,
+                  17
+                ],
+                "licensed_predicates": [
+                  16
+                ]
+              },
+              "harmonised": {
+                "status": "explicit_constituent_domain",
+                "argument_category": "NP",
+                "argument_span": [
+                  17,
+                  17
+                ],
+                "function": null,
+                "governing_domain": "NP-COMP",
+                "governing_span": [
+                  15,
+                  17
+                ],
+                "licensed_predicates": [
+                  16
+                ]
+              }
+            },
+            "decision": "relative_antecedent_no_basic_inverse_arc",
+            "final_basic_head": 18,
+            "final_basic_arc_realised": false,
+            "surface": "범죄와",
+            "published_role_descriptions": [
+              "crime"
+            ]
+          }
+        ]
       }
     },
     {
@@ -9385,13 +10193,12 @@
       "head": 20,
       "head_form": "총리에게",
       "original_deprel": "conj",
-      "proposed_deprel": "_",
-      "status": "context_review",
-      "rule": "recipient_remaining",
-      "reason": "원본은 앞 절의 전하는 및 목적어가 비어 있고 뒤 절에만 전하는이 있는 S 대 S 병렬이다. 현재 HEAD는 김정일에게에서 뒤 절 수신자 총리에게로 연결된다. 이 핵은 뒤 절 전체 핵이 아니므로 통상 conj라고 단정할 수 없고, 같은 생략 영역 안 잔여 성분의 orphan과도 범위가 다르다. HEAD를 유지한 채 이 교차 절 간선의 conj/orphan 표기는 미확정으로 둔다.",
+      "proposed_deprel": "conj",
+      "status": "supported",
+      "rule": "recipient_coordinated_arguments",
+      "reason": "세종사전 전하다 1.3.1은 X=N0-이 Z=N2-에|에게 Y=N1-을 문형으로 발신자·수신자·전달 내용을 구별한다. 원본은 [장 쩌민 총서기·리 펑 상무위원장·자신이 김정일에게 (전하는)]와 [그가 홍성남 정무원 총리에게 전하는]을 그리고로 잇는 S 대 S 병렬로 분석한다. 앞 절의 술어와 공유 목적어는 빈 범주이고 두 수신자는 같은 Z(GOL) 자리에 대응한다. 수정 PropBank ceon-ha.01은 뒤 절 그가=A0, 총리에게=A2(report to)를 보존하며 앞 수신자의 역할을 새로 주석하지 않는다. 현재 그래프는 같은 기능의 병렬 수신자들을 마지막 수신자 총리에게_20을 핵으로 연결하고 원래 DEPREL도 conj이다. 이 동결 간선에는 두 대응 접속 성분을 잇는 conj를 채택한다. orphan은 한 생략절 안의 서로 다른 잔여 논항 사이에 쓰는 표지이므로 서로 다른 두 병렬절의 대응 수신자 간선에는 적용하지 않는다. 원본의 절 병렬을 NP 병렬로 다시 쓰거나 총리에게를 뒤 절 전체의 구구조 핵이라고 주장하지 않으며, HEAD(김정일에게_14)=총리에게_20을 유지한다.",
       "candidates": [
-        "conj",
-        "orphan"
+        "conj"
       ],
       "constituency": {
         "original_penn": {
@@ -9534,122 +10341,6 @@
         },
         "construction_frames": [
           {
-            "frame_id": "vv:전하다:1.1.1.1",
-            "archive": "vv",
-            "lemma": "전하다",
-            "pos": "vv",
-            "entry_index": 1,
-            "entry_n": "1",
-            "sense_index": 1,
-            "sense_n": "01",
-            "sem_class": "결과행위",
-            "translations_json": "[\"be handed down\"]",
-            "group_index": 1,
-            "group_attributes_json": "{\"type\":\"FIN\"}",
-            "variant": 1,
-            "pattern": "X=N0-이 Y=N1-에 V",
-            "subsenses_json": "[[[\"sel_rst\",{\"arg\":\"X\",\"tht\":\"THM\"},\"구체인공물|추상적대상|속성\"],[\"sel_rst\",{\"arg\":\"Y\",\"tht\":\"LOC\"},\"집단|장소|텍스트\"]]]",
-            "sense_comment": "",
-            "arguments": [
-              {
-                "frame_id": "vv:전하다:1.1.1.1",
-                "subsense": 1,
-                "ordinal": 1,
-                "variable": "X",
-                "role": "THM",
-                "selection": "구체인공물|추상적대상|속성"
-              },
-              {
-                "frame_id": "vv:전하다:1.1.1.1",
-                "subsense": 1,
-                "ordinal": 2,
-                "variable": "Y",
-                "role": "LOC",
-                "selection": "집단|장소|텍스트"
-              }
-            ]
-          },
-          {
-            "frame_id": "vv:전하다:1.1.2.1",
-            "archive": "vv",
-            "lemma": "전하다",
-            "pos": "vv",
-            "entry_index": 1,
-            "entry_n": "1",
-            "sense_index": 1,
-            "sense_n": "01",
-            "sem_class": "결과행위",
-            "translations_json": "[\"be handed down\"]",
-            "group_index": 2,
-            "group_attributes_json": "{\"type\":\"FIN\"}",
-            "variant": 1,
-            "pattern": "X=S0-고 Y=N1-에 V",
-            "subsenses_json": "[[[\"sel_rst\",{\"arg\":\"X\",\"tht\":\"CNT\"},\"\"],[\"sel_rst\",{\"arg\":\"Y\",\"tht\":\"LOC\"},\"집단|장소|텍스트\"]]]",
-            "sense_comment": "",
-            "arguments": [
-              {
-                "frame_id": "vv:전하다:1.1.2.1",
-                "subsense": 1,
-                "ordinal": 1,
-                "variable": "X",
-                "role": "CNT",
-                "selection": ""
-              },
-              {
-                "frame_id": "vv:전하다:1.1.2.1",
-                "subsense": 1,
-                "ordinal": 2,
-                "variable": "Y",
-                "role": "LOC",
-                "selection": "집단|장소|텍스트"
-              }
-            ]
-          },
-          {
-            "frame_id": "vv:전하다:1.2.1.1",
-            "archive": "vv",
-            "lemma": "전하다",
-            "pos": "vv",
-            "entry_index": 1,
-            "entry_n": "1",
-            "sense_index": 2,
-            "sense_n": "02",
-            "sem_class": "결과행위",
-            "translations_json": "[\"deliver\"]",
-            "group_index": 1,
-            "group_attributes_json": "{\"type\":\"FTR\"}",
-            "variant": 1,
-            "pattern": "X=N0-이 Z=N2-에|에게 Y=N1-을 V",
-            "subsenses_json": "[[[\"sel_rst\",{\"arg\":\"X\",\"tht\":\"AGT\"},\"인간|인간집단\"],[\"sel_rst\",{\"arg\":\"Y\",\"tht\":\"THM\"},\"구체인공물\"],[\"sel_rst\",{\"arg\":\"Z\",\"tht\":\"GOL\"},\"인간|인간집단\"]]]",
-            "sense_comment": "",
-            "arguments": [
-              {
-                "frame_id": "vv:전하다:1.2.1.1",
-                "subsense": 1,
-                "ordinal": 1,
-                "variable": "X",
-                "role": "AGT",
-                "selection": "인간|인간집단"
-              },
-              {
-                "frame_id": "vv:전하다:1.2.1.1",
-                "subsense": 1,
-                "ordinal": 2,
-                "variable": "Y",
-                "role": "THM",
-                "selection": "구체인공물"
-              },
-              {
-                "frame_id": "vv:전하다:1.2.1.1",
-                "subsense": 1,
-                "ordinal": 3,
-                "variable": "Z",
-                "role": "GOL",
-                "selection": "인간|인간집단"
-              }
-            ]
-          },
-          {
             "frame_id": "vv:전하다:1.3.1.1",
             "archive": "vv",
             "lemma": "전하다",
@@ -9692,54 +10383,10 @@
                 "selection": "인간|인간집단"
               }
             ]
-          },
-          {
-            "frame_id": "vv:전하다:1.3.2.1",
-            "archive": "vv",
-            "lemma": "전하다",
-            "pos": "vv",
-            "entry_index": 1,
-            "entry_n": "1",
-            "sense_index": 3,
-            "sense_n": "03",
-            "sem_class": "결과행위",
-            "translations_json": "[\"tell\",\"convey\"]",
-            "group_index": 2,
-            "group_attributes_json": "{\"type\":\"FIN\"}",
-            "variant": 1,
-            "pattern": "X=N0-이 Z=N2-에|에게 Y=S1-고 V",
-            "subsenses_json": "[[[\"sel_rst\",{\"arg\":\"X\",\"tht\":\"AGT\"},\"인간|인간집단\"],[\"sel_rst\",{\"arg\":\"Y\",\"tht\":\"CNT\"},\"\"],[\"sel_rst\",{\"arg\":\"Z\",\"tht\":\"GOL\"},\"인간|인간집단|장소\"]]]",
-            "sense_comment": "",
-            "arguments": [
-              {
-                "frame_id": "vv:전하다:1.3.2.1",
-                "subsense": 1,
-                "ordinal": 1,
-                "variable": "X",
-                "role": "AGT",
-                "selection": "인간|인간집단"
-              },
-              {
-                "frame_id": "vv:전하다:1.3.2.1",
-                "subsense": 1,
-                "ordinal": 2,
-                "variable": "Y",
-                "role": "CNT",
-                "selection": ""
-              },
-              {
-                "frame_id": "vv:전하다:1.3.2.1",
-                "subsense": 1,
-                "ordinal": 3,
-                "variable": "Z",
-                "role": "GOL",
-                "selection": "인간|인간집단|장소"
-              }
-            ]
           }
         ],
-        "sense_status": "source_dictionary_role_conflict_or_frozen_head_scope",
-        "frame_correspondence": "original_ellipsis",
+        "sense_status": "adjudicated_relation_with_explicit_limits_on_frame_and_role_agreement",
+        "frame_correspondence": "parallel_recipient_slots_in_source_clause_coordination_under_frozen_HEAD",
         "original_scope": {
           "branch": "S",
           "branch_category": "S",
@@ -10045,7 +10692,310 @@
           "19": "정무원",
           "20": "총리에게",
           "21": "전하는"
-        }
+        },
+        "final_adjudication": {
+          "decision": "best_supported_label_on_frozen_HEAD",
+          "previous_review": {
+            "status": "context_review",
+            "label": "_",
+            "rule": "recipient_remaining",
+            "candidates": [
+              "conj",
+              "orphan"
+            ],
+            "reason": "원본은 앞 절의 전하는 및 목적어가 비어 있고 뒤 절에만 전하는이 있는 S 대 S 병렬이다. 현재 HEAD는 김정일에게에서 뒤 절 수신자 총리에게로 연결된다. 이 핵은 뒤 절 전체 핵이 아니므로 통상 conj라고 단정할 수 없고, 같은 생략 영역 안 잔여 성분의 orphan과도 범위가 다르다. HEAD를 유지한 채 이 교차 절 간선의 conj/orphan 표기는 미확정으로 둔다.",
+            "dictionary_lemmas": [
+              "전하다"
+            ],
+            "construction_frame_candidates": [
+              "vv:전하다:1.1.1.1",
+              "vv:전하다:1.1.2.1",
+              "vv:전하다:1.2.1.1",
+              "vv:전하다:1.3.1.1",
+              "vv:전하다:1.3.2.1"
+            ],
+            "frame_correspondence": "original_ellipsis"
+          },
+          "rejected_alternatives": {
+            "orphan": "두 수신자는 하나의 생략절 안에 함께 남은 서로 다른 기능의 잔여 논항들이 아니라 서로 다른 병렬절에서 대응하는 성분들이다.",
+            "iobj": "현재 HEAD는 전달 술어가 아니라 다른 수신자이므로 이 간선은 술어-논항 관계가 아니다."
+          },
+          "evidence_predicates": [
+            21
+          ],
+          "argument_mapping": [
+            {
+              "frame_id": "vv:전하다:1.3.1.1",
+              "variable": "Z",
+              "role": "GOL",
+              "surface_tokens": [
+                14
+              ],
+              "status": "first_clause_recipient_source_inferred_not_new_PropBank_role"
+            },
+            {
+              "frame_id": "vv:전하다:1.3.1.1",
+              "variable": "Z",
+              "role": "GOL",
+              "surface_tokens": [
+                18,
+                19,
+                20
+              ],
+              "status": "second_clause_recipient_existing_PropBank_A2"
+            },
+            {
+              "frame_id": "vv:전하다:1.3.1.1",
+              "variable": "Y",
+              "role": "THM",
+              "surface_tokens": [
+                22,
+                23
+              ],
+              "status": "shared_greeting_antecedent_from_original_structure"
+            }
+          ],
+          "actual_Penn_file": "320008.fid.utf8",
+          "actual_Penn_sentence_number": 62,
+          "actual_Penn_PARSE_match_verified": true,
+          "original_empty_nodes_used_only_as_evidence": true,
+          "HEAD_preserved": true,
+          "PropBank_annotations_added_or_changed": 0
+        },
+        "related_predicate_role_evidence": [
+          {
+            "annotation_id": "newswire:23563",
+            "roleset": "ceon-ha.01",
+            "label": "AM-DIS",
+            "argument_tokens": [
+              16
+            ],
+            "argument_head": 16,
+            "original_argument_head": 16,
+            "original_governor": 20,
+            "lexical_predicate": 21,
+            "syntactic_predicate_head": 21,
+            "dictionary_lemmas": [
+              "전하다"
+            ],
+            "dictionary_status": [
+              "entry_with_frames"
+            ],
+            "candidate_frame_ids": [
+              "vv:전하다:1.1.1.1",
+              "vv:전하다:1.1.2.1",
+              "vv:전하다:1.2.1.1",
+              "vv:전하다:1.3.1.1",
+              "vv:전하다:1.3.2.1"
+            ],
+            "constituency": {
+              "original_penn": {
+                "status": "no_exact_constituent",
+                "licensed_predicates": []
+              },
+              "source_aligned": {
+                "status": "no_exact_constituent",
+                "licensed_predicates": []
+              },
+              "harmonised": {
+                "status": "explicit_constituent_domain",
+                "argument_category": "ADVP",
+                "argument_span": [
+                  16,
+                  16
+                ],
+                "function": null,
+                "governing_domain": "S",
+                "governing_span": [
+                  4,
+                  21
+                ],
+                "licensed_predicates": [
+                  21
+                ]
+              }
+            },
+            "decision": "semantic_relation_without_joint_repair_evidence_original_retained",
+            "final_basic_head": 20,
+            "final_basic_arc_realised": false,
+            "surface": "그리고",
+            "published_role_descriptions": []
+          },
+          {
+            "annotation_id": "newswire:23563",
+            "roleset": "ceon-ha.01",
+            "label": "A0",
+            "argument_tokens": [
+              17
+            ],
+            "argument_head": 17,
+            "original_argument_head": 17,
+            "original_governor": 21,
+            "lexical_predicate": 21,
+            "syntactic_predicate_head": 21,
+            "dictionary_lemmas": [
+              "전하다"
+            ],
+            "dictionary_status": [
+              "entry_with_frames"
+            ],
+            "candidate_frame_ids": [
+              "vv:전하다:1.1.1.1",
+              "vv:전하다:1.1.2.1",
+              "vv:전하다:1.2.1.1",
+              "vv:전하다:1.3.1.1",
+              "vv:전하다:1.3.2.1"
+            ],
+            "constituency": {
+              "original_penn": {
+                "status": "explicit_constituent_domain",
+                "argument_category": "NP-SBJ",
+                "argument_span": [
+                  17,
+                  17
+                ],
+                "function": "SBJ",
+                "governing_domain": "S",
+                "governing_span": [
+                  17,
+                  21
+                ],
+                "licensed_predicates": [
+                  21
+                ]
+              },
+              "source_aligned": {
+                "status": "explicit_constituent_domain",
+                "argument_category": "NP-SBJ",
+                "argument_span": [
+                  17,
+                  17
+                ],
+                "function": "SBJ",
+                "governing_domain": "S",
+                "governing_span": [
+                  17,
+                  21
+                ],
+                "licensed_predicates": [
+                  21
+                ]
+              },
+              "harmonised": {
+                "status": "explicit_constituent_domain",
+                "argument_category": "NP-SBJ",
+                "argument_span": [
+                  17,
+                  17
+                ],
+                "function": "SBJ",
+                "governing_domain": "S",
+                "governing_span": [
+                  17,
+                  21
+                ],
+                "licensed_predicates": [
+                  21
+                ]
+              }
+            },
+            "decision": "original_head_licensed_by_predication_scope",
+            "final_basic_head": 21,
+            "final_basic_arc_realised": true,
+            "surface": "그가",
+            "published_role_descriptions": [
+              "agent"
+            ]
+          },
+          {
+            "annotation_id": "newswire:23563",
+            "roleset": "ceon-ha.01",
+            "label": "A2",
+            "argument_tokens": [
+              18,
+              19,
+              20
+            ],
+            "argument_head": 20,
+            "original_argument_head": 20,
+            "original_governor": 21,
+            "lexical_predicate": 21,
+            "syntactic_predicate_head": 21,
+            "dictionary_lemmas": [
+              "전하다"
+            ],
+            "dictionary_status": [
+              "entry_with_frames"
+            ],
+            "candidate_frame_ids": [
+              "vv:전하다:1.1.1.1",
+              "vv:전하다:1.1.2.1",
+              "vv:전하다:1.2.1.1",
+              "vv:전하다:1.3.1.1",
+              "vv:전하다:1.3.2.1"
+            ],
+            "constituency": {
+              "original_penn": {
+                "status": "explicit_constituent_domain",
+                "argument_category": "NP-COMP",
+                "argument_span": [
+                  18,
+                  20
+                ],
+                "function": "COMP",
+                "governing_domain": "VP",
+                "governing_span": [
+                  18,
+                  21
+                ],
+                "licensed_predicates": [
+                  21
+                ]
+              },
+              "source_aligned": {
+                "status": "explicit_constituent_domain",
+                "argument_category": "NP-COMP",
+                "argument_span": [
+                  18,
+                  20
+                ],
+                "function": "COMP",
+                "governing_domain": "VP",
+                "governing_span": [
+                  18,
+                  21
+                ],
+                "licensed_predicates": [
+                  21
+                ]
+              },
+              "harmonised": {
+                "status": "explicit_constituent_domain",
+                "argument_category": "NP-COMP",
+                "argument_span": [
+                  18,
+                  20
+                ],
+                "function": "COMP",
+                "governing_domain": "VP",
+                "governing_span": [
+                  18,
+                  21
+                ],
+                "licensed_predicates": [
+                  21
+                ]
+              }
+            },
+            "decision": "original_head_licensed_by_predication_scope",
+            "final_basic_head": 21,
+            "final_basic_arc_realised": true,
+            "surface": "홍성남 정무원 총리에게",
+            "published_role_descriptions": [
+              "report to"
+            ]
+          }
+        ]
       }
     }
   ],
@@ -10058,6 +11008,6 @@
     "original_dictionary_untouched": true,
     "original_11_fields_preserved": true,
     "HEAD_unchanged": true,
-    "proposal_fields_changed_from_initial_assessment": 213
+    "proposal_fields_changed_from_initial_assessment": 216
   }
 }

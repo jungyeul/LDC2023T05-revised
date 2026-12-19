@@ -762,23 +762,108 @@
       "case_index": 26,
       "expected_rule": "recipient_review",
       "expected_original_deprel": "obl",
-      "status": "context_review",
-      "label": "_",
-      "rule": "recipient_remaining",
+      "status": "supported",
+      "label": "obl:arg",
+      "rule": "recipient_selected_oblique",
       "candidates": [
-        "nsubj",
         "obl:arg"
       ],
-      "reason": "시청하다의 사전 X(AGT)는 시청하는 사람이고 Y(THM)는 비디오이다. 그러나 원본은 직원들에게를 시청하게의 NP-COMP로 두고 상위 하는과 사동을 이룬다. 기존 PropBank는 AM-DIR로 표시한다. 현재 HEAD=시청하게를 유지하면 내포 행위자 nsubj와 사동 구성의 사격 피사동자 obl:arg 가운데 하나를 확정하기 어렵다.",
+      "reason": "시청하다의 사전 X(MAG)는 시청자이고 Y(THM)는 프로그램이다. 사동 하다 5.1.3의 X=N0-이 Y=N1-에게 Z=S2-게|도록 문형은 인간 피사동자를 별도로 선택한다. Penn 원본은 직원들에게를 시청하게 VP 내부의 NP-COMP로 두며, 수정 PropBank도 이를 시청하다의 AM-DIR로, 시청하게 전체를 사동 하다(ha.04)의 A1(impelled action)로 보존한다. 의미상 시청자라는 사실을 문법적 주어 nsubj와 동일시하지 않고 원본의 사격 피사동자 실현을 우선하여 obl:arg로 판정한다. 현재 HEAD(직원들에게_16)=시청하게_17과 상위 사동 술어 하는_18은 유지한다. AM-DIR이라는 기존 표지를 일반 방향 부가어라는 결정적 근거로 삼지 않으며 PropBank 역할을 추가하거나 바꾸지 않는다.",
       "dictionary_lemmas": [
-        "시청하다"
+        "시청하다",
+        "하다"
       ],
       "construction_frame_candidates": [
-        "vv:시청하다:1.1.1.1"
+        "vv:시청하다:1.1.1.1",
+        "vv:하다:5.1.3.1"
       ],
-      "sense_status": "source_dictionary_role_conflict_or_frozen_head_scope",
-      "frame_correspondence": "source_supported_construction_candidates",
-      "additional_propbank_annotations": false
+      "sense_status": "adjudicated_relation_with_explicit_limits_on_frame_and_role_agreement",
+      "frame_correspondence": "causative_construction_selection_with_original_oblique_realization",
+      "additional_propbank_annotations": false,
+      "previous_rules": [
+        "recipient_remaining"
+      ],
+      "final_adjudication": {
+        "decision": "best_supported_label_on_frozen_HEAD",
+        "previous_review": {
+          "status": "context_review",
+          "label": "_",
+          "rule": "recipient_remaining",
+          "candidates": [
+            "nsubj",
+            "obl:arg"
+          ],
+          "reason": "시청하다의 사전 X(AGT)는 시청하는 사람이고 Y(THM)는 비디오이다. 그러나 원본은 직원들에게를 시청하게의 NP-COMP로 두고 상위 하는과 사동을 이룬다. 기존 PropBank는 AM-DIR로 표시한다. 현재 HEAD=시청하게를 유지하면 내포 행위자 nsubj와 사동 구성의 사격 피사동자 obl:arg 가운데 하나를 확정하기 어렵다.",
+          "dictionary_lemmas": [
+            "시청하다"
+          ],
+          "construction_frame_candidates": [
+            "vv:시청하다:1.1.1.1"
+          ],
+          "frame_correspondence": "source_supported_construction_candidates"
+        },
+        "rejected_alternatives": {
+          "nsubj": "원본은 NP-SBJ가 아니라 사동 구성의 NP-COMP이며, 의미상 행위자와 문법적 주어를 동일시하지 않는다.",
+          "iobj": "물건·정보 수신자가 아니라 피사동자이다."
+        },
+        "evidence_predicates": [
+          17,
+          18
+        ],
+        "argument_mapping": [
+          {
+            "frame_id": "vv:시청하다:1.1.1.1",
+            "variable": "X",
+            "role": "MAG",
+            "surface_tokens": [
+              14,
+              15,
+              16
+            ],
+            "status": "semantic_watcher_not_automatic_syntactic_subject"
+          },
+          {
+            "frame_id": "vv:하다:5.1.3.1",
+            "variable": "Y",
+            "role": "GOL",
+            "surface_tokens": [
+              14,
+              15,
+              16
+            ],
+            "status": "causative_causee"
+          },
+          {
+            "frame_id": "vv:하다:5.1.3.1",
+            "variable": "Z",
+            "role": "FNS",
+            "surface_tokens": [
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "status": "caused_action"
+          }
+        ],
+        "actual_Penn_file": "303003.fid.utf8",
+        "actual_Penn_sentence_number": 16,
+        "actual_Penn_PARSE_match_verified": true,
+        "original_empty_nodes_used_only_as_evidence": true,
+        "HEAD_preserved": true,
+        "PropBank_annotations_added_or_changed": 0
+      }
     },
     {
       "source_sent_id": "303003.fid.utf8-s00020",
@@ -6282,14 +6367,13 @@
       "case_index": 212,
       "expected_rule": "recipient_review",
       "expected_original_deprel": "obl",
-      "status": "context_review",
-      "label": "_",
-      "rule": "recipient_remaining",
+      "status": "supported",
+      "label": "obl:arg",
+      "rule": "recipient_selected_oblique",
       "candidates": [
-        "obl:agent",
         "obl:arg"
       ],
-      "reason": "기소되다의 사전 문형은 기소되는 X와 혐의 -로를 제시한다. 원문 피고인에게는 피동 행위자라면 기소자이어야 하지만 기존 PropBank는 A0(prosecutor)를 이 피고인에 부착했다. 피고인이라는 표면 명사·피동 문형·의미역이 상충하여 obl:agent와 피기소 대상의 사격 해석을 확정하지 않는다. 원문·HEAD·PB는 고치지 않는다.",
+      "reason": "세종사전 기소하다의 X(AGT)는 기소자, Y(THM)는 기소 대상인 사람, Z(INS)는 범죄·혐의이고, 기소되다의 X(THM)는 기소되는 사람이다. 원본 Penn은 피고인에게를 기소된의 NP-COMP로, 범죄를 그 관계절의 명사 핵으로 분석한다. 수정 PropBank ki-so.01은 범죄에 A2(crime)를 부여하지만 피고인에게에는 A0(prosecutor)를 남겨 두었다. 문맥의 피고인은 기소 대상이고 이를 기소자로 읽을 어휘·문맥 근거가 없으므로 A0를 피동 행위자의 증거로 채택하지 않는다. 원본의 사격 보충어 기능과 현재 HEAD를 우선하여 기소 대상의 비전형적 사격 실현에 obl:arg를 부착한다. 이것은 사전의 -이/-을 문형과 정확히 일치한다는 판정이 아니며, 피고인에게의 격 실현 및 기존 A0 역할의 충돌은 기록에 보존한다. FORM·HEAD·기존 PropBank 역할은 바꾸지 않는다.",
       "dictionary_lemmas": [
         "기소되다",
         "기소하다"
@@ -6298,9 +6382,67 @@
         "vv:기소되다:1.1.1.1",
         "vv:기소하다:1.1.1.1"
       ],
-      "sense_status": "source_dictionary_role_conflict_or_frozen_head_scope",
-      "frame_correspondence": "entry_present_partial_or_unlisted_frame_extension",
-      "additional_propbank_annotations": false
+      "sense_status": "adjudicated_relation_with_explicit_limits_on_frame_and_role_agreement",
+      "frame_correspondence": "original_oblique_realization_with_dictionary_role_and_case_mismatch_explicit",
+      "additional_propbank_annotations": false,
+      "previous_rules": [
+        "recipient_remaining"
+      ],
+      "final_adjudication": {
+        "decision": "best_supported_label_on_frozen_HEAD",
+        "previous_review": {
+          "status": "context_review",
+          "label": "_",
+          "rule": "recipient_remaining",
+          "candidates": [
+            "obl:agent",
+            "obl:arg"
+          ],
+          "reason": "기소되다의 사전 문형은 기소되는 X와 혐의 -로를 제시한다. 원문 피고인에게는 피동 행위자라면 기소자이어야 하지만 기존 PropBank는 A0(prosecutor)를 이 피고인에 부착했다. 피고인이라는 표면 명사·피동 문형·의미역이 상충하여 obl:agent와 피기소 대상의 사격 해석을 확정하지 않는다. 원문·HEAD·PB는 고치지 않는다.",
+          "dictionary_lemmas": [
+            "기소되다",
+            "기소하다"
+          ],
+          "construction_frame_candidates": [
+            "vv:기소되다:1.1.1.1",
+            "vv:기소하다:1.1.1.1"
+          ],
+          "frame_correspondence": "entry_present_partial_or_unlisted_frame_extension"
+        },
+        "rejected_alternatives": {
+          "obl:agent": "피고인은 이 문맥에서 기소 대상이며 기존 A0(prosecutor)와 충돌하므로 기소 행위자로 확정하지 않는다.",
+          "nsubj": "실제 표면형과 원본 NP-COMP를 유지하며 주어격이나 주어 구조로 고치지 않는다."
+        },
+        "evidence_predicates": [
+          16
+        ],
+        "argument_mapping": [
+          {
+            "frame_id": "vv:기소하다:1.1.1.1",
+            "variable": "Y",
+            "role": "THM",
+            "surface_tokens": [
+              15
+            ],
+            "status": "contextual_chargee_with_noncanonical_dative_not_exact_frame_match"
+          },
+          {
+            "frame_id": "vv:기소하다:1.1.1.1",
+            "variable": "Z",
+            "role": "INS",
+            "surface_tokens": [
+              17
+            ],
+            "status": "crime_relative_antecedent_agrees_with_existing_A2"
+          }
+        ],
+        "actual_Penn_file": "320008.fid.utf8",
+        "actual_Penn_sentence_number": 41,
+        "actual_Penn_PARSE_match_verified": true,
+        "original_empty_nodes_used_only_as_evidence": true,
+        "HEAD_preserved": true,
+        "PropBank_annotations_added_or_changed": 0
+      }
     },
     {
       "source_sent_id": "320008.fid.utf8-s00060",
@@ -6374,27 +6516,94 @@
       "case_index": 215,
       "expected_rule": "recipient_review",
       "expected_original_deprel": "conj",
-      "status": "context_review",
-      "label": "_",
-      "rule": "recipient_remaining",
+      "status": "supported",
+      "label": "conj",
+      "rule": "recipient_coordinated_arguments",
       "candidates": [
-        "conj",
-        "orphan"
+        "conj"
       ],
-      "reason": "원본은 앞 절의 전하는 및 목적어가 비어 있고 뒤 절에만 전하는이 있는 S 대 S 병렬이다. 현재 HEAD는 김정일에게에서 뒤 절 수신자 총리에게로 연결된다. 이 핵은 뒤 절 전체 핵이 아니므로 통상 conj라고 단정할 수 없고, 같은 생략 영역 안 잔여 성분의 orphan과도 범위가 다르다. HEAD를 유지한 채 이 교차 절 간선의 conj/orphan 표기는 미확정으로 둔다.",
+      "reason": "세종사전 전하다 1.3.1은 X=N0-이 Z=N2-에|에게 Y=N1-을 문형으로 발신자·수신자·전달 내용을 구별한다. 원본은 [장 쩌민 총서기·리 펑 상무위원장·자신이 김정일에게 (전하는)]와 [그가 홍성남 정무원 총리에게 전하는]을 그리고로 잇는 S 대 S 병렬로 분석한다. 앞 절의 술어와 공유 목적어는 빈 범주이고 두 수신자는 같은 Z(GOL) 자리에 대응한다. 수정 PropBank ceon-ha.01은 뒤 절 그가=A0, 총리에게=A2(report to)를 보존하며 앞 수신자의 역할을 새로 주석하지 않는다. 현재 그래프는 같은 기능의 병렬 수신자들을 마지막 수신자 총리에게_20을 핵으로 연결하고 원래 DEPREL도 conj이다. 이 동결 간선에는 두 대응 접속 성분을 잇는 conj를 채택한다. orphan은 한 생략절 안의 서로 다른 잔여 논항 사이에 쓰는 표지이므로 서로 다른 두 병렬절의 대응 수신자 간선에는 적용하지 않는다. 원본의 절 병렬을 NP 병렬로 다시 쓰거나 총리에게를 뒤 절 전체의 구구조 핵이라고 주장하지 않으며, HEAD(김정일에게_14)=총리에게_20을 유지한다.",
       "dictionary_lemmas": [
         "전하다"
       ],
       "construction_frame_candidates": [
-        "vv:전하다:1.1.1.1",
-        "vv:전하다:1.1.2.1",
-        "vv:전하다:1.2.1.1",
-        "vv:전하다:1.3.1.1",
-        "vv:전하다:1.3.2.1"
+        "vv:전하다:1.3.1.1"
       ],
-      "sense_status": "source_dictionary_role_conflict_or_frozen_head_scope",
-      "frame_correspondence": "original_ellipsis",
-      "additional_propbank_annotations": false
+      "sense_status": "adjudicated_relation_with_explicit_limits_on_frame_and_role_agreement",
+      "frame_correspondence": "parallel_recipient_slots_in_source_clause_coordination_under_frozen_HEAD",
+      "additional_propbank_annotations": false,
+      "previous_rules": [
+        "recipient_remaining"
+      ],
+      "final_adjudication": {
+        "decision": "best_supported_label_on_frozen_HEAD",
+        "previous_review": {
+          "status": "context_review",
+          "label": "_",
+          "rule": "recipient_remaining",
+          "candidates": [
+            "conj",
+            "orphan"
+          ],
+          "reason": "원본은 앞 절의 전하는 및 목적어가 비어 있고 뒤 절에만 전하는이 있는 S 대 S 병렬이다. 현재 HEAD는 김정일에게에서 뒤 절 수신자 총리에게로 연결된다. 이 핵은 뒤 절 전체 핵이 아니므로 통상 conj라고 단정할 수 없고, 같은 생략 영역 안 잔여 성분의 orphan과도 범위가 다르다. HEAD를 유지한 채 이 교차 절 간선의 conj/orphan 표기는 미확정으로 둔다.",
+          "dictionary_lemmas": [
+            "전하다"
+          ],
+          "construction_frame_candidates": [
+            "vv:전하다:1.1.1.1",
+            "vv:전하다:1.1.2.1",
+            "vv:전하다:1.2.1.1",
+            "vv:전하다:1.3.1.1",
+            "vv:전하다:1.3.2.1"
+          ],
+          "frame_correspondence": "original_ellipsis"
+        },
+        "rejected_alternatives": {
+          "orphan": "두 수신자는 하나의 생략절 안에 함께 남은 서로 다른 기능의 잔여 논항들이 아니라 서로 다른 병렬절에서 대응하는 성분들이다.",
+          "iobj": "현재 HEAD는 전달 술어가 아니라 다른 수신자이므로 이 간선은 술어-논항 관계가 아니다."
+        },
+        "evidence_predicates": [
+          21
+        ],
+        "argument_mapping": [
+          {
+            "frame_id": "vv:전하다:1.3.1.1",
+            "variable": "Z",
+            "role": "GOL",
+            "surface_tokens": [
+              14
+            ],
+            "status": "first_clause_recipient_source_inferred_not_new_PropBank_role"
+          },
+          {
+            "frame_id": "vv:전하다:1.3.1.1",
+            "variable": "Z",
+            "role": "GOL",
+            "surface_tokens": [
+              18,
+              19,
+              20
+            ],
+            "status": "second_clause_recipient_existing_PropBank_A2"
+          },
+          {
+            "frame_id": "vv:전하다:1.3.1.1",
+            "variable": "Y",
+            "role": "THM",
+            "surface_tokens": [
+              22,
+              23
+            ],
+            "status": "shared_greeting_antecedent_from_original_structure"
+          }
+        ],
+        "actual_Penn_file": "320008.fid.utf8",
+        "actual_Penn_sentence_number": 62,
+        "actual_Penn_PARSE_match_verified": true,
+        "original_empty_nodes_used_only_as_evidence": true,
+        "HEAD_preserved": true,
+        "PropBank_annotations_added_or_changed": 0
+      }
     },
     {
       "source_sent_id": "320008.fid.utf8-s00062",

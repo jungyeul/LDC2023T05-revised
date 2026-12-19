@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Independent read-back of proposals on immutable Penn HEAD records."""
-import argparse,collections,hashlib,json
+import argparse,collections,csv,hashlib,json
 from pathlib import Path
 from corpus_io import blocks
 
@@ -36,9 +36,14 @@ def validate(source,out):
   ledger=json.loads((Path(__file__).resolve().parents[1]/'resources/recipient-deprel-adjudications.json').read_text())['records']
   targets={(r['source_sent_id'],r['token_id']):r for r in ledger}
   checked=set();unchanged=hashlib.sha256()
+ before_path=out/'three-case-finalization-before.json'
+ before=json.loads(before_path.read_text()) if before_path.exists() else None
+ final_keys={('303003.fid.utf8-s00016',16),('320008.fid.utf8-s00041',15),('320008.fid.utf8-s00062',14)}
+ final_other=hashlib.sha256()
  seen=set();rule_counts=collections.Counter();rule_specs={r['id']:r for r in summary['rules']}
  for line in (out/'token-decisions.jsonl').open():
   e=json.loads(line);key=e['source_sent_id'],e['token_id'];assert key not in seen;seen.add(key)
+  if before and key not in final_keys:final_other.update(line.encode())
   if rejudgment:
    if key in targets:
     a=targets[key];checked.add(key)
@@ -65,7 +70,13 @@ def validate(source,out):
  if rejudgment:
   assert checked==set(targets) and len(checked)==216
   assert unchanged.hexdigest()==rejudgment['validation']['non_target_decisions_digest']
-  assert rejudgment['supported']==213 and rejudgment['remaining']==3
+  assert rejudgment['supported']==sum(a['status']=='supported' for a in targets.values())==216
+  assert rejudgment['remaining']==0
+  csvrows=list(csv.DictReader((out/'recipient-rejudgment.csv').open(encoding='utf-8-sig')))
+  assert len(csvrows)==216 and all(None not in r and r['text'] and r['proposed_deprel']==targets[r['source_sent_id'],int(r['token_id'])]['label'] and r['original_deprel']==index[r['source_sent_id'],int(r['token_id'])][2] for r in csvrows)
+  finals=[a for a in targets.values() if a.get('final_adjudication')]
+  assert {(a['source_sent_id'],a['token_id'],a['head'],a['label']) for a in finals}=={('303003.fid.utf8-s00016',16,17,'obl:arg'),('320008.fid.utf8-s00041',15,16,'obl:arg'),('320008.fid.utf8-s00062',14,20,'conj')}
+ if before:assert final_other.hexdigest()==before['non_target_decision_digest'], 'changes_outside_final_three'
  assert len(seen)==stats['tokens'] and dict(proposed)==summary['supported_labels']
  assert all(rule_counts[k]==v['tokens'] for k,v in rule_specs.items())
  assert all(states[k]==summary['counts'][k] for k in states)
@@ -79,7 +90,8 @@ def validate(source,out):
  for sid,i,h in [('302002.fid.utf8-s00014',12,14),('302002.fid.utf8-s00014',10,12),('302002.fid.utf8-s00014',1,9),('303002.fid.utf8-s00031',7,6),('302005.fid.utf8-s00004',4,3)]:
   assert index[sid,i][1]==h
  result={'passed':True,'counts':dict(stats),'states':dict(states),'all_11_input_fields_preserved':True,'original_headers_preserved_except_columns_extension':True,'frozen_HEAD_single_root_acyclic':True,'all_labels_in_published_inventory':True,'unknowns_explicit_underscore':True,'proposals_match_individual_evidence':True,'policy_conflicts_not_silently_relabelled':True,'user_confirmed_HEAD_cases_preserved':True,'scope':'Penn Korean only; no public guide modifications; no gold accuracy claim.'}
- if rejudgment:result['recipient_rejudgment']={'targets':216,'supported':213,'remaining':3,'target_guards_and_non_target_bytes_verified':True}
+ if rejudgment:result['recipient_rejudgment']={'targets':216,'supported':rejudgment['supported'],'remaining':rejudgment['remaining'],'three_final_cases_checked':True,'target_guards_and_non_target_bytes_verified':True}
+ if before:result['final_three_only']={'other_132038_decision_records_byte_identical':True,'HEAD_and_first_11_fields_preserved':True,'changed_proposal_fields':3}
  (out/'validation.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n');print(json.dumps(result,ensure_ascii=False,indent=2));return result
 if __name__=='__main__':
  p=argparse.ArgumentParser(description=__doc__);p.add_argument('--source',type=Path,required=True);p.add_argument('--out',type=Path,required=True);a=p.parse_args();validate(a.source,a.out)

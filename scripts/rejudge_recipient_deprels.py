@@ -18,6 +18,7 @@ RECIPIENT_RULES={
  'recipient_passive_agent':('supported','obl:agent','피동 행위자 재판정','파생 피동 형태와 사전 문형, 원본 및 기존 의미역이 피동 사건의 사격 행위자를 지지한다.'),
  'recipient_base_oblique':('supported','obl','복합 술어 범위의 사격 성분','현재 계사·본용언 HEAD를 유지하면서 사격 성분이라는 관계를 확인했다. 어휘 술어의 직접 선택이나 iobj를 강제하지 않고 기본 obl을 제안한다.'),
  'recipient_ellipsis':('supported','orphan','생략 잔여 성분 재판정','원본의 빈 술어가 제거되어 현재 명사 HEAD와 함께 남은 성분이다. 생략된 술어를 추가하지 않고 실제 간선에 orphan을 부착한다.'),
+ 'recipient_coordinated_arguments':('supported','conj','병렬 수신자 대응 간선','원본의 병렬절에서 같은 수신자 자리에 대응하는 성분들을 현재 마지막 수신자 HEAD에 연결한 간선이다. 절 내부 생략 잔여 성분의 orphan과 구별한다.'),
  'recipient_remaining':('context_review',None,'재판정 후 남은 범위·역할 충돌','사전·원본·기존 의미역의 실질적 충돌 또는 동결 HEAD의 간선 범위 때문에 하나의 표지를 확정할 수 없다. 개별 예문과 후보를 기록한다.'),
 }
 
@@ -70,9 +71,9 @@ def main(source,result,dictionary,propbank,adjudications):
  for line in (result/'token-decisions.jsonl').open():
   e=json.loads(line);key=e['source_sent_id'],e['token_id']
   if key in specs:
-   a=specs[key];seen.add(key)
+   a=specs[key];seen.add(key);was_initial=e['rule']=='recipient_review'
    assert e['form']==a['form'] and e['head']==a['head'] and e['head_form']==a['head_form'] and e['original_deprel']==a['expected_original_deprel'],('stale_adjudication',key)
-   assert e['rule'] in {'recipient_review',a['rule']},('not_initial_target',key,e['rule'])
+   assert e['rule'] in {'recipient_review',a['rule'],*a.get('previous_rules',[])},('not_initial_target',key,e['rule'])
    if 'initial_recipient_assessment' not in e:e['initial_recipient_assessment']={k:e[k] for k in ['rule','status','proposed_deprel','candidates','reason','dictionary','dictionary_case_bindings']}
    xs=[lookups[l] for l in a['dictionary_lemmas']]
    frames={f['frame_id']:f for d in xs for f in d.get('frames',[])}
@@ -85,7 +86,16 @@ def main(source,result,dictionary,propbank,adjudications):
     roledefs.append({**p,'published_role_descriptions':meanings,'definition_present':bool(meanings)})
    e.update({'rule':a['rule'],'status':a['status'],'proposed_deprel':a['label'],'candidates':a['candidates'],'group':rules[a['rule']][2],'reason':a['reason'],'dictionary':summarize_lookup(xs)})
    e['recipient_rejudgment']={'case_index':a['case_index'],'initial_rule':'recipient_review','dictionary_first':True,'dictionary_statuses':{d['lemma']:d['status'] for d in xs},'construction_frames':selected,'sense_status':a['sense_status'],'frame_correspondence':a['frame_correspondence'],'original_scope':e['constituency']['original_penn'],'current_scope':e['constituency'].get('harmonised'),'existing_propbank_role_definitions':roledefs,'role_annotations_added':0,'HEAD_changed':False,**additional_source_evidence(e)}
+   if a.get('final_adjudication'):
+    e['recipient_rejudgment']['final_adjudication']=a['final_adjudication']
+    related=[]
+    for r in source_evidence[e['source_sent_id']]['propbank_roles']:
+     if r['lexical_predicate'] not in a['final_adjudication']['evidence_predicates'] or r['label'] in {'V','AUX'}:continue
+     num=r['label'].removeprefix('C-').removeprefix('R-').removeprefix('A')
+     related.append({**r,'surface':' '.join(source_rows[e['source_sent_id']][i-1][1] for i in r['argument_tokens']), 'published_role_descriptions':list(dict.fromkeys(z['argrole'] for z in pbdefs.get(r['roleset'],[]) if z['argnum']==num))})
+    e['recipient_rejudgment']['related_predicate_role_evidence']=related
    decisions.append(e);encoded=json.dumps(e,ensure_ascii=False,separators=(',',':'))+'\n'
+   if not was_initial and not a.get('final_adjudication'):assert encoded==line,('other_recipient_decision_changed',key)
    handles['recipient-rejudgment.jsonl'].write(encoded)
   else:encoded=line;non_target_hash.update(line.encode())
   handles['token-decisions.jsonl'].write(encoded)
@@ -131,11 +141,11 @@ def main(source,result,dictionary,propbank,adjudications):
  decisions.sort(key=lambda e:e['recipient_rejudgment']['case_index'])
  def portable(e):return {k:e[k] for k in fieldnames+['recipient_rejudgment']}
  representatives=[portable(e) for e in decisions if e['recipient_rejudgment']['case_index'] in {1,2,12,18,39,45,124,155,179,189,207}]
- report={**summary['recipient_rejudgment'],'status':'dictionary_first_evidence_based_proposals_not_independent_gold','guideline_policy':ledger['policy'],'by_rule':dict(collections.Counter(e['rule'] for e in decisions)),'representatives':representatives,'remaining_cases':[portable(e) for e in decisions if e['status']!='supported'],'validation':{'all_216_guarded_cases_found':True,'all_selected_dictionary_frame_ids_exist':True,'non_target_decision_bytes_preserved':True,'non_target_decisions_digest':after.hexdigest(),'original_propbank_annotations_untouched':True,'original_dictionary_untouched':True,'original_11_fields_preserved':True,'HEAD_unchanged':True,'proposal_fields_changed_from_initial_assessment':sum(e['status']=='supported' for e in decisions)}}
+ report={**summary['recipient_rejudgment'],'status':'dictionary_first_evidence_based_proposals_not_independent_gold','guideline_policy':ledger['policy'],'by_rule':dict(collections.Counter(e['rule'] for e in decisions)),'representatives':representatives,'remaining_cases':[portable(e) for e in decisions if e['status']!='supported'],'finalized_cases':[portable(e) for e in decisions if e['recipient_rejudgment'].get('final_adjudication')],'validation':{'all_216_guarded_cases_found':True,'all_selected_dictionary_frame_ids_exist':True,'non_target_decision_bytes_preserved':True,'non_target_decisions_digest':after.hexdigest(),'original_propbank_annotations_untouched':True,'original_dictionary_untouched':True,'original_11_fields_preserved':True,'HEAD_unchanged':True,'proposal_fields_changed_from_initial_assessment':sum(e['status']=='supported' for e in decisions)}}
  write_json(result/'recipient-rejudgment-summary.json',report)
  with (result/'recipient-rejudgment.csv').open('w',newline='',encoding='utf-8-sig') as f:
   w=csv.writer(f);w.writerow(['source_sent_id','split','token_id','form','head','head_form','original_deprel','proposed_deprel','status','frame_candidates','reason','text'])
-  for e in decisions:w.writerow([e['source_sent_id'],e['split'],e['token_id'],e['form'],e['head'],e['head_form'],e['proposed_deprel'],e['status'],' | '.join(f['frame_id'] for f in e['recipient_rejudgment']['construction_frames']),e['reason'],e['text']])
+  for e in decisions:w.writerow([e['source_sent_id'],e['split'],e['token_id'],e['form'],e['head'],e['head_form'],e['original_deprel'],e['proposed_deprel'],e['status'],' | '.join(f['frame_id'] for f in e['recipient_rejudgment']['construction_frames']),e['reason'],e['text']])
  shutil.rmtree(stage)
  print(json.dumps({k:report[k] for k in ['targets','supported','remaining','labels','HEAD_unchanged']},ensure_ascii=False,indent=2))
 

@@ -4482,126 +4482,6 @@
         "tokens_in_sentence": 22
       }
     ],
-    "recipient_remaining": [
-      {
-        "source_sent_id": "320008.fid.utf8-s00041",
-        "sent_id": "penn-train-s3854",
-        "token_id": 15,
-        "form": "피고인에게",
-        "head": 16,
-        "head_form": "기소된",
-        "original_deprel": "obl",
-        "proposed_deprel": "_",
-        "status": "context_review",
-        "rule": "recipient_remaining",
-        "reason": "기소되다의 사전 문형은 기소되는 X와 혐의 -로를 제시한다. 원문 피고인에게는 피동 행위자라면 기소자이어야 하지만 기존 PropBank는 A0(prosecutor)를 이 피고인에 부착했다. 피고인이라는 표면 명사·피동 문형·의미역이 상충하여 obl:agent와 피기소 대상의 사격 해석을 확정하지 않는다. 원문·HEAD·PB는 고치지 않는다.",
-        "candidates": [
-          "obl:agent",
-          "obl:arg"
-        ],
-        "constituency": {
-          "original_penn": {
-            "branch": "NP-COMP",
-            "branch_category": "NP",
-            "span": [
-              15
-            ],
-            "function": "COMP",
-            "function_category": "NP-COMP",
-            "function_span": [
-              15
-            ],
-            "parent": "VP",
-            "parent_category": "VP",
-            "parent_span": [
-              15,
-              16
-            ],
-            "branch_is_preterminal": true,
-            "source_light_verb": false,
-            "unique_scope_head": true,
-            "own_overt_subject": false,
-            "contains_clause": false
-          },
-          "harmonised": {
-            "branch": "NP-COMP",
-            "branch_category": "NP",
-            "span": [
-              15
-            ],
-            "function": "COMP",
-            "function_category": "NP-COMP",
-            "function_span": [
-              15
-            ],
-            "parent": "VP",
-            "parent_category": "VP",
-            "parent_span": [
-              15,
-              16
-            ],
-            "branch_is_preterminal": false,
-            "source_light_verb": false,
-            "unique_scope_head": true,
-            "own_overt_subject": false,
-            "contains_clause": false
-          }
-        },
-        "dictionary": [
-          {
-            "lemma": "기소되다",
-            "status": "entry_with_frames",
-            "entry_ids": [
-              "vv:기소되다:1"
-            ],
-            "candidate_frame_ids": [
-              "vv:기소되다:1.1.1.1"
-            ],
-            "example_frames": [
-              {
-                "frame_id": "vv:기소되다:1.1.1.1",
-                "pattern": "X=N0-이 Y=N1-로 V",
-                "sem_class": "피동적행위"
-              }
-            ],
-            "sense_status": "candidate_not_uniquely_assigned"
-          },
-          {
-            "lemma": "기소하다",
-            "status": "entry_with_frames",
-            "entry_ids": [
-              "vv:기소하다:1"
-            ],
-            "candidate_frame_ids": [
-              "vv:기소하다:1.1.1.1"
-            ],
-            "example_frames": [
-              {
-                "frame_id": "vv:기소하다:1.1.1.1",
-                "pattern": "X=N0-이 Y=N1-을 Z=N2-로 V",
-                "sem_class": "방향성행위"
-              }
-            ],
-            "sense_status": "candidate_not_uniquely_assigned"
-          }
-        ],
-        "dictionary_case_bindings": [],
-        "propbank": [
-          {
-            "annotation_id": "newswire:23475",
-            "roleset": "ki-so.01",
-            "role": "A0",
-            "lexical_predicate": 16,
-            "span": [
-              15
-            ],
-            "decision": "original_head_licensed_by_predication_scope"
-          }
-        ],
-        "text": "라자 쿠레쉬 수석 검사는 이날 카라치 반 (반) 테러 법정에서 \"법원은 피고인에게 기소된 범죄와 관련하여 법정 최고형을 선고해야 한다\"고 말했다.",
-        "tokens_in_sentence": 20
-      }
-    ],
     "recipient_passive_agent": [
       {
         "source_sent_id": "303010.fid.utf8-s00040",
@@ -5039,6 +4919,157 @@
             "decision": "original_head_licensed_by_predication_scope"
           }
         ]
+      }
+    ],
+    "recipient_coordinated_arguments": [
+      {
+        "source_sent_id": "320008.fid.utf8-s00062",
+        "sent_id": "penn-train-s3875",
+        "token_id": 14,
+        "form": "김정일에게",
+        "head": 20,
+        "head_form": "총리에게",
+        "original_deprel": "conj",
+        "proposed_deprel": "conj",
+        "status": "supported",
+        "rule": "recipient_coordinated_arguments",
+        "reason": "세종사전 전하다 1.3.1은 X=N0-이 Z=N2-에|에게 Y=N1-을 문형으로 발신자·수신자·전달 내용을 구별한다. 원본은 [장 쩌민 총서기·리 펑 상무위원장·자신이 김정일에게 (전하는)]와 [그가 홍성남 정무원 총리에게 전하는]을 그리고로 잇는 S 대 S 병렬로 분석한다. 앞 절의 술어와 공유 목적어는 빈 범주이고 두 수신자는 같은 Z(GOL) 자리에 대응한다. 수정 PropBank ceon-ha.01은 뒤 절 그가=A0, 총리에게=A2(report to)를 보존하며 앞 수신자의 역할을 새로 주석하지 않는다. 현재 그래프는 같은 기능의 병렬 수신자들을 마지막 수신자 총리에게_20을 핵으로 연결하고 원래 DEPREL도 conj이다. 이 동결 간선에는 두 대응 접속 성분을 잇는 conj를 채택한다. orphan은 한 생략절 안의 서로 다른 잔여 논항 사이에 쓰는 표지이므로 서로 다른 두 병렬절의 대응 수신자 간선에는 적용하지 않는다. 원본의 절 병렬을 NP 병렬로 다시 쓰거나 총리에게를 뒤 절 전체의 구구조 핵이라고 주장하지 않으며, HEAD(김정일에게_14)=총리에게_20을 유지한다.",
+        "candidates": [
+          "conj"
+        ],
+        "constituency": {
+          "original_penn": {
+            "branch": "S",
+            "branch_category": "S",
+            "span": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            "function": "COMP",
+            "function_category": "NP-COMP",
+            "function_span": [
+              14
+            ],
+            "parent": "S",
+            "parent_category": "S",
+            "parent_span": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": true,
+            "contains_clause": true
+          },
+          "harmonised": {
+            "branch": "S",
+            "branch_category": "S",
+            "span": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            "function": "COMP",
+            "function_category": "NP-COMP",
+            "function_span": [
+              14
+            ],
+            "parent": "S",
+            "parent_category": "S",
+            "parent_span": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": true,
+            "contains_clause": true
+          }
+        },
+        "dictionary": [
+          {
+            "lemma": "전하다",
+            "status": "entry_with_frames",
+            "entry_ids": [
+              "vv:전하다:1"
+            ],
+            "candidate_frame_ids": [
+              "vv:전하다:1.1.1.1",
+              "vv:전하다:1.1.2.1",
+              "vv:전하다:1.2.1.1",
+              "vv:전하다:1.3.1.1",
+              "vv:전하다:1.3.2.1"
+            ],
+            "example_frames": [
+              {
+                "frame_id": "vv:전하다:1.1.1.1",
+                "pattern": "X=N0-이 Y=N1-에 V",
+                "sem_class": "결과행위"
+              },
+              {
+                "frame_id": "vv:전하다:1.1.2.1",
+                "pattern": "X=S0-고 Y=N1-에 V",
+                "sem_class": "결과행위"
+              }
+            ],
+            "sense_status": "candidate_not_uniquely_assigned"
+          }
+        ],
+        "dictionary_case_bindings": [],
+        "propbank": [],
+        "text": "주 룽지 총리도 장 쩌민 총서기, 리 펑 전인대 상무위원장 및 자신이 김정일에게, 그리고 그가 홍성남 정무원 총리에게 전하는 정중한 안부인사를 백 외무상이 전달해달라고 요청했다.",
+        "tokens_in_sentence": 25
       }
     ]
   },
