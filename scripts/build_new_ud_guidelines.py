@@ -53,7 +53,7 @@ STATIC = [
     ("보조용언의 HEAD와 관계표지", [
         "채택한 HEAD 방향은 마지막 보조용언 → 하위 서술이다. 반면 기존 aux는 내용 술어에 종속된 보조 성분을 나타내므로 이 간선의 내용 술어에 aux를 역방향으로 붙이지 않는다. 보조동사·보조형용사 또는 진행·완료의 의미만으로 DEPREL을 결정하지 않는다.",
         "표준국어대사전의 있다 진행·결과 상태 용법은 보조동사이고 입력 세종사전은 해당 보조 문형을 Aaux로 기술한다. 보이다도 세종의 보조 문형과 표준국어대사전의 평가 의미 본동사 기술을 구별한다. 이 차이를 이유로 native 품사를 자동 변경하지 않는다.",
-        "보조용언 후보 2,968건을 재검토하여 한 어절 내부 171건, 어절 사이 2,797건을 구별했다. 하다의 본동사 결정·질문 내용 용법 9건은 사전과 현재 주어 연결을 근거로 ccomp를 부착했다. 이후 사용자가 기능핵 ccomp 확장안을 채택하여 2,774건에 추가 적용했다. 이 집합에서 남은 미부착은 어절 내부 171건과 선택절·구성 대응 14건이다.",
+        "보조용언 후보 2,968건을 재검토하여 한 어절 내부 171건, 어절 사이 2,797건을 구별했다. 하다의 본동사 결정·질문 내용 용법 9건은 사전과 현재 주어 연결을 근거로 ccomp를 부착했다. 이후 사용자가 기능핵 ccomp 확장안을 채택하여 2,774건에 추가 적용했다. 후속 사전·원본 재판정에서는 한 어절 내부 171건과 선택절·구성 대응 14건에도 현재 기능핵 기준의 ccomp를 부착했다. 두 행의 토큰과 모든 HEAD를 유지한 판정이며 독립적인 주석 정확도와 구별한다.",
         "보조 구성 2,193건과 수 있다 433건·수 없다 132건·것 같다 16건, 합계 2,774건에는 ccomp를 기능핵이 취하는 서술 보충부까지 확장하는 기준을 사용자가 채택했고 현재 12열에 적용했다. 원본 VP를 S로 바꾸거나 모든 보조 구성이 독립된 두 절이라고 주장하는 안이 아니다.",
         "24개 세부 구성과 각 사전 근거·대안은 별도 보조용언 논의안에 보존했다. 만하다 12건의 세종 X=S0-을 A와 Penn VP+VX 사이에서 csubj 대안을, -으면 되다 3건과 -어도 되다 1건에서 조건·양보 부가절 대안을 별도 논의한다. 의미 유형마다 새로운 표지를 만들지 않는다.",
         "현재 12열로 세면 하위 보조 사슬에 nsubj/csubj 연결이 있는 제안 대상은 2,200건이고 없는 것은 574건이다. 이전 2,223건은 원래 표지도 참조한 보수적 집계였다. 23건의 차이를 보존하며, 현재 주어 연결 부재를 외부 필수 통제의 증명으로 취급하지 않는다.",
@@ -102,13 +102,13 @@ STATIC = [
     ]),
     ("명사구 내부·이름·경동사·고정 표현", [
         "실제 명사 수식구는 nmod, 형태통사적 합성 관계는 compound, 구조적 핵을 정하기 어려운 이름 연쇄는 flat, 동일 대상을 재명명·번역하는 동격은 appos를 구별한다. 무표지·고유명사·기존 compound 표지 하나만으로 결정하지 않는다. 수량·단위는 nummod와 명사 수식, 한정사는 det를 확인한다.",
-        "현재 이름·호칭 1,658건에는 기존 flat 판정을 기록했으나 동결한 현재 HEAD가 공개 지침의 첫 요소 대표 핵과 다를 수 있다. 이를 표지 부착 완료와 기본 핵 관례의 일치로 혼동하지 않고, 새로운 지침에서 명시할 대표 핵 선택 차이로 보존한다. 남은 명사 구조 1,094건과 같은 집합이 아니다.",
+        "현재 이름·호칭 1,658건에는 기존 flat 판정을 기록했으나 동결한 현재 HEAD가 공개 지침의 첫 요소 대표 핵과 다를 수 있다. 이를 표지 부착 완료와 기본 핵 관례의 일치로 혼동하지 않고, 새로운 지침에서 명시할 대표 핵 선택 차이로 보존한다. 후속 명사 구조 1,094건의 재판정은 별도 집합이며 같은 숫자로 합치지 않는다. 후속 판정에서는 인명·직함 연쇄와 국가·기관 소속, 병렬·수량·명사 수식을 원본 범위에서 구별했다.",
         "경동사 구성은 독립 목적어·주어·사격 논항과 비지시적 술어명사 compound:lvc를 실제 문형과 범위로 구별한다. 과거 LV 층이나 -LV 지표만으로 관계를 자동 결정하지 않는다. 단순 의미 긴밀성만으로 compound:lvc를 확대하지 않는다.",
-        "수·것·뿐의 실제 명사 핵과 기능적 구성 성분을 구별한다. 확인한 수 있다/없다 내부의 fixed 판정과 관계가 남은 것 같다 등의 34건을 구별한다. 현재 고정한 HEAD가 보편 fixed의 첫 요소 핵 관례와 다른 구성도 명시하며 기존 fixed만으로 확정하지 않는다.",
+        "수·것·뿐의 실제 명사 핵과 기능적 구성 성분을 구별한다. 확인한 수 있다/없다 내부의 fixed 판정과 별도로 것 같다 등의 34건을 사전·원본에서 재판정했다. 문법화 단위의 fixed와 실제 명사 핵을 유지하는 nmod를 구별한다. 현재 고정한 HEAD가 보편 fixed의 첫 요소 핵 관례와 다른 구성도 명시하며 기존 fixed만으로 확정하지 않는다.",
     ]),
     ("분리된 기능어와 형태 조각", [
         "실제 분리 조사가 해당 명사류에 종속되면 case, 실제 하위절 표지가 내용 술어에 종속되면 mark, 순수 계사가 명사 술어에 종속되면 cop를 검토한다. 현재 인용 기능핵의 내용어 간선에 이 표지를 역방향 부착하지 않는다.",
-        "철자 분리 goeswith와 통사적 기능어 분절은 구별한다. 경계 뒤에 나타났다는 이유로 모두 goeswith로 처리하지 않으며 파생 접사·계사·인용 표지의 일부가 섞인 25건은 실제 형태와 범위 판정을 남긴다.",
+        "철자 분리 goeswith와 통사적 기능어 분절은 구별한다. 경계 뒤에 나타났다는 이유로 모두 goeswith로 처리하지 않으며 파생 접사·계사·인용 표지의 일부가 섞인 25건을 실제 형태와 범위에 따라 재판정했다. 술어와 의미역을 새로 추가하지 않고 현재 분리된 성분의 기능을 기록한다. 현재 HEAD가 원래 접두 수식 범위와 어긋나는 신-구경제 사례는 표지를 보류한다.",
     ]),
     ("생략·단편과 원본 보존", [
         "비어 있는 술어를 새로 추가하지 않는다. 삭제된 술어의 잔여 성분끼리 이루는 간선은 원본 근거에 따라 orphan을, 별도 서술·삽입은 parataxis 등을 검토한다. 실제 동격·병렬·일반 논항 관계를 잔여 성분과 구별한다.",
@@ -179,7 +179,7 @@ def collect(result, proposals, out, site):
     adoption = previous.get("auxiliary_policy_adoption")
     pending_proposals = set(proposal_map) & keys
     if adoption:
-        assert not pending_proposals and len(selected) == (3773 if previous.get("quotation_rejudgment") else 5147)
+        assert not pending_proposals and len(selected) == (previous["residual_rejudgment"]["remaining"] if previous.get("residual_rejudgment") else 3773 if previous.get("quotation_rejudgment") else 5147)
         assert all(actual_edges[k] == (p["head"], p["form"], "ccomp") for k, p in proposal_map.items())
     else:
         assert len(pending_proposals) == 2774 and len(selected) == 7921
@@ -215,6 +215,17 @@ def collect(result, proposals, out, site):
         example["existing_propbank"] = [{k: p[k] for k in ["roleset", "role", "span"] if k in p} for p in x["propbank"]]
         example["source_scope"] = x.get("auxiliary_rejudgment", {}).get("constituency", x["constituency"])
         summary["rules"].append({"rule": rule, "name": names[rule], "count": n, "example": example})
+    if previous.get("residual_rejudgment"):
+        public = json.loads((site / "reports/residual-rejudgment.json").read_text())
+        summary["residual_rejudgment"] = public
+        counts = collections.Counter(x["residual_rejudgment"]["group"] for x in review)
+        summary["groups"] = [{"name": name, "count": n, "rules": [], "reason": "현재 HEAD와 원본의 지배 범위를 함께 유지하면서 관계표지를 확정하기 어려움"} for name, n in counts.items()]
+        summary["rules"] = []
+        for idx,(name,n) in enumerate(counts.items(),1):
+            x = next(x for x in review if x["residual_rejudgment"]["group"] == name)
+            example = {k:x[k] for k in ["source_sent_id","sent_id","split","token_id","form","head","head_form","reason","candidates","text","dictionary"]}
+            example.update(existing_propbank=x["propbank"][:2],source_scope=x["residual_rejudgment"]["original_context"])
+            summary["rules"].append({"rule":"residual_remaining_"+str(idx),"name":name,"count":n,"example":example})
     assert sum(g["count"] for g in summary["groups"]) == len(selected)
     assert {p.name: digest(p) for p in files} == before
     validation = {"passed": True, "all_unassigned_edges_read_from_actual_column_12": len(keys), "exact_review_coverage": True, "discussion_proposal_coverage": len(pending_proposals), "adopted_auxiliary_ccomp_verified": 2774 if adoption else 0, "existing_corpus_files_byte_identical": len(files), "no_new_HEAD_or_DEPREL_changes": True, "new_original_guideline_definitions_applied": bool(adoption), "guideline_builder_changes_corpus": False}
@@ -234,7 +245,7 @@ def collect(result, proposals, out, site):
         assert g
         e = next((x for x in g if (x["source_sent_id"], x["token_id"]) == preferred), g[0])
         rows = sentence_rows[e["source_sent_id"]]; marker = rows[e["head"] - 1]; outer = rows[int(marker[10]) - 1]
-        assert marker[11] in {"ccomp", "nmod", "acl", "_"} and int(outer[0]) == int(marker[10])
+        assert marker[11] in {"ccomp", "xcomp", "nmod", "acl", "_"} and int(outer[0]) == int(marker[10])
         summary["quotation_examples"].append({"kind": kind, "name": name, "count": len(g), "source_sent_id": e["source_sent_id"], "sent_id": e["sent_id"], "text": e["text"], "outer": {"token_id": int(outer[0]), "form": outer[1]}, "marker": {"token_id": int(marker[0]), "form": marker[1], "head": int(marker[10]), "current_deprel": marker[11]}, "content": {"token_id": e["token_id"], "form": e["form"], "head": e["head"], "current_deprel": rows[e["token_id"] - 1][11]}})
     assert sum(x["count"] for x in summary["quotation_examples"]) == 1374
     summary["quotation_rejudgment"] = previous.get("quotation_rejudgment")
@@ -275,6 +286,17 @@ def render(summary, site):
     ])
     for heading, paragraphs in STATIC:
         section(heading, paragraphs)
+    if summary.get("residual_rejudgment"):
+        r = summary["residual_rejudgment"]
+        section("남은 3,773건의 사전·원본 재판정", [f'세종사전의 가능한 술어·문형을 먼저 조회한 뒤 표준국어대사전, Penn 원본, 수정 PropBank의 기존 주석을 대조했습니다. {r["supported"]:,}건에 표지를 부착했고 {r["remaining"]:,}건은 현재 HEAD에서 원본 관계를 확정하기 어려워 _로 보존했습니다. 최종 범위 검사는 서로 다른 논항·부가어를 일반 nmod로 채우지 않도록 제한합니다.',
+        '선택절과 부가절, 병렬 서술, 실제 의존명사 내부 관형절을 구별합니다. 필수 통제는 사전과 원본에서 적극적으로 확인하며 주어 생략만으로 xcomp를 부착하지 않습니다. 원본 NP-COMP 전체를 xcomp로 바꾸지 않고 수량·증감 정도를 obl로 구별합니다.',
+        '인명·직함의 비구조적 연쇄는 flat, 국가·기관 소속은 nmod로 구별합니다. 현재 직함 쪽 핵을 보존한 flat은 보편 UD의 첫 성분 핵 기본값과 다릅니다. 원본의 복합 술어·명사 관계·병렬·동격·수량을 구별하며 붙여쓰기나 의미적 관련성만으로 compound를 사용하지 않습니다.',
+        '한 어절 내부 보조 구성 171건은 현재 두 행을 유지한 내부 ccomp입니다. 별도 보조 구성 14건도 판정했습니다. 이전 인용 내부 1,374건과 보조용언 2,774건, 원래 11열·HEAD·헤더와 대상 밖 관계표지는 보존했습니다.',
+        '현재 HEAD가 원본의 다른 논항·부가어·분리 조사·멀리 떨어진 명사를 가리키는 경우, nmod·advcl·conj·dep로 불일치를 숨기지 않습니다. 원본 범위·가능 사전 문형과 이유를 기록하고 HEAD 유지 조건에서 표지를 보류합니다.'])
+        table(["최초 검토 유형","대상","부착","남음"], [[r["type_names"][name],f'{n["targets"]:,}',f'{n["supported"]:,}',f'{n["remaining"]:,}'] for name,n in r["by_initial_rule"].items()])
+        table(["새 표지","건수"], [[name,f'{n:,}'] for name,n in sorted(r["by_relation"].items())])
+        lines += ["[재판정 근거와 대표 예문](RESIDUAL_DEPREL_REJUDGMENT.md)", ""]
+        body += '<p><a href="RESIDUAL_DEPREL_REJUDGMENT.md">재판정 근거와 대표 예문</a> · <a href="reports/residual-rejudgment.json">집계와 근거</a></p>'
     section("현재 DEPREL이 부여되지 않은 항목", [
         f'실제 {c["files"]}파일·{c["sentences"]:,}문장·{c["tokens"]:,}토큰의 12열을 다시 읽었습니다. 관계표지가 기록된 것은 {c["labels_recorded"]:,}건, _인 것은 {c["unassigned"]:,}건입니다. 미부착 항목은 {c["affected_sentences"]:,}문장에 분포합니다. 한 건은 현재 HEAD에 대응하는 의존소 한 행입니다.',
         f'미부착 {c["unassigned"]:,}건 가운데 표기 원칙 검토는 {c["policy_review"]:,}건, 문맥·구조·단위 판정은 {c["context_review"]:,}건입니다. 보조용언 ccomp {c.get("adopted_auxiliary_ccomp", 0):,}건과 인용 내부 {c.get("adopted_quotation_relations", 0):,}건은 적용되어 미부착 합계에서 제외했습니다.',
@@ -287,7 +309,7 @@ def render(summary, site):
         fact = "외부 핵과 표지 사이의 현재 표지: " + e["marker"]["current_deprel"] + "; 표지와 내용 핵 사이: " + e["content"]["current_deprel"]
         lines.extend(["### " + e["name"], "", e["text"], "", "**" + chain + "**", "", "`" + e["source_sent_id"] + "`", "", fact, ""])
         body += '<article class="example"><h3>' + ui.esc(e["name"]) + '</h3><p class="sentence">' + ui.esc(e["text"]) + '</p><p><strong>' + ui.esc(chain) + '</strong></p><p class="meta">' + e["source_sent_id"] + '</p><p>' + ui.esc(fact) + '</p></article>'
-    section("미부착 유형의 세부 집계와 실제 예문", ["다음은 기존 판정 기록에서 가져온 대표 예문입니다. 이번 문서 작성에서 새 관계표지를 확정한 예문이 아닙니다. 사전 후보가 여러 개면 유일 어의가 확정된 것으로 표시하지 않습니다. 기존 의미역이 없는 경우 이를 새로 보충하지 않습니다."])
+    section("미부착 유형의 세부 집계와 실제 예문", ["다음은 최종 재판정 뒤 실제로 남은 미부착 항목의 대표 예문입니다. 이 문서 생성 자체는 관계표지를 바꾸지 않습니다. 사전 후보가 여러 개면 유일 어의가 확정된 것으로 표시하지 않습니다. 기존 의미역이 없는 경우 이를 새로 보충하지 않습니다."])
     table(["세부 판정 유형", "건수"], [[r["name"], f'{r["count"]:,}'] for r in summary["rules"]])
     for r in summary["rules"]:
         e = r["example"]

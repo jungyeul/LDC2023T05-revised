@@ -1,0 +1,96 @@
+{
+  "scope": "remaining_3773_frozen_HEAD_relations",
+  "HEAD_changes": 0,
+  "records": [
+    {
+      "source_sent_id": "302000.fid.utf8-s00006",
+      "token_id": 11,
+      "label": "conj",
+      "rule": "residual_source_adjudication",
+      "reason": "원본 NP-OBJ의 두 병렬 NP는 종교장관 살레와 117명의 순례자이다. 살레+과의 PAD 표기만으로 동반 수식으로 바꾸지 않고 원본의 병렬 구조와 목적어 범위를 보존한다."
+    },
+    {
+      "source_sent_id": "320004.fid.utf8-s00007",
+      "token_id": 11,
+      "label": "conj",
+      "rule": "residual_source_adjudication",
+      "reason": "원본의 문부상 겸 과학기술청 장관은 겸으로 이어진 동일 인물의 병렬 직함이다. 인명 flat과 구별한다."
+    },
+    {
+      "source_sent_id": "306010.fid.utf8-s00002",
+      "token_id": 11,
+      "label": "acl",
+      "rule": "residual_source_adjudication",
+      "reason": "완결형 북한영화정보 인터넷에서 얻는다는 실제 기사의 제목으로 쓰인다. 원본 NP와 후속 의를 확인했으며 기사 명사를 수식하는 인용 절로 기록한다."
+    },
+    {
+      "source_sent_id": "320007.fid.utf8-s00016",
+      "token_id": 7,
+      "label": "nmod",
+      "rule": "residual_source_adjudication",
+      "reason": "원본 NP 안에서 인용한 사자는 주식 매수 주문의 명칭으로 세를 수식한다. 독립적인 주어·목적어를 보충하거나 새 통제절로 만들지 않는다."
+    },
+    {
+      "source_sent_id": "317005.fid.utf8-s00005",
+      "token_id": 42,
+      "label": "advcl",
+      "rule": "residual_source_adjudication",
+      "reason": "원본 VP의 진행중 서술은 손실보전을 위해의 목적 부가절을 포함한다. 세종사전 진행하다 문형과 위하다를 먼저 조회하고 명사형 서술의 현재 핵 진행을 유지한다."
+    },
+    {
+      "source_sent_id": "316002.fid.utf8-s00041",
+      "token_id": 12,
+      "label": "advcl",
+      "rule": "residual_source_adjudication",
+      "reason": "원본의 약속했다면서는 후행 검토중 서술에 선행하는 보고·배경 서술이다. 검토하다와 약속하다의 문형을 조회하며 현재 명사형 술어 검토에 부가절로 연결한다."
+    },
+    {
+      "source_sent_id": "302001.fid.utf8-s00022",
+      "token_id": 11,
+      "label": "compound",
+      "rule": "residual_source_adjudication",
+      "lookup_terms": [
+        "상관없다"
+      ],
+      "reason": "세종사전 상관없다와 표준국어대사전 상관-없다의 형용사 항목 및 원본의 상관없다 문맥을 확인했다. 현재 한 어절을 두 행으로 분석한 내부 결합이며 명사 주어를 새로 가정하지 않는다. HEAD와 토큰은 유지한다."
+    },
+    {
+      "source_sent_id": "308011.fid.utf8-s00006",
+      "token_id": 7,
+      "label": "compound:lvc",
+      "rule": "residual_source_adjudication",
+      "lookup_terms": [
+        "되다"
+      ],
+      "reason": "중국은 재통일 될 것에서 재통일은 되다의 수량·목표 보어가 아니라 피동적 사건 명사이다. 두 사전의 되다 문법과 표준국어대사전 -되다의 명사 뒤 피동 파생 기능을 대조했다. 원본 NP-COMP와 native VV는 보존하고 현재 두 토큰의 약술어 결합만 기록한다."
+    },
+    {
+      "source_sent_id": "307007.fid.utf8-s00017",
+      "token_id": 5,
+      "label": "obl",
+      "rule": "residual_source_adjudication",
+      "reason": "원본의 3억 가까이 되는은 인구의 수량을 나타낸다. 되다의 가능한 사전 문형만으로 가까이를 선택된 사격이나 이차 명사 서술로 확정하지 않고 수량 보충어 obl로 기록한다."
+    },
+    {
+      "source_sent_id": "316001.fid.utf8-s00045",
+      "token_id": 19,
+      "label": "obl",
+      "rule": "residual_source_adjudication",
+      "reason": "3퍼센트 이상 상승하고의 원본 NP-COMP는 증감 정도이다. 상승하다의 다른 문형에 명사 자리가 있다는 이유로 선택 논항으로 바꾸지 않는다."
+    },
+    {
+      "source_sent_id": "316001.fid.utf8-s00045",
+      "token_id": 24,
+      "label": "obl",
+      "rule": "residual_source_adjudication",
+      "reason": "2퍼센트 이상 빠지며의 원본 NP-COMP는 증감 정도이다. 빠지다의 다른 어의·문형에 명사 자리가 있다는 이유로 선택 논항으로 바꾸지 않는다."
+    },
+    {
+      "source_sent_id": "306009.fid.utf8-s00035",
+      "token_id": 21,
+      "label": "xcomp",
+      "rule": "residual_source_adjudication",
+      "reason": "GPS라고 불리는 위성유도체제에서 원본 NP-COMP는 위성유도체제의 이름을 서술한다. 불리다·부르다의 명명 문형과 원본 관계절 주어 공백을 확인했다. 원본 공백은 근거로만 읽고 새 빈 노드나 의미역을 추가하지 않는다."
+    }
+  ]
+}

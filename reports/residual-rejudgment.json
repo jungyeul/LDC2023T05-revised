@@ -1,0 +1,1314 @@
+{
+  "targets": 3773,
+  "supported": 3660,
+  "remaining": 113,
+  "by_relation": {
+    "conj": 277,
+    "flat": 679,
+    "advcl": 879,
+    "ccomp": 463,
+    "nmod": 541,
+    "nummod": 124,
+    "acl": 301,
+    "fixed": 17,
+    "compound": 41,
+    "obj": 8,
+    "obl": 140,
+    "det": 12,
+    "advmod": 27,
+    "obl:arg": 52,
+    "xcomp": 12,
+    "nsubj": 58,
+    "cc": 8,
+    "csubj": 1,
+    "cop": 8,
+    "case": 10,
+    "compound:lvc": 2
+  },
+  "by_initial_rule": {
+    "aux_construction_review": {
+      "targets": 6,
+      "supported": 6,
+      "remaining": 0
+    },
+    "aux_intra_eojeol": {
+      "targets": 171,
+      "supported": 171,
+      "remaining": 0
+    },
+    "aux_selected_control_review": {
+      "targets": 8,
+      "supported": 8,
+      "remaining": 0
+    },
+    "control_review": {
+      "targets": 332,
+      "supported": 332,
+      "remaining": 0
+    },
+    "ellipsis_review": {
+      "targets": 173,
+      "supported": 173,
+      "remaining": 0
+    },
+    "fixed_expression_review": {
+      "targets": 34,
+      "supported": 34,
+      "remaining": 0
+    },
+    "function_word_review": {
+      "targets": 25,
+      "supported": 24,
+      "remaining": 1
+    },
+    "nominal_predicative_complement": {
+      "targets": 112,
+      "supported": 110,
+      "remaining": 2
+    },
+    "nominal_structure_review": {
+      "targets": 1094,
+      "supported": 1094,
+      "remaining": 0
+    },
+    "scope_review": {
+      "targets": 1818,
+      "supported": 1708,
+      "remaining": 110
+    }
+  },
+  "remaining_groups": {
+    "술어 대신 명사 성분을 가리키는 HEAD": 89,
+    "부사·관형사 핵과 원본 지배 범위": 19,
+    "분리된 조사·표지 핵과 원본 범위": 4,
+    "접두 성분의 현재 부착 범위": 1
+  },
+  "raw_Penn_constituency_verification": {
+    "raw_penn_constituency_sentences_verified": 5010,
+    "raw_penn_constituency_files_verified": 112
+  },
+  "stdict_queries": 1215,
+  "all_dictionary_queries_retrieved": true,
+  "all_HEADs_preserved": true,
+  "new_empty_nodes": 0,
+  "new_PropBank_roles": 0,
+  "existing_public_k_ud_guideline_modified": false,
+  "type_names": {
+    "nominal_structure_review": "명사 결합·인명·직함",
+    "scope_review": "연결 범위·문법 기능",
+    "control_review": "선택절·통제",
+    "aux_intra_eojeol": "한 어절 내부 보조 구성",
+    "ellipsis_review": "생략·단편·삽입",
+    "fixed_expression_review": "의존명사·고정 표현",
+    "nominal_predicative_complement": "명사 보어",
+    "aux_selected_control_review": "결정·통제 보조 구성",
+    "function_word_review": "분리된 문법·파생 성분",
+    "aux_construction_review": "추측·대조 보조 구성"
+  },
+  "examples": [
+    {
+      "source_sent_id": "302000.fid.utf8-s00006",
+      "sent_id": "penn-test-s6",
+      "split": "test",
+      "token_id": 11,
+      "form": "살레와",
+      "head": 14,
+      "head_form": "순례자를",
+      "text": "이날 이라크 항공의 일류신 76 기는 이라크의 종교장관 압델 모네임 살레와 117 명의 순례자를 태우고 바그다드 인근의 알 라시드 공군 비행장을 이륙, 메카의 관문인 사우디의 제다공항에 도착했다.",
+      "status": "supported",
+      "proposed_deprel": "conj",
+      "group": "원본 문맥의 개별 판정",
+      "reason": "원본 NP-OBJ의 두 병렬 NP는 종교장관 살레와 117명의 순례자이다. 살레+과의 PAD 표기만으로 동반 수식으로 바꾸지 않고 원본의 병렬 구조와 목적어 범위를 보존한다.",
+      "original_span": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "original_category": "NP",
+      "original_parent": "NP-OBJ",
+      "dictionary_frame_status": "possible_frames_present_source_relation_decided_separately",
+      "dictionary": [
+        {
+          "lemma": "태우다",
+          "status": "entry_with_frames",
+          "entry_ids": [
+            "vv:태우다:1",
+            "vv:태우다:2",
+            "vv:태우다:3"
+          ],
+          "candidate_frame_ids": [
+            "vv:태우다:1.1.1.1",
+            "vv:태우다:1.2.1.1",
+            "vv:태우다:1.3.1.1",
+            "vv:태우다:1.4.1.1",
+            "vv:태우다:1.5.1.1",
+            "vv:태우다:1.6.1.1",
+            "vv:태우다:1.7.1.1",
+            "vv:태우다:2.1.1.1",
+            "vv:태우다:2.1.2.1",
+            "vv:태우다:2.2.1.1",
+            "vv:태우다:2.3.1.1",
+            "vv:태우다:3.1.1.1"
+          ],
+          "example_frames": [
+            {
+              "frame_id": "vv:태우다:1.1.1.1",
+              "pattern": "X=N0-이 Z=N2-에 Y=N1-을 V",
+              "sem_class": "불"
+            },
+            {
+              "frame_id": "vv:태우다:1.2.1.1",
+              "pattern": "X=N0-이 Z=N2-에 Y=N1-을 V",
+              "sem_class": "사동적행위"
+            }
+          ],
+          "sense_status": "candidate_not_uniquely_assigned"
+        }
+      ],
+      "construction_dictionary": [],
+      "dictionary_references": [
+        {
+          "query": "태우다",
+          "status": "verified_entries",
+          "references": [
+            {
+              "headword": "태우다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=494939&searchKeywordTo=3",
+              "word_no": 494939,
+              "pos": "「동사」"
+            },
+            {
+              "headword": "태우다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=494939&searchKeywordTo=3",
+              "word_no": 494939,
+              "pos": "「동사」"
+            }
+          ]
+        }
+      ],
+      "existing_PropBank": []
+    },
+    {
+      "source_sent_id": "302001.fid.utf8-s00022",
+      "sent_id": "penn-train-s22",
+      "split": "train",
+      "token_id": 11,
+      "form": "상관",
+      "head": 12,
+      "head_form": "없다",
+      "text": "그는 \"이 여성이 유럽인이 아니거나 공공분야에서 경력이 없다 해도 상관없다\"고 덧붙였다.",
+      "status": "supported",
+      "proposed_deprel": "compound",
+      "group": "원본 문맥의 개별 판정",
+      "reason": "세종사전 상관없다와 표준국어대사전 상관-없다의 형용사 항목 및 원본의 상관없다 문맥을 확인했다. 현재 한 어절을 두 행으로 분석한 내부 결합이며 명사 주어를 새로 가정하지 않는다. HEAD와 토큰은 유지한다.",
+      "original_span": [
+        11
+      ],
+      "original_category": "NP-COMP",
+      "original_parent": "ADJP",
+      "dictionary_frame_status": "possible_frames_present_source_relation_decided_separately",
+      "dictionary": [
+        {
+          "lemma": "없다",
+          "status": "entry_with_frames",
+          "entry_ids": [
+            "va:없다:1",
+            "va:없다:2"
+          ],
+          "candidate_frame_ids": [
+            "va:없다:1.1.1.1",
+            "va:없다:1.1.2.1",
+            "va:없다:1.1.3.1",
+            "va:없다:1.1.4.1",
+            "va:없다:1.2.1.1",
+            "va:없다:1.2.2.1",
+            "va:없다:1.3.1.1",
+            "va:없다:1.4.1.1",
+            "va:없다:1.5.1.1",
+            "va:없다:1.5.2.1",
+            "va:없다:1.5.3.1",
+            "va:없다:1.5.4.1",
+            "va:없다:1.6.1.1",
+            "va:없다:1.7.1.1",
+            "va:없다:2.1.1.1",
+            "va:없다:2.1.2.1",
+            "va:없다:2.1.3.1",
+            "va:없다:2.1.4.1"
+          ],
+          "example_frames": [
+            {
+              "frame_id": "va:없다:1.1.1.1",
+              "pattern": "X=N0-이 A",
+              "sem_class": "속성값"
+            },
+            {
+              "frame_id": "va:없다:1.1.2.1",
+              "pattern": "Y=N1-에 X=N0-이 A",
+              "sem_class": "속성값"
+            }
+          ],
+          "sense_status": "candidate_not_uniquely_assigned"
+        }
+      ],
+      "construction_dictionary": [
+        {
+          "lemma": "상관없다",
+          "status": "entry_with_frames",
+          "entry_ids": [
+            "va:상관없다:1"
+          ],
+          "candidate_frame_ids": [
+            "va:상관없다:1.1.1.1",
+            "va:상관없다:1.1.2.1",
+            "va:상관없다:1.1.3.1"
+          ],
+          "example_frames": [
+            {
+              "frame_id": "va:상관없다:1.1.1.1",
+              "pattern": "X=N0-이 Y=N1-와 A",
+              "sem_class": "관계속성값"
+            },
+            {
+              "frame_id": "va:상관없다:1.1.2.1",
+              "pattern": "X+Y=N0-이 A",
+              "sem_class": "관계속성값"
+            }
+          ],
+          "sense_status": "candidate_not_uniquely_assigned"
+        }
+      ],
+      "dictionary_references": [
+        {
+          "query": "상관없다",
+          "status": "verified_entries",
+          "references": [
+            {
+              "headword": "상관-없다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=441431&searchKeywordTo=3",
+              "word_no": 441431,
+              "pos": "「형용사」"
+            },
+            {
+              "headword": "상관-없다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=441431&searchKeywordTo=3",
+              "word_no": 441431,
+              "pos": "「형용사」"
+            }
+          ]
+        },
+        {
+          "query": "없다",
+          "status": "verified_entries",
+          "references": [
+            {
+              "headword": "없다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=454741&searchKeywordTo=3",
+              "word_no": 454741,
+              "pos": "「형용사」"
+            },
+            {
+              "headword": "없다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=454741&searchKeywordTo=3",
+              "word_no": 454741,
+              "pos": "「형용사」"
+            }
+          ]
+        }
+      ],
+      "existing_PropBank": [
+        {
+          "annotation_id": "newswire:305",
+          "roleset": "eops.01",
+          "role": "A2",
+          "lexical_predicate": 12,
+          "span": [
+            11
+          ],
+          "decision": "original_head_licensed_by_predication_scope"
+        }
+      ]
+    },
+    {
+      "source_sent_id": "302003.fid.utf8-s00025",
+      "sent_id": "penn-train-s118",
+      "split": "train",
+      "token_id": 23,
+      "form": "동물",
+      "head": 24,
+      "head_form": "취급하고",
+      "text": "이 프로그램 방영에 앞서 일부 방송에서 토끼, 햄스터 등 동물을 가둬 놓고 관찰하는 프로그램을 방영해 `빅 브라더'가 인간을 동물 취급하고 있다는 야유성 메시지를 보내기도 했다.",
+      "status": "supported",
+      "proposed_deprel": "xcomp",
+      "group": "무표지 명사 이차 서술",
+      "reason": "사전의 서술·결과 자리와 원본 NP-COMP 및 외부 서술 대상을 대조했다. 표면에 격이 없는 명사 서술을 위한 원본 대응이며 격의 문자 일치를 주장하지 않는다.",
+      "original_span": [
+        23
+      ],
+      "original_category": "NP-COMP",
+      "original_parent": "VP",
+      "dictionary_frame_status": "possible_frames_present_source_relation_decided_separately",
+      "dictionary": [
+        {
+          "lemma": "취급하다",
+          "status": "entry_with_frames",
+          "entry_ids": [
+            "vv:취급하다:1"
+          ],
+          "candidate_frame_ids": [
+            "vv:취급하다:1.1.1.1",
+            "vv:취급하다:1.2.1.1",
+            "vv:취급하다:1.2.2.1"
+          ],
+          "example_frames": [
+            {
+              "frame_id": "vv:취급하다:1.1.1.1",
+              "pattern": "X=N0-이 Y=N1-을 V",
+              "sem_class": "지속적활동"
+            },
+            {
+              "frame_id": "vv:취급하다:1.2.1.1",
+              "pattern": "X=N0-이 Y=N1-을 Z=N2-로 V",
+              "sem_class": "추상적행위"
+            }
+          ],
+          "sense_status": "candidate_not_uniquely_assigned"
+        }
+      ],
+      "construction_dictionary": [],
+      "dictionary_references": [
+        {
+          "query": "취급하다",
+          "status": "verified_entries",
+          "references": [
+            {
+              "headword": "취급-하다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=332290&searchKeywordTo=3",
+              "word_no": 332290,
+              "pos": "「동사」"
+            },
+            {
+              "headword": "취급-하다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=332290&searchKeywordTo=3",
+              "word_no": 332290,
+              "pos": "「동사」"
+            }
+          ]
+        }
+      ],
+      "existing_PropBank": [
+        {
+          "annotation_id": "newswire:768",
+          "roleset": "chwi-keup.02",
+          "role": "A2",
+          "lexical_predicate": 24,
+          "span": [
+            23
+          ],
+          "decision": "original_head_licensed_by_predication_scope"
+        }
+      ]
+    },
+    {
+      "source_sent_id": "303001.fid.utf8-s00026",
+      "sent_id": "penn-train-s275",
+      "split": "train",
+      "token_id": 12,
+      "form": "첫번째",
+      "head": 13,
+      "head_form": "국가라는",
+      "text": "김 대통령은 또 이날 회담에서 서방 선진국 중 이탈리아가 북한과 수교한 첫번째 국가라는 점을 중시, 향후 이탈리아의 대북 접촉에서 사전에 한국정부와 충분한 상의를 해 줄 것을 요청했고 참피 대통령도 이에 동의한 것으로 알려졌다.",
+      "status": "supported",
+      "proposed_deprel": "nummod",
+      "group": "명사 수량·서수",
+      "reason": "원본 NP 안에서 계사가 결합한 명사에 대한 수량·서수 수식이다. 계사와 명사 내용을 분리하지 않는다.",
+      "original_span": [
+        12
+      ],
+      "original_category": "@14",
+      "original_parent": "NP",
+      "dictionary_frame_status": "possible_frames_present_source_relation_decided_separately",
+      "dictionary": [
+        {
+          "lemma": "요청하다",
+          "status": "entry_with_frames",
+          "entry_ids": [
+            "vv:요청하다:1"
+          ],
+          "candidate_frame_ids": [
+            "vv:요청하다:1.1.1.1",
+            "vv:요청하다:1.1.2.1",
+            "vv:요청하다:1.1.3.1"
+          ],
+          "example_frames": [
+            {
+              "frame_id": "vv:요청하다:1.1.1.1",
+              "pattern": "X=N0-이 Z=N2-에|에게 Y=N1-을 V",
+              "sem_class": "보고제안"
+            },
+            {
+              "frame_id": "vv:요청하다:1.1.2.1",
+              "pattern": "X=N0-이 Z=N2-에|에게 Y=S것1-을 V",
+              "sem_class": "보고제안"
+            }
+          ],
+          "sense_status": "candidate_not_uniquely_assigned"
+        }
+      ],
+      "construction_dictionary": [],
+      "dictionary_references": [
+        {
+          "query": "요청하다",
+          "status": "verified_entries",
+          "references": [
+            {
+              "headword": "요청-하다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=245050&searchKeywordTo=3",
+              "word_no": 245050,
+              "pos": "「동사」"
+            }
+          ]
+        }
+      ],
+      "existing_PropBank": []
+    },
+    {
+      "source_sent_id": "306002.fid.utf8-s00055",
+      "sent_id": "penn-train-s716",
+      "split": "train",
+      "token_id": 9,
+      "form": "이라고",
+      "head": 10,
+      "head_form": "비난함으로써",
+      "text": "매케인은 푸틴에 대해 \"무자비한 공산당 비밀정보요원\"이라고 비난함으로써 대통령이 될 경우 부추기고 달래야 할 러시아 지도자라는 점을 생각하지 않고 행동했다는 지적을 받고 있다.",
+      "status": "supported",
+      "proposed_deprel": "ccomp",
+      "group": "인용 구성의 외적 관계",
+      "reason": "이미 사전·원본으로 판정한 인용 내부 관계와 그 외적 논항·명사 수식 범위를 확인했다.",
+      "original_span": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "original_category": "NP-COMP",
+      "original_parent": "VP",
+      "dictionary_frame_status": "possible_frames_present_source_relation_decided_separately",
+      "dictionary": [
+        {
+          "lemma": "비난하다",
+          "status": "entry_with_frames",
+          "entry_ids": [
+            "vv:비난하다:1"
+          ],
+          "candidate_frame_ids": [
+            "vv:비난하다:1.1.1.1",
+            "vv:비난하다:1.1.2.1",
+            "vv:비난하다:1.1.3.1"
+          ],
+          "example_frames": [
+            {
+              "frame_id": "vv:비난하다:1.1.1.1",
+              "pattern": "X=N0-이 Y=N1-을|에대해 V",
+              "sem_class": "비난욕설"
+            },
+            {
+              "frame_id": "vv:비난하다:1.1.2.1",
+              "pattern": "X=N0-이 Y=N1-을|에대해 V",
+              "sem_class": "비난욕설"
+            }
+          ],
+          "sense_status": "candidate_not_uniquely_assigned"
+        }
+      ],
+      "construction_dictionary": [],
+      "dictionary_references": [
+        {
+          "query": "비난하다",
+          "status": "verified_entries",
+          "references": [
+            {
+              "headword": "비난-하다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=159069&searchKeywordTo=3",
+              "word_no": 159069,
+              "pos": "「동사」"
+            }
+          ]
+        }
+      ],
+      "existing_PropBank": []
+    },
+    {
+      "source_sent_id": "308011.fid.utf8-s00006",
+      "sent_id": "penn-train-s1812",
+      "split": "train",
+      "token_id": 7,
+      "form": "재통일",
+      "head": 8,
+      "head_form": "될",
+      "text": "그는 \"중국은 위대하기 때문에 결국에는 재통일 될 것\"이라고 말했으나 대만 독립이 구체적으로 어떤 상황을 의미하며, 또 통일협상의 마감시한이 언제인지를 묻는 기자들의 질문에는 \"구체적인 부분까지 거론하고 싶지 않다\"며 답변을 회피했다.",
+      "status": "supported",
+      "proposed_deprel": "compound:lvc",
+      "group": "원본 문맥의 개별 판정",
+      "reason": "중국은 재통일 될 것에서 재통일은 되다의 수량·목표 보어가 아니라 피동적 사건 명사이다. 두 사전의 되다 문법과 표준국어대사전 -되다의 명사 뒤 피동 파생 기능을 대조했다. 원본 NP-COMP와 native VV는 보존하고 현재 두 토큰의 약술어 결합만 기록한다.",
+      "original_span": [
+        7
+      ],
+      "original_category": "NP-COMP",
+      "original_parent": "VP",
+      "dictionary_frame_status": "possible_frames_present_source_relation_decided_separately",
+      "dictionary": [
+        {
+          "lemma": "되다",
+          "status": "entry_with_frames",
+          "entry_ids": [
+            "va:되다:1",
+            "va:되다:2",
+            "vv:되다:1",
+            "vv:되다:2",
+            "vv:되다:3",
+            "vv:되다:4",
+            "vv:되다:5",
+            "vv:되다:6",
+            "vv:되다:7"
+          ],
+          "candidate_frame_ids": [
+            "va:되다:1.1.1.1",
+            "va:되다:2.1.1.1",
+            "va:되다:2.2.1.1",
+            "va:되다:2.3.1.1",
+            "vv:되다:1.1.1.1",
+            "vv:되다:2.1.1.1",
+            "vv:되다:2.2.1.1",
+            "vv:되다:2.2.2.1",
+            "vv:되다:2.2.3.1",
+            "vv:되다:2.3.1.1",
+            "vv:되다:2.4.1.1",
+            "vv:되다:2.4.2.1",
+            "vv:되다:2.5.1.1",
+            "vv:되다:2.6.1.1",
+            "vv:되다:3.1.1.1",
+            "vv:되다:3.1.2.1",
+            "vv:되다:3.1.3.1",
+            "vv:되다:3.2.1.1",
+            "vv:되다:4.1.1.1",
+            "vv:되다:5.1.1.1",
+            "vv:되다:5.2.1.1",
+            "vv:되다:5.3.1.1",
+            "vv:되다:5.4.1.1",
+            "vv:되다:5.5.1.1",
+            "vv:되다:5.6.1.1",
+            "vv:되다:5.7.1.1",
+            "vv:되다:5.7.2.1",
+            "vv:되다:5.8.1.1",
+            "vv:되다:5.8.2.1",
+            "vv:되다:5.9.1.1",
+            "vv:되다:5.9.2.1",
+            "vv:되다:5.10.1.1",
+            "vv:되다:5.10.2.1",
+            "vv:되다:5.10.3.1",
+            "vv:되다:5.10.4.1",
+            "vv:되다:6.1.1.1",
+            "vv:되다:6.1.2.1",
+            "vv:되다:6.1.3.1",
+            "vv:되다:6.1.4.1",
+            "vv:되다:6.1.5.1",
+            "vv:되다:6.1.6.1",
+            "vv:되다:6.1.7.1",
+            "vv:되다:6.1.8.1",
+            "vv:되다:6.1.9.1",
+            "vv:되다:6.1.10.1",
+            "vv:되다:6.1.11.1",
+            "vv:되다:6.1.12.1",
+            "vv:되다:6.1.13.1",
+            "vv:되다:7.1.1.1",
+            "vv:되다:7.1.2.1"
+          ],
+          "example_frames": [
+            {
+              "frame_id": "va:되다:1.1.1.1",
+              "pattern": "Y=N1-에게|이 X=N0-이 A",
+              "sem_class": "정도속성값"
+            },
+            {
+              "frame_id": "va:되다:2.1.1.1",
+              "pattern": "X=N0-이 A",
+              "sem_class": "촉감속성값"
+            }
+          ],
+          "sense_status": "candidate_not_uniquely_assigned"
+        }
+      ],
+      "construction_dictionary": [
+        {
+          "lemma": "되다",
+          "status": "entry_with_frames",
+          "entry_ids": [
+            "va:되다:1",
+            "va:되다:2",
+            "vv:되다:1",
+            "vv:되다:2",
+            "vv:되다:3",
+            "vv:되다:4",
+            "vv:되다:5",
+            "vv:되다:6",
+            "vv:되다:7"
+          ],
+          "candidate_frame_ids": [
+            "va:되다:1.1.1.1",
+            "va:되다:2.1.1.1",
+            "va:되다:2.2.1.1",
+            "va:되다:2.3.1.1",
+            "vv:되다:1.1.1.1",
+            "vv:되다:2.1.1.1",
+            "vv:되다:2.2.1.1",
+            "vv:되다:2.2.2.1",
+            "vv:되다:2.2.3.1",
+            "vv:되다:2.3.1.1",
+            "vv:되다:2.4.1.1",
+            "vv:되다:2.4.2.1",
+            "vv:되다:2.5.1.1",
+            "vv:되다:2.6.1.1",
+            "vv:되다:3.1.1.1",
+            "vv:되다:3.1.2.1",
+            "vv:되다:3.1.3.1",
+            "vv:되다:3.2.1.1",
+            "vv:되다:4.1.1.1",
+            "vv:되다:5.1.1.1",
+            "vv:되다:5.2.1.1",
+            "vv:되다:5.3.1.1",
+            "vv:되다:5.4.1.1",
+            "vv:되다:5.5.1.1",
+            "vv:되다:5.6.1.1",
+            "vv:되다:5.7.1.1",
+            "vv:되다:5.7.2.1",
+            "vv:되다:5.8.1.1",
+            "vv:되다:5.8.2.1",
+            "vv:되다:5.9.1.1",
+            "vv:되다:5.9.2.1",
+            "vv:되다:5.10.1.1",
+            "vv:되다:5.10.2.1",
+            "vv:되다:5.10.3.1",
+            "vv:되다:5.10.4.1",
+            "vv:되다:6.1.1.1",
+            "vv:되다:6.1.2.1",
+            "vv:되다:6.1.3.1",
+            "vv:되다:6.1.4.1",
+            "vv:되다:6.1.5.1",
+            "vv:되다:6.1.6.1",
+            "vv:되다:6.1.7.1",
+            "vv:되다:6.1.8.1",
+            "vv:되다:6.1.9.1",
+            "vv:되다:6.1.10.1",
+            "vv:되다:6.1.11.1",
+            "vv:되다:6.1.12.1",
+            "vv:되다:6.1.13.1",
+            "vv:되다:7.1.1.1",
+            "vv:되다:7.1.2.1"
+          ],
+          "example_frames": [
+            {
+              "frame_id": "va:되다:1.1.1.1",
+              "pattern": "Y=N1-에게|이 X=N0-이 A",
+              "sem_class": "정도속성값"
+            },
+            {
+              "frame_id": "va:되다:2.1.1.1",
+              "pattern": "X=N0-이 A",
+              "sem_class": "촉감속성값"
+            }
+          ],
+          "sense_status": "candidate_not_uniquely_assigned"
+        }
+      ],
+      "dictionary_references": [
+        {
+          "query": "되다",
+          "status": "verified_entries",
+          "references": [
+            {
+              "headword": "되다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=90723&searchKeywordTo=3",
+              "word_no": 90723,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "headword": "되다 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=90723&searchKeywordTo=3",
+              "word_no": 90723,
+              "pos": "[Ⅰ] 「동사」"
+            }
+          ]
+        }
+      ],
+      "existing_PropBank": [
+        {
+          "annotation_id": "newswire:11091",
+          "roleset": "toe.01",
+          "role": "A2",
+          "lexical_predicate": 8,
+          "span": [
+            7
+          ],
+          "decision": "original_head_licensed_by_predication_scope"
+        }
+      ]
+    }
+  ],
+  "remaining_examples": [
+    {
+      "source_sent_id": "303001.fid.utf8-s00002",
+      "sent_id": "penn-train-s251",
+      "split": "train",
+      "token_id": 7,
+      "form": "관련",
+      "head": 8,
+      "head_form": "사기",
+      "text": "뒤마 전 장관은 엘프 그룹의 부정사건과 관련 사기 등 혐의로 기소됐다.",
+      "status": "context_review",
+      "proposed_deprel": "_",
+      "group": "술어 대신 명사 성분을 가리키는 HEAD",
+      "reason": "현재 명사 HEAD는 다른 절·술어의 내부 논항에 있고 원본에서 이 절을 직접 지배하지 않는다. HEAD 유지 조건에서 acl·conj를 강제할 수 없다.",
+      "original_span": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "original_category": "S",
+      "original_parent": "VP",
+      "dictionary_frame_status": "possible_frames_present_source_relation_decided_separately",
+      "dictionary": [
+        {
+          "lemma": "기소되다",
+          "status": "entry_with_frames",
+          "entry_ids": [
+            "vv:기소되다:1"
+          ],
+          "candidate_frame_ids": [
+            "vv:기소되다:1.1.1.1"
+          ],
+          "example_frames": [
+            {
+              "frame_id": "vv:기소되다:1.1.1.1",
+              "pattern": "X=N0-이 Y=N1-로 V",
+              "sem_class": "피동적행위"
+            }
+          ],
+          "sense_status": "candidate_not_uniquely_assigned"
+        }
+      ],
+      "construction_dictionary": [],
+      "dictionary_references": [
+        {
+          "query": "관련하다",
+          "status": "verified_entries",
+          "references": [
+            {
+              "headword": "관련-하다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=27126&searchKeywordTo=3",
+              "word_no": 27126,
+              "pos": "「동사」"
+            }
+          ]
+        },
+        {
+          "query": "기소되다",
+          "status": "verified_entries",
+          "references": [
+            {
+              "headword": "기소-되다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=402287&searchKeywordTo=3",
+              "word_no": 402287,
+              "pos": "「동사」"
+            }
+          ]
+        }
+      ],
+      "existing_PropBank": []
+    },
+    {
+      "source_sent_id": "303005.fid.utf8-s00016",
+      "sent_id": "penn-train-s459",
+      "split": "train",
+      "token_id": 2,
+      "form": "년",
+      "head": 7,
+      "head_form": "억달러",
+      "text": "99 년 미국의 온라인 소매는 360 억달러, 유럽은 35 억달러였다.",
+      "status": "context_review",
+      "proposed_deprel": "_",
+      "group": "술어 대신 명사 성분을 가리키는 HEAD",
+      "reason": "원본에서 절 전체에 붙는 부가어가 현재 다른 명사 논항·부가어를 HEAD로 삼는다. 명사 수식으로 채우면 원본의 범위가 달라지므로 HEAD 유지 조건에서 표지를 보류한다.",
+      "original_span": [
+        1,
+        2
+      ],
+      "original_category": "NP-ADV",
+      "original_parent": "S",
+      "dictionary_frame_status": "no_lexical_selector_applicable_to_this_nominal_or_grammatical_relation",
+      "dictionary": [],
+      "construction_dictionary": [],
+      "dictionary_references": [],
+      "existing_PropBank": []
+    },
+    {
+      "source_sent_id": "302001.fid.utf8-s00024",
+      "sent_id": "penn-train-s24",
+      "split": "train",
+      "token_id": 7,
+      "form": "못해",
+      "head": 8,
+      "head_form": "결국",
+      "text": "당시 회원국들이 후임 사무총장 선출에 합의하지 못해 결국 두 사람이 순서대로 임기를 나누는 것으로 낙착됐다.",
+      "status": "context_review",
+      "proposed_deprel": "_",
+      "group": "부사·관형사 핵과 원본 지배 범위",
+      "reason": "현재 HEAD를 유지한 간선에서 원본 성분의 직접 관계를 추가 확인해야 한다.",
+      "original_span": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "original_category": "S",
+      "original_parent": "S",
+      "dictionary_frame_status": "possible_frames_present_source_relation_decided_separately",
+      "dictionary": [
+        {
+          "lemma": "낙착되다",
+          "status": "entry_with_frames",
+          "entry_ids": [
+            "vv:낙착되다:1"
+          ],
+          "candidate_frame_ids": [
+            "vv:낙착되다:1.1.1.1",
+            "vv:낙착되다:1.1.2.1"
+          ],
+          "example_frames": [
+            {
+              "frame_id": "vv:낙착되다:1.1.1.1",
+              "pattern": "X=N0-이 Y=N1-에게|로 V",
+              "sem_class": "피동적행위"
+            },
+            {
+              "frame_id": "vv:낙착되다:1.1.2.1",
+              "pattern": "X=N0-이 Y=N1-로 V",
+              "sem_class": "피동적행위"
+            }
+          ],
+          "sense_status": "candidate_not_uniquely_assigned"
+        }
+      ],
+      "construction_dictionary": [],
+      "dictionary_references": [
+        {
+          "query": "낙착되다",
+          "status": "verified_entries",
+          "references": [
+            {
+              "headword": "낙착-되다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=405752&searchKeywordTo=3",
+              "word_no": 405752,
+              "pos": "「동사」"
+            }
+          ]
+        },
+        {
+          "query": "못하다",
+          "status": "verified_entries",
+          "references": [
+            {
+              "headword": "못-하다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=423255&searchKeywordTo=3",
+              "word_no": 423255,
+              "pos": "[Ⅰ] 「동사」"
+            },
+            {
+              "headword": "못-하다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=423255&searchKeywordTo=3",
+              "word_no": 423255,
+              "pos": "[Ⅱ] 「형용사」"
+            }
+          ]
+        }
+      ],
+      "existing_PropBank": []
+    },
+    {
+      "source_sent_id": "317001.fid.utf8-s00024",
+      "sent_id": "penn-train-s3136",
+      "split": "train",
+      "token_id": 7,
+      "form": "비해",
+      "head": 8,
+      "head_form": "불과",
+      "text": "또 국내의 재래작물품종은 지난 85 년에 비해 불과 15 년 사이에 74 퍼센트 가량이 멸종된 것으로 파악됐다.",
+      "status": "context_review",
+      "proposed_deprel": "_",
+      "group": "부사·관형사 핵과 원본 지배 범위",
+      "reason": "현재 HEAD를 유지한 간선에서 원본 성분의 직접 관계를 추가 확인해야 한다.",
+      "original_span": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "original_category": "S",
+      "original_parent": "S",
+      "dictionary_frame_status": "possible_frames_present_source_relation_decided_separately",
+      "dictionary": [
+        {
+          "lemma": "멸종되다",
+          "status": "entry_with_frames",
+          "entry_ids": [
+            "vv:멸종되다:1"
+          ],
+          "candidate_frame_ids": [
+            "vv:멸종되다:1.1.1.1"
+          ],
+          "example_frames": [
+            {
+              "frame_id": "vv:멸종되다:1.1.1.1",
+              "pattern": "X=N0-이 V",
+              "sem_class": "소멸"
+            }
+          ],
+          "sense_status": "candidate_not_uniquely_assigned"
+        }
+      ],
+      "construction_dictionary": [],
+      "dictionary_references": [
+        {
+          "query": "멸종되다",
+          "status": "verified_entries",
+          "references": [
+            {
+              "headword": "멸종-되다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=115929&searchKeywordTo=3",
+              "word_no": 115929,
+              "pos": "「동사」"
+            }
+          ]
+        },
+        {
+          "query": "비하다",
+          "status": "verified_entries",
+          "references": [
+            {
+              "headword": "비-하다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=164127&searchKeywordTo=3",
+              "word_no": 164127,
+              "pos": "「동사」"
+            },
+            {
+              "headword": "비-하다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=164127&searchKeywordTo=3",
+              "word_no": 164127,
+              "pos": "「동사」"
+            }
+          ]
+        }
+      ],
+      "existing_PropBank": []
+    },
+    {
+      "source_sent_id": "316000.fid.utf8-s00033",
+      "sent_id": "penn-test-s564",
+      "split": "test",
+      "token_id": 22,
+      "form": "공연인",
+      "head": 26,
+      "head_form": "를",
+      "text": "밀스는 93 년 경찰 모터사이클에 치여 왼쪽 무릎밑 다리를 잘라내는 아픔을 겪으면서 장애인 돕는 일에 앞장섰는데 작년 장애인들을 위한 자선 공연인 '보이스'를 매카트니가 도와주면서 두사람의 관계가 발전했다.",
+      "status": "context_review",
+      "proposed_deprel": "_",
+      "group": "분리된 조사·표지 핵과 원본 범위",
+      "reason": "현재 HEAD를 유지한 간선에서 원본 성분의 직접 관계를 추가 확인해야 한다.",
+      "original_span": [
+        19,
+        20,
+        21,
+        22
+      ],
+      "original_category": "S",
+      "original_parent": "NP-OBJ-1",
+      "dictionary_frame_status": "possible_frames_present_source_relation_decided_separately",
+      "dictionary": [
+        {
+          "lemma": "돕다",
+          "status": "entry_with_frames",
+          "entry_ids": [
+            "vv:돕다:1"
+          ],
+          "candidate_frame_ids": [
+            "vv:돕다:1.1.1.1",
+            "vv:돕다:1.1.2.1",
+            "vv:돕다:1.1.3.1"
+          ],
+          "example_frames": [
+            {
+              "frame_id": "vv:돕다:1.1.1.1",
+              "pattern": "X=N0-이 Y=N1-을 V",
+              "sem_class": "방향성행위"
+            },
+            {
+              "frame_id": "vv:돕다:1.1.2.1",
+              "pattern": "X=N0-이 Z=N2-와 서로 Y=N1-을 V",
+              "sem_class": "방향성행위"
+            }
+          ],
+          "sense_status": "candidate_not_uniquely_assigned"
+        }
+      ],
+      "construction_dictionary": [],
+      "dictionary_references": [
+        {
+          "query": "돕다",
+          "status": "verified_entries",
+          "references": [
+            {
+              "headword": "돕다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=412091&searchKeywordTo=3",
+              "word_no": 412091,
+              "pos": "「동사」"
+            },
+            {
+              "headword": "돕다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=412091&searchKeywordTo=3",
+              "word_no": 412091,
+              "pos": "「동사」"
+            }
+          ]
+        }
+      ],
+      "existing_PropBank": []
+    },
+    {
+      "source_sent_id": "320008.fid.utf8-s00048",
+      "sent_id": "penn-train-s3861",
+      "split": "train",
+      "token_id": 15,
+      "form": "꾸몄다면서",
+      "head": 29,
+      "head_form": "라고",
+      "text": "쿠레쉬 수석 검사는 샤리프 전 총리가 이슬라마마바드에 있는 총리 관저에서 다른 피고인들과 함께 음모를 꾸몄다면서 \"피고인들이 모의 당시 현장에 있었음이 입증됐으며 범죄 실행에 전적으로 연루된 상태\"라고 말했다.",
+      "status": "context_review",
+      "proposed_deprel": "_",
+      "group": "분리된 조사·표지 핵과 원본 범위",
+      "reason": "현재 HEAD를 유지한 간선에서 원본 성분의 직접 관계를 추가 확인해야 한다.",
+      "original_span": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "original_category": "S",
+      "original_parent": "S-COMP",
+      "dictionary_frame_status": "possible_frames_present_source_relation_decided_separately",
+      "dictionary": [
+        {
+          "lemma": "말하다",
+          "status": "entry_with_frames",
+          "entry_ids": [
+            "vv:말하다:1"
+          ],
+          "candidate_frame_ids": [
+            "vv:말하다:1.1.1.1",
+            "vv:말하다:1.1.2.1",
+            "vv:말하다:1.2.1.1",
+            "vv:말하다:1.3.1.1",
+            "vv:말하다:1.4.1.1",
+            "vv:말하다:1.5.1.1",
+            "vv:말하다:1.6.1.1",
+            "vv:말하다:1.7.1.1"
+          ],
+          "example_frames": [
+            {
+              "frame_id": "vv:말하다:1.1.1.1",
+              "pattern": "X=N0-이 Z=N2-에게 Y=N1-을|에대해 V",
+              "sem_class": "이야기"
+            },
+            {
+              "frame_id": "vv:말하다:1.1.2.1",
+              "pattern": "X=N0-이 Z=N2-에게 Y=S1-고 V",
+              "sem_class": "이야기"
+            }
+          ],
+          "sense_status": "candidate_not_uniquely_assigned"
+        }
+      ],
+      "construction_dictionary": [],
+      "dictionary_references": [
+        {
+          "query": "꾸미다",
+          "status": "verified_entries",
+          "references": [
+            {
+              "headword": "꾸미다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=406788&searchKeywordTo=3",
+              "word_no": 406788,
+              "pos": "「동사」"
+            },
+            {
+              "headword": "꾸미다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=406788&searchKeywordTo=3",
+              "word_no": 406788,
+              "pos": "「동사」"
+            }
+          ]
+        },
+        {
+          "query": "말하다",
+          "status": "verified_entries",
+          "references": [
+            {
+              "headword": "말-하다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=109565&searchKeywordTo=3",
+              "word_no": 109565,
+              "pos": "「동사」"
+            },
+            {
+              "headword": "말-하다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=109565&searchKeywordTo=3",
+              "word_no": 109565,
+              "pos": "「동사」"
+            }
+          ]
+        }
+      ],
+      "existing_PropBank": []
+    },
+    {
+      "source_sent_id": "316001.fid.utf8-s00044",
+      "sent_id": "penn-train-s2695",
+      "split": "train",
+      "token_id": 27,
+      "form": "신",
+      "head": 31,
+      "head_form": "폭등락이",
+      "text": "미국 뉴욕증시에서 15 일(현지시간) 첨단 기술주에서 자금이 빠져 `구경제' 종목으로 옮겨가면서 다우존스 산업평균 주가지수는 폭등을 하고 나스닥 지수는 사흘째 폭락세를 지속하며 신-구경제 종목간 폭등락이 엇갈렸다.",
+      "status": "context_review",
+      "proposed_deprel": "_",
+      "group": "접두 성분의 현재 부착 범위",
+      "reason": "신-구경제의 대비 접두 성분이 현재 폭등락을 HEAD로 삼는다. 원본의 경제 수식과 직접 일치하지 않아 HEAD 유지 조건에서 compound를 강제하지 않는다.",
+      "original_span": [
+        27
+      ],
+      "original_category": "@29",
+      "original_parent": "NP-SBJ",
+      "dictionary_frame_status": "possible_frames_present_source_relation_decided_separately",
+      "dictionary": [
+        {
+          "lemma": "엇갈리다",
+          "status": "entry_with_frames",
+          "entry_ids": [
+            "vv:엇갈리다:1"
+          ],
+          "candidate_frame_ids": [
+            "vv:엇갈리다:1.1.1.1",
+            "vv:엇갈리다:1.1.2.1",
+            "vv:엇갈리다:1.2.1.1",
+            "vv:엇갈리다:1.2.2.1",
+            "vv:엇갈리다:1.3.1.1",
+            "vv:엇갈리다:1.3.2.1",
+            "vv:엇갈리다:1.3.3.1",
+            "vv:엇갈리다:1.3.4.1"
+          ],
+          "example_frames": [
+            {
+              "frame_id": "vv:엇갈리다:1.1.1.1",
+              "pattern": "X=N0-이 Y=N1-와 (서로) V",
+              "sem_class": "악화"
+            },
+            {
+              "frame_id": "vv:엇갈리다:1.1.2.1",
+              "pattern": "X+Y=N0-이 (서로) V",
+              "sem_class": "악화"
+            }
+          ],
+          "sense_status": "candidate_not_uniquely_assigned"
+        }
+      ],
+      "construction_dictionary": [],
+      "dictionary_references": [
+        {
+          "query": "신",
+          "status": "verified_entries",
+          "references": [
+            {
+              "headword": "신 1",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=451991&searchKeywordTo=3",
+              "word_no": 451991,
+              "pos": "「명사」"
+            },
+            {
+              "headword": "신 2",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=207815&searchKeywordTo=3",
+              "word_no": 207815,
+              "pos": "「명사」"
+            }
+          ]
+        },
+        {
+          "query": "엇갈리다",
+          "status": "verified_entries",
+          "references": [
+            {
+              "headword": "엇-갈리다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=458463&searchKeywordTo=3",
+              "word_no": 458463,
+              "pos": "「동사」"
+            },
+            {
+              "headword": "엇-갈리다",
+              "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=458463&searchKeywordTo=3",
+              "word_no": 458463,
+              "pos": "「동사」"
+            }
+          ]
+        }
+      ],
+      "existing_PropBank": []
+    }
+  ],
+  "validation": {
+    "passed": true,
+    "targets": 3773,
+    "newly_attached": 3660,
+    "remaining": 113,
+    "current_unassigned": 113,
+    "counts": {
+      "files": 112,
+      "sentences": 5010,
+      "tokens": 132041
+    },
+    "all_HEADs_and_original_11_fields_preserved": true,
+    "all_headers_and_non_target_labels_preserved": true,
+    "pre_application_data_and_decision_records_exactly_reconstructed": true,
+    "actual_column_12_matches_all_decision_records": true,
+    "review_list_exactly_matches_remaining_unassigned": true,
+    "all_graphs_single_root_acyclic": true,
+    "raw_Penn_source_verified": {
+      "raw_penn_constituency_sentences_verified": 5010,
+      "raw_penn_constituency_files_verified": 112
+    },
+    "existing_PropBank_and_constituency_preserved": true,
+    "new_empty_nodes": 0,
+    "new_PropBank_roles": 0
+  }
+}

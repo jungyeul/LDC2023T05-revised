@@ -209,7 +209,7 @@ python3 scripts/build_new_ud_guidelines.py \
   --out output/penn-new-ud-guidelines
 ```
 
-모든 현재 자료의 12열 `_`를 읽고 기존 검토 기록과 일대일 대조합니다. `unassigned.csv`에는 현재 미부착 3,773건을 기록합니다. 적용된 보조용언 2,774건과 인용 내부 1,374건은 미부착 목록에서 제외합니다. `summary.json`과 `validation.json`은 집계와 자료 보존 검사입니다. 기존 HEAD·DEPREL·사전·PropBank는 변경하지 않습니다.
+모든 현재 자료의 12열 `_`를 읽고 기존 검토 기록과 일대일 대조합니다. `unassigned.csv`에는 후속 재판정까지 반영한 현재 미부착 113건을 기록합니다. 적용된 보조용언 2,774건과 인용 내부 1,374건은 미부착 목록에서 제외합니다. `summary.json`과 `validation.json`은 집계와 자료 보존 검사입니다. 기존 HEAD·DEPREL·사전·PropBank는 변경하지 않습니다.
 
 공개 집계와 대표 예문만 Git에 기록합니다. 전체 원문 목록은 별도 출력에 보존합니다. 공개 보고서로 문서를 재생성할 때는 `python3 scripts/build_new_ud_guidelines.py`를 실행합니다.
 
@@ -328,4 +328,45 @@ python3 scripts/build_site.py --result output/penn-dependency-heads
 
 내용절 1,312건과 명사형 인용 발화 단편 3건은 ccomp, 명사 이차 서술 6건은 xcomp, 이름·제목 수식 53건은 nmod이다. 마지막 두 관계도 현재 인용 기능핵을 중개하는 방향으로 기록하며 표준 UD의 내용어 핵 방향과 구별한다. 원본 NP를 S로 바꾸거나 빈 노드·새 의미역을 추가하지 않는다. 명사 평가 자리가 사전에 별도로 없거나 전체 복합 술어가 사전에 없으면 그 한계를 판정 근거에 남긴다.
 
-현재 자료의 `quotation-rejudgment.jsonl`과 `quotation-rejudgment-validation.json`에서 적용 원장과 보존 검사를 확인한다. 수정 전 자료와 전체 판정 기록을 정확히 복원하여 대상 밖 표지·모든 HEAD·원래 열·헤더의 보존을 검증한다. 사전 사본의 `quotation_relation_examples`와 `dependency_deprel_examples`에 같은 용례를 연결하고 기존 항목·예문은 보존한다. 전체 코퍼스·사전 페이지·전체 문장 목록은 Git에 포함하지 않는다. 현재 미부착 3,773건의 목록은 `output/penn-new-ud-guidelines/unassigned.csv`이다.
+현재 자료의 `quotation-rejudgment.jsonl`과 `quotation-rejudgment-validation.json`에서 적용 원장과 보존 검사를 확인한다. 수정 전 자료와 전체 판정 기록을 정확히 복원하여 대상 밖 표지·모든 HEAD·원래 열·헤더의 보존을 검증한다. 사전 사본의 `quotation_relation_examples`와 `dependency_deprel_examples`에 같은 용례를 연결하고 기존 항목·예문은 보존한다. 전체 코퍼스·사전 페이지·전체 문장 목록은 Git에 포함하지 않는다. 인용 내부 판정 직후 미부착은 3,773건이었다. 후속 재판정 뒤 현재 미부착 113건의 목록은 `output/penn-new-ud-guidelines/unassigned.csv`이다.
+
+
+## 남은 DEPREL의 사전·원본 재판정
+
+현재 HEAD·원래 11열·문장 헤더와 대상 밖 관계표지를 보존한 채 3,773건 중 3,660건에 부착했다. 113건은 현재 HEAD와 원본 지배 범위의 대응을 확정하기 어려워 `_`와 이유를 남겼다. `RESIDUAL_DEPREL_REJUDGMENT.md`에 기준·유형별 집계·대표 예문을 기록했다. 원래 소스 파일 이름·순서와 split은 유지한다.
+
+```sh
+python3 scripts/rejudge_residual_deprels.py \
+  --result output/penn-dependency-deprel --heads output/penn-dependency-heads \
+  --propbank "$PENN_PROPBANK" --harmonised "$PENN_HARMONISED" \
+  --dictionary "$SEJONG_DICTIONARY" --work output/penn-residual-deprel-rejudgment --prepare
+```
+
+준비 단계의 `features.jsonl`에는 모든 대상의 세종사전 조회·Penn 원본 및 통합 투사·기존 PropBank를 보존한다. 표준국어대사전 조회는 실제 종속 술어, 현재 핵과 첫 외부 지배 술어의 원형, 원형 복원 후보, 문법 성분·의존명사를 포함한다. `collect_residual_dictionary.py`로 `stdict-terms.json`의 항목을 조회한다. 재조회에는 `--reuse`를 사용하고, 조회 실패는 부재로 취급하지 않고 다시 조회한다. 여러 완료 조회를 합칠 때는 같은 스크립트의 `--merge --reuse <entries.json>`을 사용한다. 전체 사전 페이지와 조회 결과는 비공개 출력에 보존한다.
+
+```sh
+python3 scripts/collect_residual_dictionary.py \
+  --terms output/penn-residual-deprel-rejudgment/stdict-terms.json \
+  --out output/penn-residual-deprel-rejudgment/stdict --workers 8
+python3 scripts/rejudge_residual_deprels.py \
+  --result output/penn-dependency-deprel --heads output/penn-dependency-heads \
+  --propbank "$PENN_PROPBANK" --penn "$PENN_RAW_TREES" \
+  --dictionary "$SEJONG_DICTIONARY" --work output/penn-residual-deprel-rejudgment
+python3 scripts/rejudge_residual_deprels.py \
+  --result output/penn-dependency-deprel --heads output/penn-dependency-heads \
+  --work output/penn-residual-deprel-rejudgment --apply
+python3 scripts/link_deprel_dictionary.py \
+  --source output/penn-dependency-heads/sejong-valency-with-penn-dependency-examples.sqlite \
+  --result output/penn-dependency-deprel
+python3 scripts/validate_deprel_assessment.py \
+  --source output/penn-dependency-heads --out output/penn-dependency-deprel
+python3 scripts/publish_residual_rejudgment.py --result output/penn-dependency-deprel
+python3 scripts/build_deprel_assessment.py --result output/penn-dependency-deprel
+python3 scripts/build_new_ud_guidelines.py \
+  --result output/penn-dependency-deprel \
+  --proposals output/penn-auxiliary-policy-proposals/proposals.jsonl \
+  --out output/penn-new-ud-guidelines
+python3 scripts/build_site.py --result output/penn-dependency-heads
+```
+
+`resources/residual-deprel-adjudications.json`에는 개별 원본 검토가 필요한 파생·수량·명명·인용 사례를 기록한다. 사전 어의의 유일 확정과 표지 판정을 구별하며 원래 PropBank 역할은 추가하거나 수정하지 않는다. 사전 사본의 `residual_relation_examples`에는 3,773건 모두, `dependency_deprel_examples`에는 해당 용례의 최신 표지를 기록한다. 입력 사전의 원래 항목·예문은 그대로이다. 검증은 수정 전 전체 자료·판정 원장의 정확한 복원, 실제 12열과 원장 대응, 모든 HEAD·원래 11열·헤더·대상 밖 표지 보존과 `_` 목록의 완전 일치를 확인한다. 공개 집계는 독립 수작업 정답률을 뜻하지 않는다.

@@ -217,6 +217,10 @@ def apply(result,source,work):
  for p in (stage/'data').iterdir():os.replace(p,result/'data'/p.name)
  (stage/'data').rmdir();stage.rmdir();export_review_tables(result,summary);return validate(result,source)
 def validate(result,source=None):
+ if (result/'residual-rejudgment-summary.json').exists():
+  from rejudge_residual_deprels import validate as validate_residual
+  later=validate_residual(result,source)
+  v=json.loads((result/'quotation-rejudgment-validation.json').read_text());v.update(stage='quotation_application_before_residual_rejudgment',subsequent_residual_rejudgment=later,current_unassigned=later['current_unassigned']);write_json(result/'quotation-rejudgment-validation.json',v);return v
  report=json.loads((result/'quotation-rejudgment-summary.json').read_text());source=source or result/report['head_output_relative_to_deprel']
  plan={key(e):e for e in map(json.loads,(result/'quotation-rejudgment.jsonl').open())};assert len(plan)==1374
  back=hashlib.sha256();decisions={};changed=0;labels=collections.Counter()

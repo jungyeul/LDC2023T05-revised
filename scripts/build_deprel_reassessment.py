@@ -25,6 +25,7 @@ def build(result,out):
  else:r=json.loads((reports/'deprel-reassessment.json').read_text())
  assert r['resolved']+r['remaining']==r['initial_unresolved']
  title='관계표지 재판정과 남은 항목';intro=f"기존 미확정 {r['initial_unresolved']:,}건을 세종사전·Penn 원본·수정 PropBank와 대조해 {r['resolved']:,}건에 표지를 부착했고 {r['remaining']:,}건을 남겼습니다."
+ if (out/'reports/residual-rejudgment.json').exists():intro='이 문서는 초기 재판정 단계의 기록입니다. 최신 상태와 잔여 목록은 새로운 UD 가이드라인 및 RESIDUAL_DEPREL_REJUDGMENT.md를 따릅니다. '+intro
  body='<div class="hero"><p class="eyebrow">PENN KOREAN · DEPREL REASSESSMENT</p><h1>'+title+'</h1><p>'+intro+'</p></div>'
  lines=['# '+title,'',intro,'']
  if (reports/'auxiliary-rejudgment.json').exists():

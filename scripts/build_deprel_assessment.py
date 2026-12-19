@@ -89,6 +89,8 @@ def build(result,out):
  rejudgment=json.loads(rejudgment_path.read_text()) if rejudgment_path.exists() else None
  if rejudgment is not None:write_rejudgment=reports/'recipient-rejudgment.json';write_rejudgment.write_text(json.dumps(rejudgment,ensure_ascii=False,indent=2)+'\n')
  assert validation['passed']
+ fields={'source_sent_id','sent_id','split','token_id','form','head','head_form','original_deprel','proposed_deprel','status','rule','group','reason','text','constituency','dictionary','dictionary_case_bindings','propbank','candidates'}
+ examples={name:[{k:v for k,v in e.items() if k in fields} for e in cases] for name,cases in examples.items()}
  counts=summary['counts'];rules=[r for r in summary['rules'] if r['tokens']]
  relations={r['label']:r for r in summary['guide_inventory']}
  write=lambda p,x:p.write_text(json.dumps(x,ensure_ascii=False,indent=2)+'\n')
@@ -208,7 +210,7 @@ def build(result,out):
   for status in STATUS:local.append('| '+STATUS[status]+f' | {counts[status]:,} |')
   local+=['','12열이 _인 토큰은 review.jsonl에 후보와 이유를 기록했습니다. 원래 8열은 그대로 두고 proposals.jsonl에는 근거 일치 제안만 모았습니다. token-decisions.jsonl은 모든 토큰의 근거를 보존합니다.','',
    f'현재 미확정은 문맥·구조 검토 {counts["context_review"]:,}개와 표기 원칙 결정 {counts["policy_review"]:,}개입니다. 남은 항목의 유형별 수·실제 예문·사전 및 원본 근거는 저장소의 DEPREL_REASSESSMENT.md와 reassessment-summary.json에 정리했습니다. 현재 HEAD는 미확정이 아니며 모두 보존합니다.','',
-   '원본·통합 구구조와 세종사전을 먼저 대조하고 수정 PropBank의 기존 역할을 참고했습니다. A0/A1을 주어/목적어에 직접 대응시키거나 조사 하나로 표지를 확정하지 않았습니다. 사전 어의 후보와 구문 관계표지의 확정도도 구별합니다.','',
+   '이후 남은 3,773건의 재판정과 최신 근거는 저장소의 RESIDUAL_DEPREL_REJUDGMENT.md 및 residual-rejudgment-summary.json에 기록했습니다. 원본·통합 구구조와 세종사전을 먼저 대조하고 수정 PropBank의 기존 역할을 참고했습니다. A0/A1을 주어/목적어에 직접 대응시키거나 조사 하나로 표지를 확정하지 않았습니다. 사전 어의 후보와 구문 관계표지의 확정도도 구별합니다.','',
    '사전 사본 sejong-valency-with-penn-deprel-examples.sqlite의 dependency_deprel_examples에 출처·split·논항 범위·후보 문형·판정 상태를 연결했습니다. 원래 사전 표와 이전 용례는 유지하며 dictionary-validation.json에서 확인할 수 있습니다.','',
    'validation.json은 전체 보존·단일 루트·순환 부재·표지 목록·미결 목록 대응을 검사합니다. 이 검사는 독립 수작업 정답률을 뜻하지 않습니다. 원래 파일 이름과 순서를 그대로 유지하며 train/dev/test로 합치지 않습니다. 공개 한국어 UD 지침과 다른 트리뱅크는 변경하지 않았습니다.','']
   (result/'README.md').write_text('\n'.join(local))

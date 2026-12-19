@@ -3,51 +3,51 @@
   "scope": "Penn Korean only; existing final HEAD has priority; public UD guide unchanged.",
   "counts": {
     "tokens": 132041,
-    "supported": 128268,
-    "context_review": 3773,
+    "supported": 131928,
+    "context_review": 113,
     "files": 112,
     "sentences": 5010,
     "policy_review": 0
   },
   "sentence_status": {
-    "fully_supported": 2684,
-    "has_review": 2326
+    "fully_supported": 4906,
+    "has_review": 104
   },
   "supported_labels": {
-    "nmod": 15205,
-    "compound": 11448,
-    "nsubj": 11601,
-    "obl": 15773,
-    "flat": 1658,
-    "obj": 9324,
-    "ccomp": 7809,
-    "nummod": 7336,
+    "nmod": 15746,
+    "compound": 11489,
+    "nsubj": 11659,
+    "obl": 15913,
+    "flat": 2337,
+    "obj": 9332,
+    "ccomp": 8272,
+    "nummod": 7460,
     "root": 5010,
     "punct": 13785,
-    "xcomp": 1147,
-    "acl": 6902,
+    "xcomp": 1159,
+    "acl": 7203,
     "iobj": 153,
     "acl:relcl": 2965,
-    "advcl": 3523,
-    "det": 2264,
-    "fixed": 554,
-    "conj": 5367,
-    "obl:arg": 427,
-    "advmod": 3554,
+    "advcl": 4402,
+    "det": 2276,
+    "fixed": 571,
+    "conj": 5644,
+    "obl:arg": 479,
+    "advmod": 3581,
     "amod": 1004,
-    "cc": 334,
-    "csubj": 69,
-    "case": 792,
+    "cc": 342,
+    "csubj": 70,
+    "case": 802,
     "appos": 238,
-    "compound:lvc": 16,
+    "compound:lvc": 18,
     "orphan": 3,
-    "cop": 2,
+    "cop": 10,
     "obl:agent": 4,
     "vocative": 1
   },
   "supported_vs_original": {
-    "label_retained": 91157,
-    "label_changed": 37111
+    "label_retained": 91938,
+    "label_changed": 39990
   },
   "original_labels": {
     "nmod": 5501,
@@ -170,7 +170,7 @@
       "label": null,
       "group": "보문과 필수 통제",
       "reason": "보충부는 확인되지만 내포 주어의 필수 통제 여부가 확정되지 않아 ccomp와 xcomp를 구별해야 한다.",
-      "tokens": 332
+      "tokens": 0
     },
     {
       "id": "nominal_predicative_complement",
@@ -178,7 +178,7 @@
       "label": null,
       "group": "명사 서술 보충어",
       "reason": "선택된 명사 보충어의 사격 논항과 이차 서술을 구별해야 한다. NP-COMP만으로 xcomp를 확정하지 않는다.",
-      "tokens": 112
+      "tokens": 2
     },
     {
       "id": "adnominal_clause",
@@ -282,7 +282,7 @@
       "label": null,
       "group": "명사 결합·이름·동격",
       "reason": "명사구 내부 연결은 확인되지만 compound·nmod·flat·appos의 어휘적·동일지시 조건을 구별해야 한다.",
-      "tokens": 1094
+      "tokens": 0
     },
     {
       "id": "flat_head_policy",
@@ -298,7 +298,7 @@
       "label": null,
       "group": "의존명사·고정 표현",
       "reason": "수·것·뿐 등의 실제 명사 핵과 문법화된 기능 표현을 구별해야 한다. 표면 연쇄나 기존 fixed만으로 확정하지 않는다.",
-      "tokens": 34
+      "tokens": 0
     },
     {
       "id": "separated_case",
@@ -362,7 +362,7 @@
       "label": null,
       "group": "분리 기능어",
       "reason": "분리된 조사·어미·계사의 기능과 범위를 확인해야 한다. 경계 뒤 기능어라는 이유만으로 goeswith를 사용하지 않는다.",
-      "tokens": 25
+      "tokens": 1
     },
     {
       "id": "ellipsis_review",
@@ -370,7 +370,7 @@
       "label": null,
       "group": "생략·단편·삽입",
       "reason": "원본의 생략·잔여 성분·삽입 범위에 따라 orphan·parataxis·일반 관계를 구별해야 한다.",
-      "tokens": 173
+      "tokens": 0
     },
     {
       "id": "scope_review",
@@ -378,7 +378,7 @@
       "label": null,
       "group": "범위·기능 재검토",
       "reason": "현재 HEAD를 유지하면서 원본·현행 구성 범위와 어휘 기능을 추가 대조해야 한다.",
-      "tokens": 1818
+      "tokens": 110
     },
     {
       "id": "recipient_rechecked",
@@ -594,7 +594,7 @@
       "label": null,
       "group": "한 표면 어절 내부의 보존 토큰",
       "reason": "문법 구성은 재확인했으며 현재 둘 이상의 행이 한 표면 어절에 들어간다. HEAD·행을 보존하므로 외부 어절 DEPREL로 강제하지 않고 내부 분석으로 구별한다.",
-      "tokens": 171
+      "tokens": 0
     },
     {
       "id": "aux_confirmed_policy",
@@ -618,7 +618,7 @@
       "label": null,
       "group": "선택절의 주어·통제 대응",
       "reason": "선택 문형은 확인했으나 현재 HEAD에서 필수 외부 통제와 자체 절 주어의 구별 또는 문형의 외적 기능을 확정할 근거가 부족하다.",
-      "tokens": 8
+      "tokens": 0
     },
     {
       "id": "aux_construction_review",
@@ -626,7 +626,7 @@
       "label": null,
       "group": "원본 구성 범위와 어휘 대응",
       "reason": "본용언·보조용언 또는 분리된 구성의 어휘 대응을 기록했다. 동결된 기본 간선에서 관계표지를 고르는 추가 원칙을 명시해야 한다.",
-      "tokens": 6
+      "tokens": 0
     },
     {
       "id": "aux_functional_ccomp_adopted",
@@ -667,6 +667,614 @@
       "group": "인용된 이름·제목의 명사 관계",
       "reason": "원본은 이름·제목을 포함하는 명사 수식 구성이다. 현재 인용 표지가 명사구를 대표하는 방향을 유지하여 내부 이름 핵을 nmod로 연결한다. 표지를 명사로 재태깅하거나 이름 전체를 절로 만들지 않는다.",
       "tokens": 53
+    },
+    {
+      "id": "residual_source_adjudication__conj",
+      "status": "supported",
+      "label": "conj",
+      "group": "원본 문맥의 개별 판정",
+      "reason": "원본의 문부상 겸 과학기술청 장관은 겸으로 이어진 동일 인물의 병렬 직함이다. 인명 flat과 구별한다.",
+      "tokens": 2
+    },
+    {
+      "id": "residual_name_or_affiliation__flat",
+      "status": "supported",
+      "label": "flat",
+      "group": "인명·직함과 소속",
+      "reason": "원본의 고유명사·직함 범위와 명사 수식을 대조했다. 사람 이름·직함 연쇄는 현재 대표 핵을 유지한 flat, 국가·기관 소속은 nmod로 구별한다.",
+      "tokens": 650
+    },
+    {
+      "id": "residual_nonselected_clause__advcl",
+      "status": "supported",
+      "label": "advcl",
+      "group": "비선택 배경·수단·조건 서술",
+      "reason": "원본의 비선택 서술 범위이며 현재 외부 술어의 논항절로 분석할 근거가 없다. 수단·조건·배경 등의 부가 관계로 기록한다.",
+      "tokens": 612
+    },
+    {
+      "id": "residual_selected_clause__ccomp",
+      "status": "supported",
+      "label": "ccomp",
+      "group": "선택된 내용절",
+      "reason": "원본 S-COMP/S-OBJ 또는 사전의 선택절 범위를 확인했다. 명시적 주어가 없다는 이유로 필수 통제를 추정하지 않고 내용절로 기록한다.",
+      "tokens": 191
+    },
+    {
+      "id": "residual_source_oblique__nmod",
+      "status": "supported",
+      "label": "nmod",
+      "group": "원본 사격·명사 수식",
+      "reason": "원본의 비절 명사구 부가 범위와 현재 술어/명사 핵을 구별했다.",
+      "tokens": 62
+    },
+    {
+      "id": "residual_parallel_predication__conj",
+      "status": "supported",
+      "label": "conj",
+      "group": "병렬 서술",
+      "reason": "원본의 병렬 서술 범위와 보존한 접속항 경로 및 대등 연결형이 일치한다.",
+      "tokens": 200
+    },
+    {
+      "id": "residual_predicate_adjunct__advcl",
+      "status": "supported",
+      "label": "advcl",
+      "group": "술어 연결 부가절",
+      "reason": "원본의 비선택 술어 연결과 현재 외부 술어의 범위를 보존한다.",
+      "tokens": 72
+    },
+    {
+      "id": "residual_relational_predication__advcl",
+      "status": "supported",
+      "label": "advcl",
+      "group": "목적·수단·관련 서술",
+      "reason": "두 사전과 원본에서 목적·대상·수단·포함·관련 범위를 나타내는 관계 술어를 확인했다. 원본 S-COMP만으로 외부 술어의 내용절을 강제하지 않고 내부 명사 논항을 보존한다.",
+      "tokens": 160
+    },
+    {
+      "id": "residual_intra_eojeol_auxiliary__ccomp",
+      "status": "supported",
+      "label": "ccomp",
+      "group": "한 표면 어절 내부 보조 구성",
+      "reason": "두 사전과 원본에서 이미 확인한 보조 구성이다. 현재 두 행을 유지하므로 채택한 기능핵 서술 보충부 ccomp를 내부 간선에 기록한다. 어절 병합 시 이 내부 간선은 없어지며 붙여쓰기만으로 compound를 부착하지 않는다.",
+      "tokens": 171
+    },
+    {
+      "id": "residual_source_nominal_relation__nmod",
+      "status": "supported",
+      "label": "nmod",
+      "group": "원본 명사 관계",
+      "reason": "현재 명사 핵과 원본의 명사 성분 범위가 확인된다. 병렬·수량·인명·동격이 아닌 기본 명사 수식 관계를 기록한다.",
+      "tokens": 373
+    },
+    {
+      "id": "residual_nominal_quantity__nummod",
+      "status": "supported",
+      "label": "nummod",
+      "group": "명사 수량·서수",
+      "reason": "현재 명사류 핵의 수량·측정 또는 시각을 나타내는 원본 수 표현이다.",
+      "tokens": 120
+    },
+    {
+      "id": "residual_source_nominal_clause__acl",
+      "status": "supported",
+      "label": "acl",
+      "group": "원본 명사구 내부 절",
+      "reason": "원본의 절·서술이 명사구 내부의 실제 명사 핵을 수식한다. 명사 핵과 내부 논항 범위를 보존한다.",
+      "tokens": 108
+    },
+    {
+      "id": "residual_source_object__ccomp",
+      "status": "supported",
+      "label": "ccomp",
+      "group": "원본 목적어",
+      "reason": "원본 목적어의 범주와 현재 지배 술어를 확인했다. 절 목적어와 명사구 목적어를 구별한다.",
+      "tokens": 41
+    },
+    {
+      "id": "residual_bound_noun_clause__acl",
+      "status": "supported",
+      "label": "acl",
+      "group": "의존명사 내부 관형절",
+      "reason": "사전에서 확인한 실제 의존명사 핵과 원본의 관형 서술 범위이다. 인용문의 마지막 핵으로 사용되더라도 의존명사의 내부 절을 보존한다.",
+      "tokens": 189
+    },
+    {
+      "id": "residual_bound_epistemic__fixed",
+      "status": "supported",
+      "label": "fixed",
+      "group": "문법화된 추측 표현",
+      "reason": "원본 VX의 것 같다 추측 구성이며 자유로운 지시 명사와 구별된다. 현재 기능핵을 기술적 대표로 유지한 문법화 단위의 내부 성분이다.",
+      "tokens": 17
+    },
+    {
+      "id": "residual_temporal_limit_clause__advcl",
+      "status": "supported",
+      "label": "advcl",
+      "group": "시점 상한·하한 서술",
+      "reason": "사전의 이르다·빠르다·늦다와 원본 문맥에서 시점의 상한·하한을 정하는 조건 서술이다. 실제 시간 표현을 수식하는 현재 HEAD를 유지한다.",
+      "tokens": 12
+    },
+    {
+      "id": "residual_source_adjudication__compound",
+      "status": "supported",
+      "label": "compound",
+      "group": "원본 문맥의 개별 판정",
+      "reason": "세종사전 상관없다와 표준국어대사전 상관-없다의 형용사 항목 및 원본의 상관없다 문맥을 확인했다. 현재 한 어절을 두 행으로 분석한 내부 결합이며 명사 주어를 새로 가정하지 않는다. HEAD와 토큰은 유지한다.",
+      "tokens": 1
+    },
+    {
+      "id": "residual_source_object__obj",
+      "status": "supported",
+      "label": "obj",
+      "group": "원본 목적어",
+      "reason": "원본 목적어의 범주와 현재 지배 술어를 확인했다. 절 목적어와 명사구 목적어를 구별한다.",
+      "tokens": 5
+    },
+    {
+      "id": "residual_predicate_nominal_adjunct__obl",
+      "status": "supported",
+      "label": "obl",
+      "group": "술어의 명사구 부가어",
+      "reason": "현재 술어에 붙는 원본 명사구 범위를 확인했다. 명시된 핵심 주어·목적어·선택절과 구별되는 사격 또는 명사구 부가어이다.",
+      "tokens": 93
+    },
+    {
+      "id": "residual_quoted_constituent__ccomp",
+      "status": "supported",
+      "label": "ccomp",
+      "group": "인용 구성의 외적 관계",
+      "reason": "이미 사전·원본으로 판정한 인용 내부 관계와 그 외적 논항·명사 수식 범위를 확인했다.",
+      "tokens": 45
+    },
+    {
+      "id": "residual_source_determiner__det",
+      "status": "supported",
+      "label": "det",
+      "group": "관형사와 수량 한정",
+      "reason": "원본의 관형사·수량 한정 기능을 확인했다. 수량의 근사·총량 수식과 명사 한정을 구별한다.",
+      "tokens": 12
+    },
+    {
+      "id": "residual_source_connective__advmod",
+      "status": "supported",
+      "label": "advmod",
+      "group": "접속과 담화 부사",
+      "reason": "원본의 명사 접속과 절·담화 연결 부사 범위를 구별한다.",
+      "tokens": 6
+    },
+    {
+      "id": "residual_name_or_affiliation__nmod",
+      "status": "supported",
+      "label": "nmod",
+      "group": "인명·직함과 소속",
+      "reason": "원본의 고유명사·직함 범위와 명사 수식을 대조했다. 사람 이름·직함 연쇄는 현재 대표 핵을 유지한 flat, 국가·기관 소속은 nmod로 구별한다.",
+      "tokens": 67
+    },
+    {
+      "id": "residual_nominal_complement_domain__nmod",
+      "status": "supported",
+      "label": "nmod",
+      "group": "명사 핵의 명사 보충어",
+      "reason": "원본의 명사 보충어가 실제 명사·의존명사 핵에 붙는다. 술어의 xcomp를 명사 내부에 강제하지 않는다.",
+      "tokens": 4
+    },
+    {
+      "id": "residual_selected_bound_nominal__obl_arg",
+      "status": "supported",
+      "label": "obl:arg",
+      "group": "선택된 데·줄·바 명사구",
+      "reason": "원본에서 선택된 명사 보충어를 실제 의존명사 핵과 함께 보존한다. 해당 절을 의존명사의 내부에서 별도로 분석한다.",
+      "tokens": 21
+    },
+    {
+      "id": "residual_unmarked_nominal_predicative__xcomp",
+      "status": "supported",
+      "label": "xcomp",
+      "group": "무표지 명사 이차 서술",
+      "reason": "사전의 서술·결과 자리와 원본 NP-COMP 및 외부 서술 대상을 대조했다. 표면에 격이 없는 명사 서술을 위한 원본 대응이며 격의 문자 일치를 주장하지 않는다.",
+      "tokens": 5
+    },
+    {
+      "id": "residual_experiential_bound_nominal__nsubj",
+      "status": "supported",
+      "label": "nsubj",
+      "group": "존재 서술의 바 명사구",
+      "reason": "원본의 실제 의존명사 바와 그 내부 명사화 서술을 보존한다. 존재 서술의 명사 논항이며 독립 통제절로 바꾸지 않는다.",
+      "tokens": 2
+    },
+    {
+      "id": "residual_source_connective__cc",
+      "status": "supported",
+      "label": "cc",
+      "group": "접속과 담화 부사",
+      "reason": "원본의 명사 접속과 절·담화 연결 부사 범위를 구별한다.",
+      "tokens": 8
+    },
+    {
+      "id": "residual_existential_nominal__nsubj",
+      "status": "supported",
+      "label": "nsubj",
+      "group": "존재 서술의 명사 논항",
+      "reason": "사전 존재·소유 서술의 명사 논항 자리와 원본 NP-COMP를 대조했다. 피서술 명사 논항을 명사 이차 서술로 강제하지 않는다.",
+      "tokens": 23
+    },
+    {
+      "id": "residual_degree_measure__obl",
+      "status": "supported",
+      "label": "obl",
+      "group": "정도·증감·수량",
+      "reason": "원본 NP-COMP의 정도·증감·수량 명사이다. 직접 목적어나 이차 서술로 강제하지 않는다.",
+      "tokens": 12
+    },
+    {
+      "id": "residual_nominal_coordination__conj",
+      "status": "supported",
+      "label": "conj",
+      "group": "명사 병렬",
+      "reason": "원본의 같은 명사구 안에서 접속 조사와 병렬 명사 성분을 확인했다. 마지막 접속항 핵을 유지한다.",
+      "tokens": 37
+    },
+    {
+      "id": "residual_source_subject__nsubj",
+      "status": "supported",
+      "label": "nsubj",
+      "group": "원본 주어",
+      "reason": "원본의 명시적 주어 범위를 현재 HEAD와 대조했다. 은/는이나 의미역 번호만으로 주어를 정하지 않는다.",
+      "tokens": 33
+    },
+    {
+      "id": "residual_nominal_aspect_host__nmod",
+      "status": "supported",
+      "label": "nmod",
+      "group": "명사형 내용과 중·뿐",
+      "reason": "원본 보조 투사의 중·뿐 구성에서 실제 명사형 내용을 의존명사 핵과 구별한다. 명사형 내용을 독립 동사로 만들지 않고 현재 기술적 핵을 유지한다.",
+      "tokens": 20
+    },
+    {
+      "id": "residual_source_compound_predicate__compound",
+      "status": "supported",
+      "label": "compound",
+      "group": "원본의 복합 술어 내부",
+      "reason": "원본 CV 또는 하나의 VV 투사 내부가 복합 술어의 결합을 명시한다. 의미상 가까움만으로 compound를 확대하지 않고 원본의 형태통사적 결합과 현재 HEAD를 유지한다.",
+      "tokens": 28
+    },
+    {
+      "id": "residual_source_name__flat",
+      "status": "supported",
+      "label": "flat",
+      "group": "원본 고유명 연쇄",
+      "reason": "원본의 명칭 영역과 비구조적 고유명 연쇄를 유지한다. 현재 대표 핵 방향을 보존한다.",
+      "tokens": 10
+    },
+    {
+      "id": "residual_source_oblique__obl",
+      "status": "supported",
+      "label": "obl",
+      "group": "원본 사격·명사 수식",
+      "reason": "원본의 비절 명사구 부가 범위와 현재 술어/명사 핵을 구별했다.",
+      "tokens": 32
+    },
+    {
+      "id": "residual_symbolic_expression__flat",
+      "status": "supported",
+      "label": "flat",
+      "group": "기호·등급 표기",
+      "reason": "원본의 기호·등급·수치 표기 내부 관계이다. 내용 명사의 일반 수식이나 생략 술어를 가정하지 않고 현재 기술적 대표 핵을 유지한다.",
+      "tokens": 19
+    },
+    {
+      "id": "residual_existential_domain__obl_arg",
+      "status": "supported",
+      "label": "obl:arg",
+      "group": "존재 서술의 영역",
+      "reason": "원본에 실현된 다른 주어·화제를 보존하고 데로 표시한 영역·처소를 존재 서술의 선택된 사격으로 기록한다.",
+      "tokens": 7
+    },
+    {
+      "id": "residual_lexical_adverb__advmod",
+      "status": "supported",
+      "label": "advmod",
+      "group": "어휘 부사 수식",
+      "reason": "원본의 비절 부사 수식 범위와 현재 수식 대상을 확인했다.",
+      "tokens": 11
+    },
+    {
+      "id": "residual_source_subject__csubj",
+      "status": "supported",
+      "label": "csubj",
+      "group": "원본 주어",
+      "reason": "원본의 명시적 주어 범위를 현재 HEAD와 대조했다. 은/는이나 의미역 번호만으로 주어를 정하지 않는다.",
+      "tokens": 1
+    },
+    {
+      "id": "residual_unmarked_selected_nominal__obl_arg",
+      "status": "supported",
+      "label": "obl:arg",
+      "group": "격 미실현·분리된 선택 논항",
+      "reason": "원본의 선택된 명사 보충어와 사전의 가능한 명사 논항 자리를 대조했다. 격 미실현·분리 표지를 유일 문형의 문자 일치로 취급하지 않는다.",
+      "tokens": 9
+    },
+    {
+      "id": "residual_auxiliary_complement__ccomp",
+      "status": "supported",
+      "label": "ccomp",
+      "group": "결정·추측·대조 구성",
+      "reason": "사전에 기술된 결정·추측·대조 구성의 서술 보충부를 원본에서 확인했다. 현재 기능핵 기준을 적용하며 명시적으로 입증되지 않은 주어 통제를 추가하지 않는다.",
+      "tokens": 14
+    },
+    {
+      "id": "residual_source_determiner__advmod",
+      "status": "supported",
+      "label": "advmod",
+      "group": "관형사와 수량 한정",
+      "reason": "원본의 관형사·수량 한정 기능을 확인했다. 수량의 근사·총량 수식과 명사 한정을 구별한다.",
+      "tokens": 9
+    },
+    {
+      "id": "residual_source_adverbial_clause__advcl",
+      "status": "supported",
+      "label": "advcl",
+      "group": "원본 부가절",
+      "reason": "원본의 부가 범위가 독립 서술을 포함하며 현재 외부 핵에 연결된다.",
+      "tokens": 1
+    },
+    {
+      "id": "residual_parallel_nominal_predication__conj",
+      "status": "supported",
+      "label": "conj",
+      "group": "병렬 명사·수량 서술",
+      "reason": "원본의 병렬 S가 수량·명사 서술을 이루고 각 절의 주어·화제와 나열된 값이 대응한다. 빈 계사를 추가하지 않고 현재 명사 서술 핵들 사이의 병렬 관계를 기록한다.",
+      "tokens": 32
+    },
+    {
+      "id": "residual_predicative_modifier__acl",
+      "status": "supported",
+      "label": "acl",
+      "group": "관형 서술·어휘 수식",
+      "reason": "원본의 서술·수식 범위와 실제 명사 핵을 확인했다. 어휘 형용사와 절 수식을 구별한다.",
+      "tokens": 2
+    },
+    {
+      "id": "residual_flat_source_nominal__nmod",
+      "status": "supported",
+      "label": "nmod",
+      "group": "원본 평면 명사·수량 표현",
+      "reason": "원본이 S 안에 직접 늘어놓은 명사·수량 표현이다. 원본 문맥의 인구 수식 범위와 현재 명사 핵을 확인했고 빈 술어를 가정하지 않는다.",
+      "tokens": 1
+    },
+    {
+      "id": "residual_flat_source_nominal__nummod",
+      "status": "supported",
+      "label": "nummod",
+      "group": "원본 평면 명사·수량 표현",
+      "reason": "원본이 S 안에 직접 늘어놓은 명사·수량 표현이다. 원본 문맥의 인구 수식 범위와 현재 명사 핵을 확인했고 빈 술어를 가정하지 않는다.",
+      "tokens": 4
+    },
+    {
+      "id": "residual_derived_nominal_piece__compound",
+      "status": "supported",
+      "label": "compound",
+      "group": "분리된 명사 파생 성분",
+      "reason": "명칭·괄호·인용 경계 뒤에 노출된 명사 파생 성분이다. 원본 형태 분석을 보존하고 현재 명사 결합의 내부 성분으로 기록한다.",
+      "tokens": 12
+    },
+    {
+      "id": "residual_source_copula__cop",
+      "status": "supported",
+      "label": "cop",
+      "group": "분리된 순수 계사",
+      "reason": "분리된 순수 계사와 굴절 어미가 현재 명사 내용 핵에 붙는다.",
+      "tokens": 8
+    },
+    {
+      "id": "residual_plural_case_bundle__case",
+      "status": "supported",
+      "label": "case",
+      "group": "분리된 복수·격 표지",
+      "reason": "분리된 복수 접미사와 격·화제 조사의 결합 토큰이다. 실제 명사류에 붙은 문법 표지 묶음이며 철자 오류 goeswith와 구별한다.",
+      "tokens": 2
+    },
+    {
+      "id": "residual_inclusive_range_clause__advcl",
+      "status": "supported",
+      "label": "advcl",
+      "group": "열거 표현의 포함 범위",
+      "reason": "사전 비롯하다의 포함 범위와 원본의 열거 명사구를 대조했다. 앞선 대상을 포함하는 범위 서술이 실제 열거 표현에 붙는 현재 간선을 유지한다.",
+      "tokens": 13
+    },
+    {
+      "id": "residual_separated_function__case",
+      "status": "supported",
+      "label": "case",
+      "group": "분리된 조사·관형 표지",
+      "reason": "내용 핵이 실제 분리된 조사·관형 표지를 지배한다. 현재 내용어 핵 방향에서 그 기능을 기록한다.",
+      "tokens": 7
+    },
+    {
+      "id": "residual_source_predicate_ellipsis__conj",
+      "status": "supported",
+      "label": "conj",
+      "group": "원본 술어 생략의 잔여 구조",
+      "reason": "원본의 생략 술어와 현재 승격된 잔여 성분을 확인했다. 병렬 절은 conj, 실제 배경·대조 부가절은 advcl로 보존하고 빈 술어를 출력에 추가하지 않는다. orphan을 일반 부가절에 확대하지 않는다.",
+      "tokens": 4
+    },
+    {
+      "id": "residual_bound_nominal__nmod",
+      "status": "supported",
+      "label": "nmod",
+      "group": "실제 의존명사 결합",
+      "reason": "원본의 실제 명사 핵 또는 명사화된 표현 내부의 명사 관계이다. 일괄 fixed 대신 현재 성분 범위에 따른 명사 관계를 보존한다.",
+      "tokens": 13
+    },
+    {
+      "id": "residual_approximation__advmod",
+      "status": "supported",
+      "label": "advmod",
+      "group": "수량 근사 표현",
+      "reason": "수량을 어림하는 정도의 접미 성분이다. 현재 수량 명사 핵을 유지해 수량 근사 수식으로 기록한다.",
+      "tokens": 1
+    },
+    {
+      "id": "residual_quoted_constituent__xcomp",
+      "status": "supported",
+      "label": "xcomp",
+      "group": "인용 구성의 외적 관계",
+      "reason": "이미 사전·원본으로 판정한 인용 내부 관계와 그 외적 논항·명사 수식 범위를 확인했다.",
+      "tokens": 6
+    },
+    {
+      "id": "residual_source_predicate_ellipsis__advcl",
+      "status": "supported",
+      "label": "advcl",
+      "group": "원본 술어 생략의 잔여 구조",
+      "reason": "원본의 생략 술어와 현재 승격된 잔여 성분을 확인했다. 병렬 절은 conj, 실제 배경·대조 부가절은 advcl로 보존하고 빈 술어를 출력에 추가하지 않는다. orphan을 일반 부가절에 확대하지 않는다.",
+      "tokens": 2
+    },
+    {
+      "id": "residual_postpositional_nominal__obl_arg",
+      "status": "supported",
+      "label": "obl:arg",
+      "group": "후치사적 부사의 명사 보충어",
+      "reason": "원본 ADVP의 명사 보충어와 후치사적 부사 핵의 범위를 확인했다.",
+      "tokens": 4
+    },
+    {
+      "id": "residual_nominal_predicate_complement__obl_arg",
+      "status": "supported",
+      "label": "obl:arg",
+      "group": "명사 술어의 영역 보충어",
+      "reason": "원본 NP-COMP의 데 명사구가 명사+계사 서술의 대상·영역을 보충한다. 순수 계사와 명사 술어 전체를 구별한다.",
+      "tokens": 3
+    },
+    {
+      "id": "residual_source_adjudication__xcomp",
+      "status": "supported",
+      "label": "xcomp",
+      "group": "원본 문맥의 개별 판정",
+      "reason": "GPS라고 불리는 위성유도체제에서 원본 NP-COMP는 위성유도체제의 이름을 서술한다. 불리다·부르다의 명명 문형과 원본 관계절 주어 공백을 확인했다. 원본 공백은 근거로만 읽고 새 빈 노드나 의미역을 추가하지 않는다.",
+      "tokens": 1
+    },
+    {
+      "id": "residual_source_adjudication__acl",
+      "status": "supported",
+      "label": "acl",
+      "group": "원본 문맥의 개별 판정",
+      "reason": "완결형 북한영화정보 인터넷에서 얻는다는 실제 기사의 제목으로 쓰인다. 원본 NP와 후속 의를 확인했으며 기사 명사를 수식하는 인용 절로 기록한다.",
+      "tokens": 1
+    },
+    {
+      "id": "residual_selected_nominal__obl_arg",
+      "status": "supported",
+      "label": "obl:arg",
+      "group": "사전에서 선택한 사격 논항",
+      "reason": "원본 NP-COMP와 사전의 실제 격 논항 자리가 대응한다. 선택된 사격 논항을 이차 서술로 강제하지 않는다.",
+      "tokens": 7
+    },
+    {
+      "id": "residual_parenthetical_clause__advcl",
+      "status": "supported",
+      "label": "advcl",
+      "group": "괄호 안 부가절",
+      "reason": "원본 괄호 안의 조건·목적·대조 서술이 실제 외부 술어를 수식한다. 괄호라는 이유만으로 명사 동격을 부착하지 않는다.",
+      "tokens": 2
+    },
+    {
+      "id": "residual_source_adjudication__obl",
+      "status": "supported",
+      "label": "obl",
+      "group": "원본 문맥의 개별 판정",
+      "reason": "2퍼센트 이상 빠지며의 원본 NP-COMP는 증감 정도이다. 빠지다의 다른 어의·문형에 명사 자리가 있다는 이유로 선택 논항으로 바꾸지 않는다.",
+      "tokens": 3
+    },
+    {
+      "id": "residual_case_object__obj",
+      "status": "supported",
+      "label": "obj",
+      "group": "원본·의미역이 지지하는 목적어",
+      "reason": "실제 대격과 원본·기존 의미역의 대상 범위가 현재 술어와 대응한다.",
+      "tokens": 3
+    },
+    {
+      "id": "residual_source_adjudication__compound_lvc",
+      "status": "supported",
+      "label": "compound:lvc",
+      "group": "원본 문맥의 개별 판정",
+      "reason": "중국은 재통일 될 것에서 재통일은 되다의 수량·목표 보어가 아니라 피동적 사건 명사이다. 두 사전의 되다 문법과 표준국어대사전 -되다의 명사 뒤 피동 파생 기능을 대조했다. 원본 NP-COMP와 native VV는 보존하고 현재 두 토큰의 약술어 결합만 기록한다.",
+      "tokens": 1
+    },
+    {
+      "id": "residual_existential_location__obl_arg",
+      "status": "supported",
+      "label": "obl:arg",
+      "group": "존재 서술의 장소",
+      "reason": "원본의 존재 서술과 장소·위치 명사 보충어를 확인했다.",
+      "tokens": 1
+    },
+    {
+      "id": "residual_source_adjudication__advcl",
+      "status": "supported",
+      "label": "advcl",
+      "group": "원본 문맥의 개별 판정",
+      "reason": "원본 VP의 진행중 서술은 손실보전을 위해의 목적 부가절을 포함한다. 세종사전 진행하다 문형과 위하다를 먼저 조회하고 명사형 서술의 현재 핵 진행을 유지한다.",
+      "tokens": 2
+    },
+    {
+      "id": "residual_derivational_light_verb__compound_lvc",
+      "status": "supported",
+      "label": "compound:lvc",
+      "group": "분리된 용언 파생 성분",
+      "reason": "인용 경계 뒤에 노출된 파생 용언 성분과 앞의 술어명사가 원본의 한 서술을 이룬다. 현재 내용 명사 핵을 유지한다.",
+      "tokens": 1
+    },
+    {
+      "id": "residual_nominal_copular_coordination__conj",
+      "status": "supported",
+      "label": "conj",
+      "group": "계사가 결합한 병렬 명사",
+      "reason": "원본의 병렬 명사구와 접속 조사를 확인했다. 마지막 명사 접속항에 포함된 계사와 현재 HEAD를 유지한다.",
+      "tokens": 2
+    },
+    {
+      "id": "residual_purpose_clause__advcl",
+      "status": "supported",
+      "label": "advcl",
+      "group": "목적 부가절",
+      "reason": "원본의 목적 부가 범위와 위해의 내부 동사 분석을 보존한다.",
+      "tokens": 3
+    },
+    {
+      "id": "residual_rate_marker__case",
+      "status": "supported",
+      "label": "case",
+      "group": "단위 비율 표지",
+      "reason": "단위당 비율을 나타내는 문법 성분이며 현재 단위 명사 핵에 붙는다.",
+      "tokens": 1
+    },
+    {
+      "id": "residual_epistemic_predication__ccomp",
+      "status": "supported",
+      "label": "ccomp",
+      "group": "추측 서술 보충부",
+      "reason": "사전의 추측 구성과 원본의 서술 범위를 확인했다. 현재 기능핵 아래의 서술 보충부를 보존한다.",
+      "tokens": 1
+    },
+    {
+      "id": "residual_quoted_constituent__acl",
+      "status": "supported",
+      "label": "acl",
+      "group": "인용 구성의 외적 관계",
+      "reason": "이미 사전·원본으로 판정한 인용 내부 관계와 그 외적 논항·명사 수식 범위를 확인했다.",
+      "tokens": 1
+    },
+    {
+      "id": "residual_source_adjudication__nmod",
+      "status": "supported",
+      "label": "nmod",
+      "group": "원본 문맥의 개별 판정",
+      "reason": "원본 NP 안에서 인용한 사자는 주식 매수 주문의 명칭으로 세를 수식한다. 독립적인 주어·목적어를 보충하거나 새 통제절로 만들지 않는다.",
+      "tokens": 1
     }
   ],
   "guide_inventory": [
@@ -1668,5 +2276,197 @@
     },
     "private_work_relative": "../penn-quotation-rejudgment",
     "head_output_relative_to_deprel": "../penn-dependency-heads"
+  },
+  "residual_rejudgment": {
+    "targets": 3773,
+    "supported": 3660,
+    "remaining": 113,
+    "by_relation": {
+      "conj": 277,
+      "flat": 679,
+      "advcl": 879,
+      "ccomp": 463,
+      "nmod": 541,
+      "nummod": 124,
+      "acl": 301,
+      "fixed": 17,
+      "compound": 41,
+      "obj": 8,
+      "obl": 140,
+      "det": 12,
+      "advmod": 27,
+      "obl:arg": 52,
+      "xcomp": 12,
+      "nsubj": 58,
+      "cc": 8,
+      "csubj": 1,
+      "cop": 8,
+      "case": 10,
+      "compound:lvc": 2
+    },
+    "by_initial_rule": {
+      "aux_construction_review": {
+        "targets": 6,
+        "supported": 6,
+        "remaining": 0
+      },
+      "aux_intra_eojeol": {
+        "targets": 171,
+        "supported": 171,
+        "remaining": 0
+      },
+      "aux_selected_control_review": {
+        "targets": 8,
+        "supported": 8,
+        "remaining": 0
+      },
+      "control_review": {
+        "targets": 332,
+        "supported": 332,
+        "remaining": 0
+      },
+      "ellipsis_review": {
+        "targets": 173,
+        "supported": 173,
+        "remaining": 0
+      },
+      "fixed_expression_review": {
+        "targets": 34,
+        "supported": 34,
+        "remaining": 0
+      },
+      "function_word_review": {
+        "targets": 25,
+        "supported": 24,
+        "remaining": 1
+      },
+      "nominal_predicative_complement": {
+        "targets": 112,
+        "supported": 110,
+        "remaining": 2
+      },
+      "nominal_structure_review": {
+        "targets": 1094,
+        "supported": 1094,
+        "remaining": 0
+      },
+      "scope_review": {
+        "targets": 1818,
+        "supported": 1708,
+        "remaining": 110
+      }
+    },
+    "by_rule": {
+      "residual_source_adjudication__conj": 2,
+      "residual_name_or_affiliation__flat": 650,
+      "residual_nonselected_clause__advcl": 612,
+      "residual_selected_clause__ccomp": 191,
+      "residual_source_oblique__nmod": 62,
+      "residual_parallel_predication__conj": 200,
+      "residual_predicate_adjunct__advcl": 72,
+      "residual_relational_predication__advcl": 160,
+      "residual_intra_eojeol_auxiliary__ccomp": 171,
+      "residual_source_nominal_relation__nmod": 373,
+      "residual_nominal_quantity__nummod": 120,
+      "residual_source_nominal_clause__acl": 108,
+      "residual_source_object__ccomp": 41,
+      "residual_bound_noun_clause__acl": 189,
+      "residual_bound_epistemic__fixed": 17,
+      "residual_temporal_limit_clause__advcl": 12,
+      "residual_source_adjudication__compound": 1,
+      "residual_source_object__obj": 5,
+      "residual_predicate_nominal_adjunct__obl": 93,
+      "residual_quoted_constituent__ccomp": 45,
+      "residual_source_determiner__det": 12,
+      "residual_source_connective__advmod": 6,
+      "residual_name_or_affiliation__nmod": 67,
+      "residual_nominal_complement_domain__nmod": 4,
+      "residual_selected_bound_nominal__obl_arg": 21,
+      "residual_unmarked_nominal_predicative__xcomp": 5,
+      "residual_experiential_bound_nominal__nsubj": 2,
+      "residual_source_connective__cc": 8,
+      "residual_existential_nominal__nsubj": 23,
+      "residual_degree_measure__obl": 12,
+      "residual_nominal_coordination__conj": 37,
+      "residual_source_subject__nsubj": 33,
+      "residual_nominal_aspect_host__nmod": 20,
+      "residual_source_compound_predicate__compound": 28,
+      "residual_source_name__flat": 10,
+      "residual_source_oblique__obl": 32,
+      "residual_symbolic_expression__flat": 19,
+      "residual_existential_domain__obl_arg": 7,
+      "residual_lexical_adverb__advmod": 11,
+      "residual_source_subject__csubj": 1,
+      "residual_unmarked_selected_nominal__obl_arg": 9,
+      "residual_auxiliary_complement__ccomp": 14,
+      "residual_source_determiner__advmod": 9,
+      "residual_source_adverbial_clause__advcl": 1,
+      "residual_parallel_nominal_predication__conj": 32,
+      "residual_predicative_modifier__acl": 2,
+      "residual_flat_source_nominal__nmod": 1,
+      "residual_flat_source_nominal__nummod": 4,
+      "residual_derived_nominal_piece__compound": 12,
+      "residual_source_copula__cop": 8,
+      "residual_plural_case_bundle__case": 2,
+      "residual_inclusive_range_clause__advcl": 13,
+      "residual_separated_function__case": 7,
+      "residual_source_predicate_ellipsis__conj": 4,
+      "residual_bound_nominal__nmod": 13,
+      "residual_approximation__advmod": 1,
+      "residual_quoted_constituent__xcomp": 6,
+      "residual_source_predicate_ellipsis__advcl": 2,
+      "residual_postpositional_nominal__obl_arg": 4,
+      "residual_nominal_predicate_complement__obl_arg": 3,
+      "residual_source_adjudication__xcomp": 1,
+      "residual_source_adjudication__acl": 1,
+      "residual_selected_nominal__obl_arg": 7,
+      "residual_parenthetical_clause__advcl": 2,
+      "residual_source_adjudication__obl": 3,
+      "residual_case_object__obj": 3,
+      "residual_source_adjudication__compound_lvc": 1,
+      "residual_existential_location__obl_arg": 1,
+      "residual_source_adjudication__advcl": 2,
+      "residual_derivational_light_verb__compound_lvc": 1,
+      "residual_nominal_copular_coordination__conj": 2,
+      "residual_purpose_clause__advcl": 3,
+      "residual_rate_marker__case": 1,
+      "residual_epistemic_predication__ccomp": 1,
+      "residual_quoted_constituent__acl": 1,
+      "residual_source_adjudication__nmod": 1
+    },
+    "remaining_groups": {
+      "술어 대신 명사 성분을 가리키는 HEAD": 89,
+      "부사·관형사 핵과 원본 지배 범위": 19,
+      "분리된 조사·표지 핵과 원본 범위": 4,
+      "접두 성분의 현재 부착 범위": 1
+    },
+    "raw_Penn_constituency_verification": {
+      "raw_penn_constituency_sentences_verified": 5010,
+      "raw_penn_constituency_files_verified": 112
+    },
+    "stdict_queries": 1215,
+    "all_dictionary_queries_retrieved": true,
+    "all_HEADs_preserved": true,
+    "new_empty_nodes": 0,
+    "new_PropBank_roles": 0,
+    "existing_public_k_ud_guideline_modified": false,
+    "status": "user_authorized_and_applied",
+    "counts_before": {
+      "tokens": 132041,
+      "supported": 128268,
+      "context_review": 3773,
+      "files": 112,
+      "sentences": 5010,
+      "policy_review": 0
+    },
+    "head_output_relative_to_deprel": "../penn-dependency-heads",
+    "counts_after": {
+      "tokens": 132041,
+      "supported": 131928,
+      "context_review": 113,
+      "files": 112,
+      "sentences": 5010,
+      "policy_review": 0
+    }
   }
 }

@@ -6,8 +6,8 @@
     "sentences": 5010
   },
   "states": {
-    "supported": 128268,
-    "context_review": 3773,
+    "supported": 131928,
+    "context_review": 113,
     "policy_review": 0
   },
   "all_11_input_fields_preserved": true,
@@ -58,7 +58,7 @@
     "stage": "historical_auxiliary_rejudgment_with_later_user_adopted_ccomp",
     "later_adopted_ccomp_edges": 2774
   },
-  "current_remaining": 3773,
+  "current_remaining": 113,
   "auxiliary_policy_adoption": {
     "passed": true,
     "applied_edges": 2774,
@@ -115,12 +115,43 @@
     "existing_PropBank_and_constituency_preserved": true,
     "new_empty_nodes": 0,
     "new_PropBank_roles": 0,
-    "current_unassigned": 3773
+    "current_unassigned": 3773,
+    "stage": "quotation_application_before_residual_rejudgment"
   },
-  "current_unassigned": 3773,
+  "current_unassigned": 113,
   "states_before_quotation_rejudgment": {
     "supported": 126894,
     "context_review": 3773,
     "policy_review": 1374
+  },
+  "states_before_residual_rejudgment": {
+    "supported": 128268,
+    "context_review": 3773,
+    "policy_review": 0
+  },
+  "residual_rejudgment": {
+    "passed": true,
+    "targets": 3773,
+    "newly_attached": 3660,
+    "remaining": 113,
+    "current_unassigned": 113,
+    "counts": {
+      "files": 112,
+      "sentences": 5010,
+      "tokens": 132041
+    },
+    "all_HEADs_and_original_11_fields_preserved": true,
+    "all_headers_and_non_target_labels_preserved": true,
+    "pre_application_data_and_decision_records_exactly_reconstructed": true,
+    "actual_column_12_matches_all_decision_records": true,
+    "review_list_exactly_matches_remaining_unassigned": true,
+    "all_graphs_single_root_acyclic": true,
+    "raw_Penn_source_verified": {
+      "raw_penn_constituency_sentences_verified": 5010,
+      "raw_penn_constituency_files_verified": 112
+    },
+    "existing_PropBank_and_constituency_preserved": true,
+    "new_empty_nodes": 0,
+    "new_PropBank_roles": 0
   }
 }
