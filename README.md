@@ -51,6 +51,10 @@ Penn Korean 의존구조 **112파일·5,010문장·132,041토큰**의 원래 HEA
 
 표기 원칙으로 남은 2,774건의 [유형별 관계표지 제안과 논의 항목](https://github.com/jungyeul/LDC2023T05-revised/blob/main/AUXILIARY_POLICY_PROPOSALS.md)을 정리했습니다. 현재 HEAD를 유지한 ccomp 확장안이며 미적용 상태입니다. [웹 문서](https://jungyeul.github.io/LDC2023T05-revised/auxiliary-policy-proposals.html)에서도 볼 수 있습니다.
 
+## 새로운 UD 가이드라인
+
+앞으로 새로 정의하거나 기존 「다시 쓰는 한국어 UD 주석 지침」에서 구분하지 못해 새로 제시하는 내용은 [새로운 UD 가이드라인](https://github.com/jungyeul/LDC2023T05-revised/blob/main/NEW_UD_GUIDELINES.md)에 누적합니다. [웹 문서](https://jungyeul.github.io/LDC2023T05-revised/new-ud-guidelines.html)는 채택 기준과 미적용 제안, 현재 12열 미부착 7,921건을 구별해 보여 줍니다.
+
 ## 재현
 
 Python 3.10 이상과 표준 라이브러리를 사용합니다. 필요한 원자료와 환경 변수는 [INPUTS.md](https://github.com/jungyeul/LDC2023T05-revised/blob/main/INPUTS.md)를 따릅니다.

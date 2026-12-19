@@ -1,0 +1,282 @@
+#!/usr/bin/env python3
+"""Consolidate adopted head rules, label proposals and actual unassigned edges."""
+import argparse
+import collections
+import csv
+import hashlib
+import json
+from pathlib import Path
+
+from corpus_io import blocks
+import build_site as ui
+
+ROOT = Path(__file__).resolve().parents[1]
+GROUPS = [
+    ("보조용언 기능핵 내부", ["aux_confirmed_policy", "aux_nominal_modal_policy"], "ccomp 확장안 2,774건을 제안 목록에 보관; 자료에는 미적용"),
+    ("인용 기능핵 내부", ["quotation_functional_head"], "인용 표지에서 내부 내용 핵으로 향하는 간선의 표지 정의 미정"),
+    ("연결 범위·문법 기능", ["scope_review"], "현재 간선의 직접 논항·관형·부가·생략 관계 판정이 남음"),
+    ("명사 결합·이름·동격", ["nominal_structure_review"], "nmod·compound·flat·appos 또는 병렬의 범위 구별이 남음"),
+    ("선택절과 필수 통제", ["control_review"], "주어 생략과 필수 통제를 구별해 ccomp/xcomp를 판정해야 함"),
+    ("생략·단편·삽입", ["ellipsis_review"], "orphan·parataxis·appos 등의 실제 구문 관계가 남음"),
+    ("한 표면 어절 내부", ["aux_intra_eojeol"], "현재 두 행을 보존한 내부 분석; 어절 단위와 내부 간선 처리 원칙이 남음"),
+    ("명사 서술 보충어", ["nominal_predicative_complement"], "이차 서술·사격 논항·문법화된 명사 성분을 구별해야 함"),
+    ("의존명사·고정 표현", ["fixed_expression_review"], "실제 명사 핵과 문법화된 구성 내부 성분을 구별해야 함"),
+    ("분리 기능어·접사", ["function_word_review"], "case·mark·cop·goeswith 등의 실제 형태 기능과 범위가 남음"),
+    ("추가 보조 구성·선택절", ["aux_selected_control_review", "aux_construction_review"], "주어·통제 대응 8건과 구성·어휘 대응 6건이 남음"),
+]
+STATIC = [
+    ("문서의 지위와 갱신 원칙", [
+        "이 문서는 새로운 UD 가이드라인의 작성 기준본이다. 앞으로 새로 정의하는 사항과 기존 「다시 쓰는 한국어 UD 주석 지침」에서 구분하지 못하여 새로 제시하는 사항은 모두 이 문서에 누적한다. 기존 공개 k-ud-deprel 사이트를 이번 작업에서 변경하지 않는다.",
+        "현재 채택한 HEAD 기준, 현재 자료에 기록한 근거 일치 DEPREL 판정, 정의 확장이 필요한 논의안, 아직 해결하지 못한 항목을 구별한다. 제안의 기록과 자료 적용은 별개이며 제안을 저장했다는 이유로 미정 표지를 자동 변경하지 않는다.",
+        "현재 점검 대상은 Penn Korean이다. 세종사전과 표준국어대사전은 어휘·문형 근거이고 수정 Penn PropBank와 원본·통합 구구조는 문장별 근거이다. 이 문서가 세종·KAIST·KLUE 의존자료까지 재주석했다는 뜻은 아니다.",
+        "현재의 기능핵·접속핵 기준 중에는 보편 UD의 기본 핵 선택과 다른 내용이 있다. 이를 새로운 한국어 지침의 명시적 선택으로 기록하며 표준 UD와 완전히 동일한 주석이라고 설명하지 않는다.",
+    ]),
+    ("사전과 원본에 근거한 판정", [
+        "술어 원형을 복원하고 본용언·보조용언·합성용언을 구별한 뒤, 세종사전의 가능한 항목·어의·문형·논항과 표준국어대사전의 실제 항목·품사·문법 정보·용례를 먼저 확인한다. 표제어 존재만으로 해당 문맥의 어의를 확정하지 않는다.",
+        "항목 부재, 항목은 있으나 문형 부재, 문형은 있으나 해당 문맥에 대응하지 않음, 조회 미완료를 구별한다. 사전에 술어가 없음을 확인한 경우에만 문맥 예측으로 표시한다. 두 사전이 다르면 각 기술과 채택 근거를 함께 보존한다.",
+        "사전 문형을 확인한 다음 Penn 원본의 문법 기능·범위·계층·어순을 대조한다. 고정 유형에 맞추려고 표면 단어열을 바꾸거나 빈 노드·추정 술어를 추가하지 않는다. 사전 어의 미확정과 구문 관계 미확정은 별도로 기록한다.",
+        "PropBank의 A0/A1을 nsubj/obj에 직접 대응시키지 않는다. 의미상 행위자와 문법적 주어, 사전의 선택 논항과 핵심 목적어를 구별한다. 기존 의미역만 참조하며 새 PropBank 주석을 만들지 않는다.",
+    ]),
+    ("분석 단위와 보존 정보", [
+        "어절은 실제 표면 문장의 공백 단위이고 문법적 단어·형태소와 항상 일대일은 아니다. 보조용언의 허용된 붙여쓰기와 사전의 단일 합성용언 등재를 구별한다. 붙여 쓴다는 사실만으로 compound나 fixed를 부착하지 않는다.",
+        "현재 자료는 원래 HEAD를 7열, 원래 DEPREL을 8열, 확정한 수정 HEAD를 11열, 해당 HEAD에 대한 제안 관계표지를 12열에 보존한다. 여기서 미부착은 12열이 _라는 뜻이며 원래 8열 표지의 소실을 뜻하지 않는다.",
+        "현재 HEAD·FORM·형태소·XPOS·UPOS·DEPS·원본 구구조·기존 의미역과 문장 ID·split을 이 문서 작성 단계에서 변경하지 않는다. additional 문장을 임의의 학습/개발/평가 분할에 넣지 않는다.",
+        "통합 구구조와 의존자료의 공통 Penn 4,990문장·131,402행은 토큰열이 일치한다. 그러나 공백 없이 여러 행으로 남은 비문장부호 표현은 486곳이며 모두 보조 구성인 것은 아니다. 자료 간 행 일치와 최종 어절 단위의 적절성은 구별해야 한다.",
+        "보조 후보의 한 어절 내부 171건은 모두 현재 두 토큰으로 나뉜 표현이다. 현재 HEAD 보존 요청에 따라 병합하지 않았다. 최종적으로 한 표면 토큰으로 표현하면 그 내부 연결은 어절 간 DEPREL의 대상에서 빠진다. 토큰 병합은 형태소 보존·전체 UPOS·구구조 투영·HEAD 재인덱싱을 함께 수행해야 하는 별도 작업이다.",
+    ]),
+    ("기능핵과 어절 대표 핵", [
+        "기능핵 분석은 내용 술어와 그 위의 상·부정·양태·인용 기능을 구별하는 언어학적 근거이다. 그러나 형태소 수준에서 기능핵을 설정한다는 사실이 모든 조사·어미를 별도 토큰이나 어절 간 HEAD로 만든다는 뜻은 아니다. 형태소의 내부 구조와 표면 토큰의 대표 핵 선택을 구별한다.",
+        "현재 자료에서는 후행 보조용언을 해당 보조 구성의 핵으로 삼는다. 본용언의 주어·목적어·수식어를 보조용언으로 일괄 이동하지 않는다. 예를 들어 왔다_6 → 맡아_5 → 유럽인사가_4를 보존한다. 이 화살표와 문서의 모든 화살표는 핵 → 의존소이다.",
+        "접속과 보조 구성은 구별한다. 같은 용언의 표면형도 사전 어의·문형과 실제 범위가 다르면 독립 본용언·보조용언·어휘화된 합성용언이 될 수 있다. 단순히 마지막 용언이라는 이유로 모든 연쇄를 같은 관계로 처리하지 않는다.",
+        "새 핵이 문장부호가 되지 않도록 한다. 주어·목적어·부가어가 선택되는 범위는 사전과 원본에서 개별 확인하며 보조 의미역의 공유만으로 여러 절을 한 그룹으로 합치지 않는다.",
+    ]),
+    ("보조용언의 HEAD와 관계표지", [
+        "채택한 HEAD 방향은 마지막 보조용언 → 하위 서술이다. 반면 기존 aux는 내용 술어에 종속된 보조 성분을 나타내므로 이 간선의 내용 술어에 aux를 역방향으로 붙이지 않는다. 보조동사·보조형용사 또는 진행·완료의 의미만으로 DEPREL을 결정하지 않는다.",
+        "표준국어대사전의 있다 진행·결과 상태 용법은 보조동사이고 입력 세종사전은 해당 보조 문형을 Aaux로 기술한다. 보이다도 세종의 보조 문형과 표준국어대사전의 평가 의미 본동사 기술을 구별한다. 이 차이를 이유로 native 품사를 자동 변경하지 않는다.",
+        "보조용언 후보 2,968건을 재검토하여 한 어절 내부 171건, 어절 사이 2,797건을 구별했다. 하다의 본동사 결정·질문 내용 용법 9건은 사전과 현재 주어 연결을 근거로 ccomp를 부착했다. 나머지 2,774건은 표기 원칙, 14건은 선택절·구성 대응 문제로 남아 있다.",
+        "보조 구성 2,193건과 수 있다 433건·수 없다 132건·것 같다 16건, 합계 2,774건에는 ccomp를 기능핵이 취하는 서술 보충부까지 확장하는 방안을 제안했다. 이 안은 아직 미채택·미적용이며 현재 12열은 _이다. 원본 VP를 S로 바꾸거나 모든 보조 구성이 독립된 두 절이라고 주장하는 안이 아니다.",
+        "24개 세부 구성과 각 사전 근거·대안은 별도 보조용언 논의안에 보존했다. 만하다 12건의 세종 X=S0-을 A와 Penn VP+VX 사이에서 csubj 대안을, -으면 되다 3건과 -어도 되다 1건에서 조건·양보 부가절 대안을 별도 논의한다. 의미 유형마다 새로운 표지를 만들지 않는다.",
+        "현재 12열로 세면 하위 보조 사슬에 nsubj/csubj 연결이 있는 제안 대상은 2,200건이고 없는 것은 574건이다. 이전 2,223건은 원래 표지도 참조한 보수적 집계였다. 23건의 차이를 보존하며, 현재 주어 연결 부재를 외부 필수 통제의 증명으로 취급하지 않는다.",
+    ]),
+    ("인용·명명·평가와 분리 표지", [
+        "분리된 인용 표지는 외부 선택 술어와 내부 내용 핵을 잇는다. 현재 방향은 외부 술어 → 인용 표지 → 내부 내용 핵이다. 북한당국은 문장은 설명했다_14 → 고_12 → 있다_10이며 HEAD(12)=14, HEAD(10)=12이다. 내부 본용언의 논항은 보존한다.",
+        "유한절에만 한정하지 않는다. 원본이 지지하는 명사적 내용 인용, 명명·평가 보어, 이름·제목·인용 표현의 명사 수식에도 같은 표지 매개 원칙을 적용한다. 예로 밝혔다 → 이라고 → 계획, 규정하고 → 라고 → 음모, 이름을 → 라는 → 쿨리오가 있다. 이들을 모두 절로 재분류하거나 빈 계사를 추가하지 않는다.",
+        "구분 근거와 범위를 확인한 명사적 내용 36건, 명명·평가 보어 9건, 이름·제목·인용 표현 53건의 HEAD 판정을 보존한다. 일반 화제 조사 9건은 인용 표지가 아니므로 같은 규칙을 적용하지 않는다. 이 수는 판정 대상 집합의 수이며 전체 코퍼스에서의 해당 구성 총수나 HEAD 변경 토큰 수가 아니다.",
+        "표지에서 내부 내용 핵으로 향하는 1,374개 간선은 DEPREL이 아직 미정이다. 기존 mark는 하위 절 핵에 종속된 표지를 가리키므로 현재 간선의 내용어에 그대로 역방향 부착하지 않는다. 문장 내용·명사 내용·명명 보어·명사 수식을 구분하여 표지 내부 관계의 정의를 이후 결정한다.",
+        "이 1,374건은 앞서 보조용언에 제안한 ccomp 2,774건에 포함되지 않는다. 외부 술어와 인용 표지 사이의 간선, 표지와 내부 핵 사이의 간선, 인용 안의 주어·목적어를 혼동하지 않는다.",
+    ]),
+    ("대등접속과 접속어", [
+        "명사·동사·형용사 등 실제 대등접속에서는 마지막 접속항을 대표 핵으로 삼는다. 원본의 내부 연결 경로가 이미 마지막 접속항에 도달하면 보존하며 모든 접속항을 별표형 직접 연결로 평탄화하지 않는다. 접속항 내부의 논항과 수식 범위도 보존한다.",
+        "동등한 접속항 간선은 conj, 실제 접속어는 cc를 판정한다. 연결 어미 -고 하나로 보조 구성·선택절·부가절·대등접속을 구별하지 않는다. 보편 UD의 첫 접속항 핵 기본값과 현재의 마지막 접속항 핵 선택 차이를 명시한다.",
+        "현재 HEAD 기록에는 마지막 접속항 핵을 확인한 접속 범위가 4,474개 있다. 이 수는 실제 HEAD 변경 토큰 수와 다르다. 변경 수는 원래 7열과 수정 11열의 최종 차이로만 센다.",
+    ]),
+    ("문장부호와 인용 범위", [
+        "문장 종결부호는 해당 절의 최종 유한 핵에 연결한다. 본용언 뒤에 보조용언이 오는 경우 그 보조용언을 확인한다. 맡아_5 왔다_6 ._7에서는 HEAD(7)=6이며 왔다_6 → ._7이다. 본용언의 논항까지 함께 이동하는 규칙은 아니다.",
+        "절 인용의 짝 따옴표는 같은 내부 마지막 술어에 연결한다. 구구조에서 짝 부호가 같은 부모 아래에 있는지와 의존구조에서 같은 내부 핵에 붙는지를 각각 확인한다. 부분 인용도 실제 범위를 따지며 단순히 가장 가까운 용언에 붙이지 않는다.",
+        "열거 내부 쉼표는 인접성보다 원본의 성분 범위로 판단한다. 재무, 공보장관은의 확인된 예문에서 쉼표는 앞의 재무에 연결한다. 절 경계 쉼표·괄호·명칭 내부 기호와 같은 규칙으로 일괄 처리하지 않는다. 연도 생략의 작은따옴표는 인용 쌍이 아니다.",
+        "문장부호도 실제 연결이 확인되면 punct를 사용한다. 원본/통합 구구조와 최종 보조 사슬을 대조한 근거를 남기며 문장부호 HEAD 전수 점검과 내용어의 관계 판정을 구별한다.",
+    ]),
+    ("논항과 부가어 및 격 실현", [
+        "명사구 주어·목적어는 nsubj/obj, 실제 절 주어는 csubj로 구별한다. 말단 UPOS가 NOUN이라는 이유만으로 명사화절 전체를 명사구 논항으로 바꾸지 않는다. 순수 명사화절과 실제 명사 핵의 수식절을 구별한다.",
+        "은/는은 화제 실현의 증거이지만 그 자체로 주어·목적어·부가어를 결정하지 않는다. 사전의 지배 술어·가능 문형과 원본 범위에서 해당 문법 기능을 확인한다. 의미상 행위자라는 사실도 nsubj를 자동 보장하지 않는다.",
+        "사전에 논항으로 기록되었다는 사실만으로 iobj가 되지 않는다. 현재 한국어 판정은 수여·소통의 수신자, 별도 대상·내용 논항, 원본의 격과 범위, 기존 의미역을 함께 확인한다. 출처·목표·경험자·경쟁 상대·피사동자 등은 선택된 사격 논항 obl:arg와 구별할 수 있다. 별도 목적어 실현 여부에 관한 이 기준은 현재 자료의 채택 조건이지 모든 언어의 보편 iobj 정의가 아니다.",
+        "obl은 사격 논항과 부가어를 포함할 수 있다. 직접 선택 근거가 있는 경우 obl:arg로 구별하고 실제 파생 피동의 사격 행위자는 obl:agent를 검토한다. 복합 술어의 수혜 해석이지만 현재 본용언이 직접 선택하지 않는 경우에는 기본 obl을 유지할 수 있다.",
+        "검토 대상 iobj/obl 216건은 iobj 132, obl:arg 73, obl:agent 4, obl 3, orphan 3, conj 1로 모두 판정했다. 이 집합의 미정은 0이며 모든 현재 HEAD와 기존 의미역을 유지했다. 이 수를 전체 iobj·obl의 총수로 사용하지 않는다.",
+        "마지막 세 사례는 시청하게 → 직원들에게의 사격 피사동자 obl:arg, 기소된 → 피고인에게의 비전형적 사격 기소 대상 obl:arg, 총리에게 → 김정일에게의 병렬 대응 수신자 conj로 판정했다. 두 번째의 기존 PropBank A0와 문맥상 기소 대상의 충돌, 세 번째의 생략절 간 대응과 orphan의 구별도 근거에 남겼다. 현재 HEAD와 기존 의미역은 보존한다.",
+    ]),
+    ("선택절·통제·수식절과 부가절", [
+        "ccomp/xcomp는 종결형 여부만으로 나누지 않는다. xcomp에는 내포 술어의 자체 주어 부재와 상위 논항의 필수 통제가 필요하다. 담화상 생략·임의 주어·단순한 동일 지시를 필수 통제와 동일시하지 않는다. 선택절 여부와 실제 기본 그래프의 논항 위치를 함께 확인한다.",
+        "원본의 S-COMP나 사전의 절 논항은 선택의 근거이나 그것만으로 필수 통제가 증명되지는 않는다. 명사 서술 보충어도 NP-COMP라는 표지만으로 xcomp를 부착하지 않는다. 이차 서술의 대상과 상위 논항의 문법적 대응을 확인한다.",
+        "실제 명사 핵을 수식하는 절에는 acl을 검토한다. 선행 명사의 절 내부 논항 대응이 원본·기존 의미역으로 확인되면 acl:relcl을 검토한다. 어휘적 형용사 수식은 amod와 구별하고 비선택 부가절은 advcl, 비절 부사 수식은 advmod로 구별한다.",
+        "-기 위해처럼 구성 전체의 목적 기능과 내부 위해의 동사 품사를 구별한다. 표면 어미·조사·UPOS 한 가지로 구성 전체의 문법 기능을 결정하지 않는다. 내부 명사화절이 가지는 목적어와 논항 범위를 보존한다.",
+    ]),
+    ("명사구 내부·이름·경동사·고정 표현", [
+        "실제 명사 수식구는 nmod, 형태통사적 합성 관계는 compound, 구조적 핵을 정하기 어려운 이름 연쇄는 flat, 동일 대상을 재명명·번역하는 동격은 appos를 구별한다. 무표지·고유명사·기존 compound 표지 하나만으로 결정하지 않는다. 수량·단위는 nummod와 명사 수식, 한정사는 det를 확인한다.",
+        "현재 이름·호칭 1,658건에는 기존 flat 판정을 기록했으나 동결한 현재 HEAD가 공개 지침의 첫 요소 대표 핵과 다를 수 있다. 이를 표지 부착 완료와 기본 핵 관례의 일치로 혼동하지 않고, 새로운 지침에서 명시할 대표 핵 선택 차이로 보존한다. 남은 명사 구조 1,094건과 같은 집합이 아니다.",
+        "경동사 구성은 독립 목적어·주어·사격 논항과 비지시적 술어명사 compound:lvc를 실제 문형과 범위로 구별한다. 과거 LV 층이나 -LV 지표만으로 관계를 자동 결정하지 않는다. 단순 의미 긴밀성만으로 compound:lvc를 확대하지 않는다.",
+        "수·것·뿐의 실제 명사 핵과 기능적 구성 성분을 구별한다. 확인한 수 있다/없다 내부의 fixed 판정과 관계가 남은 것 같다 등의 34건을 구별한다. 현재 고정한 HEAD가 보편 fixed의 첫 요소 핵 관례와 다른 구성도 명시하며 기존 fixed만으로 확정하지 않는다.",
+    ]),
+    ("분리된 기능어와 형태 조각", [
+        "실제 분리 조사가 해당 명사류에 종속되면 case, 실제 하위절 표지가 내용 술어에 종속되면 mark, 순수 계사가 명사 술어에 종속되면 cop를 검토한다. 현재 인용 기능핵의 내용어 간선에 이 표지를 역방향 부착하지 않는다.",
+        "철자 분리 goeswith와 통사적 기능어 분절은 구별한다. 경계 뒤에 나타났다는 이유로 모두 goeswith로 처리하지 않으며 파생 접사·계사·인용 표지의 일부가 섞인 25건은 실제 형태와 범위 판정을 남긴다.",
+    ]),
+    ("생략·단편과 원본 보존", [
+        "비어 있는 술어를 새로 추가하지 않는다. 삭제된 술어의 잔여 성분끼리 이루는 간선은 원본 근거에 따라 orphan을, 별도 서술·삽입은 parataxis 등을 검토한다. 실제 동격·병렬·일반 논항 관계를 잔여 성분과 구별한다.",
+        "Penn 원본 보존을 확정한 310002.fid.utf8-s00035, 320002.fid.utf8-s00042, 320005.fid.utf8-s00040의 범주·문법 기능·계층을 유지한다. 유형 일치를 위해 빈 노드나 추정 술어를 추가하지 않는다. 구조 보존 판정과 개별 DEPREL의 확정 여부는 별개이다.",
+    ]),
+    ("근거 기록과 이후 적용", [
+        "새 항목에는 기존 지침에서 구분하지 못한 내용, 새 정의 또는 제안, 적용 단위와 HEAD 방향, 포함·제외 조건, 사전 항목·어의·문형, 원본 및 기존 PropBank의 근거, 실제 예문과 문장 ID·split·논항 범위, 상태와 자료 적용 여부를 기록한다.",
+        "자료를 수정하면 트리뱅크에 사전·문형 근거를 남기고 같은 용례를 사전 사본의 예문 항목에도 출처·split·문장 ID·논항 범위와 함께 연결한다. 원래 사전 항목·예문은 보존하며 유일 어의 확정과 예측 상태를 구별한다. 미적용 논의안은 별도 제안 용례 목록에 연결한다.",
+        "미정 항목은 _와 이유·후보를 유지하고 dep로 감추지 않는다. 새로운 제안을 기록하는 작업과 실제 재판정·자료 적용 작업을 구별한다. 이후 명시적으로 채택한 기준만 실제 자료에 적용하고 미부착 건수를 다시 센다.",
+        "검증은 원래 열·HEAD·토큰·문장 ID·split 보존, 단일 루트·순환 부재, 구문 범위, 근거 목록과 실제 자료의 일치로 나누어 실시한다. 그래프 검증이나 근거 일치 제안 비율을 독립 수작업 정답률로 제시하지 않는다.",
+    ]),
+]
+LINKS = [
+    ("기존 다시 쓰는 한국어 UD 주석 지침", "https://jungyeul.github.io/k-ud-deprel/"),
+    ("현재 HEAD와 기존 지침의 차이", "GUIDELINE_COMPARISON.md"),
+    ("관계표지 판정과 수신자 216건의 근거", "DEPREL_ASSESSMENT.md"),
+    ("그 밖의 재판정 기록과 실제 용례", "DEPREL_REASSESSMENT.md"),
+    ("보조용언·띄어쓰기·분석 단위 기준", "AUXILIARY_GUIDELINES.md"),
+    ("보조용언 2,968건의 재판정", "AUXILIARY_REJUDGMENT.md"),
+    ("보조용언 2,774건의 미적용 논의안", "AUXILIARY_POLICY_PROPOSALS.md"),
+    ("자료 형식과 재현", "INPUTS.md"),
+    ("UD aux 정의", "https://universaldependencies.org/u/dep/aux_.html"),
+    ("UD mark 정의", "https://universaldependencies.org/u/dep/mark.html"),
+    ("UD xcomp 정의", "https://universaldependencies.org/u/dep/xcomp.html"),
+    ("UD ccomp 정의", "https://universaldependencies.org/u/dep/ccomp.html"),
+    ("UD iobj 정의", "https://universaldependencies.org/u/dep/iobj.html"),
+]
+
+
+def digest(path):
+    h = hashlib.sha256()
+    with path.open("rb") as f:
+        for b in iter(lambda: f.read(1024 * 1024), b""):
+            h.update(b)
+    return h.hexdigest()
+
+
+def collect(result, proposals, out, site):
+    files = sorted((result / "data").glob("*.conllu"))
+    before = {p.name: digest(p) for p in files}
+    selected = {}; labels = collections.Counter(); sentences = 0
+    for p in files:
+        for h, rows in blocks(p):
+            sentences += 1
+            for row in rows:
+                assert len(row) == 12
+                labels[row[11]] += 1
+                if row[11] == "_":
+                    key = h["source_sent_id"], int(row[0]); assert key not in selected
+                    selected[key] = (int(row[10]), row[1])
+    review = list(map(json.loads, (result / "review.jsonl").open()))
+    keys = {(x["source_sent_id"], x["token_id"]) for x in review}
+    assert len(review) == len(keys) == len(selected) == 7921 and keys == set(selected)
+    previous = json.loads((result / "summary.json").read_text())
+    assert labels["_"] == previous["counts"]["context_review"] + previous["counts"]["policy_review"]
+    proposal_map = {(p["source_sent_id"], p["token_id"]): p for p in map(json.loads, proposals.open())}
+    assert len(proposal_map) == 2774 and set(proposal_map) <= keys
+    for key, p in proposal_map.items():
+        assert p["discussion_deprel"] == "ccomp" and p["proposal_status"] == "discussion_only_not_applied"
+        assert selected[key] == (p["head"], p["form"])
+    by_rule = collections.Counter(x["rule"] for x in review)
+    known_rules = {r for _, rs, _ in GROUPS for r in rs}
+    assert set(by_rule) == known_rules
+    names = {r["id"]: r["group"] for r in previous["rules"]}
+    summary = {
+        "title": "새로운 UD 가이드라인", "document_status": "living_draft_adopted_heads_and_separate_proposals",
+        "counts": {"files": len(files), "sentences": sentences, "tokens": sum(labels.values()), "labels_recorded": sum(labels.values()) - labels["_"], "unassigned": labels["_"], "policy_review": previous["counts"]["policy_review"], "context_review": previous["counts"]["context_review"], "unassigned_with_discussion_proposal": len(proposal_map), "other_unassigned": len(selected) - len(proposal_map), "affected_sentences": len({s for s, _ in keys})},
+        "groups": [{"name": name, "count": sum(by_rule[r] for r in rs), "rules": rs, "reason": why} for name, rs, why in GROUPS],
+        "rules": [], "unassigned_by_split": dict(collections.Counter(x["split"] for x in review)),
+        "existing_DEPREL_8_preserved": True, "current_HEAD_11_preserved": True, "proposal_DEPREL_12_changed": False,
+        "existing_public_k_ud_guideline_modified": False, "new_decisions_applied": False,
+    }
+    out.mkdir(parents=True, exist_ok=True)
+    fields = ["source_sent_id", "sent_id", "split", "token_id", "form", "head", "head_form", "current_deprel", "status", "rule", "group", "candidates", "discussion_proposal", "proposal_applied", "reason", "text"]
+    with (out / "unassigned.csv").open("w", encoding="utf-8-sig", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=fields); w.writeheader()
+        for x in review:
+            key = x["source_sent_id"], x["token_id"]
+            assert selected[key] == (x["head"], x["form"]) and x["proposed_deprel"] == "_"
+            q = {k: x[k] for k in fields if k in x}
+            q.update(current_deprel="_", candidates=";".join(x["candidates"]), discussion_proposal=proposal_map[key]["discussion_deprel"] if key in proposal_map else "", proposal_applied=False)
+            w.writerow(q)
+    for rule, n in by_rule.items():
+        x = next(x for x in review if x["rule"] == rule)
+        example = {k: x[k] for k in ["source_sent_id", "sent_id", "split", "token_id", "form", "head", "head_form", "reason", "candidates", "text"]}
+        example["dictionary"] = x["dictionary"]
+        example["existing_propbank"] = [{k: p[k] for k in ["roleset", "role", "span"] if k in p} for p in x["propbank"]]
+        example["source_scope"] = x.get("auxiliary_rejudgment", {}).get("constituency", x["constituency"])
+        summary["rules"].append({"rule": rule, "name": names[rule], "count": n, "example": example})
+    assert sum(g["count"] for g in summary["groups"]) == 7921
+    assert {p.name: digest(p) for p in files} == before
+    validation = {"passed": True, "all_unassigned_edges_read_from_actual_column_12": len(keys), "exact_review_coverage": True, "discussion_proposal_coverage": len(proposal_map), "existing_corpus_files_byte_identical": len(files), "no_new_HEAD_or_DEPREL_changes": True, "new_original_guideline_definitions_applied": False}
+    summary["validation"] = validation
+    for path, obj in [(out / "summary.json", summary), (out / "validation.json", validation), (site / "reports/new-ud-guidelines.json", summary)]:
+        path.write_text(json.dumps(obj, ensure_ascii=False, indent=2) + "\n")
+    render(summary, site)
+    print(json.dumps({"counts": summary["counts"], "validation": validation}, ensure_ascii=False, indent=2))
+
+
+def render(summary, site):
+    title = summary["title"]; c = summary["counts"]
+    intro = "작성 중인 통합 기록 문서입니다. 앞으로 새로 정의하거나 기존 「다시 쓰는 한국어 UD 주석 지침」에서 구분하지 못해 새로 제시하는 내용은 모두 여기에 포함합니다. 채택한 기준·자료에 기록한 판정·미적용 제안·미정 항목을 구별합니다."
+    lines = ["# " + title, "", intro, ""]
+    body = '<div class="hero"><p class="eyebrow">KOREAN DEPENDENCIES · LIVING GUIDELINE DRAFT</p><h1>' + title + '</h1><p>' + intro + '</p></div>'
+    def section(heading, paragraphs):
+        nonlocal body
+        lines.extend(["## " + heading, ""]); body += '<section><h2>' + ui.esc(heading) + '</h2>'
+        for p in paragraphs:
+            lines.extend([p, ""]); body += '<p>' + ui.esc(p) + '</p>'
+        body += '</section>'
+    def table(headers, rows):
+        nonlocal body
+        lines.extend(["| " + " | ".join(headers) + " |", "| " + " | ".join("---" for _ in headers) + " |"])
+        body += '<div class="table-scroll"><table><thead><tr>' + ''.join('<th>' + ui.esc(h) + '</th>' for h in headers) + '</tr></thead><tbody>'
+        for row in rows:
+            lines.append("| " + " | ".join(str(v).replace("|", "/") for v in row) + " |")
+            body += '<tr>' + ''.join('<td>' + ui.esc(str(v)) + '</td>' for v in row) + '</tr>'
+        body += '</tbody></table></div>'; lines.append("")
+    table(["상태", "의미", "자료 적용"], [
+        ["채택한 HEAD 기준", "사용자가 확정한 핵 방향·범위", "현재 11열에 기록"],
+        ["근거 일치 DEPREL 판정", "현재 증거로 부착 가능한 관계표지", "12열에 기록; 독립 정답률과 구별"],
+        ["정의 확장 논의안", "새로 제시한 기준; 채택 미확정", "별도 제안 목록; 현재 12열에는 미적용"],
+        ["미정", "표기 원칙 또는 문맥·구조의 추가 판정 필요", "12열 _와 사유 보존"],
+    ])
+    for heading, paragraphs in STATIC:
+        section(heading, paragraphs)
+    section("현재 DEPREL이 부여되지 않은 항목", [
+        f'실제 {c["files"]}파일·{c["sentences"]:,}문장·{c["tokens"]:,}토큰의 12열을 다시 읽었습니다. 관계표지가 기록된 것은 {c["labels_recorded"]:,}건, _인 것은 {c["unassigned"]:,}건입니다. 미부착 항목은 {c["affected_sentences"]:,}문장에 분포합니다. 한 건은 현재 HEAD에 대응하는 의존소 한 행입니다.',
+        f'미부착 {c["unassigned"]:,}건 가운데 {c["policy_review"]:,}건은 표기 원칙, {c["context_review"]:,}건은 문맥·구조·단위 판정입니다. 보조용언 ccomp 제안 {c["unassigned_with_discussion_proposal"]:,}건도 아직 미적용이므로 이 합계에 포함됩니다. 그 제안 대상 밖의 미부착은 {c["other_unassigned"]:,}건입니다.',
+    ])
+    table(["유형", "미부착 건수", "현재 상태"], [[g["name"], f'{g["count"]:,}', g["reason"]] for g in summary["groups"]] + [["합계", f'{c["unassigned"]:,}', "모두 현재 12열 _"]])
+    section("미부착 유형의 세부 집계와 실제 예문", ["다음은 기존 판정 기록에서 가져온 대표 예문입니다. 이번 문서 작성에서 새 관계표지를 확정한 예문이 아닙니다. 사전 후보가 여러 개면 유일 어의가 확정된 것으로 표시하지 않습니다. 기존 의미역이 없는 경우 이를 새로 보충하지 않습니다."])
+    table(["세부 판정 유형", "건수"], [[r["name"], f'{r["count"]:,}'] for r in summary["rules"]])
+    for r in summary["rules"]:
+        e = r["example"]
+        heading = r["name"] + f' · {r["count"]:,}건'
+        arrow = f'{e["head_form"]}_{e["head"]} → {e["form"]}_{e["token_id"]}'
+        lines.extend(["### " + heading, "", e["text"], "", "**" + arrow + "** · 현재 `_`", "", "`" + e["source_sent_id"] + "` · " + e["split"], "", e["reason"], ""])
+        body += '<article class="example"><h3>' + ui.esc(heading) + '</h3><p class="sentence">' + ui.esc(e["text"]) + '</p><p><strong>' + ui.esc(arrow) + '</strong> · 현재 <code>_</code></p><p class="meta">' + e["source_sent_id"] + ' · ' + e["split"] + '</p><p>' + ui.esc(e["reason"]) + '</p>'
+        if e["candidates"]:
+            p = "기존 후보: " + ", ".join(e["candidates"])
+            lines.extend([p, ""]); body += '<p>' + ui.esc(p) + '</p>'
+        for d in e["dictionary"]:
+            p = "세종 조회 " + d["lemma"] + " · " + d["status"]
+            lines.append("- " + p); body += '<p>' + ui.esc(p) + '</p>'
+            for f in d.get("example_frames", [])[:2]:
+                p = f["frame_id"] + " · " + f["pattern"]
+                lines.append("- 후보 " + p); body += '<p>후보 <code>' + ui.esc(p) + '</code></p>'
+        for p in e["existing_propbank"]:
+            text = "기존 PropBank " + p.get("roleset", "") + " " + p.get("role", "") + " · " + str(p.get("span", []))
+            lines.append("- " + text); body += '<p>' + ui.esc(text) + '</p>'
+        body += '</article>'; lines.append("")
+    section("미부착 목록과 보존 검증", [
+        "별도 출력의 unassigned.csv에는 전체 7,921건의 원본·공개 문장 ID, split, 토큰·HEAD, 현재 표지, 미정 유형·사유, 후보, 기존 논의안과 실제 문장을 기록했습니다. 보조용언 2,774건의 제안과 실제 미부착을 구별할 수 있습니다. 기존 전체 review.jsonl과 건별 근거는 그대로 보존합니다.",
+        "이 집계는 실제 자료 12열의 모든 _와 기존 검토 기록의 일대일 일치를 확인했습니다. 기존 112개 자료 파일은 바이트 단위로 동일합니다. 문서 작성 때문에 토큰·HEAD·원래 DEPREL·현재 DEPREL을 바꾸지 않았습니다.",
+    ])
+    section("관련 문서와 참조 정의", [])
+    body += '<ul>'
+    for name, url in LINKS:
+        lines.append("- [" + name + "](" + url + ")")
+        body += '<li><a href="' + url + '">' + ui.esc(name) + '</a></li>'
+    body += '</ul><p><a href="NEW_UD_GUIDELINES.md">GitHub 문서</a> · <a href="reports/new-ud-guidelines.json">현재 집계와 대표 예문</a></p>'
+    (site / "NEW_UD_GUIDELINES.md").write_text(ui.markdown_document_links("\n".join(lines) + "\n"))
+    ui.page(site, "new-ud-guidelines.html", title, body)
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__)
+    for name in ["result", "proposals", "out"]:
+        p.add_argument("--" + name, type=Path)
+    p.add_argument("--site", type=Path, default=ROOT)
+    a = p.parse_args()
+    if a.result:
+        assert a.proposals and a.out
+        collect(a.result, a.proposals, a.out, a.site)
+    else:
+        render(json.loads((a.site / "reports/new-ud-guidelines.json").read_text()), a.site)
+
+
+if __name__ == "__main__":
+    main()

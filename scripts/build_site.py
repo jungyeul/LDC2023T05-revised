@@ -266,7 +266,7 @@ def render_case(case, out):
 
 def page(out, name, title, content):
     (out/name).write_text(html_document_links('''<!doctype html>
-<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'''+esc(title)+'''</title><link rel="stylesheet" href="style.css"></head><body><header><nav class="shell"><a class="brand" href="index.html">Penn Korean HEAD 변경</a><div><a href="index.html">개요</a><a href="changes.html">유형별 설명과 예문</a><a href="guideline-comparison.html">UD 지침과의 비교</a><a href="deprel-assessment.html">관계표지 검토</a><a href="deprel-reassessment.html">재판정과 남은 항목</a><a href="auxiliary-rejudgment.html">보조용언 재판정</a><a href="auxiliary-policy-proposals.html">보조용언 표기 제안</a><a href="HEAD_CHANGES.md">GitHub 문서</a><a href="INPUTS.md">자료와 재현</a></div></nav></header><main class="shell">'''+content+'''</main><footer class="shell">화살표는 핵 → 의존소입니다. 정수는 원래 토큰 번호이며 ROOT₀는 문장 루트입니다.</footer></body></html>'''))
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'''+esc(title)+'''</title><link rel="stylesheet" href="style.css"></head><body><header><nav class="shell"><a class="brand" href="index.html">Penn Korean HEAD 변경</a><div><a href="index.html">개요</a><a href="changes.html">유형별 설명과 예문</a><a href="guideline-comparison.html">UD 지침과의 비교</a><a href="deprel-assessment.html">관계표지 검토</a><a href="deprel-reassessment.html">재판정과 남은 항목</a><a href="auxiliary-rejudgment.html">보조용언 재판정</a><a href="auxiliary-policy-proposals.html">보조용언 표기 제안</a><a href="new-ud-guidelines.html">새로운 UD 가이드라인</a><a href="HEAD_CHANGES.md">GitHub 문서</a><a href="INPUTS.md">자료와 재현</a></div></nav></header><main class="shell">'''+content+'''</main><footer class="shell">화살표는 핵 → 의존소입니다. 정수는 원래 토큰 번호이며 ROOT₀는 문장 루트입니다.</footer></body></html>'''))
 
 
 def main(result, out):
@@ -328,7 +328,8 @@ def main(result, out):
     counting='<p>원래 HEAD는 7열, 수정 HEAD는 11열입니다. 한 토큰은 최종 변경 근거에 따라 한 유형에만 들어갑니다. 문장 수는 유형 간에 겹칠 수 있습니다. 규칙 적용 횟수나 검사한 구성 수를 변경 토큰 수와 합산하지 않습니다.</p>'
     intro='<p>원본 Penn 구구조·통합 구구조·세종사전 문형과 기존 PropBank를 대조해 HEAD를 정했습니다. 원래 HEAD와 POS·DEPREL·DEPS는 보존하며, 새 HEAD에 맞춘 DEPREL 변경은 별도 작업입니다.</p>'
     proposal_section = '<section><h2>보조용언 관계표지 논의안</h2><p>표기 원칙으로 남은 2,774건에 대해 현재 HEAD를 유지한 구성별 제안을 정리했습니다. ccomp를 기능핵의 서술 보충부까지 확장하는 방안이며 아직 자료에는 적용하지 않았습니다.</p><p><a href="auxiliary-policy-proposals.html">유형별 제안과 논의 항목</a> · <a href="AUXILIARY_POLICY_PROPOSALS.md">GitHub 문서</a></p></section>' if (out/'reports/auxiliary-policy-proposals.json').exists() else ''
-    page(out,'index.html','Penn Korean HEAD 변경',lead+intro+counting+overview_table+proposal_section+'<section><h2>공개 UD 지침과 현재 HEAD 기준</h2><p>보조용언·대등접속·인용 표지의 핵 방향, 열거 쉼표의 범위에서 나타나는 차이를 실제 Penn 예문과 논거로 설명합니다. 지침의 기본 정의와의 차이, 수록 예문과의 차이, 일치하는 기준을 구별합니다.</p><p><a href="guideline-comparison.html">공개 UD 지침과의 비교 웹 문서</a> · <a href="GUIDELINE_COMPARISON.md">비교 GitHub 문서</a></p></section><section><h2>펜 한국어 관계표지 부착</h2><p>확정 HEAD를 유지하면서 세종사전·수정 PropBank·원본 및 통합 구구조로 관계표지를 검토했습니다. 부착 가능한 제안과 문맥 검토, 표기 원칙이 필요한 간선을 구별합니다.</p><p><a href="deprel-assessment.html">관계표지 분류와 실제 예문</a> · <a href="DEPREL_ASSESSMENT.md">GitHub 문서</a> · <a href="deprel-reassessment.html">초기 재판정 결과</a> · <a href="auxiliary-rejudgment.html">보조용언 최신 재판정</a></p></section><p class="button-row"><a class="button" href="changes.html">유형별 설명과 실제 예문</a><a href="HEAD_CHANGES.md">GitHub Markdown 문서</a></p><section><h2>자료의 범위</h2><p>112개 원래 파일을 유지합니다. 통합 Penn에 대응하는 4,990문장과 추가 보존 20문장을 구분하며, 분할은 문장 헤더에 기록합니다.</p><h2>검증</h2><p>모든 변경 토큰을 실제 7열·11열과 대조하고, 원본 주석 보존·단일 루트·순환 부재·문장부호 범위를 확인했습니다.</p><p><a href="reports/head-change-summary.json">유형별 집계 JSON</a> · <a href="reports/validation.json">전체 검증 JSON</a> · <a href="INPUTS.md">입력·출력 형식과 재현</a></p></section>')
+    new_guide_section = '<section><h2>새로운 UD 가이드라인</h2><p>앞으로 새로 정의하거나 기존 한국어 UD 지침에서 구분하지 못해 제시하는 내용을 모으는 문서입니다. 채택한 HEAD 기준, 현재 DEPREL 판정, 미적용 제안과 미정 항목을 구별합니다.</p><p><a href="new-ud-guidelines.html">가이드라인과 현재 미부착 항목</a> · <a href="NEW_UD_GUIDELINES.md">GitHub 문서</a></p></section>' if (out/'reports/new-ud-guidelines.json').exists() else ''
+    page(out,'index.html','Penn Korean HEAD 변경',lead+intro+counting+overview_table+proposal_section+new_guide_section+'<section><h2>공개 UD 지침과 현재 HEAD 기준</h2><p>보조용언·대등접속·인용 표지의 핵 방향, 열거 쉼표의 범위에서 나타나는 차이를 실제 Penn 예문과 논거로 설명합니다. 지침의 기본 정의와의 차이, 수록 예문과의 차이, 일치하는 기준을 구별합니다.</p><p><a href="guideline-comparison.html">공개 UD 지침과의 비교 웹 문서</a> · <a href="GUIDELINE_COMPARISON.md">비교 GitHub 문서</a></p></section><section><h2>펜 한국어 관계표지 부착</h2><p>확정 HEAD를 유지하면서 세종사전·수정 PropBank·원본 및 통합 구구조로 관계표지를 검토했습니다. 부착 가능한 제안과 문맥 검토, 표기 원칙이 필요한 간선을 구별합니다.</p><p><a href="deprel-assessment.html">관계표지 분류와 실제 예문</a> · <a href="DEPREL_ASSESSMENT.md">GitHub 문서</a> · <a href="deprel-reassessment.html">초기 재판정 결과</a> · <a href="auxiliary-rejudgment.html">보조용언 최신 재판정</a></p></section><p class="button-row"><a class="button" href="changes.html">유형별 설명과 실제 예문</a><a href="HEAD_CHANGES.md">GitHub Markdown 문서</a></p><section><h2>자료의 범위</h2><p>112개 원래 파일을 유지합니다. 통합 Penn에 대응하는 4,990문장과 추가 보존 20문장을 구분하며, 분할은 문장 헤더에 기록합니다.</p><h2>검증</h2><p>모든 변경 토큰을 실제 7열·11열과 대조하고, 원본 주석 보존·단일 루트·순환 부재·문장부호 범위를 확인했습니다.</p><p><a href="reports/head-change-summary.json">유형별 집계 JSON</a> · <a href="reports/validation.json">전체 검증 JSON</a> · <a href="INPUTS.md">입력·출력 형식과 재현</a></p></section>')
     html_doc='<div class="hero"><h1>HEAD 변경 유형과 실제 예문</h1><p>표와 그림은 최종 자료에서 실제 HEAD가 바뀐 토큰을 보여줍니다.</p></div>'+counting+overview_table
     html_doc+='<p class="reading">화살표는 <strong>핵 → 의존소</strong>입니다. 그림은 변경 간선과 필요한 토큰을 발췌합니다. ⋯은 생략한 토큰 구간이며 정수 번호는 원본 그대로입니다. 사전 문형은 가능한 후보로 제시하며 특정 어의의 확정과 구별합니다.</p>'
     md_doc=['# Penn Korean HEAD 변경 유형과 실제 예문','',f'원래 HEAD와 최종 수정 HEAD가 다른 **{len(actual):,}개 토큰**을 **{len(groups)}개 유형·{len(TYPES)}개 세부 유형**으로 구분합니다.','', '7열과 11열이 다른 토큰만 세고, 각 토큰은 최종 근거에 따라 한 번만 분류합니다. 문장 수는 유형 간에 겹칠 수 있습니다.','',*rows_md,'','화살표는 **핵 → 의존소**입니다. 그림은 변경 간선과 필요한 토큰을 발췌하며, 정수는 원본 토큰 번호입니다. 사전 문형 후보와 특정 어의의 확정은 구별합니다.','']
@@ -363,6 +364,9 @@ def main(result, out):
     if (out/'reports/auxiliary-policy-proposals.json').exists():
         where=readme.index('## 재현')
         readme[where:where]=['표기 원칙으로 남은 2,774건의 [유형별 관계표지 제안과 논의 항목](AUXILIARY_POLICY_PROPOSALS.md)을 정리했습니다. 현재 HEAD를 유지한 ccomp 확장안이며 미적용 상태입니다. [웹 문서](auxiliary-policy-proposals.html)에서도 볼 수 있습니다.','']
+    if (out/'reports/new-ud-guidelines.json').exists():
+        where=readme.index('## 재현')
+        readme[where:where]=['## 새로운 UD 가이드라인','', '앞으로 새로 정의하거나 기존 「다시 쓰는 한국어 UD 주석 지침」에서 구분하지 못해 새로 제시하는 내용은 [새로운 UD 가이드라인](NEW_UD_GUIDELINES.md)에 누적합니다. [웹 문서](new-ud-guidelines.html)는 채택 기준과 미적용 제안, 현재 12열 미부착 7,921건을 구별해 보여 줍니다.','']
     (out/'README.md').write_text(markdown_document_links('\n'.join(readme)))
     if (out/'INPUTS.md').exists():
         inputs=out/'INPUTS.md'
@@ -381,6 +385,9 @@ def main(result, out):
     if (out/'reports/auxiliary-policy-proposals.json').exists():
         from propose_auxiliary_policy import render as build_auxiliary_proposals
         build_auxiliary_proposals(json.loads((out/'reports/auxiliary-policy-proposals.json').read_text()),out)
+    if (out/'reports/new-ud-guidelines.json').exists():
+        from build_new_ud_guidelines import render as build_new_guidelines
+        build_new_guidelines(json.loads((out/'reports/new-ud-guidelines.json').read_text()),out)
     print(json.dumps({'changed_tokens':len(actual),'changed_sentences':changed_sentence_count,'groups':len(groups),'subtypes':len(TYPES),'example_sentences':len({c['source_sent_id'] for c in cases}),'examples':len(cases),'diagrams':len(cases)*2,'all_final_differences_accounted_for':True,'guideline_comparison':comparison},ensure_ascii=False,indent=2))
 
 

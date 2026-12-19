@@ -196,3 +196,19 @@ python3 scripts/propose_auxiliary_policy.py \
 권고하는 ccomp 해석은 기능핵이 취하는 서술 보충부까지 포함하는 논의안이며 표준 UD의 단순 적용이 아닙니다. 실제 자료의 미정 표지는 `_`로 유지합니다. 전체 건별 자료는 Git에 포함하지 않으며, 공개 집계와 구성별 대표 예문만 보존합니다.
 
 공개 보고서만으로 [논의안 웹 문서](https://jungyeul.github.io/LDC2023T05-revised/auxiliary-policy-proposals.html)와 [GitHub 문서](https://github.com/jungyeul/LDC2023T05-revised/blob/main/AUXILIARY_POLICY_PROPOSALS.md)를 다시 만들 때는 `python3 scripts/propose_auxiliary_policy.py`를 실행합니다.
+
+
+## 새로운 UD 가이드라인과 현재 미부착 집계
+
+새로 정의하거나 기존 「다시 쓰는 한국어 UD 주석 지침」에서 구분하지 못해 제시하는 내용은 [새로운 UD 가이드라인](https://github.com/jungyeul/LDC2023T05-revised/blob/main/NEW_UD_GUIDELINES.md)에 누적합니다. 문서 원문은 `scripts/build_new_ud_guidelines.py`의 항목별 내용과 함께 갱신하여 사이트 재생성 때 제안이 소실되지 않도록 합니다. 기존 공개 k-ud-deprel 사이트는 수정하지 않습니다.
+
+```sh
+python3 scripts/build_new_ud_guidelines.py \
+  --result output/penn-dependency-deprel \
+  --proposals output/penn-auxiliary-policy-proposals/proposals.jsonl \
+  --out output/penn-new-ud-guidelines
+```
+
+모든 현재 자료의 12열 `_`를 읽고 기존 검토 기록과 일대일 대조합니다. `unassigned.csv`에는 미부착 7,921건과 그중 논의안이 있는 2,774건을 구분해 기록합니다. `summary.json`과 `validation.json`은 집계와 자료 보존 검사입니다. 기존 HEAD·DEPREL·사전·PropBank는 변경하지 않습니다.
+
+공개 집계와 대표 예문만 Git에 기록합니다. 전체 원문 목록은 별도 출력에 보존합니다. 공개 보고서로 문서를 재생성할 때는 `python3 scripts/build_new_ud_guidelines.py`를 실행합니다.
