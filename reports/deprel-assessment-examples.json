@@ -71,15 +71,13 @@
     ],
     "nominal_structure_review": [
       {
-        "source_sent_id": "307010.fid.utf8-s00024",
-        "sent_id": "penn-test-s342",
-        "token_id": 1,
-        "tokens_in_sentence": 6,
-        "text": "슈워츠 박사는 그 뒤 해고당했다.",
-        "head": 2,
-        "head_form": "박사는",
-        "form": "슈워츠",
-        "original_deprel": "compound",
+        "source_sent_id": "307008.fid.utf8-s00022",
+        "sent_id": "penn-train-s1402",
+        "token_id": 4,
+        "form": "정보화",
+        "head": 5,
+        "head_form": "혁명에",
+        "original_deprel": "conj",
         "proposed_deprel": "_",
         "candidates": [
           "compound",
@@ -89,22 +87,24 @@
         ],
         "status": "context_review",
         "rule": "nominal_structure_review",
-        "reason": "명사구 내부 연결은 확인되지만 compound·nmod·flat·appos의 어휘적·동일지시 조건을 구별해야 한다.",
+        "reason": "명사구의 내부 범위는 있으나 현재 HEAD에서 이름·병렬·동격·수식 가운데 하나를 확정하기 어렵다.",
         "constituency": {
           "original_penn": {
-            "branch": "@1",
-            "branch_category": "@1",
+            "branch": "@6",
+            "branch_category": "@6",
             "span": [
-              1
+              4
             ],
             "function": null,
             "function_category": null,
             "function_span": [],
-            "parent": "NP-SBJ",
+            "parent": "NP-COMP",
             "parent_category": "NP",
             "parent_span": [
-              1,
-              2
+              2,
+              3,
+              4,
+              5
             ],
             "branch_is_preterminal": false,
             "source_light_verb": false,
@@ -113,19 +113,21 @@
             "contains_clause": false
           },
           "harmonised": {
-            "branch": "PROPN",
-            "branch_category": "PROPN",
+            "branch": "NOUN",
+            "branch_category": "NOUN",
             "span": [
-              1
+              4
             ],
             "function": null,
             "function_category": null,
             "function_span": [],
-            "parent": "NP-SBJ",
+            "parent": "NP-COMP",
             "parent_category": "NP",
             "parent_span": [
-              1,
-              2
+              2,
+              3,
+              4,
+              5
             ],
             "branch_is_preterminal": true,
             "source_light_verb": false,
@@ -136,7 +138,9 @@
         },
         "dictionary": [],
         "dictionary_case_bindings": [],
-        "propbank": []
+        "propbank": [],
+        "text": "두번째는 지식, 정보화 혁명에 적극 대응하는 것이다.",
+        "tokens_in_sentence": 7
       }
     ],
     "nominal_compound": [
@@ -970,17 +974,15 @@
         "source_sent_id": "303002.fid.utf8-s00031",
         "sent_id": "penn-train-s332",
         "token_id": 5,
-        "tokens_in_sentence": 7,
-        "text": "IMF 총재는 전통적으로 유럽인사가 맡아왔다.",
+        "form": "맡아",
         "head": 6,
         "head_form": "왔다",
-        "form": "맡아",
         "original_deprel": "root",
         "proposed_deprel": "_",
         "candidates": [],
         "status": "policy_review",
         "rule": "auxiliary_functional_head",
-        "reason": "기능핵이 본용언을 지배한다. aux의 기능어 의존소 정의를 뒤집어 붙일 수 없으며 xcomp도 필수 주어 통제의 근거 없이 확정하지 않는다.",
+        "reason": "보조용언의 현재 HEAD와 본용언 논항을 보존한다. 본용언에 독립 주어 간선이 남아 있어 xcomp의 무주어 조건을 충족하지 않는다.",
         "constituency": {
           "original_penn": {
             "branch": "VP",
@@ -1073,7 +1075,9 @@
           }
         ],
         "dictionary_case_bindings": [],
-        "propbank": []
+        "propbank": [],
+        "text": "IMF 총재는 전통적으로 유럽인사가 맡아왔다.",
+        "tokens_in_sentence": 5
       }
     ],
     "adnominal_clause": [
@@ -1387,11 +1391,9 @@
         "source_sent_id": "307008.fid.utf8-s00028",
         "sent_id": "penn-train-s1408",
         "token_id": 4,
-        "tokens_in_sentence": 9,
-        "text": "나는 여러분에게 한국에 투자하기를 자신있게 권하고 싶다.",
+        "form": "투자하기를",
         "head": 7,
         "head_form": "권하고",
-        "form": "투자하기를",
         "original_deprel": "obj",
         "proposed_deprel": "_",
         "candidates": [
@@ -1400,7 +1402,7 @@
         ],
         "status": "context_review",
         "rule": "control_review",
-        "reason": "보충부는 확인되지만 내포 주어의 필수 통제 여부가 확정되지 않아 ccomp와 xcomp를 구별해야 한다.",
+        "reason": "사전의 절 논항과 원본은 확인되지만 임의·담화적 주어 생략과 필수 통제를 구별할 근거가 충분하지 않거나 현재 기능핵·절 범위가 겹친다.",
         "constituency": {
           "original_penn": {
             "branch": "S-OBJ",
@@ -1549,7 +1551,9 @@
             ],
             "decision": "original_head_licensed_by_predication_scope"
           }
-        ]
+        ],
+        "text": "나는 여러분에게 한국에 투자하기를 자신있게 권하고 싶다.",
+        "tokens_in_sentence": 7
       }
     ],
     "relative_clause": [
@@ -1823,14 +1827,12 @@
     ],
     "fixed_expression_review": [
       {
-        "source_sent_id": "306010.fid.utf8-s00001",
-        "sent_id": "penn-test-s209",
-        "token_id": 5,
-        "tokens_in_sentence": 8,
-        "text": "북한영화를 지방에서도 수시로 감상할 수 있게 됐다.",
-        "head": 6,
-        "head_form": "있게",
-        "form": "수",
+        "source_sent_id": "306006.fid.utf8-s00043",
+        "sent_id": "penn-train-s918",
+        "token_id": 11,
+        "form": "것",
+        "head": 12,
+        "head_form": "같다",
         "original_deprel": "fixed",
         "proposed_deprel": "_",
         "candidates": [
@@ -1840,13 +1842,13 @@
         ],
         "status": "context_review",
         "rule": "fixed_expression_review",
-        "reason": "수·것·뿐 등의 실제 명사 핵과 문법화된 기능 표현을 구별해야 한다. 표면 연쇄나 기존 fixed만으로 확정하지 않는다.",
+        "reason": "원본의 의존명사와 문법화된 단위는 확인되지만 다른 명사 핵 또는 분리 기능 표현과의 관계가 겹친다. fixed라는 원래 표지만으로 확정하지 않는다.",
         "constituency": {
           "original_penn": {
-            "branch": "@6",
-            "branch_category": "@6",
+            "branch": "@16",
+            "branch_category": "@16",
             "span": [
-              5
+              11
             ],
             "function": null,
             "function_category": null,
@@ -1854,8 +1856,8 @@
             "parent": "VX",
             "parent_category": "VX",
             "parent_span": [
-              5,
-              6
+              11,
+              12
             ],
             "branch_is_preterminal": false,
             "source_light_verb": false,
@@ -1867,16 +1869,16 @@
             "branch": "NOUN",
             "branch_category": "NOUN",
             "span": [
-              5
+              11
             ],
             "function": null,
             "function_category": null,
             "function_span": [],
-            "parent": "ADJP",
-            "parent_category": "ADJP",
+            "parent": "VP",
+            "parent_category": "VP",
             "parent_span": [
-              5,
-              6
+              11,
+              12
             ],
             "branch_is_preterminal": true,
             "source_light_verb": false,
@@ -1887,60 +1889,43 @@
         },
         "dictionary": [
           {
-            "lemma": "있다",
+            "lemma": "같다",
             "status": "entry_with_frames",
             "entry_ids": [
-              "va:있다:1",
-              "va:있다:2",
-              "va:있다:3",
-              "vv:있다:1"
+              "va:같다:1"
             ],
             "candidate_frame_ids": [
-              "va:있다:1.1.1.1",
-              "va:있다:1.2.1.1",
-              "va:있다:1.2.2.1",
-              "va:있다:1.2.3.1",
-              "va:있다:1.3.1.1",
-              "va:있다:1.4.1.1",
-              "va:있다:1.5.1.1",
-              "va:있다:1.5.2.1",
-              "va:있다:1.6.1.1",
-              "va:있다:1.7.1.1",
-              "va:있다:1.8.1.1",
-              "va:있다:1.9.1.1",
-              "va:있다:1.10.1.1",
-              "va:있다:1.10.2.1",
-              "va:있다:1.11.1.1",
-              "va:있다:1.12.1.1",
-              "va:있다:1.13.1.1",
-              "va:있다:2.1.1.1",
-              "va:있다:2.1.2.1",
-              "va:있다:2.1.3.1",
-              "va:있다:2.1.4.1",
-              "va:있다:2.1.5.1",
-              "va:있다:3.1.1.1",
-              "va:있다:3.2.1.1",
-              "va:있다:3.2.2.1",
-              "vv:있다:1.1.1.1",
-              "vv:있다:1.2.1.1"
+              "va:같다:1.1.1.1",
+              "va:같다:1.1.2.1",
+              "va:같다:1.2.1.1",
+              "va:같다:1.3.1.1",
+              "va:같다:1.4.1.1",
+              "va:같다:1.5.1.1",
+              "va:같다:1.6.1.1",
+              "va:같다:1.7.1.1",
+              "va:같다:1.8.1.1",
+              "va:같다:1.9.1.1",
+              "va:같다:1.10.1.1"
             ],
             "example_frames": [
               {
-                "frame_id": "va:있다:1.1.1.1",
-                "pattern": "X=N0-이 A",
-                "sem_class": "속성"
+                "frame_id": "va:같다:1.1.1.1",
+                "pattern": "X=N0-이 Y=N1-와 (서로) A",
+                "sem_class": "관계속성값"
               },
               {
-                "frame_id": "va:있다:1.2.1.1",
-                "pattern": "X=N0-이 A",
-                "sem_class": "속성"
+                "frame_id": "va:같다:1.1.2.1",
+                "pattern": "X+Y=N0-이 (서로) A",
+                "sem_class": "관계속성값"
               }
             ],
             "sense_status": "candidate_not_uniquely_assigned"
           }
         ],
         "dictionary_case_bindings": [],
-        "propbank": []
+        "propbank": [],
+        "text": "따라서 다음달 시작되는 2000 회계연도의 경제성장이 \"계획한 대로 실현될 것 같다\"고 내다봤다.",
+        "tokens_in_sentence": 12
       }
     ],
     "conjunct": [
@@ -2207,11 +2192,9 @@
         "source_sent_id": "309009.fid.utf8-s00026",
         "sent_id": "penn-dev-s174",
         "token_id": 3,
-        "tokens_in_sentence": 6,
-        "text": "그렇지만 특사파견에 대해서는 여전히 함구했다.",
+        "form": "대해서는",
         "head": 5,
         "head_form": "함구했다",
-        "form": "대해서는",
         "original_deprel": "advcl",
         "proposed_deprel": "_",
         "candidates": [
@@ -2219,7 +2202,7 @@
         ],
         "status": "context_review",
         "rule": "scope_review",
-        "reason": "현재 HEAD를 유지하면서 원본·현행 구성 범위와 어휘 기능을 추가 대조해야 한다.",
+        "reason": "사전과 원본·기존 의미역을 대조했으나 현재 HEAD에서 직접 논항·관형·부가·생략 관계를 하나로 정할 근거가 충분하지 않다.",
         "constituency": {
           "original_penn": {
             "branch": "S",
@@ -2305,7 +2288,9 @@
             ],
             "decision": "original_head_licensed_by_predication_scope"
           }
-        ]
+        ],
+        "text": "그렇지만 특사파견에 대해서는 여전히 함구했다.",
+        "tokens_in_sentence": 5
       }
     ],
     "nominal_predicative_complement": [
@@ -2313,11 +2298,9 @@
         "source_sent_id": "307008.fid.utf8-s00028",
         "sent_id": "penn-train-s1408",
         "token_id": 5,
-        "tokens_in_sentence": 9,
-        "text": "나는 여러분에게 한국에 투자하기를 자신있게 권하고 싶다.",
+        "form": "자신",
         "head": 6,
         "head_form": "있게",
-        "form": "자신",
         "original_deprel": "nsubj",
         "proposed_deprel": "_",
         "candidates": [
@@ -2326,7 +2309,7 @@
         ],
         "status": "context_review",
         "rule": "nominal_predicative_complement",
-        "reason": "선택된 명사 보충어의 사격 논항과 이차 서술을 구별해야 한다. NP-COMP만으로 xcomp를 확정하지 않는다.",
+        "reason": "원본 명사 보충어는 확인되지만 무표지 명사·문법화된 후치 표현·이차 서술의 구별 또는 현재 HEAD와의 직접 문형 대응이 남아 있다.",
         "constituency": {
           "original_penn": {
             "branch": "NP-COMP",
@@ -2430,7 +2413,9 @@
           }
         ],
         "dictionary_case_bindings": [],
-        "propbank": []
+        "propbank": [],
+        "text": "나는 여러분에게 한국에 투자하기를 자신있게 권하고 싶다.",
+        "tokens_in_sentence": 7
       }
     ],
     "adverbial_modifier": [
@@ -2811,17 +2796,15 @@
         "source_sent_id": "307005.fid.utf8-s00016",
         "sent_id": "penn-train-s1225",
         "token_id": 6,
-        "tokens_in_sentence": 12,
-        "text": "뉴욕에 최근 \"향기 향수 박물관\"이란 새로운 박물관이 개관했다.",
+        "form": "박물관",
         "head": 8,
         "head_form": "이란",
-        "form": "박물관",
         "original_deprel": "acl",
         "proposed_deprel": "_",
         "candidates": [],
         "status": "policy_review",
         "rule": "quotation_functional_head",
-        "reason": "표지가 내부 핵을 지배한다. mark를 내용 술어에 그대로 붙이는 것은 공개 정의와 맞지 않아 내부 간선의 표기 원칙이 필요하다.",
+        "reason": "현재 인용 표지가 내용 핵을 지배한다. 원본의 인용 범위는 확인했으나 내용어에 mark를 역방향으로 붙일 수 없고, 표지와 내용 사이의 관계를 따로 정해야 한다.",
         "constituency": {
           "original_penn": {
             "branch": "@6",
@@ -2885,7 +2868,9 @@
           }
         ],
         "dictionary_case_bindings": [],
-        "propbank": []
+        "propbank": [],
+        "text": "뉴욕에 최근 \"향기 향수 박물관\"이란 새로운 박물관이 개관했다.",
+        "tokens_in_sentence": 8
       }
     ],
     "recipient_selected_oblique": [
@@ -3117,15 +3102,13 @@
     ],
     "ellipsis_review": [
       {
-        "source_sent_id": "309005.fid.utf8-s00043",
-        "sent_id": "penn-train-s2000",
-        "token_id": 8,
-        "tokens_in_sentence": 12,
-        "text": "하나로통신의 나스닥상장은 기명식보통주식을 원주로 하는 미국주식예탁증서(ADR) 방식으로 이뤄진다.",
-        "head": 10,
-        "head_form": "방식으로",
-        "form": "ADR",
-        "original_deprel": "appos",
+        "source_sent_id": "308004.fid.utf8-s00060",
+        "sent_id": "penn-train-s1665",
+        "token_id": 6,
+        "form": "23",
+        "head": 9,
+        "head_form": "레드삭스",
+        "original_deprel": "nummod",
         "proposed_deprel": "_",
         "candidates": [
           "orphan",
@@ -3134,22 +3117,21 @@
         ],
         "status": "context_review",
         "rule": "ellipsis_review",
-        "reason": "원본의 생략·잔여 성분·삽입 범위에 따라 orphan·parataxis·일반 관계를 구별해야 한다.",
+        "reason": "원본 PRN·생략 잔여 성분의 현재 연결이 동격·병렬·별도 서술 중 어느 것인지, 또는 그 HEAD가 재명명 대상인지 추가 판정이 필요하다.",
         "constituency": {
           "original_penn": {
-            "branch": "PRN",
-            "branch_category": "PRN",
+            "branch": "@6",
+            "branch_category": "@6",
             "span": [
-              7,
-              8,
-              9
+              6
             ],
             "function": null,
             "function_category": null,
             "function_span": [],
-            "parent": "NP",
-            "parent_category": "NP",
+            "parent": "PRN",
+            "parent_category": "PRN",
             "parent_span": [
+              5,
               6,
               7,
               8,
@@ -3163,26 +3145,25 @@
             "contains_clause": false
           },
           "harmonised": {
-            "branch": "PRN",
-            "branch_category": "PRN",
+            "branch": "NUM",
+            "branch_category": "NUM",
             "span": [
-              7,
-              8,
-              9
+              6
             ],
             "function": null,
             "function_category": null,
             "function_span": [],
-            "parent": "NP",
-            "parent_category": "NP",
+            "parent": "PRN",
+            "parent_category": "PRN",
             "parent_span": [
+              5,
               6,
               7,
               8,
               9,
               10
             ],
-            "branch_is_preterminal": false,
+            "branch_is_preterminal": true,
             "source_light_verb": false,
             "unique_scope_head": true,
             "own_overt_subject": false,
@@ -3191,7 +3172,9 @@
         },
         "dictionary": [],
         "dictionary_case_bindings": [],
-        "propbank": []
+        "propbank": [],
+        "text": "`루키' 김선우(23. 보스턴 레드삭스)가 올시즌 메이저리그 진출에 파란불을 밝혔다.",
+        "tokens_in_sentence": 9
       }
     ],
     "function_word_review": [
@@ -3199,11 +3182,9 @@
         "source_sent_id": "317008.fid.utf8-s00019",
         "sent_id": "penn-train-s3426",
         "token_id": 7,
-        "tokens_in_sentence": 9,
-        "text": "포항제철도 내년부터 스톡옵션(주식매수청구권)제를 도입한다.",
+        "form": "제를",
         "head": 3,
         "head_form": "스톡옵션",
-        "form": "제를",
         "original_deprel": "goeswith",
         "proposed_deprel": "_",
         "candidates": [
@@ -3214,7 +3195,7 @@
         ],
         "status": "context_review",
         "rule": "function_word_review",
-        "reason": "분리된 조사·어미·계사의 기능과 범위를 확인해야 한다. 경계 뒤 기능어라는 이유만으로 goeswith를 사용하지 않는다.",
+        "reason": "실제 파생 접사·계사·인용 표지의 일부가 분리된 경우이다. 조사 case와 철자 분리 goeswith를 섞지 않도록 개별 형태·기능과 현재 범위의 추가 판정이 필요하다.",
         "constituency": {
           "original_penn": {
             "branch": "@7",
@@ -3267,7 +3248,9 @@
         },
         "dictionary": [],
         "dictionary_case_bindings": [],
-        "propbank": []
+        "propbank": [],
+        "text": "포항제철도 내년부터 스톡옵션(주식매수청구권)제를 도입한다.",
+        "tokens_in_sentence": 4
       }
     ],
     "abbreviation_apposition": [
@@ -5070,6 +5053,3326 @@
         "propbank": [],
         "text": "주 룽지 총리도 장 쩌민 총서기, 리 펑 전인대 상무위원장 및 자신이 김정일에게, 그리고 그가 홍성남 정무원 총리에게 전하는 정중한 안부인사를 백 외무상이 전달해달라고 요청했다.",
         "tokens_in_sentence": 25
+      }
+    ],
+    "nominal_modifier_audit": [
+      {
+        "source_sent_id": "317008.fid.utf8-s00019",
+        "sent_id": "penn-train-s3426",
+        "token_id": 5,
+        "form": "주식매수청구권",
+        "head": 3,
+        "head_form": "스톡옵션",
+        "original_deprel": "appos",
+        "proposed_deprel": "nmod",
+        "candidates": [
+          "nmod"
+        ],
+        "status": "supported",
+        "rule": "nominal_modifier_audit",
+        "reason": "현재 HEAD를 유지하면 이 PRN은 명사구 내부의 명사 수식이다. 약칭·수량 설명이 현재 HEAD 자체를 재명명하지 않을 수 있으므로 appos를 강제하지 않고 nmod를 부착한다.",
+        "constituency": {
+          "original_penn": {
+            "branch": "PRN",
+            "branch_category": "PRN",
+            "span": [
+              4,
+              5,
+              6
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "NP-OBJ",
+            "parent_category": "NP",
+            "parent_span": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          },
+          "harmonised": {
+            "branch": "PRN",
+            "branch_category": "PRN",
+            "span": [
+              4,
+              5,
+              6
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "NP-OBJ",
+            "parent_category": "NP",
+            "parent_span": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          }
+        },
+        "dictionary": [],
+        "dictionary_case_bindings": [],
+        "propbank": [],
+        "text": "포항제철도 내년부터 스톡옵션(주식매수청구권)제를 도입한다.",
+        "tokens_in_sentence": 4
+      }
+    ],
+    "name_flat_audit": [
+      {
+        "source_sent_id": "307010.fid.utf8-s00024",
+        "sent_id": "penn-test-s342",
+        "token_id": 1,
+        "form": "슈워츠",
+        "head": 2,
+        "head_form": "박사는",
+        "original_deprel": "compound",
+        "proposed_deprel": "flat",
+        "candidates": [
+          "flat"
+        ],
+        "status": "supported",
+        "rule": "name_flat_audit",
+        "reason": "원본의 사람 이름과 호칭·직함 연쇄이다. 현재 직함 HEAD를 우선하여 flat을 부착하고 첫 이름을 기술적 HEAD로 삼는 공개 기본값과 구별한다.",
+        "constituency": {
+          "original_penn": {
+            "branch": "@1",
+            "branch_category": "@1",
+            "span": [
+              1
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "NP-SBJ",
+            "parent_category": "NP",
+            "parent_span": [
+              1,
+              2
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          },
+          "harmonised": {
+            "branch": "PROPN",
+            "branch_category": "PROPN",
+            "span": [
+              1
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "NP-SBJ",
+            "parent_category": "NP",
+            "parent_span": [
+              1,
+              2
+            ],
+            "branch_is_preterminal": true,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          }
+        },
+        "dictionary": [],
+        "dictionary_case_bindings": [],
+        "propbank": [],
+        "text": "슈워츠 박사는 그 뒤 해고당했다.",
+        "tokens_in_sentence": 5
+      }
+    ],
+    "open_clause_audit": [
+      {
+        "source_sent_id": "306010.fid.utf8-s00001",
+        "sent_id": "penn-test-s209",
+        "token_id": 6,
+        "form": "있게",
+        "head": 7,
+        "head_form": "됐다",
+        "original_deprel": "aux",
+        "proposed_deprel": "xcomp",
+        "candidates": [
+          "xcomp"
+        ],
+        "status": "supported",
+        "rule": "open_clause_audit",
+        "reason": "사전의 vv:되다:7.1.1.1가 해당 연결형과 보조용언의 결합을 선택한다. 원본의 보조 구성과 공유 주어 제약을 확인했고 현재 하위 술어에는 독립 주어 간선이 없어 xcomp를 부착한다. aux를 거꾸로 붙인 것이 아니다.",
+        "constituency": {
+          "original_penn": {
+            "branch": "VP",
+            "branch_category": "VP",
+            "span": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          },
+          "harmonised": {
+            "branch": "VP",
+            "branch_category": "VP",
+            "span": [
+              5,
+              6
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              5,
+              6,
+              7
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          }
+        },
+        "dictionary": [
+          {
+            "lemma": "되다",
+            "status": "entry_with_frames",
+            "entry_ids": [
+              "va:되다:1",
+              "va:되다:2",
+              "vv:되다:1",
+              "vv:되다:2",
+              "vv:되다:3",
+              "vv:되다:4",
+              "vv:되다:5",
+              "vv:되다:6",
+              "vv:되다:7"
+            ],
+            "candidate_frame_ids": [
+              "va:되다:1.1.1.1",
+              "va:되다:2.1.1.1",
+              "va:되다:2.2.1.1",
+              "va:되다:2.3.1.1",
+              "vv:되다:1.1.1.1",
+              "vv:되다:2.1.1.1",
+              "vv:되다:2.2.1.1",
+              "vv:되다:2.2.2.1",
+              "vv:되다:2.2.3.1",
+              "vv:되다:2.3.1.1",
+              "vv:되다:2.4.1.1",
+              "vv:되다:2.4.2.1",
+              "vv:되다:2.5.1.1",
+              "vv:되다:2.6.1.1",
+              "vv:되다:3.1.1.1",
+              "vv:되다:3.1.2.1",
+              "vv:되다:3.1.3.1",
+              "vv:되다:3.2.1.1",
+              "vv:되다:4.1.1.1",
+              "vv:되다:5.1.1.1",
+              "vv:되다:5.2.1.1",
+              "vv:되다:5.3.1.1",
+              "vv:되다:5.4.1.1",
+              "vv:되다:5.5.1.1",
+              "vv:되다:5.6.1.1",
+              "vv:되다:5.7.1.1",
+              "vv:되다:5.7.2.1",
+              "vv:되다:5.8.1.1",
+              "vv:되다:5.8.2.1",
+              "vv:되다:5.9.1.1",
+              "vv:되다:5.9.2.1",
+              "vv:되다:5.10.1.1",
+              "vv:되다:5.10.2.1",
+              "vv:되다:5.10.3.1",
+              "vv:되다:5.10.4.1",
+              "vv:되다:6.1.1.1",
+              "vv:되다:6.1.2.1",
+              "vv:되다:6.1.3.1",
+              "vv:되다:6.1.4.1",
+              "vv:되다:6.1.5.1",
+              "vv:되다:6.1.6.1",
+              "vv:되다:6.1.7.1",
+              "vv:되다:6.1.8.1",
+              "vv:되다:6.1.9.1",
+              "vv:되다:6.1.10.1",
+              "vv:되다:6.1.11.1",
+              "vv:되다:6.1.12.1",
+              "vv:되다:6.1.13.1",
+              "vv:되다:7.1.1.1",
+              "vv:되다:7.1.2.1"
+            ],
+            "example_frames": [
+              {
+                "frame_id": "va:되다:1.1.1.1",
+                "pattern": "Y=N1-에게|이 X=N0-이 A",
+                "sem_class": "정도속성값"
+              },
+              {
+                "frame_id": "va:되다:2.1.1.1",
+                "pattern": "X=N0-이 A",
+                "sem_class": "촉감속성값"
+              }
+            ],
+            "sense_status": "candidate_not_uniquely_assigned"
+          }
+        ],
+        "dictionary_case_bindings": [],
+        "propbank": [],
+        "text": "북한영화를 지방에서도 수시로 감상할 수 있게 됐다.",
+        "tokens_in_sentence": 7
+      }
+    ],
+    "selected_clause_audit": [
+      {
+        "source_sent_id": "317008.fid.utf8-s00001",
+        "sent_id": "penn-train-s3408",
+        "token_id": 8,
+        "form": "줄이기",
+        "head": 9,
+        "head_form": "위한",
+        "original_deprel": "obj",
+        "proposed_deprel": "ccomp",
+        "candidates": [
+          "ccomp"
+        ],
+        "status": "supported",
+        "rule": "selected_clause_audit",
+        "reason": "위하다의 사전 목적 문형 Y=S기와 원본 S-OBJ의 명사화절을 대조했다. 목적절의 주어가 항상 상위 한 논항으로 고정된다는 조건은 없으므로 ccomp를 부착한다.",
+        "constituency": {
+          "original_penn": {
+            "branch": "S-OBJ",
+            "branch_category": "S",
+            "span": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "function": "OBJ",
+            "function_category": "S-OBJ",
+            "function_span": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": true
+          },
+          "harmonised": {
+            "branch": "S-OBJ",
+            "branch_category": "S",
+            "span": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "function": "OBJ",
+            "function_category": "S-OBJ",
+            "function_span": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": true
+          }
+        },
+        "dictionary": [
+          {
+            "lemma": "위하다",
+            "status": "entry_with_frames",
+            "entry_ids": [
+              "vv:위하다:1"
+            ],
+            "candidate_frame_ids": [
+              "vv:위하다:1.1.1.1",
+              "vv:위하다:1.2.1.1",
+              "vv:위하다:1.3.1.1"
+            ],
+            "example_frames": [
+              {
+                "frame_id": "vv:위하다:1.1.1.1",
+                "pattern": "X=N0-이 Y=N1-을 V",
+                "sem_class": "결과행위"
+              },
+              {
+                "frame_id": "vv:위하다:1.2.1.1",
+                "pattern": "X=N0-이 Y=N1-을 V",
+                "sem_class": "결과행위"
+              }
+            ],
+            "sense_status": "candidate_not_uniquely_assigned"
+          }
+        ],
+        "dictionary_case_bindings": [],
+        "propbank": [
+          {
+            "annotation_id": "newswire:20720",
+            "roleset": "wi-ha.01",
+            "role": "A1",
+            "lexical_predicate": 9,
+            "span": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "decision": "original_head_licensed_by_predication_scope"
+          }
+        ],
+        "text": "아시아태평양경제협력체(APEC) 지역내 경제발전 격차를 줄이기 위한 포럼이 열린다.",
+        "tokens_in_sentence": 8
+      }
+    ],
+    "bound_modal_audit": [
+      {
+        "source_sent_id": "306010.fid.utf8-s00001",
+        "sent_id": "penn-test-s209",
+        "token_id": 5,
+        "form": "수",
+        "head": 6,
+        "head_form": "있게",
+        "original_deprel": "fixed",
+        "proposed_deprel": "fixed",
+        "candidates": [
+          "fixed"
+        ],
+        "status": "supported",
+        "rule": "bound_modal_audit",
+        "reason": "원본 VX가 수와 있다/없다를 하나의 보조 단위로 묶으며 자유로운 횟수 명사가 아니다. 현재 있다/없다 HEAD를 유지해 fixed를 부착한다. 기능 표현의 첫 요소를 기술적 핵으로 삼는 공개 기본값과 다른 방향은 명시적으로 보존한다.",
+        "constituency": {
+          "original_penn": {
+            "branch": "@6",
+            "branch_category": "@6",
+            "span": [
+              5
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "VX",
+            "parent_category": "VX",
+            "parent_span": [
+              5,
+              6
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          },
+          "harmonised": {
+            "branch": "NOUN",
+            "branch_category": "NOUN",
+            "span": [
+              5
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "ADJP",
+            "parent_category": "ADJP",
+            "parent_span": [
+              5,
+              6
+            ],
+            "branch_is_preterminal": true,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          }
+        },
+        "dictionary": [
+          {
+            "lemma": "있다",
+            "status": "entry_with_frames",
+            "entry_ids": [
+              "va:있다:1",
+              "va:있다:2",
+              "va:있다:3",
+              "vv:있다:1"
+            ],
+            "candidate_frame_ids": [
+              "va:있다:1.1.1.1",
+              "va:있다:1.2.1.1",
+              "va:있다:1.2.2.1",
+              "va:있다:1.2.3.1",
+              "va:있다:1.3.1.1",
+              "va:있다:1.4.1.1",
+              "va:있다:1.5.1.1",
+              "va:있다:1.5.2.1",
+              "va:있다:1.6.1.1",
+              "va:있다:1.7.1.1",
+              "va:있다:1.8.1.1",
+              "va:있다:1.9.1.1",
+              "va:있다:1.10.1.1",
+              "va:있다:1.10.2.1",
+              "va:있다:1.11.1.1",
+              "va:있다:1.12.1.1",
+              "va:있다:1.13.1.1",
+              "va:있다:2.1.1.1",
+              "va:있다:2.1.2.1",
+              "va:있다:2.1.3.1",
+              "va:있다:2.1.4.1",
+              "va:있다:2.1.5.1",
+              "va:있다:3.1.1.1",
+              "va:있다:3.2.1.1",
+              "va:있다:3.2.2.1",
+              "vv:있다:1.1.1.1",
+              "vv:있다:1.2.1.1"
+            ],
+            "example_frames": [
+              {
+                "frame_id": "va:있다:1.1.1.1",
+                "pattern": "X=N0-이 A",
+                "sem_class": "속성"
+              },
+              {
+                "frame_id": "va:있다:1.2.1.1",
+                "pattern": "X=N0-이 A",
+                "sem_class": "속성"
+              }
+            ],
+            "sense_status": "candidate_not_uniquely_assigned"
+          }
+        ],
+        "dictionary_case_bindings": [],
+        "propbank": [],
+        "text": "북한영화를 지방에서도 수시로 감상할 수 있게 됐다.",
+        "tokens_in_sentence": 7
+      }
+    ],
+    "adnominal_clause_audit": [
+      {
+        "source_sent_id": "309004.fid.utf8-s00055",
+        "sent_id": "penn-train-s1949",
+        "token_id": 6,
+        "form": "이어가는",
+        "head": 7,
+        "head_form": "중이다",
+        "original_deprel": "acl",
+        "proposed_deprel": "acl",
+        "candidates": [
+          "acl"
+        ],
+        "status": "supported",
+        "rule": "adnominal_clause_audit",
+        "reason": "원본에서 관형형 서술이 실제 명사 핵을 수식한다. current HEAD의 UPOS가 X·계사 결합이라도 native 명사 핵을 확인하여 acl을 부착한다.",
+        "constituency": {
+          "original_penn": {
+            "branch": "VP",
+            "branch_category": "VP",
+            "span": [
+              5,
+              6
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              5,
+              6,
+              7
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          },
+          "harmonised": {
+            "branch": "VP",
+            "branch_category": "VP",
+            "span": [
+              5,
+              6
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              5,
+              6,
+              7
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          }
+        },
+        "dictionary": [
+          {
+            "lemma": "이다",
+            "status": "grammatical_copula_lexical_homographs_excluded",
+            "entry_ids": [],
+            "candidate_frame_ids": [],
+            "example_frames": [],
+            "sense_status": "candidate_not_uniquely_assigned"
+          }
+        ],
+        "dictionary_case_bindings": [],
+        "propbank": [],
+        "text": "개별종목 가운데는 풀무원과 나라종금이 상한가행진을 이어가는 중이다.",
+        "tokens_in_sentence": 7
+      }
+    ],
+    "selected_oblique_audit": [
+      {
+        "source_sent_id": "316001.fid.utf8-s00030",
+        "sent_id": "penn-train-s2681",
+        "token_id": 4,
+        "form": "이달",
+        "head": 5,
+        "head_form": "들어",
+        "original_deprel": "obl",
+        "proposed_deprel": "obl:arg",
+        "candidates": [
+          "obl:arg"
+        ],
+        "status": "supported",
+        "rule": "selected_oblique_audit",
+        "reason": "사전에서 가능한 명사 논항을 먼저 조회했고 원본 NP-COMP와 기존 역할이 선택된 사격 참여자를 지지한다. 실제 격이 생략되거나 분리된 경우이며 정확한 특정 어의·문형까지 일치했다고 주장하지 않는다.",
+        "constituency": {
+          "original_penn": {
+            "branch": "NP-COMP",
+            "branch_category": "NP",
+            "span": [
+              4
+            ],
+            "function": "COMP",
+            "function_category": "NP-COMP",
+            "function_span": [
+              4
+            ],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              4,
+              5
+            ],
+            "branch_is_preterminal": true,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          },
+          "harmonised": {
+            "branch": "NP-COMP",
+            "branch_category": "NP",
+            "span": [
+              4
+            ],
+            "function": "COMP",
+            "function_category": "NP-COMP",
+            "function_span": [
+              4
+            ],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              4,
+              5
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          }
+        },
+        "dictionary": [
+          {
+            "lemma": "들다",
+            "status": "entry_with_frames",
+            "entry_ids": [
+              "vv:들다:1",
+              "vv:들다:2",
+              "vv:들다:3",
+              "vv:들다:4",
+              "vv:들다:5",
+              "vv:들다:6"
+            ],
+            "candidate_frame_ids": [
+              "vv:들다:1.1.1.1",
+              "vv:들다:1.2.1.1",
+              "vv:들다:1.3.1.1",
+              "vv:들다:1.4.1.1",
+              "vv:들다:1.5.1.1",
+              "vv:들다:1.6.1.1",
+              "vv:들다:1.7.1.1",
+              "vv:들다:1.8.1.1",
+              "vv:들다:1.9.1.1",
+              "vv:들다:1.10.1.1",
+              "vv:들다:1.11.1.1",
+              "vv:들다:1.12.1.1",
+              "vv:들다:1.13.1.1",
+              "vv:들다:1.14.1.1",
+              "vv:들다:1.15.1.1",
+              "vv:들다:1.16.1.1",
+              "vv:들다:1.17.1.1",
+              "vv:들다:1.18.1.1",
+              "vv:들다:1.19.1.1",
+              "vv:들다:1.20.1.1",
+              "vv:들다:1.21.1.1",
+              "vv:들다:1.22.1.1",
+              "vv:들다:1.23.1.1",
+              "vv:들다:1.24.1.1",
+              "vv:들다:1.25.1.1",
+              "vv:들다:2.1.1.1",
+              "vv:들다:2.2.1.1",
+              "vv:들다:2.3.1.1",
+              "vv:들다:2.4.1.1",
+              "vv:들다:3.1.1.1",
+              "vv:들다:4.1.1.1",
+              "vv:들다:5.1.1.1",
+              "vv:들다:5.2.1.1",
+              "vv:들다:6.1.1.1",
+              "vv:들다:6.2.1.1"
+            ],
+            "example_frames": [
+              {
+                "frame_id": "vv:들다:1.1.1.1",
+                "pattern": "X=N0-이 Y=N1-에|로 V",
+                "sem_class": "이동행위"
+              },
+              {
+                "frame_id": "vv:들다:1.2.1.1",
+                "pattern": "X=N0-이 Y=N1-에|로 V",
+                "sem_class": "체류"
+              }
+            ],
+            "sense_status": "candidate_not_uniquely_assigned"
+          }
+        ],
+        "dictionary_case_bindings": [],
+        "propbank": [
+          {
+            "annotation_id": "newswire:16572",
+            "roleset": "teul.02",
+            "role": "A2",
+            "lexical_predicate": 5,
+            "span": [
+              4
+            ],
+            "decision": "original_head_licensed_by_predication_scope"
+          }
+        ],
+        "text": "D 램의 수출가격이 이달 들어 큰 폭으로 하락했다.",
+        "tokens_in_sentence": 8
+      }
+    ],
+    "separated_case_audit": [
+      {
+        "source_sent_id": "310004.fid.utf8-s00001",
+        "sent_id": "penn-train-s2373",
+        "token_id": 8,
+        "form": "의",
+        "head": 4,
+        "head_form": "유럽연합",
+        "original_deprel": "goeswith",
+        "proposed_deprel": "case",
+        "candidates": [
+          "case"
+        ],
+        "status": "supported",
+        "rule": "separated_case_audit",
+        "reason": "원본 명사 영역에서 의는 독립 내용어가 아닌 실제 조사이며 현재 자신의 명사류 핵에 붙는다. 인용 뒤 분리라는 이유로 goeswith를 사용하지 않는다.",
+        "constituency": {
+          "original_penn": {
+            "branch": "@10",
+            "branch_category": "@10",
+            "span": [
+              8
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "NP",
+            "parent_category": "NP",
+            "parent_span": [
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          },
+          "harmonised": {
+            "branch": "ADP",
+            "branch_category": "ADP",
+            "span": [
+              8
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "NP",
+            "parent_category": "NP",
+            "parent_span": [
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "branch_is_preterminal": true,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          }
+        },
+        "dictionary": [],
+        "dictionary_case_bindings": [],
+        "propbank": [],
+        "text": "그리스가 9 일 유럽연합(EU)의 단일통화인 유로 가맹을 신청했다.",
+        "tokens_in_sentence": 8
+      }
+    ],
+    "light_lexical_audit": [
+      {
+        "source_sent_id": "306002.fid.utf8-s00048",
+        "sent_id": "penn-train-s709",
+        "token_id": 16,
+        "form": "구분",
+        "head": 17,
+        "head_form": "지었다",
+        "original_deprel": "obj",
+        "proposed_deprel": "compound:lvc",
+        "candidates": [
+          "compound:lvc"
+        ],
+        "status": "supported",
+        "rule": "light_lexical_audit",
+        "reason": "원본의 명시적 LV와 사전 Npr 또는 대응 파생 술어 항목이 내용 명사와 경동사의 결합을 지지한다. 독립 격 명사구와 구별한다.",
+        "constituency": {
+          "original_penn": {
+            "branch": "NP-OBJ-LV",
+            "branch_category": "NP",
+            "span": [
+              16
+            ],
+            "function": "OBJ",
+            "function_category": "NP-OBJ-LV",
+            "function_span": [
+              16
+            ],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              16,
+              17
+            ],
+            "branch_is_preterminal": true,
+            "source_light_verb": true,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          },
+          "harmonised": {
+            "branch": "NP-OBJ",
+            "branch_category": "NP",
+            "span": [
+              16
+            ],
+            "function": "OBJ",
+            "function_category": "NP-OBJ",
+            "function_span": [
+              16
+            ],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          }
+        },
+        "dictionary": [
+          {
+            "lemma": "구분짓다",
+            "status": "entry_with_frames",
+            "entry_ids": [
+              "vv:구분짓다:1"
+            ],
+            "candidate_frame_ids": [
+              "vv:구분짓다:1.1.1.1",
+              "vv:구분짓다:1.1.2.1",
+              "vv:구분짓다:1.1.3.1",
+              "vv:구분짓다:1.1.4.1"
+            ],
+            "example_frames": [
+              {
+                "frame_id": "vv:구분짓다:1.1.1.1",
+                "pattern": "X=N0-이 Y=N1-을 Z=N2-와 V",
+                "sem_class": "인지적행위"
+              },
+              {
+                "frame_id": "vv:구분짓다:1.1.2.1",
+                "pattern": "X=N0-이 Y+Z=N1-을 V",
+                "sem_class": "인지적행위"
+              }
+            ],
+            "sense_status": "candidate_not_uniquely_assigned"
+          }
+        ],
+        "dictionary_case_bindings": [],
+        "propbank": [
+          {
+            "annotation_id": "newswire:4572",
+            "roleset": "cis.01",
+            "role": "C-A1",
+            "lexical_predicate": 17,
+            "span": [
+              16
+            ],
+            "decision": "original_head_licensed_by_predication_scope"
+          }
+        ],
+        "text": "뉴욕타임스는 5 일 두 후보가 표방하는 외교정책의 특징을 비교하면서 '조언과 본능의 차이'로 구분지었다.",
+        "tokens_in_sentence": 13
+      }
+    ],
+    "nominal_compound_audit": [
+      {
+        "source_sent_id": "310002.fid.utf8-s00032",
+        "sent_id": "penn-train-s2279",
+        "token_id": 10,
+        "form": "양대",
+        "head": 12,
+        "head_form": "협력협정이다",
+        "original_deprel": "compound",
+        "proposed_deprel": "compound",
+        "candidates": [
+          "compound"
+        ],
+        "status": "supported",
+        "rule": "nominal_compound_audit",
+        "reason": "원래 compound와 일반명사 결합, 원본의 동일 명사구 범위가 일치한다. 명칭·단위 표현은 이 규칙에서 제외한다.",
+        "constituency": {
+          "original_penn": {
+            "branch": "@10",
+            "branch_category": "@10",
+            "span": [
+              10
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "NP",
+            "parent_category": "NP",
+            "parent_span": [
+              10,
+              11,
+              12
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          },
+          "harmonised": {
+            "branch": "NOUN",
+            "branch_category": "NOUN",
+            "span": [
+              10
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "NP",
+            "parent_category": "NP",
+            "parent_span": [
+              10,
+              11,
+              12
+            ],
+            "branch_is_preterminal": true,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          }
+        },
+        "dictionary": [
+          {
+            "lemma": "이다",
+            "status": "grammatical_copula_lexical_homographs_excluded",
+            "entry_ids": [],
+            "candidate_frame_ids": [],
+            "example_frames": [],
+            "sense_status": "candidate_not_uniquely_assigned"
+          }
+        ],
+        "dictionary_case_bindings": [],
+        "propbank": [],
+        "text": "이 협정은 기존의 아세안(동남아시아국가연합) 협정과 더불어 양대 지역경제 협력협정이다.",
+        "tokens_in_sentence": 9
+      }
+    ],
+    "apposition_audit": [
+      {
+        "source_sent_id": "310004.fid.utf8-s00001",
+        "sent_id": "penn-train-s2373",
+        "token_id": 6,
+        "form": "EU",
+        "head": 4,
+        "head_form": "유럽연합",
+        "original_deprel": "appos",
+        "proposed_deprel": "appos",
+        "candidates": [
+          "appos"
+        ],
+        "status": "supported",
+        "rule": "apposition_audit",
+        "reason": "원본 PRN의 번역·외국어 이름/약칭이 바로 앞 명사류 HEAD를 재명명하며 수량·나이·소속 설명이 아니다.",
+        "constituency": {
+          "original_penn": {
+            "branch": "PRN",
+            "branch_category": "PRN",
+            "span": [
+              5,
+              6,
+              7
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "NP",
+            "parent_category": "NP",
+            "parent_span": [
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          },
+          "harmonised": {
+            "branch": "PRN",
+            "branch_category": "PRN",
+            "span": [
+              5,
+              6,
+              7
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "NP",
+            "parent_category": "NP",
+            "parent_span": [
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          }
+        },
+        "dictionary": [],
+        "dictionary_case_bindings": [],
+        "propbank": [],
+        "text": "그리스가 9 일 유럽연합(EU)의 단일통화인 유로 가맹을 신청했다.",
+        "tokens_in_sentence": 8
+      }
+    ],
+    "light_object_audit": [
+      {
+        "source_sent_id": "306000.fid.utf8-s00040",
+        "sent_id": "penn-test-s200",
+        "token_id": 7,
+        "form": "공사를",
+        "head": 8,
+        "head_form": "하기가",
+        "original_deprel": "obj",
+        "proposed_deprel": "obj",
+        "candidates": [
+          "obj"
+        ],
+        "status": "supported",
+        "rule": "light_object_audit",
+        "reason": "사전의 가능한 Npr·목적어 문형을 조회했고 원본 NP-OBJ-LV의 대격 명사구와 기존 역할 범위가 일치한다. 독립 목적어를 유지하며 의미역 번호로 판정하지 않는다.",
+        "constituency": {
+          "original_penn": {
+            "branch": "NP-OBJ-LV",
+            "branch_category": "NP",
+            "span": [
+              7
+            ],
+            "function": "OBJ",
+            "function_category": "NP-OBJ-LV",
+            "function_span": [
+              7
+            ],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              7,
+              8
+            ],
+            "branch_is_preterminal": true,
+            "source_light_verb": true,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          },
+          "harmonised": {
+            "branch": "NP-OBJ",
+            "branch_category": "NP",
+            "span": [
+              7
+            ],
+            "function": "OBJ",
+            "function_category": "NP-OBJ",
+            "function_span": [
+              7
+            ],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              7,
+              8
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          }
+        },
+        "dictionary": [
+          {
+            "lemma": "하다",
+            "status": "entry_with_frames",
+            "entry_ids": [
+              "va:하다:1",
+              "vv:하다:1",
+              "vv:하다:2",
+              "vv:하다:3",
+              "vv:하다:4",
+              "vv:하다:5",
+              "vv:하다:6",
+              "vv:하다:7"
+            ],
+            "candidate_frame_ids": [
+              "va:하다:1.1.1.1",
+              "va:하다:1.1.2.1",
+              "va:하다:1.1.3.1",
+              "va:하다:1.2.1.1",
+              "vv:하다:1.1.1.1",
+              "vv:하다:1.1.2.1",
+              "vv:하다:1.1.3.1",
+              "vv:하다:1.1.4.1",
+              "vv:하다:1.1.5.1",
+              "vv:하다:1.1.6.1",
+              "vv:하다:2.1.1.1",
+              "vv:하다:2.2.1.1",
+              "vv:하다:2.3.1.1",
+              "vv:하다:2.4.1.1",
+              "vv:하다:2.5.1.1",
+              "vv:하다:2.6.1.1",
+              "vv:하다:2.7.1.1",
+              "vv:하다:2.8.1.1",
+              "vv:하다:2.9.1.1",
+              "vv:하다:2.10.1.1",
+              "vv:하다:2.11.1.1",
+              "vv:하다:2.12.1.1",
+              "vv:하다:2.13.1.1",
+              "vv:하다:2.14.1.1",
+              "vv:하다:2.15.1.1",
+              "vv:하다:2.16.1.1",
+              "vv:하다:2.17.1.1",
+              "vv:하다:2.18.1.1",
+              "vv:하다:2.19.1.1",
+              "vv:하다:2.20.1.1",
+              "vv:하다:2.21.1.1",
+              "vv:하다:2.22.1.1",
+              "vv:하다:2.23.1.1",
+              "vv:하다:2.24.1.1",
+              "vv:하다:2.25.1.1",
+              "vv:하다:2.26.1.1",
+              "vv:하다:2.27.1.1",
+              "vv:하다:2.28.1.1",
+              "vv:하다:2.29.1.1",
+              "vv:하다:2.30.1.1",
+              "vv:하다:2.31.1.1",
+              "vv:하다:2.32.1.1",
+              "vv:하다:2.33.1.1",
+              "vv:하다:2.33.2.1",
+              "vv:하다:2.33.3.1",
+              "vv:하다:3.1.1.1",
+              "vv:하다:3.2.1.1",
+              "vv:하다:3.2.2.1",
+              "vv:하다:4.1.1.1",
+              "vv:하다:4.2.1.1",
+              "vv:하다:4.3.1.1",
+              "vv:하다:4.4.1.1",
+              "vv:하다:4.4.2.1",
+              "vv:하다:4.5.1.1",
+              "vv:하다:4.5.2.1",
+              "vv:하다:5.1.1.1",
+              "vv:하다:5.1.2.1",
+              "vv:하다:5.1.3.1",
+              "vv:하다:5.2.1.1",
+              "vv:하다:6.1.1.1",
+              "vv:하다:6.1.2.1",
+              "vv:하다:6.1.3.1",
+              "vv:하다:6.1.4.1",
+              "vv:하다:6.1.5.1",
+              "vv:하다:6.1.6.1",
+              "vv:하다:6.1.7.1",
+              "vv:하다:6.1.8.1",
+              "vv:하다:6.1.9.1",
+              "vv:하다:6.1.10.1",
+              "vv:하다:6.1.11.1",
+              "vv:하다:6.1.12.1",
+              "vv:하다:6.1.13.1",
+              "vv:하다:6.1.14.1",
+              "vv:하다:7.1.1.1",
+              "vv:하다:7.2.1.1",
+              "vv:하다:7.3.1.1",
+              "vv:하다:7.4.1.1",
+              "vv:하다:7.5.1.1",
+              "vv:하다:7.6.1.1",
+              "vv:하다:7.7.1.1",
+              "vv:하다:7.8.1.1"
+            ],
+            "example_frames": [
+              {
+                "frame_id": "va:하다:1.1.1.1",
+                "pattern": "A-기는|기야 Aaux",
+                "sem_class": ""
+              },
+              {
+                "frame_id": "va:하다:1.1.2.1",
+                "pattern": "A-기도 Aaux",
+                "sem_class": ""
+              }
+            ],
+            "sense_status": "candidate_not_uniquely_assigned"
+          }
+        ],
+        "dictionary_case_bindings": [
+          {
+            "frame_id": "vv:하다:1.1.5.1",
+            "pattern": "X=N0-이 Y=N1-을 Z=N2-처럼|대로 V",
+            "sem_class": "",
+            "variable": "Y",
+            "role": "THM",
+            "selection": "구체물|추상적대상",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:1.1.6.1",
+            "pattern": "X=N0-이 Y=N1-을 ADV V",
+            "sem_class": "",
+            "variable": "Y",
+            "role": "THM",
+            "selection": "구체물|추상적대상",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:2.1.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V",
+            "sem_class": "",
+            "variable": "Y",
+            "role": "THM",
+            "selection": "구체물",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:2.2.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V",
+            "sem_class": "",
+            "variable": "Y",
+            "role": "THM",
+            "selection": "(나무|땔감|장작)|(나물)|(물건)",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:2.3.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V",
+            "sem_class": "",
+            "variable": "Y",
+            "role": "THM",
+            "selection": "음식(밥|반찬|찌개|떡|빵|김치|불고기|끼니|아침|점심|저녁)",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:2.4.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V",
+            "sem_class": "",
+            "variable": "Y",
+            "role": "THM",
+            "selection": "음식(끼니|아침|점심|저녁|간식|밤참)",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:2.5.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V",
+            "sem_class": "",
+            "variable": "Y",
+            "role": "THM",
+            "selection": "자연음식물|알콜음료|요리|마약|(담배)",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:2.6.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V",
+            "sem_class": "",
+            "variable": "Y",
+            "role": "THM",
+            "selection": "옷(정장|양장|소복)|(차림)",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:2.7.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V",
+            "sem_class": "",
+            "variable": "Y",
+            "role": "THM",
+            "selection": "상업건물",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:2.8.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V",
+            "sem_class": "",
+            "variable": "Y",
+            "role": "THM",
+            "selection": "구체인공물",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:2.9.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V",
+            "sem_class": "",
+            "variable": "Y",
+            "role": "THM",
+            "selection": "전시회|공연|작품",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:2.10.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V",
+            "sem_class": "",
+            "variable": "Y",
+            "role": "THM",
+            "selection": "직업인간",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:2.11.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V",
+            "sem_class": "",
+            "variable": "Y",
+            "role": "THM",
+            "selection": "직위인간",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:2.12.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V",
+            "sem_class": "",
+            "variable": "Y",
+            "role": "THM",
+            "selection": "학문과목(철학|언어학|사학)|예술(음악|미술|무용)|언어명(영어|불어|러시아어)|학문사조",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:2.13.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V",
+            "sem_class": "",
+            "variable": "Y",
+            "role": "THM",
+            "selection": "학문과목(철학|언어학|사학)|(국어|사회|실과)",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:2.14.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V",
+            "sem_class": "",
+            "variable": "Y",
+            "role": "THM",
+            "selection": "언어(한국어|영어|불어)|속성관계언어(표준어|사투리|외국어)",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:2.15.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V",
+            "sem_class": "",
+            "variable": "Y",
+            "role": "THM",
+            "selection": "악기(피아노|바이올린|첼로|단소)",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:2.16.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V",
+            "sem_class": "",
+            "variable": "Y",
+            "role": "THM",
+            "selection": "(축구|야구|농구|스키|골프)",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:2.17.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V",
+            "sem_class": "",
+            "variable": "Y",
+            "role": "THM",
+            "selection": "(바둑|장기|마작|화투|카드)",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:2.18.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V",
+            "sem_class": "",
+            "variable": "Y",
+            "role": "THM",
+            "selection": "기계(기계|컴퓨터|팩스)|소프트웨어(인터넷|이메일)",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:2.19.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V",
+            "sem_class": "",
+            "variable": "Y",
+            "role": "THM",
+            "selection": "계획사건",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:2.20.1.1",
+            "pattern": "X=N0-이 Z=N2-에 Y=N1-을 V",
+            "sem_class": "",
+            "variable": "Y",
+            "role": "THM",
+            "selection": "패용물(목걸이|귀걸이|넥타이|허리띠|완장)",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:2.21.1.1",
+            "pattern": "X=N0-이 Z=N2-에 Y=N1-을 V",
+            "sem_class": "",
+            "variable": "Y",
+            "role": "THM",
+            "selection": "기호(마침표|물음표|괄호)|도형(동그라미|세모|별표|밑줄)",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:2.22.1.1",
+            "pattern": "X=N0-이 Z=N2-에 Y=N1-을 V",
+            "sem_class": "",
+            "variable": "Y",
+            "role": "THM",
+            "selection": "구체물의부분(뚜껑|덮개|커버)",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:2.23.1.1",
+            "pattern": "X=N0-이 Z=N2-에서 Y=N1-을 V",
+            "sem_class": "",
+            "variable": "Y",
+            "role": "THM",
+            "selection": "역할인간",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:2.24.1.1",
+            "pattern": "X=N0-이 Z=N2-에서 Y=N1-을 V",
+            "sem_class": "",
+            "variable": "Y",
+            "role": "THM",
+            "selection": "서열인간(일등|이등|꼴찌)|결과행위인간(수석|차석)",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:2.25.1.1",
+            "pattern": "X=N0-이 Z=N2-로 Y=N1-을 V",
+            "sem_class": "",
+            "variable": "Y",
+            "role": "THM",
+            "selection": "음식",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:2.26.1.1",
+            "pattern": "X=N0-이 Y=N1-을 Z=N2-로 V",
+            "sem_class": "",
+            "variable": "Y",
+            "role": "THM",
+            "selection": "온",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:2.27.1.1",
+            "pattern": "X=N0-이 Y=N1-을 Z=N2-로 V",
+            "sem_class": "",
+            "variable": "Y",
+            "role": "THM",
+            "selection": "구체물",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:2.28.1.1",
+            "pattern": "X=N0-이 Y=N1-을 Z=N2-로 V",
+            "sem_class": "",
+            "variable": "Y",
+            "role": "THM",
+            "selection": "구체물|돈",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:2.29.1.1",
+            "pattern": "X=N0-이 Y=N1-을 Z=N2-로 V",
+            "sem_class": "",
+            "variable": "Y",
+            "role": "THM",
+            "selection": "인간",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:2.30.1.1",
+            "pattern": "X=N0-이 Y=N1-을 Z=N2-로 V",
+            "sem_class": "",
+            "variable": "Y",
+            "role": "THM",
+            "selection": "온",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:2.31.1.1",
+            "pattern": "X=N0-이 Y=N1-을 Z=N2-로 V",
+            "sem_class": "",
+            "variable": "Y",
+            "role": "THM",
+            "selection": "온",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:2.32.1.1",
+            "pattern": "X=N0-이 Y=N1-을 Z=N2-라고 V",
+            "sem_class": "",
+            "variable": "Y",
+            "role": "THM",
+            "selection": "온",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:5.1.2.1",
+            "pattern": "X=N0-이 Y=N1-을 Z=S2-게|도록 V",
+            "sem_class": "",
+            "variable": "Y",
+            "role": "THM",
+            "selection": "온",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:5.2.1.1",
+            "pattern": "X=N0-이 Y=N1-을 Z=S2-게 V",
+            "sem_class": "",
+            "variable": "Y",
+            "role": "THM",
+            "selection": "온",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:5.2.1.1",
+            "pattern": "X=N0-이 Y=N1-을 Z=S2-게 V",
+            "sem_class": "",
+            "variable": "Y",
+            "role": "THM",
+            "selection": "온",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:6.1.1.1",
+            "pattern": "X=N0-이 Npr1-을 V",
+            "sem_class": "",
+            "variable": "X",
+            "role": "AGT",
+            "selection": "인간",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:6.1.1.1",
+            "pattern": "X=N0-이 Npr1-을 V",
+            "sem_class": "",
+            "variable": "X",
+            "role": "AGT",
+            "selection": "인간",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:6.1.1.1",
+            "pattern": "X=N0-이 Npr1-을 V",
+            "sem_class": "",
+            "variable": "X",
+            "role": "AGT",
+            "selection": "인간",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:6.1.1.1",
+            "pattern": "X=N0-이 Npr1-을 V",
+            "sem_class": "",
+            "variable": "X",
+            "role": "AGT",
+            "selection": "인간|인간집단",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:6.1.1.1",
+            "pattern": "X=N0-이 Npr1-을 V",
+            "sem_class": "",
+            "variable": "X",
+            "role": "THM",
+            "selection": "구체물",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:6.1.1.1",
+            "pattern": "X=N0-이 Npr1-을 V",
+            "sem_class": "",
+            "variable": "X",
+            "role": "THM",
+            "selection": "구체물|집단|추상적대상",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:6.1.2.1",
+            "pattern": "X=N0-이 Y=N2-와 (서로) Npr1-을 V",
+            "sem_class": "",
+            "variable": "Y",
+            "role": "COM",
+            "selection": "인간|인간집단",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:6.1.3.1",
+            "pattern": "X+Y=N0-이 (서로) Npr1-을 V",
+            "sem_class": "",
+            "variable": "Y",
+            "role": "AGT",
+            "selection": "인간|인간집단",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:6.1.4.1",
+            "pattern": "X=N0-이 Y=N2-에게 Npr1-을 V",
+            "sem_class": "",
+            "variable": "Y",
+            "role": "GOL",
+            "selection": "인간",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:6.1.5.1",
+            "pattern": "X=N0-이 Y=N2-에|에게|을 Npr1-을 V",
+            "sem_class": "",
+            "variable": "Y",
+            "role": "GOL",
+            "selection": "인간|신체부위",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:6.1.6.1",
+            "pattern": "X=N0-이 Y=N2-에 Npr1-을 V",
+            "sem_class": "",
+            "variable": "Y",
+            "role": "GOL",
+            "selection": "구체물|장소",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:6.1.6.1",
+            "pattern": "X=N0-이 Y=N2-에 Npr1-을 V",
+            "sem_class": "",
+            "variable": "Y",
+            "role": "GOL",
+            "selection": "단체|계획사건",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:6.1.6.1",
+            "pattern": "X=N0-이 Y=N2-에 Npr1-을 V",
+            "sem_class": "",
+            "variable": "Y",
+            "role": "GOL",
+            "selection": "추상적대상|행위|사건",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:6.1.6.1",
+            "pattern": "X=N0-이 Y=N2-에 Npr1-을 V",
+            "sem_class": "",
+            "variable": "Y",
+            "role": "GOL",
+            "selection": "S데|S것",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:6.1.7.1",
+            "pattern": "X=N0-이 Y=N2-에|을 Npr1-을 V",
+            "sem_class": "",
+            "variable": "Y",
+            "role": "THM",
+            "selection": "구체물|신체부위|장소",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:6.1.8.1",
+            "pattern": "X=N0-이 Y=N2-에|에서 Npr1-을 V",
+            "sem_class": "",
+            "variable": "Y",
+            "role": "LOC",
+            "selection": "추상적대상|사건",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:6.1.9.1",
+            "pattern": "X=N0-이 Y=N2-에|에게|로|에게로 Npr1-을 V",
+            "sem_class": "",
+            "variable": "Y",
+            "role": "GOL",
+            "selection": "장소|인간",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:6.1.10.1",
+            "pattern": "X=N0-이 Z=N3-에서|에게서 Y=N2-로|에게로 Npr1-을 V",
+            "sem_class": "",
+            "variable": "Y",
+            "role": "GOL",
+            "selection": "장소|인간",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:6.1.11.1",
+            "pattern": "X=N0-이 Y=N2-에|에게 Z=S3-고 Npr1-을 V",
+            "sem_class": "",
+            "variable": "Z",
+            "role": "CNT",
+            "selection": "",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:6.1.12.1",
+            "pattern": "X=N0-이 Y=S2-고 Npr1-을 V",
+            "sem_class": "",
+            "variable": "Y",
+            "role": "CNT",
+            "selection": "",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:6.1.13.1",
+            "pattern": "X=N0-이 Y=S기2-로 Npr1-을 V",
+            "sem_class": "",
+            "variable": "Y",
+            "role": "FNS",
+            "selection": "",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:6.1.14.1",
+            "pattern": "X=N0-이 Y=N2-을 Npr1-을 V",
+            "sem_class": "",
+            "variable": "Y",
+            "role": "THM",
+            "selection": "인간|인간집단",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:6.1.14.1",
+            "pattern": "X=N0-이 Y=N2-을 Npr1-을 V",
+            "sem_class": "",
+            "variable": "Y",
+            "role": "THM",
+            "selection": "인간|인간집단",
+            "matching_cases": [
+              "을"
+            ]
+          },
+          {
+            "frame_id": "vv:하다:6.1.14.1",
+            "pattern": "X=N0-이 Y=N2-을 Npr1-을 V",
+            "sem_class": "",
+            "variable": "Y",
+            "role": "THM",
+            "selection": "온",
+            "matching_cases": [
+              "을"
+            ]
+          }
+        ],
+        "propbank": [
+          {
+            "annotation_id": "newswire:4105",
+            "roleset": "ha.01",
+            "role": "A1",
+            "lexical_predicate": 8,
+            "span": [
+              7
+            ],
+            "decision": "original_head_licensed_by_predication_scope"
+          }
+        ],
+        "text": "A 구간의 경우 5 천만달러 이하로는 공사를 하기가 어렵다.",
+        "tokens_in_sentence": 9
+      }
+    ],
+    "predicative_complement_audit": [
+      {
+        "source_sent_id": "302002.fid.utf8-s00029",
+        "sent_id": "penn-train-s82",
+        "token_id": 8,
+        "form": "이단자",
+        "head": 11,
+        "head_form": "보고",
+        "original_deprel": "obl",
+        "proposed_deprel": "xcomp",
+        "candidates": [
+          "xcomp"
+        ],
+        "status": "supported",
+        "rule": "predicative_complement_audit",
+        "reason": "사전의 FNS 결과·서술 자리와 실제 격, 원본 NP-COMP를 확인했다. 현재 상위 주어·목적어가 그 서술의 대상을 정한다.",
+        "constituency": {
+          "original_penn": {
+            "branch": "NP-COMP",
+            "branch_category": "NP",
+            "span": [
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "function": "COMP",
+            "function_category": "NP-COMP",
+            "function_span": [
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          },
+          "harmonised": {
+            "branch": "NP-COMP",
+            "branch_category": "NP",
+            "span": [
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "function": "COMP",
+            "function_category": "NP-COMP",
+            "function_span": [
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          }
+        },
+        "dictionary": [
+          {
+            "lemma": "보다",
+            "status": "entry_with_frames",
+            "entry_ids": [
+              "vv:보다:1",
+              "vv:보다:2",
+              "vv:보다:3"
+            ],
+            "candidate_frame_ids": [
+              "vv:보다:1.1.1.1",
+              "vv:보다:1.2.1.1",
+              "vv:보다:1.2.2.1",
+              "vv:보다:1.2.3.1",
+              "vv:보다:1.3.1.1",
+              "vv:보다:1.4.1.1",
+              "vv:보다:1.5.1.1",
+              "vv:보다:1.6.1.1",
+              "vv:보다:1.7.1.1",
+              "vv:보다:1.8.1.1",
+              "vv:보다:1.9.1.1",
+              "vv:보다:1.10.1.1",
+              "vv:보다:1.11.1.1",
+              "vv:보다:1.12.1.1",
+              "vv:보다:1.13.1.1",
+              "vv:보다:1.14.1.1",
+              "vv:보다:1.15.1.1",
+              "vv:보다:1.16.1.1",
+              "vv:보다:1.17.1.1",
+              "vv:보다:1.18.1.1",
+              "vv:보다:1.19.1.1",
+              "vv:보다:1.20.1.1",
+              "vv:보다:1.21.1.1",
+              "vv:보다:1.22.1.1",
+              "vv:보다:1.22.2.1",
+              "vv:보다:1.22.3.1",
+              "vv:보다:1.22.4.1",
+              "vv:보다:1.22.5.1",
+              "vv:보다:1.22.6.1",
+              "vv:보다:2.1.1.1",
+              "vv:보다:2.1.2.1",
+              "vv:보다:2.1.3.1",
+              "vv:보다:2.1.4.1",
+              "vv:보다:2.1.5.1",
+              "vv:보다:2.1.6.1",
+              "vv:보다:3.1.1.1",
+              "vv:보다:3.1.2.1",
+              "vv:보다:3.1.3.1",
+              "vv:보다:3.1.4.1"
+            ],
+            "example_frames": [
+              {
+                "frame_id": "vv:보다:1.1.1.1",
+                "pattern": "X=N0-이 Y=N1-을 V",
+                "sem_class": "시각적행위"
+              },
+              {
+                "frame_id": "vv:보다:1.2.1.1",
+                "pattern": "X=N0-이 Y=N1-을 V",
+                "sem_class": "시각적행위"
+              }
+            ],
+            "sense_status": "candidate_not_uniquely_assigned"
+          }
+        ],
+        "dictionary_case_bindings": [],
+        "propbank": [
+          {
+            "annotation_id": "newswire:575",
+            "roleset": "po.02",
+            "role": "C-A1",
+            "lexical_predicate": 11,
+            "span": [
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "decision": "original_head_licensed_by_predication_scope"
+          }
+        ],
+        "text": "많은 공화당원들은 아직도 매케인을 조직에서 이탈한 `이단자'로 보고 있기 때문이다.",
+        "tokens_in_sentence": 10
+      }
+    ],
+    "adverbial_clause_audit": [
+      {
+        "source_sent_id": "316007.fid.utf8-s00043",
+        "sent_id": "penn-train-s3048",
+        "token_id": 12,
+        "form": "성격이라면",
+        "head": 18,
+        "head_form": "스타일이다",
+        "original_deprel": "advcl",
+        "proposed_deprel": "advcl",
+        "candidates": [
+          "advcl"
+        ],
+        "status": "supported",
+        "rule": "adverbial_clause_audit",
+        "reason": "원본의 비선택 용언 부가 범위와 연결형, 원래 advcl이 일치하며 현재 핵심 역할 연결이 없다. 명사 논항이나 선택된 보문으로 변환하지 않는다.",
+        "constituency": {
+          "original_penn": {
+            "branch": "S",
+            "branch_category": "S",
+            "span": [
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "S",
+            "parent_category": "S",
+            "parent_span": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": true
+          },
+          "harmonised": {
+            "branch": "NP",
+            "branch_category": "NP",
+            "span": [
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "S",
+            "parent_category": "S",
+            "parent_span": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          }
+        },
+        "dictionary": [
+          {
+            "lemma": "이다",
+            "status": "grammatical_copula_lexical_homographs_excluded",
+            "entry_ids": [],
+            "candidate_frame_ids": [],
+            "example_frames": [],
+            "sense_status": "candidate_not_uniquely_assigned"
+          }
+        ],
+        "dictionary_case_bindings": [],
+        "propbank": [],
+        "text": "이들 두 후보를 비교하면, 고어 부통령이 노력을 통해 확신을 얻는 성격이라면 부시 지사는 본능적인 판단에 의지하는 스타일이다.",
+        "tokens_in_sentence": 17
+      }
+    ],
+    "separated_copula_audit": [
+      {
+        "source_sent_id": "303003.fid.utf8-s00003",
+        "sent_id": "penn-train-s349",
+        "token_id": 16,
+        "form": "인",
+        "head": 14,
+        "head_form": "효과적",
+        "original_deprel": "goeswith",
+        "proposed_deprel": "cop",
+        "candidates": [
+          "cop"
+        ],
+        "status": "supported",
+        "rule": "separated_copula_audit",
+        "reason": "원본의 명사 서술에 붙은 계사+굴절 어미 토큰이다. 현재 내용 명사 핵이 계사를 지배하므로 cop의 방향과 일치한다.",
+        "constituency": {
+          "original_penn": {
+            "branch": "@19",
+            "branch_category": "@19",
+            "span": [
+              16
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              12,
+              13,
+              14,
+              15,
+              16
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          },
+          "harmonised": {
+            "branch": "VERB",
+            "branch_category": "VERB",
+            "span": [
+              16
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "VP",
+            "parent_category": "VP",
+            "parent_span": [
+              12,
+              13,
+              14,
+              15,
+              16
+            ],
+            "branch_is_preterminal": true,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          }
+        },
+        "dictionary": [],
+        "dictionary_case_bindings": [],
+        "propbank": [],
+        "text": "그는 일본의 지원이 아시아 위기국들의 회복에 중요한 역할을 했다면서 미야자와 플랜이 \"매우 효과적\"인 것으로 판단한다고 덧붙였다.",
+        "tokens_in_sentence": 16
+      }
+    ],
+    "numeric_modifier_audit": [
+      {
+        "source_sent_id": "317000.fid.utf8-s00032",
+        "sent_id": "penn-test-s623",
+        "token_id": 8,
+        "form": "3.1",
+        "head": 9,
+        "head_form": "퍼센트",
+        "original_deprel": "nummod",
+        "proposed_deprel": "nummod",
+        "candidates": [
+          "nummod"
+        ],
+        "status": "supported",
+        "rule": "numeric_modifier_audit",
+        "reason": "현재 핵 퍼센트는 실제 단위·수량 명사이며 원본에서도 같은 국소 수량 표현을 이룬다. 괄호 내부라는 이유로 생략 관계로 분류하지 않는다.",
+        "constituency": {
+          "original_penn": {
+            "branch": "@9",
+            "branch_category": "@9",
+            "span": [
+              8
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "PRN",
+            "parent_category": "PRN",
+            "parent_span": [
+              7,
+              8,
+              9,
+              10
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          },
+          "harmonised": {
+            "branch": "NUM",
+            "branch_category": "NUM",
+            "span": [
+              8
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "PRN",
+            "parent_category": "PRN",
+            "parent_span": [
+              7,
+              8,
+              9,
+              10
+            ],
+            "branch_is_preterminal": true,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          }
+        },
+        "dictionary": [],
+        "dictionary_case_bindings": [],
+        "propbank": [],
+        "text": "다우지수는 16 일 오전장에서 316.53 포인트 (3.1 퍼센트) 오른 10,447.94에 거래됐다.",
+        "tokens_in_sentence": 11
+      }
+    ],
+    "light_subject_audit": [
+      {
+        "source_sent_id": "303010.fid.utf8-s00044",
+        "sent_id": "penn-test-s147",
+        "token_id": 23,
+        "form": "탄로가",
+        "head": 24,
+        "head_form": "날",
+        "original_deprel": "csubj",
+        "proposed_deprel": "nsubj",
+        "candidates": [
+          "nsubj"
+        ],
+        "status": "supported",
+        "rule": "light_subject_audit",
+        "reason": "사전의 가능한 술어명사 문형과 원본 NP-SBJ-LV, 주격 명사구를 확인했다. native 명사구 주어를 nsubj로 표기한다.",
+        "constituency": {
+          "original_penn": {
+            "branch": "NP-SBJ-LV",
+            "branch_category": "NP",
+            "span": [
+              23
+            ],
+            "function": "SBJ",
+            "function_category": "NP-SBJ-LV",
+            "function_span": [
+              23
+            ],
+            "parent": "S",
+            "parent_category": "S",
+            "parent_span": [
+              23,
+              24
+            ],
+            "branch_is_preterminal": true,
+            "source_light_verb": true,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          },
+          "harmonised": {
+            "branch": "NP-SBJ",
+            "branch_category": "NP",
+            "span": [
+              23
+            ],
+            "function": "SBJ",
+            "function_category": "NP-SBJ",
+            "function_span": [
+              23
+            ],
+            "parent": "S",
+            "parent_category": "S",
+            "parent_span": [
+              23,
+              24
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          }
+        },
+        "dictionary": [
+          {
+            "lemma": "나다",
+            "status": "entry_with_frames",
+            "entry_ids": [
+              "vv:나다:1",
+              "vv:나다:2",
+              "vv:나다:3",
+              "vv:나다:4"
+            ],
+            "candidate_frame_ids": [
+              "vv:나다:1.1.1.1",
+              "vv:나다:1.2.1.1",
+              "vv:나다:1.3.1.1",
+              "vv:나다:1.4.1.1",
+              "vv:나다:1.5.1.1",
+              "vv:나다:1.6.1.1",
+              "vv:나다:1.7.1.1",
+              "vv:나다:1.8.1.1",
+              "vv:나다:1.9.1.1",
+              "vv:나다:1.10.1.1",
+              "vv:나다:1.11.1.1",
+              "vv:나다:1.12.1.1",
+              "vv:나다:1.13.1.1",
+              "vv:나다:1.14.1.1",
+              "vv:나다:1.15.1.1",
+              "vv:나다:1.16.1.1",
+              "vv:나다:1.17.1.1",
+              "vv:나다:2.1.1.1",
+              "vv:나다:3.1.1.1",
+              "vv:나다:3.2.1.1",
+              "vv:나다:3.3.1.1",
+              "vv:나다:3.4.1.1",
+              "vv:나다:3.5.1.1",
+              "vv:나다:3.6.1.1",
+              "vv:나다:3.7.1.1",
+              "vv:나다:3.7.2.1",
+              "vv:나다:3.8.1.1",
+              "vv:나다:3.8.2.1",
+              "vv:나다:3.9.1.1",
+              "vv:나다:3.10.1.1",
+              "vv:나다:3.11.1.1",
+              "vv:나다:3.12.1.1",
+              "vv:나다:3.13.1.1",
+              "vv:나다:3.14.1.1",
+              "vv:나다:3.15.1.1",
+              "vv:나다:3.16.1.1",
+              "vv:나다:3.17.1.1",
+              "vv:나다:3.18.1.1",
+              "vv:나다:3.19.1.1",
+              "vv:나다:3.20.1.1",
+              "vv:나다:3.21.1.1",
+              "vv:나다:3.22.1.1",
+              "vv:나다:4.1.1.1"
+            ],
+            "example_frames": [
+              {
+                "frame_id": "vv:나다:1.1.1.1",
+                "pattern": "X=N0-이 Y=N1-에서 V",
+                "sem_class": "생성"
+              },
+              {
+                "frame_id": "vv:나다:1.2.1.1",
+                "pattern": "Y=N1-에 X=N0-이 V",
+                "sem_class": "생성"
+              }
+            ],
+            "sense_status": "candidate_not_uniquely_assigned"
+          }
+        ],
+        "dictionary_case_bindings": [
+          {
+            "frame_id": "vv:나다:1.1.1.1",
+            "pattern": "X=N0-이 Y=N1-에서 V",
+            "sem_class": "생성",
+            "variable": "X",
+            "role": "THM",
+            "selection": "구체물",
+            "matching_cases": [
+              "이"
+            ]
+          },
+          {
+            "frame_id": "vv:나다:1.2.1.1",
+            "pattern": "Y=N1-에 X=N0-이 V",
+            "sem_class": "생성",
+            "variable": "X",
+            "role": "THM",
+            "selection": "(상처|자국)|(여드름|종기)|(털|이)",
+            "matching_cases": [
+              "이"
+            ]
+          },
+          {
+            "frame_id": "vv:나다:1.3.1.1",
+            "pattern": "Y=N1-에|에서 X=N0-이 V",
+            "sem_class": "생성",
+            "variable": "X",
+            "role": "THM",
+            "selection": "분비물(땀|눈물|콧물|피|진물|고름)",
+            "matching_cases": [
+              "이"
+            ]
+          },
+          {
+            "frame_id": "vv:나다:1.4.1.1",
+            "pattern": "Y=N1-에|에서 X=N0-이 V",
+            "sem_class": "생성",
+            "variable": "X",
+            "role": "THM",
+            "selection": "(싹|잎)",
+            "matching_cases": [
+              "이"
+            ]
+          },
+          {
+            "frame_id": "vv:나다:1.5.1.1",
+            "pattern": "Y=N1-에 X=N0-이 V",
+            "sem_class": "생성",
+            "variable": "X",
+            "role": "THM",
+            "selection": "(곰팡이|녹)",
+            "matching_cases": [
+              "이"
+            ]
+          },
+          {
+            "frame_id": "vv:나다:1.6.1.1",
+            "pattern": "Y=N1-에 X=N0-이 V",
+            "sem_class": "생성",
+            "variable": "X",
+            "role": "THM",
+            "selection": "(자국|구멍)",
+            "matching_cases": [
+              "이"
+            ]
+          },
+          {
+            "frame_id": "vv:나다:1.7.1.1",
+            "pattern": "Y=N1-에 X=N0-이 V",
+            "sem_class": "생성",
+            "variable": "X",
+            "role": "THM",
+            "selection": "(길|창|문)",
+            "matching_cases": [
+              "이"
+            ]
+          },
+          {
+            "frame_id": "vv:나다:1.8.1.1",
+            "pattern": "Y=N1-에 X=N0-이 V",
+            "sem_class": "생성",
+            "variable": "X",
+            "role": "THM",
+            "selection": "(기사|광고|사진)",
+            "matching_cases": [
+              "이"
+            ]
+          },
+          {
+            "frame_id": "vv:나다:1.9.1.1",
+            "pattern": "Y=N1-에|에서 X=N0-이 V",
+            "sem_class": "출생",
+            "variable": "X",
+            "role": "THM",
+            "selection": "(인간|호걸|영웅)",
+            "matching_cases": [
+              "이"
+            ]
+          },
+          {
+            "frame_id": "vv:나다:1.10.1.1",
+            "pattern": "Y=N1-에게 X=N0-이 V",
+            "sem_class": "생성",
+            "variable": "X",
+            "role": "THM",
+            "selection": "(일자리|혼처)",
+            "matching_cases": [
+              "이"
+            ]
+          },
+          {
+            "frame_id": "vv:나다:1.11.1.1",
+            "pattern": "Y=N1-에|이 X=N0-이 V",
+            "sem_class": "증가",
+            "variable": "Y",
+            "role": "LOC",
+            "selection": "행위",
+            "matching_cases": [
+              "이"
+            ]
+          },
+          {
+            "frame_id": "vv:나다:1.11.1.1",
+            "pattern": "Y=N1-에|이 X=N0-이 V",
+            "sem_class": "증가",
+            "variable": "X",
+            "role": "THM",
+            "selection": "(효과|이익|능률)",
+            "matching_cases": [
+              "이"
+            ]
+          },
+          {
+            "frame_id": "vv:나다:1.12.1.1",
+            "pattern": "X=N0-이 Y=N1-로 V",
+            "sem_class": "생성",
+            "variable": "X",
+            "role": "THM",
+            "selection": "(길|창|문)",
+            "matching_cases": [
+              "이"
+            ]
+          },
+          {
+            "frame_id": "vv:나다:1.13.1.1",
+            "pattern": "Y=N1-에게|이 X=N0-이 V",
+            "sem_class": "생성",
+            "variable": "Y",
+            "role": "EXP",
+            "selection": "인간",
+            "matching_cases": [
+              "이"
+            ]
+          },
+          {
+            "frame_id": "vv:나다:1.13.1.1",
+            "pattern": "Y=N1-에게|이 X=N0-이 V",
+            "sem_class": "생성",
+            "variable": "X",
+            "role": "THM",
+            "selection": "(한숨|웃음|울음)",
+            "matching_cases": [
+              "이"
+            ]
+          },
+          {
+            "frame_id": "vv:나다:1.14.1.1",
+            "pattern": "X=N0-이 Y=N1-에 V",
+            "sem_class": "미각적행위",
+            "variable": "X",
+            "role": "THM",
+            "selection": "속성(맛|맛깔)",
+            "matching_cases": [
+              "이"
+            ]
+          },
+          {
+            "frame_id": "vv:나다:1.15.1.1",
+            "pattern": "Y=N1-에|이 X=N0-이 V",
+            "sem_class": "시각적행위",
+            "variable": "Y",
+            "role": "LOC",
+            "selection": "구체물",
+            "matching_cases": [
+              "이"
+            ]
+          },
+          {
+            "frame_id": "vv:나다:1.15.1.1",
+            "pattern": "Y=N1-에|이 X=N0-이 V",
+            "sem_class": "시각적행위",
+            "variable": "X",
+            "role": "THM",
+            "selection": "속성(빛|빛깔)",
+            "matching_cases": [
+              "이"
+            ]
+          },
+          {
+            "frame_id": "vv:나다:1.16.1.1",
+            "pattern": "X=N0-이 Y=N1-에서 V",
+            "sem_class": "생성",
+            "variable": "X",
+            "role": "THM",
+            "selection": "(먼지)",
+            "matching_cases": [
+              "이"
+            ]
+          },
+          {
+            "frame_id": "vv:나다:1.17.1.1",
+            "pattern": "X=N0-이 V",
+            "sem_class": "결과행위",
+            "variable": "X",
+            "role": "THM",
+            "selection": "(시간|짬|틈)",
+            "matching_cases": [
+              "이"
+            ]
+          },
+          {
+            "frame_id": "vv:나다:2.1.1.1",
+            "pattern": "X=N0-이 Y=N1-을 V",
+            "sem_class": "지속적활동",
+            "variable": "X",
+            "role": "AGT",
+            "selection": "인간|동물",
+            "matching_cases": [
+              "이"
+            ]
+          },
+          {
+            "frame_id": "vv:나다:3.1.1.1",
+            "pattern": "X=N1-이|에게는 Y=N2-이|에대해 Npr0-이 V",
+            "sem_class": "인지적행위",
+            "variable": "X",
+            "role": "EXP",
+            "selection": "인간",
+            "matching_cases": [
+              "이"
+            ]
+          },
+          {
+            "frame_id": "vv:나다:3.1.1.1",
+            "pattern": "X=N1-이|에게는 Y=N2-이|에대해 Npr0-이 V",
+            "sem_class": "인지적행위",
+            "variable": "X",
+            "role": "EXP",
+            "selection": "인간",
+            "matching_cases": [
+              "이"
+            ]
+          },
+          {
+            "frame_id": "vv:나다:3.1.1.1",
+            "pattern": "X=N1-이|에게는 Y=N2-이|에대해 Npr0-이 V",
+            "sem_class": "인지적행위",
+            "variable": "Y",
+            "role": "THM",
+            "selection": "온",
+            "matching_cases": [
+              "이"
+            ]
+          },
+          {
+            "frame_id": "vv:나다:3.1.1.1",
+            "pattern": "X=N1-이|에게는 Y=N2-이|에대해 Npr0-이 V",
+            "sem_class": "인지적행위",
+            "variable": "Y",
+            "role": "THM",
+            "selection": "S것",
+            "matching_cases": [
+              "이"
+            ]
+          },
+          {
+            "frame_id": "vv:나다:3.2.1.1",
+            "pattern": "X=N0-이 Y=N2-에|로 Npr1-이 V",
+            "sem_class": "명령",
+            "variable": "X",
+            "role": "THM",
+            "selection": "인간",
+            "matching_cases": [
+              "이"
+            ]
+          },
+          {
+            "frame_id": "vv:나다:3.2.1.1",
+            "pattern": "X=N0-이 Y=N2-에|로 Npr1-이 V",
+            "sem_class": "명령",
+            "variable": "Y",
+            "role": "GOL",
+            "selection": "장소",
+            "matching_cases": [
+              "이"
+            ]
+          },
+          {
+            "frame_id": "vv:나다:3.3.1.1",
+            "pattern": "X=N1-이|에게는 Y=N2-에 Npr0-이 V",
+            "sem_class": "외향적심리행위",
+            "variable": "X",
+            "role": "EXP",
+            "selection": "인간",
+            "matching_cases": [
+              "이"
+            ]
+          },
+          {
+            "frame_id": "vv:나다:3.3.1.1",
+            "pattern": "X=N1-이|에게는 Y=N2-에 Npr0-이 V",
+            "sem_class": "외향적심리행위",
+            "variable": "Y",
+            "role": "THM",
+            "selection": "소통행위(말|이야기)",
+            "matching_cases": [
+              "이"
+            ]
+          },
+          {
+            "frame_id": "vv:나다:3.4.1.1",
+            "pattern": "X=N1-이|에게는 Y=N2-이|에 Npr0-이 V",
+            "sem_class": "외향적심리행위",
+            "variable": "X",
+            "role": "EXP",
+            "selection": "인간",
+            "matching_cases": [
+              "이"
+            ]
+          },
+          {
+            "frame_id": "vv:나다:3.4.1.1",
+            "pattern": "X=N1-이|에게는 Y=N2-이|에 Npr0-이 V",
+            "sem_class": "외향적심리행위",
+            "variable": "X",
+            "role": "EXP",
+            "selection": "인간",
+            "matching_cases": [
+              "이"
+            ]
+          },
+          {
+            "frame_id": "vv:나다:3.4.1.1",
+            "pattern": "X=N1-이|에게는 Y=N2-이|에 Npr0-이 V",
+            "sem_class": "외향적심리행위",
+            "variable": "Y",
+            "role": "THM",
+            "selection": "온",
+            "matching_cases": [
+              "이"
+            ]
+          },
+          {
+            "frame_id": "vv:나다:3.4.1.1",
+            "pattern": "X=N1-이|에게는 Y=N2-이|에 Npr0-이 V",
+            "sem_class": "외향적심리행위",
+            "variable": "Y",
+            "role": "THM",
+            "selection": "S것",
+            "matching_cases": [
+              "이"
+            ]
+          },
+          {
+            "frame_id": "vv:나다:3.5.1.1",
+            "pattern": "X=N0-이 Y=N2-에|에게 Npr1-이 V",
+            "sem_class": "비의도적행위",
+            "variable": "X",
+            "role": "THM",
+            "selection": "인지상태",
+            "matching_cases": [
+              "이"
+            ]
+          },
+          {
+            "frame_id": "vv:나다:3.5.1.1",
+            "pattern": "X=N0-이 Y=N2-에|에게 Npr1-이 V",
+            "sem_class": "비의도적행위",
+            "variable": "Y",
+            "role": "MAG",
+            "selection": "인간|인간집단",
+            "matching_cases": [
+              "이"
+            ]
+          },
+          {
+            "frame_id": "vv:나다:3.6.1.1",
+            "pattern": "X=N0-이 Y=N2-에|에게 Npr1-이 V",
+            "sem_class": "비의도적행위",
+            "variable": "X",
+            "role": "THM",
+            "selection": "인간",
+            "matching_cases": [
+              "이"
+            ]
+          },
+          {
+            "frame_id": "vv:나다:3.6.1.1",
+            "pattern": "X=N0-이 Y=N2-에|에게 Npr1-이 V",
+            "sem_class": "비의도적행위",
+            "variable": "Y",
+            "role": "AGT",
+            "selection": "인간|동물",
+            "matching_cases": [
+              "이"
+            ]
+          },
+          {
+            "frame_id": "vv:나다:3.7.1.1",
+            "pattern": "X=N0-이 Y=N2-와 (서로) Npr1-이 V",
+            "sem_class": "비의도적행위",
+            "variable": "X",
+            "role": "THM",
+            "selection": "온",
+            "matching_cases": [
+              "이"
+            ]
+          },
+          {
+            "frame_id": "vv:나다:3.7.2.1",
+            "pattern": "X+Y=N0-이 (서로) Npr1-이 V",
+            "sem_class": "비의도적행위",
+            "variable": "Y",
+            "role": "THM",
+            "selection": "온",
+            "matching_cases": [
+              "이"
+            ]
+          },
+          {
+            "frame_id": "vv:나다:3.8.1.1",
+            "pattern": "X=N0-이 Y=N2-와 (서로) Npr1-이 V",
+            "sem_class": "우발사건",
+            "variable": "X",
+            "role": "THM",
+            "selection": "인간",
+            "matching_cases": [
+              "이"
+            ]
+          },
+          {
+            "frame_id": "vv:나다:3.8.1.1",
+            "pattern": "X=N0-이 Y=N2-와 (서로) Npr1-이 V",
+            "sem_class": "우발사건",
+            "variable": "Y",
+            "role": "COM",
+            "selection": "인간",
+            "matching_cases": [
+              "이"
+            ]
+          },
+          {
+            "frame_id": "vv:나다:3.8.2.1",
+            "pattern": "X+Y=N0-이 (서로) Npr1-이 V",
+            "sem_class": "우발사건",
+            "variable": "Y",
+            "role": "THM",
+            "selection": "인간",
+            "matching_cases": [
+              "이"
+            ]
+          },
+          {
+            "frame_id": "vv:나다:3.9.1.1",
+            "pattern": "X=S1-고 Npr0-이 V",
+            "sem_class": "허락",
+            "variable": "X",
+            "role": "CNT",
+            "selection": "",
+            "matching_cases": [
+              "이"
+            ]
+          },
+          {
+            "frame_id": "vv:나다:3.10.1.1",
+            "pattern": "X=S1-고 Npr0-이 V",
+            "sem_class": "소문",
+            "variable": "X",
+            "role": "CNT",
+            "selection": "",
+            "matching_cases": [
+              "이"
+            ]
+          },
+          {
+            "frame_id": "vv:나다:3.11.1.1",
+            "pattern": "X=N1-에|에서 Npr0-이 V",
+            "sem_class": "연기",
+            "variable": "X",
+            "role": "SRC",
+            "selection": "구체물|장소",
+            "matching_cases": [
+              "이"
+            ]
+          },
+          {
+            "frame_id": "vv:나다:3.12.1.1",
+            "pattern": "X=N1-에 Npr0-이 V",
+            "sem_class": "사건",
+            "variable": "X",
+            "role": "LOC",
+            "selection": "장소",
+            "matching_cases": [
+              "이"
+            ]
+          },
+          {
+            "frame_id": "vv:나다:3.13.1.1",
+            "pattern": "X=N1-에|이 Npr0-이 V",
+            "sem_class": "피해",
+            "variable": "X",
+            "role": "LOC",
+            "selection": "인간집단(회사|기업)",
+            "matching_cases": [
+              "이"
+            ]
+          },
+          {
+            "frame_id": "vv:나다:3.14.1.1",
+            "pattern": "X=N1-이 Npr0-이 V",
+            "sem_class": "생리행위",
+            "variable": "X",
+            "role": "EXP",
+            "selection": "인간",
+            "matching_cases": [
+              "이"
+            ]
+          },
+          {
+            "frame_id": "vv:나다:3.15.1.1",
+            "pattern": "X=N1-이 Npr0-이 V",
+            "sem_class": "미각적행위",
+            "variable": "X",
+            "role": "EXP",
+            "selection": "인간",
+            "matching_cases": [
+              "이"
+            ]
+          },
+          {
+            "frame_id": "vv:나다:3.16.1.1",
+            "pattern": "X=N1-이 Npr0-이 V",
+            "sem_class": "피의도적행위",
+            "variable": "X",
+            "role": "THM",
+            "selection": "인간",
+            "matching_cases": [
+              "이"
+            ]
+          },
+          {
+            "frame_id": "vv:나다:3.17.1.1",
+            "pattern": "X=N1-이 Npr0-이 V",
+            "sem_class": "비의도적행위",
+            "variable": "X",
+            "role": "EXP",
+            "selection": "인간",
+            "matching_cases": [
+              "이"
+            ]
+          },
+          {
+            "frame_id": "vv:나다:3.18.1.1",
+            "pattern": "X=N1-이 Y=N2-에 Npr0-이 V",
+            "sem_class": "비의도적행위",
+            "variable": "X",
+            "role": "EXP",
+            "selection": "인간",
+            "matching_cases": [
+              "이"
+            ]
+          },
+          {
+            "frame_id": "vv:나다:3.18.1.1",
+            "pattern": "X=N1-이 Y=N2-에 Npr0-이 V",
+            "sem_class": "비의도적행위",
+            "variable": "Y",
+            "role": "LOC",
+            "selection": "신체부위(얼굴)",
+            "matching_cases": [
+              "이"
+            ]
+          },
+          {
+            "frame_id": "vv:나다:3.19.1.1",
+            "pattern": "X=N1-이 Npr0-이 V",
+            "sem_class": "내재적심리행위",
+            "variable": "X",
+            "role": "EXP",
+            "selection": "인간",
+            "matching_cases": [
+              "이"
+            ]
+          },
+          {
+            "frame_id": "vv:나다:3.20.1.1",
+            "pattern": "X=N1-이 Npr0-이 V",
+            "sem_class": "소멸",
+            "variable": "X",
+            "role": "THM",
+            "selection": "구체물",
+            "matching_cases": [
+              "이"
+            ]
+          },
+          {
+            "frame_id": "vv:나다:3.22.1.1",
+            "pattern": "X=N1-에|이 Npr0-이 V",
+            "sem_class": "증가",
+            "variable": "X",
+            "role": "LOC",
+            "selection": "교통기관",
+            "matching_cases": [
+              "이"
+            ]
+          },
+          {
+            "frame_id": "vv:나다:3.22.1.1",
+            "pattern": "X=N1-에|이 Npr0-이 V",
+            "sem_class": "증가",
+            "variable": "X",
+            "role": "LOC",
+            "selection": "행위",
+            "matching_cases": [
+              "이"
+            ]
+          }
+        ],
+        "propbank": [
+          {
+            "annotation_id": "newswire:3846",
+            "roleset": "na.01",
+            "role": "C-A1",
+            "lexical_predicate": 24,
+            "span": [
+              23
+            ],
+            "decision": "original_head_licensed_by_predication_scope"
+          }
+        ],
+        "text": "보고서에 따르면 탈북자들은 객관적인 사실에 대해서는 비교적 솔직하지만 자신의 경력 등에 대해 거짓말을 많이 하고 있으며 심지어는 도움을 주는 중국내 친척들에게도 금방 탄로가 날 거짓말을 한다.",
+        "tokens_in_sentence": 26
+      }
+    ],
+    "adjectival_modifier_audit": [
+      {
+        "source_sent_id": "310003.fid.utf8-s00042",
+        "sent_id": "penn-train-s2355",
+        "token_id": 17,
+        "form": "진정한",
+        "head": 19,
+        "head_form": "표상이라는",
+        "original_deprel": "acl",
+        "proposed_deprel": "amod",
+        "candidates": [
+          "amod"
+        ],
+        "status": "supported",
+        "rule": "adjectival_modifier_audit",
+        "reason": "native 형용사 관형형과 통합 ADJP가 명사류를 수식한다. 원본의 빈 관계 주어를 독립된 실현 주어로 세지 않고 어휘 형용사 수식을 보존한다.",
+        "constituency": {
+          "original_penn": {
+            "branch": "S",
+            "branch_category": "S",
+            "span": [
+              17
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "NP",
+            "parent_category": "NP",
+            "parent_span": [
+              17,
+              18,
+              19
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": true
+          },
+          "harmonised": {
+            "branch": "ADJP",
+            "branch_category": "ADJP",
+            "span": [
+              17
+            ],
+            "function": null,
+            "function_category": null,
+            "function_span": [],
+            "parent": "NP",
+            "parent_category": "NP",
+            "parent_span": [
+              17,
+              18,
+              19
+            ],
+            "branch_is_preterminal": false,
+            "source_light_verb": false,
+            "unique_scope_head": true,
+            "own_overt_subject": false,
+            "contains_clause": false
+          }
+        },
+        "dictionary": [
+          {
+            "lemma": null,
+            "status": "grammatical_predicate_or_unrecovered_stem",
+            "entry_ids": [],
+            "candidate_frame_ids": [],
+            "example_frames": [],
+            "sense_status": "candidate_not_uniquely_assigned"
+          }
+        ],
+        "dictionary_case_bindings": [],
+        "propbank": [],
+        "text": "코언 장관은 서한에서 미국 방산업체인 레이시언에 대한 자신의 지지를 강조하면서 보잉사가 참여하는 메테오르 컨소시엄이 미국과 유럽간 진정한 협력의 표상이라는 논리에 이의를 제기했다.",
+        "tokens_in_sentence": 22
       }
     ]
   },

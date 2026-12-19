@@ -24,8 +24,22 @@ def main(source,result):
  for name,count in original_counts.items():assert db.execute('SELECT count(*) FROM "'+name+'"').fetchone()[0]==count
  assert db.execute('SELECT count(*) FROM dependency_deprel_examples').fetchone()[0]==n
  assert db.execute('PRAGMA integrity_check').fetchone()[0]=='ok'
+ # Check the copied dictionary against the final corpus decisions, not only
+ # against the intermediate link export used to construct this table.
+ decisions={}
+ for line in (result/'token-decisions.jsonl').open():
+  e=json.loads(line);decisions[e['source_sent_id'],e['token_id']]=(e['head'],e['proposed_deprel'],e['status'])
+ checked=reviewed=0
+ for sid,token,head,label,status,evidence in db.execute('SELECT source_sent_id,token_id,head,proposed_deprel,status,evidence_json FROM dependency_deprel_examples'):
+  assert (head,label,status)==decisions[sid,token],(sid,token)
+  e=json.loads(evidence)
+  if e.get('unresolved_reassessment'):
+   a=e['unresolved_reassessment'];assert (a['head'],a['proposed_deprel'])==(head,label)
+   assert e['argument_span']==a['facts']['original_span'];reviewed+=1
+  checked+=1
+ assert checked==n
  db.close();original.close()
- report={'examples_added':n,'original_tables_and_examples_preserved':True,'original_table_counts':original_counts,'new_table':'dependency_deprel_examples','dictionary_copy':target.name,'sense_status':'candidate_not_uniquely_assigned','includes_review_examples':True,'source_dictionary_unchanged':True}
+ report={'examples_added':n,'original_tables_and_examples_preserved':True,'original_table_counts':original_counts,'new_table':'dependency_deprel_examples','dictionary_copy':target.name,'sense_status':'candidate_not_uniquely_assigned','includes_review_examples':True,'source_dictionary_unchanged':True,'links_match_final_token_decisions':checked,'reassessed_examples_with_source_scope':reviewed}
  (result/'dictionary-validation.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
  print(json.dumps({k:v for k,v in report.items() if k!='original_table_counts'},ensure_ascii=False))
 if __name__=='__main__':

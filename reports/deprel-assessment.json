@@ -3,46 +3,51 @@
   "scope": "Penn Korean only; existing final HEAD has priority; public UD guide unchanged.",
   "counts": {
     "tokens": 132041,
-    "supported": 108276,
-    "context_review": 17604,
-    "policy_review": 6161,
+    "supported": 124111,
+    "policy_review": 4342,
+    "context_review": 3588,
     "sentences": 5010,
     "files": 112
   },
   "sentence_status": {
-    "has_review": 4815,
-    "fully_supported": 195
+    "fully_supported": 1535,
+    "has_review": 3475
   },
   "supported_labels": {
-    "nmod": 5429,
-    "compound": 11138,
-    "nsubj": 11599,
+    "nmod": 15152,
+    "compound": 11448,
+    "nsubj": 11601,
     "obl": 15773,
-    "obj": 9293,
-    "ccomp": 3166,
-    "nummod": 7248,
+    "flat": 1658,
+    "obj": 9324,
+    "ccomp": 3711,
+    "nummod": 7336,
     "root": 5010,
     "punct": 13785,
-    "acl": 5998,
+    "xcomp": 1141,
+    "acl": 6902,
     "iobj": 153,
     "acl:relcl": 2965,
-    "advcl": 3502,
+    "advcl": 3523,
     "det": 2264,
+    "fixed": 554,
     "conj": 5367,
+    "obl:arg": 427,
     "advmod": 3554,
-    "amod": 1001,
+    "amod": 1004,
     "cc": 334,
     "csubj": 69,
-    "obl:arg": 73,
-    "appos": 170,
-    "case": 377,
+    "case": 792,
+    "appos": 238,
+    "compound:lvc": 16,
     "orphan": 3,
+    "cop": 2,
     "obl:agent": 4,
     "vocative": 1
   },
   "supported_vs_original": {
-    "label_retained": 88164,
-    "label_changed": 20112
+    "label_retained": 90374,
+    "label_changed": 33737
   },
   "original_labels": {
     "nmod": 5501,
@@ -93,7 +98,7 @@
       "label": null,
       "group": "보조용언 기능핵 내부",
       "reason": "기능핵이 본용언을 지배한다. aux의 기능어 의존소 정의를 뒤집어 붙일 수 없으며 xcomp도 필수 주어 통제의 근거 없이 확정하지 않는다.",
-      "tokens": 4058
+      "tokens": 2968
     },
     {
       "id": "quotation_functional_head",
@@ -165,7 +170,7 @@
       "label": null,
       "group": "보문과 필수 통제",
       "reason": "보충부는 확인되지만 내포 주어의 필수 통제 여부가 확정되지 않아 ccomp와 xcomp를 구별해야 한다.",
-      "tokens": 910
+      "tokens": 332
     },
     {
       "id": "nominal_predicative_complement",
@@ -173,7 +178,7 @@
       "label": null,
       "group": "명사 서술 보충어",
       "reason": "선택된 명사 보충어의 사격 논항과 이차 서술을 구별해야 한다. NP-COMP만으로 xcomp를 확정하지 않는다.",
-      "tokens": 484
+      "tokens": 112
     },
     {
       "id": "adnominal_clause",
@@ -277,7 +282,7 @@
       "label": null,
       "group": "명사 결합·이름·동격",
       "reason": "명사구 내부 연결은 확인되지만 compound·nmod·flat·appos의 어휘적·동일지시 조건을 구별해야 한다.",
-      "tokens": 11513
+      "tokens": 1094
     },
     {
       "id": "flat_head_policy",
@@ -285,7 +290,7 @@
       "label": null,
       "group": "무핵 표현의 대표 선정",
       "reason": "원본 flat의 첫 요소 핵 조건이 현재 HEAD와 맞지 않는다. 현재 HEAD는 유지하고 이 구성의 표기 원칙을 정한다.",
-      "tokens": 729
+      "tokens": 0
     },
     {
       "id": "fixed_expression_review",
@@ -293,7 +298,7 @@
       "label": null,
       "group": "의존명사·고정 표현",
       "reason": "수·것·뿐 등의 실제 명사 핵과 문법화된 기능 표현을 구별해야 한다. 표면 연쇄나 기존 fixed만으로 확정하지 않는다.",
-      "tokens": 588
+      "tokens": 34
     },
     {
       "id": "separated_case",
@@ -349,7 +354,7 @@
       "label": null,
       "group": "경동사와 술어명사",
       "reason": "원본의 경동사 표시가 있다. 일반 목적어·사격 논항과 compound:lvc의 비지시적 술어명사 관계를 사전 문형·문맥으로 구별해야 한다.",
-      "tokens": 49
+      "tokens": 0
     },
     {
       "id": "function_word_review",
@@ -357,7 +362,7 @@
       "label": null,
       "group": "분리 기능어",
       "reason": "분리된 조사·어미·계사의 기능과 범위를 확인해야 한다. 경계 뒤 기능어라는 이유만으로 goeswith를 사용하지 않는다.",
-      "tokens": 442
+      "tokens": 25
     },
     {
       "id": "ellipsis_review",
@@ -365,7 +370,7 @@
       "label": null,
       "group": "생략·단편·삽입",
       "reason": "원본의 생략·잔여 성분·삽입 범위에 따라 orphan·parataxis·일반 관계를 구별해야 한다.",
-      "tokens": 368
+      "tokens": 173
     },
     {
       "id": "scope_review",
@@ -373,7 +378,7 @@
       "label": null,
       "group": "범위·기능 재검토",
       "reason": "현재 HEAD를 유지하면서 원본·현행 구성 범위와 어휘 기능을 추가 대조해야 한다.",
-      "tokens": 3250
+      "tokens": 1818
     },
     {
       "id": "recipient_rechecked",
@@ -430,6 +435,150 @@
       "group": "재판정 후 남은 범위·역할 충돌",
       "reason": "사전·원본·기존 의미역의 실질적 충돌 또는 동결 HEAD의 간선 범위 때문에 하나의 표지를 확정할 수 없다. 개별 예문과 후보를 기록한다.",
       "tokens": 0
+    },
+    {
+      "id": "nominal_modifier_audit",
+      "status": "supported",
+      "label": "nmod",
+      "group": "원본 명사구 내부의 명사 수식",
+      "reason": "원본의 명사 수식 범위와 현재 명사류 핵을 확인했다. 무표지 고유명사·단위 명사 수식을 복합어 또는 동격으로 일괄 처리하지 않는다.",
+      "tokens": 9723
+    },
+    {
+      "id": "nominal_compound_audit",
+      "status": "supported",
+      "label": "compound",
+      "group": "원본으로 확인한 복합 명사",
+      "reason": "무표지 일반명사 결합과 원래 compound, 원본의 같은 명사구 범위가 일치한다. 고유명사·실제 격 성분·접속·주어/목적어는 제외한다.",
+      "tokens": 310
+    },
+    {
+      "id": "name_flat_audit",
+      "status": "supported",
+      "label": "flat",
+      "group": "띄어 쓴 이름·호칭",
+      "reason": "원본과 형태 정보가 이름·호칭의 비구조적 연쇄를 지지한다. 현재 기술적 HEAD를 유지하며 공개 지침의 첫 요소 HEAD 기본값과의 차이를 기록한다.",
+      "tokens": 1658
+    },
+    {
+      "id": "numeric_modifier_audit",
+      "status": "supported",
+      "label": "nummod",
+      "group": "명시적 수량과 단위",
+      "reason": "원본에서 수 표현이 실제 수량 단위·명사에 연결되며 삽입 괄호 안에서도 같은 관계를 보존한다.",
+      "tokens": 88
+    },
+    {
+      "id": "apposition_audit",
+      "status": "supported",
+      "label": "appos",
+      "group": "재명명·번역 동격",
+      "reason": "원본 PRN과 현재 연결이 바로 앞 명칭의 번역·약칭·재명명을 지지한다. 길이·나이·소속 설명과 다른 명사에 잘못 연결된 약칭은 제외한다.",
+      "tokens": 68
+    },
+    {
+      "id": "separated_case_audit",
+      "status": "supported",
+      "label": "case",
+      "group": "분리된 실제 조사",
+      "reason": "명사·인용 표현 뒤에 분리된 순수 격·관형·화제·접속 조사가 자신의 명사류 핵에 연결된다. 파생 접사와 인용 표지는 제외한다.",
+      "tokens": 415
+    },
+    {
+      "id": "separated_copula_audit",
+      "status": "supported",
+      "label": "cop",
+      "group": "분리된 실제 계사",
+      "reason": "계사와 그 굴절 어미만으로 된 토큰이 현재 명사류 서술 핵에 종속된다. 명사·용언 내용 성분에 cop를 거꾸로 붙이지 않는다.",
+      "tokens": 2
+    },
+    {
+      "id": "bound_modal_audit",
+      "status": "supported",
+      "label": "fixed",
+      "group": "문법화된 수 있다·없다 내부",
+      "reason": "원본 VX 단위가 가능성 표현 수 있다/없다를 하나의 보조용언으로 묶는다. 자유로운 명사 수와 구별하고 현재 기술적 HEAD를 우선한다.",
+      "tokens": 554
+    },
+    {
+      "id": "light_object_audit",
+      "status": "supported",
+      "label": "obj",
+      "group": "경동사 구성의 독립 목적어",
+      "reason": "원본 NP-OBJ의 명사구·대격 실현과 사전의 목적어/술어명사 문형, 기존 의미역이 일치한다. LV 표지만으로 compound:lvc를 강제하지 않는다.",
+      "tokens": 31
+    },
+    {
+      "id": "light_subject_audit",
+      "status": "supported",
+      "label": "nsubj",
+      "group": "경동사 구성의 명사 주어",
+      "reason": "원본 NP-SBJ의 명사구와 주격 실현을 보존한다. 의미역 번호를 csubj로 변환하지 않는다.",
+      "tokens": 2
+    },
+    {
+      "id": "light_lexical_audit",
+      "status": "supported",
+      "label": "compound:lvc",
+      "group": "사전과 원본이 지지하는 경동사 결합",
+      "reason": "원본의 명시적 LV와 사전 Npr 또는 대응 파생 술어를 확인했다. 독립 격 명사구와 구별되는 내용 명사·약한 동사의 결합이다.",
+      "tokens": 16
+    },
+    {
+      "id": "selected_oblique_audit",
+      "status": "supported",
+      "label": "obl:arg",
+      "group": "사전 문형의 선택된 사격 논항",
+      "reason": "실제 조사 또는 같은 명사구에 붙은 분리 조사를 사전 논항 자리와 대조했다. 원본 NP-COMP와 기존 의미역의 범위를 함께 확인한다.",
+      "tokens": 354
+    },
+    {
+      "id": "predicative_complement_audit",
+      "status": "supported",
+      "label": "xcomp",
+      "group": "통제되는 이차 서술",
+      "reason": "사전의 결과·서술 보충어 자리와 원본 NP/S-COMP를 확인하고, 현재 상위 주어·목적어가 그 서술의 대상을 정하는 경우에만 적용한다.",
+      "tokens": 18
+    },
+    {
+      "id": "selected_clause_audit",
+      "status": "supported",
+      "label": "ccomp",
+      "group": "사전·원본의 선택된 절",
+      "reason": "원본의 선택된 명사화·내용절과 사전의 절 논항 문형을 확인했다. 무주어라는 이유만으로 xcomp를 부착하지 않는다.",
+      "tokens": 545
+    },
+    {
+      "id": "open_clause_audit",
+      "status": "supported",
+      "label": "xcomp",
+      "group": "선택·공유 주어가 확인된 열린 보충부",
+      "reason": "사전의 보조·개시·결과 구성과 주어 공유 조건을 확인했다. 현재 하위 술어에 독립된 명시적 주어가 있으면 적용하지 않는다.",
+      "tokens": 1123
+    },
+    {
+      "id": "adnominal_clause_audit",
+      "status": "supported",
+      "label": "acl",
+      "group": "명사 핵에 붙는 원본 관형절",
+      "reason": "원본의 관형 서술과 현재 명사류 핵을 확인한다. 독립 명사 핵이 있는 관형절과 선택된 명사화절을 구별한다.",
+      "tokens": 904
+    },
+    {
+      "id": "adjectival_modifier_audit",
+      "status": "supported",
+      "label": "amod",
+      "group": "어휘 형용사 수식",
+      "reason": "native 형용사·관형형과 통합 ADJP, 명사류 핵을 확인한다. 자체 주어가 있는 관형 서술은 제외한다.",
+      "tokens": 3
+    },
+    {
+      "id": "adverbial_clause_audit",
+      "status": "supported",
+      "label": "advcl",
+      "group": "원본의 비선택 부가절",
+      "reason": "원본의 부가 범위와 용언 연결형을 확인하며, 선택된 절이나 기존 핵심 의미역과 충돌하는 경우는 제외한다.",
+      "tokens": 21
     }
   ],
   "guide_inventory": [
@@ -1099,5 +1248,81 @@
     },
     "HEAD_unchanged": true,
     "non_target_decisions_unchanged": true
+  },
+  "unresolved_reassessment": {
+    "initial_unresolved": 23765,
+    "resolved": 15835,
+    "remaining": 7930,
+    "by_initial_type": {
+      "nominal_structure_review": {
+        "initial": 11513,
+        "resolved": 10419,
+        "remaining": 1094
+      },
+      "auxiliary_functional_head": {
+        "initial": 4058,
+        "resolved": 1090,
+        "remaining": 2968
+      },
+      "flat_head_policy": {
+        "initial": 729,
+        "resolved": 729
+      },
+      "control_review": {
+        "initial": 910,
+        "resolved": 578,
+        "remaining": 332
+      },
+      "fixed_expression_review": {
+        "initial": 588,
+        "resolved": 554,
+        "remaining": 34
+      },
+      "scope_review": {
+        "initial": 3250,
+        "resolved": 1432,
+        "remaining": 1818
+      },
+      "nominal_predicative_complement": {
+        "initial": 484,
+        "resolved": 372,
+        "remaining": 112
+      },
+      "quotation_functional_head": {
+        "initial": 1374,
+        "remaining": 1374
+      },
+      "ellipsis_review": {
+        "initial": 368,
+        "remaining": 173,
+        "resolved": 195
+      },
+      "function_word_review": {
+        "initial": 442,
+        "resolved": 417,
+        "remaining": 25
+      },
+      "light_verb_review": {
+        "initial": 49,
+        "resolved": 49
+      }
+    },
+    "remaining_types": {
+      "aux_overt_subject": 2383,
+      "nominal_name_apposition_scope": 372,
+      "title_name_or_affiliation": 722,
+      "remaining_attachment_scope": 1827,
+      "clausal_subject_control": 332,
+      "quote_verbal_finite": 860,
+      "aux_selection_unsettled": 585,
+      "parenthetical_fragment": 173,
+      "quote_copular_nominal": 448,
+      "dependent_noun_or_fixed": 34,
+      "bare_or_scope_nominal_complement": 103,
+      "quote_nominal_name": 53,
+      "quote_source_supported_predication": 4,
+      "bound_suffix_or_quote_marker": 25,
+      "quote_nominal_complement": 9
+    }
   }
 }

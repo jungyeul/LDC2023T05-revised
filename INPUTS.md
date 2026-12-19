@@ -92,12 +92,17 @@ python3 scripts/assess_deprels.py \
 python3 scripts/rejudge_recipient_deprels.py \
   --source output/penn-dependency-heads --result output/penn-dependency-deprel \
   --dictionary "$SEJONG_DICTIONARY" --propbank "$PENN_PROPBANK"
+python3 scripts/reassess_unresolved_deprels.py \
+  --source output/penn-dependency-heads --result output/penn-dependency-deprel \
+  --harmonised "$PENN_HARMONISED" --propbank "$PENN_PROPBANK" \
+  --dictionary "$SEJONG_DICTIONARY" --out output/penn-dependency-deprel
 python3 scripts/validate_deprel_assessment.py \
   --source output/penn-dependency-heads --out output/penn-dependency-deprel
 python3 scripts/link_deprel_dictionary.py \
   --source output/penn-dependency-heads/sejong-valency-with-penn-dependency-examples.sqlite \
   --result output/penn-dependency-deprel
 python3 scripts/build_deprel_assessment.py --result output/penn-dependency-deprel
+python3 scripts/build_deprel_reassessment.py --result output/penn-dependency-deprel
 ```
 
 공개 지침은 읽기만 하며 변경하지 않습니다. 66개 관계표지의 정의를 출력 디렉터리에 보존하고, 현재 확정 HEAD와 상충하면 HEAD를 우선합니다. 기존 정의로 정할 수 없는 표지를 새로 만들어 자동 부착하지 않습니다.
@@ -121,3 +126,18 @@ python3 scripts/build_deprel_assessment.py --result output/penn-dependency-depre
 `resources/recipient-deprel-adjudications.json`에는 기존 `recipient_review` 216건의 문장·토큰·현재 HEAD 보호 조건, 판정, 후보 문형과 원본 근거를 기록했습니다. 위 재현 순서에서 `assess_deprels.py` 다음에 `rejudge_recipient_deprels.py`를 실행합니다. 최초 판정을 다시 생성해도 동일한 216건에만 적용됩니다. 그 외 토큰 판정은 바이트 단위로 보존하며 기존 11열·HEAD·PropBank 주석은 변경하지 않습니다.
 
 출력에는 `recipient-rejudgment.jsonl`, `recipient-rejudgment.csv`, `recipient-rejudgment-summary.json`이 추가됩니다. 원본의 국소 트리·다른 논항과 기존 의미역, 사전 조회 상태와 실제 후보 문형을 포함합니다. 명사형 술어는 원본의 술어 용법을 확인하고 관련 용언 항목을 조회하며, 사전 부재와 항목은 있으나 해당 문형이 미기재인 경우를 구별합니다. 216건의 최종 판정과 마지막 세 사례의 선택·배제 근거는 [관계표지 문서](https://jungyeul.github.io/LDC2023T05-revised/deprel-assessment.html#recipient-rejudgment)에 있습니다. 전체 원문 자료는 Git에 포함하지 않습니다.
+
+## 나머지 미확정 관계표지 재판정
+
+`reassess_unresolved_deprels.py`는 수신자 216건 판정 후 남은 23,765건만을 대상으로 합니다. 사전의 용언 원형·본용언/보조용언 문형을 조회하고, Penn 원본 범주·논항 범위, 현재 HEAD의 논항 연결, 수정 PropBank의 기존 주석을 함께 확인합니다. 계사와 동음이의 어휘 항목을 구별합니다. 사전 어의의 유일한 확정과 구문 관계표지의 판정은 별개로 기록합니다.
+
+15,835건을 반영하고 7,930건을 남겼습니다. 이름·호칭과 문법화 단위에서 공개 지침의 첫 요소 HEAD 기본값보다 현재 확정 HEAD를 우선한 경우를 명시합니다. 주어가 유지된 본용언과 인용 내용에 aux/mark를 역방향으로 부착하지 않습니다. 남은 항목은 정해진 판정 조건에서의 잔여 목록이며, 모든 사례가 더는 해결 불가능하다는 뜻은 아닙니다.
+
+- `reassessment.jsonl`, `reassessment.csv`: 대상 23,765건의 이전 유형, 판정 또는 잔여 이유, 원본 범위, 사전 후보와 문형, 기존 PropBank 연결.
+- `reassessment-summary.json`: 기존 유형별 검토·부착·잔여 수, 새 표지 집계, 유형별 대표 예문.
+- `unresolved-initial-summary.json`: 이번 재판정 이전 집계.
+- `review.jsonl`, `review.csv`: 현재 남은 7,930건만 포함합니다.
+
+기존 11열·HEAD와 이전에 확정한 108,276건의 토큰 판정 기록은 그대로입니다. 세종사전 원본은 읽기만 하고, 사본의 `dependency_deprel_examples`에 이번 근거와 문장 출처를 갱신합니다. 새 PropBank 의미역은 추가하지 않습니다. 독립 검증기는 대상별 판정·실제 12열·검토 목록의 대응, 문형 ID·패턴, 비대상 판정의 바이트 보존을 검사합니다.
+
+[재판정 웹 문서](https://jungyeul.github.io/LDC2023T05-revised/deprel-reassessment.html)와 [GitHub 문서](https://github.com/jungyeul/LDC2023T05-revised/blob/main/DEPREL_REASSESSMENT.md)에 실제 예문과 남은 이유를 정리했습니다. 전체 자료 없이 보존된 집계·대표 예문으로 이 문서를 다시 만들 때는 `python3 scripts/build_deprel_reassessment.py`를 실행합니다.

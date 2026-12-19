@@ -10,15 +10,17 @@
 
 [공개 관계표지 정의](https://jungyeul.github.io/k-ud-deprel/) · [현재 HEAD와 지침의 차이](https://jungyeul.github.io/LDC2023T05-revised/guideline-comparison.html)
 
+[기존 미확정 항목의 재판정 결과와 남은 유형별 예문](https://github.com/jungyeul/LDC2023T05-revised/blob/main/DEPREL_REASSESSMENT.md)
+
 ## 전체 분류
 
 | 상태 | 토큰 수 | 비율 |
 | --- | ---: | ---: |
-| 근거 일치로 부착 가능한 제안 | 108,276 | 82.00% |
-| 문맥·구조 검토 필요 | 17,604 | 13.33% |
-| 현재 핵 방향에 맞는 표기 원칙 필요 | 6,161 | 4.67% |
+| 근거 일치로 부착 가능한 제안 | 124,111 | 93.99% |
+| 문맥·구조 검토 필요 | 3,588 | 2.72% |
+| 현재 핵 방향에 맞는 표기 원칙 필요 | 4,342 | 3.29% |
 
-근거 일치 제안 중 88,164개는 기존 표지를 유지하고, 20,112개는 다른 표지를 제안합니다. 모든 토큰은 위 세 상태 중 하나에만 속합니다. 문장 전체의 모든 토큰이 근거 일치인 경우는 195문장입니다.
+근거 일치 제안 중 90,374개는 기존 표지를 유지하고, 33,737개는 다른 표지를 제안합니다. 모든 토큰은 위 세 상태 중 하나에만 속합니다. 문장 전체의 모든 토큰이 근거 일치인 경우는 1,535문장입니다.
 
 ## 판정 기준
 
@@ -32,7 +34,7 @@ NP-OBJ는 명사구 목적어로, S-OBJ·S-COMP는 절의 내부 구조와 통�
 
 원본·현행 구조가 일치하는 일반명사 결합과 고유명사·동격·격 명사구를 구별합니다. 이름이라는 사실만으로 flat, 나란히 놓였다는 이유만으로 compound를 확정하지 않습니다. 기본 표지를 제안한 경우에도 모든 세부 하위 표지가 확정되었다는 뜻은 아닙니다.
 
-현재 HEAD는 보조용언·인용 기능핵을 대표로 삼습니다. 기능핵이 본용언·인용 내용을 지배하는 내부 간선에 aux·mark를 방향만 뒤집어 붙이지 않습니다. 이들 간선은 기존 정의로 확정할 표지가 없어 별도 원칙 결정으로 분리합니다. 외부 기능이 명확한 인용절의 표지 어절에는 그 절을 대표하는 ccomp를 제안할 수 있습니다.
+현재 HEAD는 보조용언·인용 기능핵을 대표로 삼습니다. 기능핵이 본용언·인용 내용을 지배하는 내부 간선에 aux·mark를 방향만 뒤집어 붙이지 않습니다. 사전의 선택 문형·원본 범위·현재 주어 조건이 함께 확인되는 보충부에는 xcomp 또는 ccomp를 제안하며, 기존 정의로 정할 수 없는 나머지 내부 간선은 별도 원칙 결정으로 분리합니다. 외부 기능이 명확한 인용절의 표지 어절에는 그 절을 대표하는 ccomp를 제안할 수 있습니다.
 
 마지막 접속항을 대표로 삼는 기존 접속 사슬에는 conj를 제안하되 공개 지침의 첫 접속항 기본 정의와 다른 방향임을 명시합니다. 명사 수식·계사·조사·인용 표지가 한 표면 토큰에 결합되어도 토큰을 나누거나 새 빈 노드를 만들지 않습니다.
 
@@ -180,6 +182,24 @@ NP-OBJ는 명사구 목적어로, S-OBJ·S-COMP는 절의 내부 구조와 통�
 | 복합 술어 범위의 사격 성분 | 3 | obl |
 | 생략 잔여 성분 재판정 | 3 | orphan |
 | 병렬 수신자 대응 간선 | 1 | conj |
+| 원본 명사구 내부의 명사 수식 | 9,723 | nmod |
+| 원본으로 확인한 복합 명사 | 310 | compound |
+| 띄어 쓴 이름·호칭 | 1,658 | flat |
+| 명시적 수량과 단위 | 88 | nummod |
+| 재명명·번역 동격 | 68 | appos |
+| 분리된 실제 조사 | 415 | case |
+| 분리된 실제 계사 | 2 | cop |
+| 문법화된 수 있다·없다 내부 | 554 | fixed |
+| 경동사 구성의 독립 목적어 | 31 | obj |
+| 경동사 구성의 명사 주어 | 2 | nsubj |
+| 사전과 원본이 지지하는 경동사 결합 | 16 | compound:lvc |
+| 사전 문형의 선택된 사격 논항 | 354 | obl:arg |
+| 통제되는 이차 서술 | 18 | xcomp |
+| 사전·원본의 선택된 절 | 545 | ccomp |
+| 선택·공유 주어가 확인된 열린 보충부 | 1,123 | xcomp |
+| 명사 핵에 붙는 원본 관형절 | 904 | acl |
+| 어휘 형용사 수식 | 3 | amod |
+| 원본의 비선택 부가절 | 21 | advcl |
 
 ### 문장 루트
 
@@ -853,18 +873,433 @@ NP-OBJ는 명사구 목적어로, S-OBJ·S-COMP는 절의 내부 구조와 통�
 
 </details>
 
+
+### 원본 명사구 내부의 명사 수식
+
+원본의 명사 수식 범위와 현재 명사류 핵을 확인했다. 무표지 고유명사·단위 명사 수식을 복합어 또는 동격으로 일괄 처리하지 않는다.
+
+[nmod](https://jungyeul.github.io/k-ud-deprel/nmod.html)
+
+포항제철도 내년부터 스톡옵션(주식매수청구권)제를 도입한다.
+
+`317008.fid.utf8-s00019` · penn-train-s3426
+
+**스톡옵션 (3) → 주식매수청구권 (5)** · nmod · 기존 `appos`
+
+<details>
+<summary>구구조·사전·기존 의미역 근거</summary>
+
+- Penn 원본 · PRN · 범위 [4, 5, 6]
+- 현행 구구조 · PRN · 범위 [4, 5, 6]
+
+</details>
+
+
+### 원본으로 확인한 복합 명사
+
+무표지 일반명사 결합과 원래 compound, 원본의 같은 명사구 범위가 일치한다. 고유명사·실제 격 성분·접속·주어/목적어는 제외한다.
+
+[compound](https://jungyeul.github.io/k-ud-deprel/compound.html)
+
+이 협정은 기존의 아세안(동남아시아국가연합) 협정과 더불어 양대 지역경제 협력협정이다.
+
+`310002.fid.utf8-s00032` · penn-train-s2279
+
+**협력협정이다 (12) → 양대 (10)** · compound · 기존 `compound`
+
+<details>
+<summary>구구조·사전·기존 의미역 근거</summary>
+
+- Penn 원본 · 어절 · 범위 [10]
+- 현행 구구조 · NOUN · 범위 [10]
+- 이다 · grammatical_copula_lexical_homographs_excluded · 후보 문형 0개
+
+</details>
+
+
+### 띄어 쓴 이름·호칭
+
+원본과 형태 정보가 이름·호칭의 비구조적 연쇄를 지지한다. 현재 기술적 HEAD를 유지하며 공개 지침의 첫 요소 HEAD 기본값과의 차이를 기록한다.
+
+[flat](https://jungyeul.github.io/k-ud-deprel/flat.html)
+
+슈워츠 박사는 그 뒤 해고당했다.
+
+`307010.fid.utf8-s00024` · penn-test-s342
+
+**박사는 (2) → 슈워츠 (1)** · flat · 기존 `compound`
+
+<details>
+<summary>구구조·사전·기존 의미역 근거</summary>
+
+- Penn 원본 · 어절 · 범위 [1]
+- 현행 구구조 · PROPN · 범위 [1]
+
+</details>
+
+
+### 명시적 수량과 단위
+
+원본에서 수 표현이 실제 수량 단위·명사에 연결되며 삽입 괄호 안에서도 같은 관계를 보존한다.
+
+[nummod](https://jungyeul.github.io/k-ud-deprel/nummod.html)
+
+다우지수는 16 일 오전장에서 316.53 포인트 (3.1 퍼센트) 오른 10,447.94에 거래됐다.
+
+`317000.fid.utf8-s00032` · penn-test-s623
+
+**퍼센트 (9) → 3.1 (8)** · nummod · 기존 `nummod`
+
+<details>
+<summary>구구조·사전·기존 의미역 근거</summary>
+
+- Penn 원본 · 어절 · 범위 [8]
+- 현행 구구조 · NUM · 범위 [8]
+
+</details>
+
+
+### 재명명·번역 동격
+
+원본 PRN과 현재 연결이 바로 앞 명칭의 번역·약칭·재명명을 지지한다. 길이·나이·소속 설명과 다른 명사에 잘못 연결된 약칭은 제외한다.
+
+[appos](https://jungyeul.github.io/k-ud-deprel/appos.html)
+
+그리스가 9 일 유럽연합(EU)의 단일통화인 유로 가맹을 신청했다.
+
+`310004.fid.utf8-s00001` · penn-train-s2373
+
+**유럽연합 (4) → EU (6)** · appos · 기존 `appos`
+
+<details>
+<summary>구구조·사전·기존 의미역 근거</summary>
+
+- Penn 원본 · PRN · 범위 [5, 6, 7]
+- 현행 구구조 · PRN · 범위 [5, 6, 7]
+
+</details>
+
+
+### 분리된 실제 조사
+
+명사·인용 표현 뒤에 분리된 순수 격·관형·화제·접속 조사가 자신의 명사류 핵에 연결된다. 파생 접사와 인용 표지는 제외한다.
+
+[case](https://jungyeul.github.io/k-ud-deprel/case.html)
+
+그리스가 9 일 유럽연합(EU)의 단일통화인 유로 가맹을 신청했다.
+
+`310004.fid.utf8-s00001` · penn-train-s2373
+
+**유럽연합 (4) → 의 (8)** · case · 기존 `goeswith`
+
+<details>
+<summary>구구조·사전·기존 의미역 근거</summary>
+
+- Penn 원본 · 어절 · 범위 [8]
+- 현행 구구조 · ADP · 범위 [8]
+
+</details>
+
+
+### 분리된 실제 계사
+
+계사와 그 굴절 어미만으로 된 토큰이 현재 명사류 서술 핵에 종속된다. 명사·용언 내용 성분에 cop를 거꾸로 붙이지 않는다.
+
+[cop](https://jungyeul.github.io/k-ud-deprel/cop.html)
+
+그는 일본의 지원이 아시아 위기국들의 회복에 중요한 역할을 했다면서 미야자와 플랜이 "매우 효과적"인 것으로 판단한다고 덧붙였다.
+
+`303003.fid.utf8-s00003` · penn-train-s349
+
+**효과적 (14) → 인 (16)** · cop · 기존 `goeswith`
+
+<details>
+<summary>구구조·사전·기존 의미역 근거</summary>
+
+- Penn 원본 · 어절 · 범위 [16]
+- 현행 구구조 · VERB · 범위 [16]
+
+</details>
+
+
+### 문법화된 수 있다·없다 내부
+
+원본 VX 단위가 가능성 표현 수 있다/없다를 하나의 보조용언으로 묶는다. 자유로운 명사 수와 구별하고 현재 기술적 HEAD를 우선한다.
+
+[fixed](https://jungyeul.github.io/k-ud-deprel/fixed.html)
+
+북한영화를 지방에서도 수시로 감상할 수 있게 됐다.
+
+`306010.fid.utf8-s00001` · penn-test-s209
+
+**있게 (6) → 수 (5)** · fixed · 기존 `fixed`
+
+<details>
+<summary>구구조·사전·기존 의미역 근거</summary>
+
+- Penn 원본 · 어절 · 범위 [5]
+- 현행 구구조 · NOUN · 범위 [5]
+- 있다 · 항목·문형 있음 · 후보 문형 27개
+- va:있다:1.1.1.1 · X=N0-이 A
+- va:있다:1.2.1.1 · X=N0-이 A
+
+</details>
+
+
+### 경동사 구성의 독립 목적어
+
+원본 NP-OBJ의 명사구·대격 실현과 사전의 목적어/술어명사 문형, 기존 의미역이 일치한다. LV 표지만으로 compound:lvc를 강제하지 않는다.
+
+[obj](https://jungyeul.github.io/k-ud-deprel/obj.html)
+
+A 구간의 경우 5 천만달러 이하로는 공사를 하기가 어렵다.
+
+`306000.fid.utf8-s00040` · penn-test-s200
+
+**하기가 (8) → 공사를 (7)** · obj · 기존 `obj`
+
+<details>
+<summary>구구조·사전·기존 의미역 근거</summary>
+
+- Penn 원본 · NP-OBJ-LV · 범위 [7]
+- 현행 구구조 · NP-OBJ · 범위 [7]
+- 하다 · 항목·문형 있음 · 후보 문형 81개
+- va:하다:1.1.1.1 · A-기는\|기야 Aaux
+- va:하다:1.1.2.1 · A-기도 Aaux
+- vv:하다:1.1.5.1 · X=N0-이 Y=N1-을 Z=N2-처럼\|대로 V · THM · 구체물\|추상적대상
+- vv:하다:1.1.6.1 · X=N0-이 Y=N1-을 ADV V · THM · 구체물\|추상적대상
+- PropBank ha.01 · A1 · 범위 [7] · newswire:4105
+
+</details>
+
+
+### 경동사 구성의 명사 주어
+
+원본 NP-SBJ의 명사구와 주격 실현을 보존한다. 의미역 번호를 csubj로 변환하지 않는다.
+
+[nsubj](https://jungyeul.github.io/k-ud-deprel/nsubj.html)
+
+보고서에 따르면 탈북자들은 객관적인 사실에 대해서는 비교적 솔직하지만 자신의 경력 등에 대해 거짓말을 많이 하고 있으며 심지어는 도움을 주는 중국내 친척들에게도 금방 탄로가 날 거짓말을 한다.
+
+`303010.fid.utf8-s00044` · penn-test-s147
+
+**날 (24) → 탄로가 (23)** · nsubj · 기존 `csubj`
+
+<details>
+<summary>구구조·사전·기존 의미역 근거</summary>
+
+- Penn 원본 · NP-SBJ-LV · 범위 [23]
+- 현행 구구조 · NP-SBJ · 범위 [23]
+- 나다 · 항목·문형 있음 · 후보 문형 43개
+- vv:나다:1.1.1.1 · X=N0-이 Y=N1-에서 V
+- vv:나다:1.2.1.1 · Y=N1-에 X=N0-이 V
+- vv:나다:1.1.1.1 · X=N0-이 Y=N1-에서 V · THM · 구체물
+- vv:나다:1.2.1.1 · Y=N1-에 X=N0-이 V · THM · (상처\|자국)\|(여드름\|종기)\|(털\|이)
+- PropBank na.01 · C-A1 · 범위 [23] · newswire:3846
+
+</details>
+
+
+### 사전과 원본이 지지하는 경동사 결합
+
+원본의 명시적 LV와 사전 Npr 또는 대응 파생 술어를 확인했다. 독립 격 명사구와 구별되는 내용 명사·약한 동사의 결합이다.
+
+[compound:lvc](https://jungyeul.github.io/k-ud-deprel/compound-lvc.html)
+
+뉴욕타임스는 5 일 두 후보가 표방하는 외교정책의 특징을 비교하면서 '조언과 본능의 차이'로 구분지었다.
+
+`306002.fid.utf8-s00048` · penn-train-s709
+
+**지었다 (17) → 구분 (16)** · compound:lvc · 기존 `obj`
+
+<details>
+<summary>구구조·사전·기존 의미역 근거</summary>
+
+- Penn 원본 · NP-OBJ-LV · 범위 [16]
+- 현행 구구조 · NP-OBJ · 범위 [16]
+- 구분짓다 · 항목·문형 있음 · 후보 문형 4개
+- vv:구분짓다:1.1.1.1 · X=N0-이 Y=N1-을 Z=N2-와 V
+- vv:구분짓다:1.1.2.1 · X=N0-이 Y+Z=N1-을 V
+- PropBank cis.01 · C-A1 · 범위 [16] · newswire:4572
+
+</details>
+
+
+### 사전 문형의 선택된 사격 논항
+
+실제 조사 또는 같은 명사구에 붙은 분리 조사를 사전 논항 자리와 대조했다. 원본 NP-COMP와 기존 의미역의 범위를 함께 확인한다.
+
+[obl:arg](https://jungyeul.github.io/k-ud-deprel/obl-arg.html)
+
+D 램의 수출가격이 이달 들어 큰 폭으로 하락했다.
+
+`316001.fid.utf8-s00030` · penn-train-s2681
+
+**들어 (5) → 이달 (4)** · obl:arg · 기존 `obl`
+
+<details>
+<summary>구구조·사전·기존 의미역 근거</summary>
+
+- Penn 원본 · NP-COMP · 범위 [4]
+- 현행 구구조 · NP-COMP · 범위 [4]
+- 들다 · 항목·문형 있음 · 후보 문형 35개
+- vv:들다:1.1.1.1 · X=N0-이 Y=N1-에\|로 V
+- vv:들다:1.2.1.1 · X=N0-이 Y=N1-에\|로 V
+- PropBank teul.02 · A2 · 범위 [4] · newswire:16572
+
+</details>
+
+
+### 통제되는 이차 서술
+
+사전의 결과·서술 보충어 자리와 원본 NP/S-COMP를 확인하고, 현재 상위 주어·목적어가 그 서술의 대상을 정하는 경우에만 적용한다.
+
+[xcomp](https://jungyeul.github.io/k-ud-deprel/xcomp.html)
+
+많은 공화당원들은 아직도 매케인을 조직에서 이탈한 `이단자'로 보고 있기 때문이다.
+
+`302002.fid.utf8-s00029` · penn-train-s82
+
+**보고 (11) → 이단자 (8)** · xcomp · 기존 `obl`
+
+<details>
+<summary>구구조·사전·기존 의미역 근거</summary>
+
+- Penn 원본 · NP-COMP · 범위 [5, 6, 7, 8, 9, 10]
+- 현행 구구조 · NP-COMP · 범위 [5, 6, 7, 8, 9, 10]
+- 보다 · 항목·문형 있음 · 후보 문형 39개
+- vv:보다:1.1.1.1 · X=N0-이 Y=N1-을 V
+- vv:보다:1.2.1.1 · X=N0-이 Y=N1-을 V
+- PropBank po.02 · C-A1 · 범위 [5, 6, 7, 8, 9, 10] · newswire:575
+
+</details>
+
+
+### 사전·원본의 선택된 절
+
+원본의 선택된 명사화·내용절과 사전의 절 논항 문형을 확인했다. 무주어라는 이유만으로 xcomp를 부착하지 않는다.
+
+[ccomp](https://jungyeul.github.io/k-ud-deprel/ccomp.html)
+
+아시아태평양경제협력체(APEC) 지역내 경제발전 격차를 줄이기 위한 포럼이 열린다.
+
+`317008.fid.utf8-s00001` · penn-train-s3408
+
+**위한 (9) → 줄이기 (8)** · ccomp · 기존 `obj`
+
+<details>
+<summary>구구조·사전·기존 의미역 근거</summary>
+
+- Penn 원본 · S-OBJ · 범위 [1, 2, 3, 4, 5, 6, 7, 8]
+- 현행 구구조 · S-OBJ · 범위 [1, 2, 3, 4, 5, 6, 7, 8]
+- 위하다 · 항목·문형 있음 · 후보 문형 3개
+- vv:위하다:1.1.1.1 · X=N0-이 Y=N1-을 V
+- vv:위하다:1.2.1.1 · X=N0-이 Y=N1-을 V
+- PropBank wi-ha.01 · A1 · 범위 [1, 2, 3, 4, 5, 6, 7, 8] · newswire:20720
+
+</details>
+
+
+### 선택·공유 주어가 확인된 열린 보충부
+
+사전의 보조·개시·결과 구성과 주어 공유 조건을 확인했다. 현재 하위 술어에 독립된 명시적 주어가 있으면 적용하지 않는다.
+
+[xcomp](https://jungyeul.github.io/k-ud-deprel/xcomp.html)
+
+북한영화를 지방에서도 수시로 감상할 수 있게 됐다.
+
+`306010.fid.utf8-s00001` · penn-test-s209
+
+**됐다 (7) → 있게 (6)** · xcomp · 기존 `aux`
+
+<details>
+<summary>구구조·사전·기존 의미역 근거</summary>
+
+- Penn 원본 · VP · 범위 [1, 2, 3, 4, 5, 6]
+- 현행 구구조 · VP · 범위 [5, 6]
+- 되다 · 항목·문형 있음 · 후보 문형 50개
+- va:되다:1.1.1.1 · Y=N1-에게\|이 X=N0-이 A
+- va:되다:2.1.1.1 · X=N0-이 A
+
+</details>
+
+
+### 명사 핵에 붙는 원본 관형절
+
+원본의 관형 서술과 현재 명사류 핵을 확인한다. 독립 명사 핵이 있는 관형절과 선택된 명사화절을 구별한다.
+
+[acl](https://jungyeul.github.io/k-ud-deprel/acl.html)
+
+개별종목 가운데는 풀무원과 나라종금이 상한가행진을 이어가는 중이다.
+
+`309004.fid.utf8-s00055` · penn-train-s1949
+
+**중이다 (7) → 이어가는 (6)** · acl · 기존 `acl`
+
+<details>
+<summary>구구조·사전·기존 의미역 근거</summary>
+
+- Penn 원본 · VP · 범위 [5, 6]
+- 현행 구구조 · VP · 범위 [5, 6]
+- 이다 · grammatical_copula_lexical_homographs_excluded · 후보 문형 0개
+
+</details>
+
+
+### 어휘 형용사 수식
+
+native 형용사·관형형과 통합 ADJP, 명사류 핵을 확인한다. 자체 주어가 있는 관형 서술은 제외한다.
+
+[amod](https://jungyeul.github.io/k-ud-deprel/amod.html)
+
+코언 장관은 서한에서 미국 방산업체인 레이시언에 대한 자신의 지지를 강조하면서 보잉사가 참여하는 메테오르 컨소시엄이 미국과 유럽간 진정한 협력의 표상이라는 논리에 이의를 제기했다.
+
+`310003.fid.utf8-s00042` · penn-train-s2355
+
+**표상이라는 (19) → 진정한 (17)** · amod · 기존 `acl`
+
+<details>
+<summary>구구조·사전·기존 의미역 근거</summary>
+
+- Penn 원본 · S · 범위 [17]
+- 현행 구구조 · ADJP · 범위 [17]
+- None · 기능형태 또는 원형 미복원 · 후보 문형 0개
+
+</details>
+
+
+### 원본의 비선택 부가절
+
+원본의 부가 범위와 용언 연결형을 확인하며, 선택된 절이나 기존 핵심 의미역과 충돌하는 경우는 제외한다.
+
+[advcl](https://jungyeul.github.io/k-ud-deprel/advcl.html)
+
+이들 두 후보를 비교하면, 고어 부통령이 노력을 통해 확신을 얻는 성격이라면 부시 지사는 본능적인 판단에 의지하는 스타일이다.
+
+`316007.fid.utf8-s00043` · penn-train-s3048
+
+**스타일이다 (18) → 성격이라면 (12)** · advcl · 기존 `advcl`
+
+<details>
+<summary>구구조·사전·기존 의미역 근거</summary>
+
+- Penn 원본 · S · 범위 [6, 7, 8, 9, 10, 11, 12]
+- 현행 구구조 · NP · 범위 [6, 7, 8, 9, 10, 11, 12]
+- 이다 · grammatical_copula_lexical_homographs_excluded · 후보 문형 0개
+
+</details>
+
 ## 문맥·구조 검토 필요
 
 | 유형 | 토큰 수 | 제안 표지 |
 | --- | ---: | --- |
-| 보문과 필수 통제 | 910 | 미확정 |
-| 명사 서술 보충어 | 484 | 미확정 |
-| 명사 결합·이름·동격 | 11,513 | 미확정 |
-| 의존명사·고정 표현 | 588 | 미확정 |
-| 경동사와 술어명사 | 49 | 미확정 |
-| 분리 기능어 | 442 | 미확정 |
-| 생략·단편·삽입 | 368 | 미확정 |
-| 범위·기능 재검토 | 3,250 | 미확정 |
+| 보문과 필수 통제 | 332 | 미확정 |
+| 명사 서술 보충어 | 112 | 미확정 |
+| 명사 결합·이름·동격 | 1,094 | 미확정 |
+| 의존명사·고정 표현 | 34 | 미확정 |
+| 분리 기능어 | 25 | 미확정 |
+| 생략·단편·삽입 | 173 | 미확정 |
+| 범위·기능 재검토 | 1,818 | 미확정 |
 
 ### 보문과 필수 통제
 
@@ -927,19 +1362,19 @@ NP-OBJ는 명사구 목적어로, S-OBJ·S-COMP는 절의 내부 구조와 통�
 
 [compound](https://jungyeul.github.io/k-ud-deprel/compound.html) · [nmod](https://jungyeul.github.io/k-ud-deprel/nmod.html) · [flat](https://jungyeul.github.io/k-ud-deprel/flat.html) · [appos](https://jungyeul.github.io/k-ud-deprel/appos.html)
 
-슈워츠 박사는 그 뒤 해고당했다.
+두번째는 지식, 정보화 혁명에 적극 대응하는 것이다.
 
-`307010.fid.utf8-s00024` · penn-test-s342
+`307008.fid.utf8-s00022` · penn-train-s1402
 
-**박사는 (2) → 슈워츠 (1)** · 미확정 · 기존 `compound`
+**혁명에 (5) → 정보화 (4)** · 미확정 · 기존 `conj`
 
 검토 후보: `compound`, `nmod`, `flat`, `appos`
 
 <details>
 <summary>구구조·사전·기존 의미역 근거</summary>
 
-- Penn 원본 · 어절 · 범위 [1]
-- 현행 구구조 · PROPN · 범위 [1]
+- Penn 원본 · 어절 · 범위 [4]
+- 현행 구구조 · NOUN · 범위 [4]
 
 </details>
 
@@ -950,51 +1385,22 @@ NP-OBJ는 명사구 목적어로, S-OBJ·S-COMP는 절의 내부 구조와 통�
 
 [fixed](https://jungyeul.github.io/k-ud-deprel/fixed.html) · [nmod](https://jungyeul.github.io/k-ud-deprel/nmod.html) · [compound](https://jungyeul.github.io/k-ud-deprel/compound.html)
 
-북한영화를 지방에서도 수시로 감상할 수 있게 됐다.
+따라서 다음달 시작되는 2000 회계연도의 경제성장이 "계획한 대로 실현될 것 같다"고 내다봤다.
 
-`306010.fid.utf8-s00001` · penn-test-s209
+`306006.fid.utf8-s00043` · penn-train-s918
 
-**있게 (6) → 수 (5)** · 미확정 · 기존 `fixed`
+**같다 (12) → 것 (11)** · 미확정 · 기존 `fixed`
 
 검토 후보: `fixed`, `compound`, `nmod`
 
 <details>
 <summary>구구조·사전·기존 의미역 근거</summary>
 
-- Penn 원본 · 어절 · 범위 [5]
-- 현행 구구조 · NOUN · 범위 [5]
-- 있다 · 항목·문형 있음 · 후보 문형 27개
-- va:있다:1.1.1.1 · X=N0-이 A
-- va:있다:1.2.1.1 · X=N0-이 A
-
-</details>
-
-
-### 경동사와 술어명사
-
-원본의 경동사 표시가 있다. 일반 목적어·사격 논항과 compound:lvc의 비지시적 술어명사 관계를 사전 문형·문맥으로 구별해야 한다.
-
-[compound:lvc](https://jungyeul.github.io/k-ud-deprel/compound-lvc.html) · [obj](https://jungyeul.github.io/k-ud-deprel/obj.html) · [obl](https://jungyeul.github.io/k-ud-deprel/obl.html)
-
-A 구간의 경우 5 천만달러 이하로는 공사를 하기가 어렵다.
-
-`306000.fid.utf8-s00040` · penn-test-s200
-
-**하기가 (8) → 공사를 (7)** · 미확정 · 기존 `obj`
-
-검토 후보: `compound:lvc`, `obj`, `obl`
-
-<details>
-<summary>구구조·사전·기존 의미역 근거</summary>
-
-- Penn 원본 · NP-OBJ-LV · 범위 [7]
-- 현행 구구조 · NP-OBJ · 범위 [7]
-- 하다 · 항목·문형 있음 · 후보 문형 81개
-- va:하다:1.1.1.1 · A-기는\|기야 Aaux
-- va:하다:1.1.2.1 · A-기도 Aaux
-- vv:하다:1.1.5.1 · X=N0-이 Y=N1-을 Z=N2-처럼\|대로 V · THM · 구체물\|추상적대상
-- vv:하다:1.1.6.1 · X=N0-이 Y=N1-을 ADV V · THM · 구체물\|추상적대상
-- PropBank ha.01 · A1 · 범위 [7] · newswire:4105
+- Penn 원본 · 어절 · 범위 [11]
+- 현행 구구조 · NOUN · 범위 [11]
+- 같다 · 항목·문형 있음 · 후보 문형 11개
+- va:같다:1.1.1.1 · X=N0-이 Y=N1-와 (서로) A
+- va:같다:1.1.2.1 · X+Y=N0-이 (서로) A
 
 </details>
 
@@ -1028,19 +1434,19 @@ A 구간의 경우 5 천만달러 이하로는 공사를 하기가 어렵다.
 
 [orphan](https://jungyeul.github.io/k-ud-deprel/orphan.html) · [parataxis](https://jungyeul.github.io/k-ud-deprel/parataxis.html) · [appos](https://jungyeul.github.io/k-ud-deprel/appos.html)
 
-하나로통신의 나스닥상장은 기명식보통주식을 원주로 하는 미국주식예탁증서(ADR) 방식으로 이뤄진다.
+`루키' 김선우(23. 보스턴 레드삭스)가 올시즌 메이저리그 진출에 파란불을 밝혔다.
 
-`309005.fid.utf8-s00043` · penn-train-s2000
+`308004.fid.utf8-s00060` · penn-train-s1665
 
-**방식으로 (10) → ADR (8)** · 미확정 · 기존 `appos`
+**레드삭스 (9) → 23 (6)** · 미확정 · 기존 `nummod`
 
 검토 후보: `orphan`, `parataxis`, `appos`
 
 <details>
 <summary>구구조·사전·기존 의미역 근거</summary>
 
-- Penn 원본 · PRN · 범위 [7, 8, 9]
-- 현행 구구조 · PRN · 범위 [7, 8, 9]
+- Penn 원본 · 어절 · 범위 [6]
+- 현행 구구조 · NUM · 범위 [6]
 
 </details>
 
@@ -1074,9 +1480,8 @@ A 구간의 경우 5 천만달러 이하로는 공사를 하기가 어렵다.
 
 | 유형 | 토큰 수 | 제안 표지 |
 | --- | ---: | --- |
-| 보조용언 기능핵 내부 | 4,058 | 미확정 |
+| 보조용언 기능핵 내부 | 2,968 | 미확정 |
 | 인용 기능핵 내부 | 1,374 | 미확정 |
-| 무핵 표현의 대표 선정 | 729 | 미확정 |
 
 ### 보조용언 기능핵 내부
 
@@ -1127,29 +1532,6 @@ IMF 총재는 전통적으로 유럽인사가 맡아왔다.
 
 </details>
 
-
-### 무핵 표현의 대표 선정
-
-원본 flat의 첫 요소 핵 조건이 현재 HEAD와 맞지 않는다. 현재 HEAD는 유지하고 이 구성의 표기 원칙을 정한다.
-
-[flat](https://jungyeul.github.io/k-ud-deprel/flat.html)
-
-이 신문은 작년에 이어 연속 두번째 조지 포크상을 받았다.
-
-`317007.fid.utf8-s00040` · penn-train-s3404
-
-**포크상을 (8) → 조지 (7)** · 미확정 · 기존 `flat`
-
-검토 후보: `compound`, `nmod`, `appos`
-
-<details>
-<summary>구구조·사전·기존 의미역 근거</summary>
-
-- Penn 원본 · 어절 · 범위 [7]
-- 현행 구구조 · PROPN · 범위 [7]
-
-</details>
-
 ## 확정 HEAD와 표지 미결의 구별
 
 아래 HEAD는 모두 확정되어 있습니다. 미확정은 관계표지에 한정합니다.
@@ -1170,29 +1552,29 @@ IMF 총재는 전통적으로 유럽인사가 맡아왔다.
 
 | 표지 | 제안 수 | 검토 유형에서 참조 |
 | --- | ---: | --- |
-| [acl](https://jungyeul.github.io/k-ud-deprel/acl.html) | 5,998 | 별도 확정 없음 |
+| [acl](https://jungyeul.github.io/k-ud-deprel/acl.html) | 6,902 | 별도 확정 없음 |
 | [acl:relcl](https://jungyeul.github.io/k-ud-deprel/acl-relcl.html) | 2,965 | 별도 확정 없음 |
-| [advcl](https://jungyeul.github.io/k-ud-deprel/advcl.html) | 3,502 | 별도 확정 없음 |
+| [advcl](https://jungyeul.github.io/k-ud-deprel/advcl.html) | 3,523 | 별도 확정 없음 |
 | [advcl:relcl](https://jungyeul.github.io/k-ud-deprel/advcl-relcl.html) | 0 | 별도 확정 없음 |
 | [advmod](https://jungyeul.github.io/k-ud-deprel/advmod.html) | 3,554 | 별도 확정 없음 |
 | [advmod:emph](https://jungyeul.github.io/k-ud-deprel/advmod-emph.html) | 0 | 별도 확정 없음 |
 | [advmod:lmod](https://jungyeul.github.io/k-ud-deprel/advmod-lmod.html) | 0 | 별도 확정 없음 |
-| [amod](https://jungyeul.github.io/k-ud-deprel/amod.html) | 1,001 | 별도 확정 없음 |
-| [appos](https://jungyeul.github.io/k-ud-deprel/appos.html) | 170 | 예 |
+| [amod](https://jungyeul.github.io/k-ud-deprel/amod.html) | 1,004 | 별도 확정 없음 |
+| [appos](https://jungyeul.github.io/k-ud-deprel/appos.html) | 238 | 예 |
 | [aux](https://jungyeul.github.io/k-ud-deprel/aux.html) | 0 | 예 |
 | [aux:pass](https://jungyeul.github.io/k-ud-deprel/aux-pass.html) | 0 | 별도 확정 없음 |
-| [case](https://jungyeul.github.io/k-ud-deprel/case.html) | 377 | 예 |
+| [case](https://jungyeul.github.io/k-ud-deprel/case.html) | 792 | 예 |
 | [cc](https://jungyeul.github.io/k-ud-deprel/cc.html) | 334 | 별도 확정 없음 |
 | [cc:preconj](https://jungyeul.github.io/k-ud-deprel/cc-preconj.html) | 0 | 별도 확정 없음 |
-| [ccomp](https://jungyeul.github.io/k-ud-deprel/ccomp.html) | 3,166 | 예 |
+| [ccomp](https://jungyeul.github.io/k-ud-deprel/ccomp.html) | 3,711 | 예 |
 | [clf](https://jungyeul.github.io/k-ud-deprel/clf.html) | 0 | 별도 확정 없음 |
-| [compound](https://jungyeul.github.io/k-ud-deprel/compound.html) | 11,138 | 예 |
-| [compound:lvc](https://jungyeul.github.io/k-ud-deprel/compound-lvc.html) | 0 | 예 |
+| [compound](https://jungyeul.github.io/k-ud-deprel/compound.html) | 11,448 | 예 |
+| [compound:lvc](https://jungyeul.github.io/k-ud-deprel/compound-lvc.html) | 16 | 별도 확정 없음 |
 | [compound:prt](https://jungyeul.github.io/k-ud-deprel/compound-prt.html) | 0 | 별도 확정 없음 |
 | [compound:redup](https://jungyeul.github.io/k-ud-deprel/compound-redup.html) | 0 | 별도 확정 없음 |
 | [compound:svc](https://jungyeul.github.io/k-ud-deprel/compound-svc.html) | 0 | 별도 확정 없음 |
 | [conj](https://jungyeul.github.io/k-ud-deprel/conj.html) | 5,367 | 별도 확정 없음 |
-| [cop](https://jungyeul.github.io/k-ud-deprel/cop.html) | 0 | 예 |
+| [cop](https://jungyeul.github.io/k-ud-deprel/cop.html) | 2 | 예 |
 | [csubj](https://jungyeul.github.io/k-ud-deprel/csubj.html) | 69 | 별도 확정 없음 |
 | [csubj:outer](https://jungyeul.github.io/k-ud-deprel/csubj-outer.html) | 0 | 별도 확정 없음 |
 | [csubj:pass](https://jungyeul.github.io/k-ud-deprel/csubj-pass.html) | 0 | 별도 확정 없음 |
@@ -1207,26 +1589,26 @@ IMF 총재는 전통적으로 유럽인사가 맡아왔다.
 | [expl:impers](https://jungyeul.github.io/k-ud-deprel/expl-impers.html) | 0 | 별도 확정 없음 |
 | [expl:pass](https://jungyeul.github.io/k-ud-deprel/expl-pass.html) | 0 | 별도 확정 없음 |
 | [expl:pv](https://jungyeul.github.io/k-ud-deprel/expl-pv.html) | 0 | 별도 확정 없음 |
-| [fixed](https://jungyeul.github.io/k-ud-deprel/fixed.html) | 0 | 예 |
-| [flat](https://jungyeul.github.io/k-ud-deprel/flat.html) | 0 | 예 |
+| [fixed](https://jungyeul.github.io/k-ud-deprel/fixed.html) | 554 | 예 |
+| [flat](https://jungyeul.github.io/k-ud-deprel/flat.html) | 1,658 | 예 |
 | [flat:foreign](https://jungyeul.github.io/k-ud-deprel/flat-foreign.html) | 0 | 별도 확정 없음 |
 | [flat:name](https://jungyeul.github.io/k-ud-deprel/flat-name.html) | 0 | 별도 확정 없음 |
 | [goeswith](https://jungyeul.github.io/k-ud-deprel/goeswith.html) | 0 | 예 |
 | [iobj](https://jungyeul.github.io/k-ud-deprel/iobj.html) | 153 | 별도 확정 없음 |
 | [list](https://jungyeul.github.io/k-ud-deprel/list.html) | 0 | 별도 확정 없음 |
 | [mark](https://jungyeul.github.io/k-ud-deprel/mark.html) | 0 | 예 |
-| [nmod](https://jungyeul.github.io/k-ud-deprel/nmod.html) | 5,429 | 예 |
+| [nmod](https://jungyeul.github.io/k-ud-deprel/nmod.html) | 15,152 | 예 |
 | [nmod:poss](https://jungyeul.github.io/k-ud-deprel/nmod-poss.html) | 0 | 별도 확정 없음 |
 | [nmod:tmod](https://jungyeul.github.io/k-ud-deprel/nmod-tmod.html) | 0 | 별도 확정 없음 |
-| [nsubj](https://jungyeul.github.io/k-ud-deprel/nsubj.html) | 11,599 | 별도 확정 없음 |
+| [nsubj](https://jungyeul.github.io/k-ud-deprel/nsubj.html) | 11,601 | 별도 확정 없음 |
 | [nsubj:outer](https://jungyeul.github.io/k-ud-deprel/nsubj-outer.html) | 0 | 별도 확정 없음 |
 | [nsubj:pass](https://jungyeul.github.io/k-ud-deprel/nsubj-pass.html) | 0 | 별도 확정 없음 |
-| [nummod](https://jungyeul.github.io/k-ud-deprel/nummod.html) | 7,248 | 별도 확정 없음 |
+| [nummod](https://jungyeul.github.io/k-ud-deprel/nummod.html) | 7,336 | 별도 확정 없음 |
 | [nummod:gov](https://jungyeul.github.io/k-ud-deprel/nummod-gov.html) | 0 | 별도 확정 없음 |
-| [obj](https://jungyeul.github.io/k-ud-deprel/obj.html) | 9,293 | 예 |
+| [obj](https://jungyeul.github.io/k-ud-deprel/obj.html) | 9,324 | 별도 확정 없음 |
 | [obl](https://jungyeul.github.io/k-ud-deprel/obl.html) | 15,773 | 예 |
 | [obl:agent](https://jungyeul.github.io/k-ud-deprel/obl-agent.html) | 4 | 별도 확정 없음 |
-| [obl:arg](https://jungyeul.github.io/k-ud-deprel/obl-arg.html) | 73 | 별도 확정 없음 |
+| [obl:arg](https://jungyeul.github.io/k-ud-deprel/obl-arg.html) | 427 | 별도 확정 없음 |
 | [obl:lmod](https://jungyeul.github.io/k-ud-deprel/obl-lmod.html) | 0 | 별도 확정 없음 |
 | [obl:tmod](https://jungyeul.github.io/k-ud-deprel/obl-tmod.html) | 0 | 별도 확정 없음 |
 | [orphan](https://jungyeul.github.io/k-ud-deprel/orphan.html) | 3 | 예 |
@@ -1235,7 +1617,7 @@ IMF 총재는 전통적으로 유럽인사가 맡아왔다.
 | [reparandum](https://jungyeul.github.io/k-ud-deprel/reparandum.html) | 0 | 별도 확정 없음 |
 | [root](https://jungyeul.github.io/k-ud-deprel/root.html) | 5,010 | 별도 확정 없음 |
 | [vocative](https://jungyeul.github.io/k-ud-deprel/vocative.html) | 1 | 별도 확정 없음 |
-| [xcomp](https://jungyeul.github.io/k-ud-deprel/xcomp.html) | 0 | 예 |
+| [xcomp](https://jungyeul.github.io/k-ud-deprel/xcomp.html) | 1,141 | 예 |
 
 ## 출력과 검증
 

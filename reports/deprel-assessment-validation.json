@@ -6,9 +6,9 @@
     "sentences": 5010
   },
   "states": {
-    "supported": 108276,
-    "context_review": 17604,
-    "policy_review": 6161
+    "supported": 124111,
+    "policy_review": 4342,
+    "context_review": 3588
   },
   "all_11_input_fields_preserved": true,
   "original_headers_preserved_except_columns_extension": true,
@@ -24,11 +24,16 @@
     "supported": 216,
     "remaining": 0,
     "three_final_cases_checked": true,
-    "target_guards_and_non_target_bytes_verified": true
+    "target_guards_verified": true,
+    "non_target_byte_check_in_original_stage": true
   },
-  "final_three_only": {
-    "other_132038_decision_records_byte_identical": true,
-    "HEAD_and_first_11_fields_preserved": true,
-    "changed_proposal_fields": 3
+  "unresolved_reassessment": {
+    "reviewed": 23765,
+    "newly_supported": 15835,
+    "remaining": 7930,
+    "previously_confirmed_byte_identical": 108276,
+    "selected_dictionary_frame_patterns_verified": 780,
+    "all_original_11_fields_and_HEAD_preserved": true,
+    "last_three_recipient_cases_preserved": true
   }
 }
