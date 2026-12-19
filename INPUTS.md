@@ -180,7 +180,7 @@ python3 scripts/build_auxiliary_rejudgment.py --result output/penn-dependency-de
 
 ## 보조용언 관계표지 논의안
 
-표기 원칙으로 남은 2,774건만을 대상으로 논의용 표지를 생성합니다. 현재 12열 자료, HEAD, 판정 목록, 사전 사본은 변경하지 않습니다. 기존 재판정의 사전 근거를 실제 항목·어의·문형과 다시 대조하고 현재 주어 연결을 따로 셉니다.
+표기 원칙으로 남은 2,774건만을 대상으로 논의용 표지를 생성합니다. 이 단계의 최초 제안 생성은 현재 12열 자료, HEAD, 판정 목록, 사전 사본을 변경하지 않습니다. 이후 사용자 채택·적용 단계와 구별합니다. 기존 재판정의 사전 근거를 실제 항목·어의·문형과 다시 대조하고 현재 주어 연결을 따로 셉니다.
 
 ```sh
 python3 scripts/propose_auxiliary_policy.py \
@@ -193,7 +193,7 @@ python3 scripts/propose_auxiliary_policy.py \
 
 출력 `proposals.csv`와 `proposals.jsonl`에는 전체 2,774건의 원래 미정 사유·현재 HEAD·권고 표지·정의 확장 여부·사전 근거·대안·적용 상태를 기록합니다. `dictionary-proposal-links.jsonl`은 같은 용례를 출처·split·논항 범위와 사전 후보에 연결한 별도 제안 목록입니다. 기존 사전 용례를 덮어쓰지 않습니다. `validation.json`은 전체 대상 포함과 기존 산출물의 보존을 검사합니다.
 
-권고하는 ccomp 해석은 기능핵이 취하는 서술 보충부까지 포함하는 논의안이며 표준 UD의 단순 적용이 아닙니다. 실제 자료의 미정 표지는 `_`로 유지합니다. 전체 건별 자료는 Git에 포함하지 않으며, 공개 집계와 구성별 대표 예문만 보존합니다.
+최초 ccomp 제안은 기능핵이 취하는 서술 보충부까지 포함하는 정의 확장안입니다. 이후 사용자가 채택하여 2,774건에 적용했습니다. 최초 제안 목록은 당시 상태로 보존하며 현재 적용 여부는 아래 적용 원장과 실제 12열을 따릅니다. 전체 건별 자료는 Git에 포함하지 않으며, 공개 집계와 구성별 대표 예문만 보존합니다.
 
 공개 보고서만으로 [논의안 웹 문서](https://jungyeul.github.io/LDC2023T05-revised/auxiliary-policy-proposals.html)와 [GitHub 문서](https://github.com/jungyeul/LDC2023T05-revised/blob/main/AUXILIARY_POLICY_PROPOSALS.md)를 다시 만들 때는 `python3 scripts/propose_auxiliary_policy.py`를 실행합니다.
 
@@ -209,6 +209,37 @@ python3 scripts/build_new_ud_guidelines.py \
   --out output/penn-new-ud-guidelines
 ```
 
-모든 현재 자료의 12열 `_`를 읽고 기존 검토 기록과 일대일 대조합니다. `unassigned.csv`에는 미부착 7,921건과 그중 논의안이 있는 2,774건을 구분해 기록합니다. `summary.json`과 `validation.json`은 집계와 자료 보존 검사입니다. 기존 HEAD·DEPREL·사전·PropBank는 변경하지 않습니다.
+모든 현재 자료의 12열 `_`를 읽고 기존 검토 기록과 일대일 대조합니다. `unassigned.csv`에는 현재 미부착 5,147건을 기록합니다. 적용된 보조용언 2,774건은 미부착 목록에서 제외합니다. `summary.json`과 `validation.json`은 집계와 자료 보존 검사입니다. 기존 HEAD·DEPREL·사전·PropBank는 변경하지 않습니다.
 
 공개 집계와 대표 예문만 Git에 기록합니다. 전체 원문 목록은 별도 출력에 보존합니다. 공개 보고서로 문서를 재생성할 때는 `python3 scripts/build_new_ud_guidelines.py`를 실행합니다.
+
+
+## 채택한 보조용언 ccomp 기준의 적용
+
+최초 제안 생성 뒤에 아래 단계를 실행합니다. 적용 대상은 그때의 제안 목록에 포함된 2,774건으로 고정하며 현재 HEAD·원래 11열·대상 밖 표지는 유지합니다. `target-before.jsonl`에는 적용 직전 판정을 보존합니다. 이미 적용한 상태에서는 보존 검증만 다시 수행합니다.
+
+```sh
+python3 scripts/apply_auxiliary_ccomp.py \
+  --result output/penn-dependency-deprel \
+  --proposals output/penn-auxiliary-policy-proposals/proposals.jsonl \
+  --work output/penn-auxiliary-ccomp-application
+python3 scripts/link_deprel_dictionary.py \
+  --source output/penn-dependency-heads/sejong-valency-with-penn-dependency-examples.sqlite \
+  --result output/penn-dependency-deprel
+python3 scripts/validate_auxiliary_rejudgment.py \
+  --result output/penn-dependency-deprel --work output/penn-auxiliary-rejudgment \
+  --dictionary "$SEJONG_DICTIONARY"
+python3 scripts/validate_deprel_assessment.py \
+  --source output/penn-dependency-heads --out output/penn-dependency-deprel
+python3 scripts/build_deprel_assessment.py --result output/penn-dependency-deprel
+python3 scripts/build_auxiliary_rejudgment.py --result output/penn-dependency-deprel
+python3 scripts/build_auxiliary_adoption.py \
+  --result output/penn-dependency-deprel --work output/penn-auxiliary-ccomp-application
+python3 scripts/build_new_ud_guidelines.py \
+  --result output/penn-dependency-deprel \
+  --proposals output/penn-auxiliary-policy-proposals/proposals.jsonl \
+  --out output/penn-new-ud-guidelines
+python3 scripts/build_site.py --result output/penn-dependency-heads
+```
+
+적용 결과는 `auxiliary-policy-adoption.jsonl`, 집계는 `auxiliary-policy-adoption-summary.json`, 보존 검사는 `auxiliary-policy-adoption-validation.json`입니다. `output/penn-auxiliary-ccomp-application/applied.csv`에서 전체 적용 목록을 확인할 수 있습니다. 같은 용례 2,774건의 적용 상태·정의·근거는 사전 사본에도 연결합니다. 원래 사전과 기존 의미역은 변경하지 않습니다.

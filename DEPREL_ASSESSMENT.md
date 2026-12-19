@@ -20,11 +20,11 @@
 
 | 상태 | 토큰 수 | 비율 |
 | --- | ---: | ---: |
-| 근거 일치로 부착 가능한 제안 | 124,120 | 94.00% |
+| 근거 일치로 부착 가능한 제안 | 126,894 | 96.10% |
 | 문맥·구조 검토 필요 | 3,773 | 2.86% |
-| 현재 핵 방향에 맞는 표기 원칙 필요 | 4,148 | 3.14% |
+| 현재 핵 방향에 맞는 표기 원칙 필요 | 1,374 | 1.04% |
 
-근거 일치 제안 중 90,375개는 기존 표지를 유지하고, 33,745개는 다른 표지를 제안합니다. 모든 토큰은 위 세 상태 중 하나에만 속합니다. 문장 전체의 모든 토큰이 근거 일치인 경우는 1,537문장입니다.
+근거 일치 제안 중 90,424개는 기존 표지를 유지하고, 36,470개는 다른 표지를 제안합니다. 모든 토큰은 위 세 상태 중 하나에만 속합니다. 문장 전체의 모든 토큰이 근거 일치인 경우는 2,342문장입니다.
 
 ## 판정 기준
 
@@ -205,6 +205,7 @@ NP-OBJ는 명사구 목적어로, S-OBJ·S-COMP는 절의 내부 구조와 통�
 | 어휘 형용사 수식 | 3 | amod |
 | 원본의 비선택 부가절 | 21 | advcl |
 | 사전으로 확인한 본동사의 선택절 | 9 | ccomp |
+| 채택한 기능핵의 서술 보충부 | 2,774 | ccomp |
 
 ### 문장 루트
 
@@ -1320,6 +1321,30 @@ native 형용사·관형형과 통합 ADJP, 명사류 핵을 확인한다. 자�
 
 </details>
 
+
+### 채택한 기능핵의 서술 보충부
+
+사용자가 채택한 기능핵 서술 보충부 기준을 적용했다. 기존 두 사전·원본 판정을 보존하고 현재 HEAD와 본용언 논항을 이동하지 않은 채 ccomp를 부착한다. 표준 UD의 aux를 역방향 부착한 것이 아니라 ccomp의 프로젝트별 정의 확장이다.
+
+[ccomp](https://jungyeul.github.io/k-ud-deprel/ccomp.html)
+
+그러나 이들은 모두 혐의사실을 부인하고 있다.
+
+`320008.fid.utf8-s00044` · penn-train-s3857
+
+**있다 (6) → 부인하고 (5)** · ccomp · 기존 `root`
+
+<details>
+<summary>구구조·사전·기존 의미역 근거</summary>
+
+- Penn 원본 · VP · 범위 [3, 4, 5]
+- 현행 구구조 · VP · 범위 [4, 5]
+- 있다 · 항목·문형 있음 · 후보 문형 27개
+- va:있다:1.1.1.1 · X=N0-이 A
+- va:있다:1.2.1.1 · X=N0-이 A
+
+</details>
+
 ## 문맥·구조 검토 필요
 
 | 유형 | 토큰 수 | 제안 표지 |
@@ -1589,8 +1614,6 @@ IMF 총재는 전통적으로 유럽인사가 맡아왔다.
 | 유형 | 토큰 수 | 제안 표지 |
 | --- | ---: | --- |
 | 인용 기능핵 내부 | 1,374 | 미확정 |
-| 확인된 보조 구성의 내부 표지 | 2,193 | 미확정 |
-| 의존명사·형용사 복합 구성의 내부 표지 | 581 | 미확정 |
 
 ### 인용 기능핵 내부
 
@@ -1615,58 +1638,6 @@ IMF 총재는 전통적으로 유럽인사가 맡아왔다.
 
 </details>
 
-
-### 확인된 보조 구성의 내부 표지
-
-두 사전과 원본에서 보조 구성을 확인했다. 현재 기능핵 방향과 본용언 논항을 보존할 때 aux를 역방향으로 붙이거나 ccomp/xcomp를 강제할 수 없다.
-
-[aux](https://jungyeul.github.io/k-ud-deprel/aux.html) · [xcomp](https://jungyeul.github.io/k-ud-deprel/xcomp.html) · [ccomp](https://jungyeul.github.io/k-ud-deprel/ccomp.html)
-
-그러나 이들은 모두 혐의사실을 부인하고 있다.
-
-`320008.fid.utf8-s00044` · penn-train-s3857
-
-**있다 (6) → 부인하고 (5)** · 미확정 · 기존 `root`
-
-기존 정의에서 자동 선택할 후보를 확정하지 않았습니다. 현재 HEAD는 유지합니다.
-
-<details>
-<summary>구구조·사전·기존 의미역 근거</summary>
-
-- Penn 원본 · VP · 범위 [3, 4, 5]
-- 현행 구구조 · VP · 범위 [4, 5]
-- 있다 · 항목·문형 있음 · 후보 문형 27개
-- va:있다:1.1.1.1 · X=N0-이 A
-- va:있다:1.2.1.1 · X=N0-이 A
-
-</details>
-
-
-### 의존명사·형용사 복합 구성의 내부 표지
-
-표준국어대사전은 가능·추정의 해당 용법을 형용사로 기술한다. 실제 수·것 등의 성분과 현재 술어 HEAD를 보존하며 보조용언·관형절의 표지를 일괄 강제하지 않는다.
-
-[acl](https://jungyeul.github.io/k-ud-deprel/acl.html) · [ccomp](https://jungyeul.github.io/k-ud-deprel/ccomp.html)
-
-북한영화를 지방에서도 수시로 감상할 수 있게 됐다.
-
-`306010.fid.utf8-s00001` · penn-test-s209
-
-**있게 (6) → 감상할 (4)** · 미확정 · 기존 `root`
-
-기존 정의에서 자동 선택할 후보를 확정하지 않았습니다. 현재 HEAD는 유지합니다.
-
-<details>
-<summary>구구조·사전·기존 의미역 근거</summary>
-
-- Penn 원본 · VP · 범위 [1, 2, 3, 4]
-- 현행 구구조 · VP · 범위 [1, 2, 3, 4]
-- 있다 · 항목·문형 있음 · 후보 문형 27개
-- va:있다:1.1.1.1 · X=N0-이 A
-- va:있다:1.2.1.1 · X=N0-이 A
-
-</details>
-
 ## 확정 HEAD와 표지 미결의 구별
 
 아래 HEAD는 모두 확정되어 있습니다. 미확정은 관계표지에 한정합니다.
@@ -1674,7 +1645,7 @@ IMF 총재는 전통적으로 유럽인사가 맡아왔다.
 | 의존소 | 현재 HEAD | 제안 표지 | 상태 |
 | --- | --- | --- | --- |
 | 북한당국은 (1) | 인식하고 (9) | nsubj | 근거 일치로 부착 가능한 제안 |
-| 인식하고 (9) | 있다 (10) | _ | 현재 핵 방향에 맞는 표기 원칙 필요 |
+| 인식하고 (9) | 있다 (10) | ccomp | 근거 일치로 부착 가능한 제안 |
 | 있다 (10) | 고 (12) | _ | 현재 핵 방향에 맞는 표기 원칙 필요 |
 | 고 (12) | 설명했다 (14) | ccomp | 근거 일치로 부착 가능한 제안 |
 | 보고서는 (13) | 설명했다 (14) | nsubj | 근거 일치로 부착 가능한 제안 |
@@ -1687,7 +1658,7 @@ IMF 총재는 전통적으로 유럽인사가 맡아왔다.
 
 | 표지 | 제안 수 | 검토 유형에서 참조 |
 | --- | ---: | --- |
-| [acl](https://jungyeul.github.io/k-ud-deprel/acl.html) | 6,902 | 예 |
+| [acl](https://jungyeul.github.io/k-ud-deprel/acl.html) | 6,902 | 별도 확정 없음 |
 | [acl:relcl](https://jungyeul.github.io/k-ud-deprel/acl-relcl.html) | 2,965 | 별도 확정 없음 |
 | [advcl](https://jungyeul.github.io/k-ud-deprel/advcl.html) | 3,523 | 별도 확정 없음 |
 | [advcl:relcl](https://jungyeul.github.io/k-ud-deprel/advcl-relcl.html) | 0 | 별도 확정 없음 |
@@ -1701,7 +1672,7 @@ IMF 총재는 전통적으로 유럽인사가 맡아왔다.
 | [case](https://jungyeul.github.io/k-ud-deprel/case.html) | 792 | 예 |
 | [cc](https://jungyeul.github.io/k-ud-deprel/cc.html) | 334 | 별도 확정 없음 |
 | [cc:preconj](https://jungyeul.github.io/k-ud-deprel/cc-preconj.html) | 0 | 별도 확정 없음 |
-| [ccomp](https://jungyeul.github.io/k-ud-deprel/ccomp.html) | 3,720 | 예 |
+| [ccomp](https://jungyeul.github.io/k-ud-deprel/ccomp.html) | 6,494 | 예 |
 | [clf](https://jungyeul.github.io/k-ud-deprel/clf.html) | 0 | 별도 확정 없음 |
 | [compound](https://jungyeul.github.io/k-ud-deprel/compound.html) | 11,448 | 예 |
 | [compound:lvc](https://jungyeul.github.io/k-ud-deprel/compound-lvc.html) | 16 | 별도 확정 없음 |

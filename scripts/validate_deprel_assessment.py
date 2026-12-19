@@ -129,6 +129,10 @@ def validate(source,out):
   av=json.loads((out/'auxiliary-validation.json').read_text());assert av['passed']
   result['auxiliary_rejudgment']=av
   result['current_remaining']=states['context_review']+states['policy_review']
+ if summary.get('auxiliary_policy_adoption'):
+  policy=json.loads((out/'auxiliary-policy-adoption-validation.json').read_text());assert policy['passed']
+  result['auxiliary_policy_adoption']=policy
+  result['current_remaining']=states['context_review']+states['policy_review']
  (out/'validation.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n');print(json.dumps(result,ensure_ascii=False,indent=2));return result
 if __name__=='__main__':
  p=argparse.ArgumentParser(description=__doc__);p.add_argument('--source',type=Path,required=True);p.add_argument('--out',type=Path,required=True);a=p.parse_args();validate(a.source,a.out)

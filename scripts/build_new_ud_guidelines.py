@@ -53,8 +53,8 @@ STATIC = [
     ("보조용언의 HEAD와 관계표지", [
         "채택한 HEAD 방향은 마지막 보조용언 → 하위 서술이다. 반면 기존 aux는 내용 술어에 종속된 보조 성분을 나타내므로 이 간선의 내용 술어에 aux를 역방향으로 붙이지 않는다. 보조동사·보조형용사 또는 진행·완료의 의미만으로 DEPREL을 결정하지 않는다.",
         "표준국어대사전의 있다 진행·결과 상태 용법은 보조동사이고 입력 세종사전은 해당 보조 문형을 Aaux로 기술한다. 보이다도 세종의 보조 문형과 표준국어대사전의 평가 의미 본동사 기술을 구별한다. 이 차이를 이유로 native 품사를 자동 변경하지 않는다.",
-        "보조용언 후보 2,968건을 재검토하여 한 어절 내부 171건, 어절 사이 2,797건을 구별했다. 하다의 본동사 결정·질문 내용 용법 9건은 사전과 현재 주어 연결을 근거로 ccomp를 부착했다. 나머지 2,774건은 표기 원칙, 14건은 선택절·구성 대응 문제로 남아 있다.",
-        "보조 구성 2,193건과 수 있다 433건·수 없다 132건·것 같다 16건, 합계 2,774건에는 ccomp를 기능핵이 취하는 서술 보충부까지 확장하는 방안을 제안했다. 이 안은 아직 미채택·미적용이며 현재 12열은 _이다. 원본 VP를 S로 바꾸거나 모든 보조 구성이 독립된 두 절이라고 주장하는 안이 아니다.",
+        "보조용언 후보 2,968건을 재검토하여 한 어절 내부 171건, 어절 사이 2,797건을 구별했다. 하다의 본동사 결정·질문 내용 용법 9건은 사전과 현재 주어 연결을 근거로 ccomp를 부착했다. 이후 사용자가 기능핵 ccomp 확장안을 채택하여 2,774건에 추가 적용했다. 이 집합에서 남은 미부착은 어절 내부 171건과 선택절·구성 대응 14건이다.",
+        "보조 구성 2,193건과 수 있다 433건·수 없다 132건·것 같다 16건, 합계 2,774건에는 ccomp를 기능핵이 취하는 서술 보충부까지 확장하는 기준을 사용자가 채택했고 현재 12열에 적용했다. 원본 VP를 S로 바꾸거나 모든 보조 구성이 독립된 두 절이라고 주장하는 안이 아니다.",
         "24개 세부 구성과 각 사전 근거·대안은 별도 보조용언 논의안에 보존했다. 만하다 12건의 세종 X=S0-을 A와 Penn VP+VX 사이에서 csubj 대안을, -으면 되다 3건과 -어도 되다 1건에서 조건·양보 부가절 대안을 별도 논의한다. 의미 유형마다 새로운 표지를 만들지 않는다.",
         "현재 12열로 세면 하위 보조 사슬에 nsubj/csubj 연결이 있는 제안 대상은 2,200건이고 없는 것은 574건이다. 이전 2,223건은 원래 표지도 참조한 보수적 집계였다. 23건의 차이를 보존하며, 현재 주어 연결 부재를 외부 필수 통제의 증명으로 취급하지 않는다.",
     ]),
@@ -63,7 +63,7 @@ STATIC = [
         "유한절에만 한정하지 않는다. 원본이 지지하는 명사적 내용 인용, 명명·평가 보어, 이름·제목·인용 표현의 명사 수식에도 같은 표지 매개 원칙을 적용한다. 예로 밝혔다 → 이라고 → 계획, 규정하고 → 라고 → 음모, 이름을 → 라는 → 쿨리오가 있다. 이들을 모두 절로 재분류하거나 빈 계사를 추가하지 않는다.",
         "구분 근거와 범위를 확인한 명사적 내용 36건, 명명·평가 보어 9건, 이름·제목·인용 표현 53건의 HEAD 판정을 보존한다. 일반 화제 조사 9건은 인용 표지가 아니므로 같은 규칙을 적용하지 않는다. 이 수는 판정 대상 집합의 수이며 전체 코퍼스에서의 해당 구성 총수나 HEAD 변경 토큰 수가 아니다.",
         "표지에서 내부 내용 핵으로 향하는 1,374개 간선은 DEPREL이 아직 미정이다. 기존 mark는 하위 절 핵에 종속된 표지를 가리키므로 현재 간선의 내용어에 그대로 역방향 부착하지 않는다. 문장 내용·명사 내용·명명 보어·명사 수식을 구분하여 표지 내부 관계의 정의를 이후 결정한다.",
-        "이 1,374건은 앞서 보조용언에 제안한 ccomp 2,774건에 포함되지 않는다. 외부 술어와 인용 표지 사이의 간선, 표지와 내부 핵 사이의 간선, 인용 안의 주어·목적어를 혼동하지 않는다.",
+        "이 1,374건은 보조용언에 적용한 ccomp 2,774건에 포함되지 않는다. 외부 술어와 인용 표지 사이의 간선, 표지와 내부 핵 사이의 간선, 인용 안의 주어·목적어를 혼동하지 않는다.",
     ]),
     ("대등접속과 접속어", [
         "명사·동사·형용사 등 실제 대등접속에서는 마지막 접속항을 대표 핵으로 삼는다. 원본의 내부 연결 경로가 이미 마지막 접속항에 도달하면 보존하며 모든 접속항을 별표형 직접 연결로 평탄화하지 않는다. 접속항 내부의 논항과 수식 범위도 보존한다.",
@@ -118,7 +118,7 @@ LINKS = [
     ("그 밖의 재판정 기록과 실제 용례", "DEPREL_REASSESSMENT.md"),
     ("보조용언·띄어쓰기·분석 단위 기준", "AUXILIARY_GUIDELINES.md"),
     ("보조용언 2,968건의 재판정", "AUXILIARY_REJUDGMENT.md"),
-    ("보조용언 2,774건의 미적용 논의안", "AUXILIARY_POLICY_PROPOSALS.md"),
+    ("보조용언 2,774건의 채택 기준과 적용", "AUXILIARY_POLICY_PROPOSALS.md"),
     ("자료 형식과 재현", "INPUTS.md"),
     ("UD aux 정의", "https://universaldependencies.org/u/dep/aux_.html"),
     ("UD mark 정의", "https://universaldependencies.org/u/dep/mark.html"),
@@ -139,37 +139,45 @@ def digest(path):
 def collect(result, proposals, out, site):
     files = sorted((result / "data").glob("*.conllu"))
     before = {p.name: digest(p) for p in files}
-    selected = {}; labels = collections.Counter(); sentences = 0
+    selected = {}; actual_edges = {}; sentence_rows = {}; labels = collections.Counter(); sentences = 0
     for p in files:
         for h, rows in blocks(p):
-            sentences += 1
+            sentences += 1; sentence_rows[h["source_sent_id"]] = rows
             for row in rows:
                 assert len(row) == 12
                 labels[row[11]] += 1
+                actual_edges[h["source_sent_id"], int(row[0])] = (int(row[10]), row[1], row[11])
                 if row[11] == "_":
                     key = h["source_sent_id"], int(row[0]); assert key not in selected
                     selected[key] = (int(row[10]), row[1])
     review = list(map(json.loads, (result / "review.jsonl").open()))
     keys = {(x["source_sent_id"], x["token_id"]) for x in review}
-    assert len(review) == len(keys) == len(selected) == 7921 and keys == set(selected)
+    assert len(review) == len(keys) == len(selected) and keys == set(selected)
     previous = json.loads((result / "summary.json").read_text())
     assert labels["_"] == previous["counts"]["context_review"] + previous["counts"]["policy_review"]
     proposal_map = {(p["source_sent_id"], p["token_id"]): p for p in map(json.loads, proposals.open())}
-    assert len(proposal_map) == 2774 and set(proposal_map) <= keys
+    assert len(proposal_map) == 2774
+    adoption = previous.get("auxiliary_policy_adoption")
+    pending_proposals = set(proposal_map) & keys
+    if adoption:
+        assert not pending_proposals and len(selected) == 5147
+        assert all(actual_edges[k] == (p["head"], p["form"], "ccomp") for k, p in proposal_map.items())
+    else:
+        assert len(pending_proposals) == 2774 and len(selected) == 7921
     for key, p in proposal_map.items():
         assert p["discussion_deprel"] == "ccomp" and p["proposal_status"] == "discussion_only_not_applied"
-        assert selected[key] == (p["head"], p["form"])
+        assert actual_edges[key][:2] == (p["head"], p["form"])
     by_rule = collections.Counter(x["rule"] for x in review)
     known_rules = {r for _, rs, _ in GROUPS for r in rs}
-    assert set(by_rule) == known_rules
+    assert set(by_rule) <= known_rules
     names = {r["id"]: r["group"] for r in previous["rules"]}
     summary = {
         "title": "새로운 UD 가이드라인", "document_status": "living_draft_adopted_heads_and_separate_proposals",
-        "counts": {"files": len(files), "sentences": sentences, "tokens": sum(labels.values()), "labels_recorded": sum(labels.values()) - labels["_"], "unassigned": labels["_"], "policy_review": previous["counts"]["policy_review"], "context_review": previous["counts"]["context_review"], "unassigned_with_discussion_proposal": len(proposal_map), "other_unassigned": len(selected) - len(proposal_map), "affected_sentences": len({s for s, _ in keys})},
-        "groups": [{"name": name, "count": sum(by_rule[r] for r in rs), "rules": rs, "reason": why} for name, rs, why in GROUPS],
+        "counts": {"files": len(files), "sentences": sentences, "tokens": sum(labels.values()), "labels_recorded": sum(labels.values()) - labels["_"], "unassigned": labels["_"], "policy_review": previous["counts"]["policy_review"], "context_review": previous["counts"]["context_review"], "unassigned_with_discussion_proposal": len(pending_proposals), "adopted_auxiliary_ccomp": 2774 if adoption else 0, "other_unassigned": len(selected) - len(pending_proposals), "affected_sentences": len({s for s, _ in keys})},
+        "groups": [{"name": name, "count": sum(by_rule[r] for r in rs), "rules": rs, "reason": why} for name, rs, why in GROUPS if any(by_rule[r] for r in rs)],
         "rules": [], "unassigned_by_split": dict(collections.Counter(x["split"] for x in review)),
         "existing_DEPREL_8_preserved": True, "current_HEAD_11_preserved": True, "proposal_DEPREL_12_changed": False,
-        "existing_public_k_ud_guideline_modified": False, "new_decisions_applied": False,
+        "existing_public_k_ud_guideline_modified": False, "new_decisions_applied": bool(adoption), "builder_changes_corpus": False,
     }
     out.mkdir(parents=True, exist_ok=True)
     fields = ["source_sent_id", "sent_id", "split", "token_id", "form", "head", "head_form", "current_deprel", "status", "rule", "group", "candidates", "discussion_proposal", "proposal_applied", "reason", "text"]
@@ -188,9 +196,28 @@ def collect(result, proposals, out, site):
         example["existing_propbank"] = [{k: p[k] for k in ["roleset", "role", "span"] if k in p} for p in x["propbank"]]
         example["source_scope"] = x.get("auxiliary_rejudgment", {}).get("constituency", x["constituency"])
         summary["rules"].append({"rule": rule, "name": names[rule], "count": n, "example": example})
-    assert sum(g["count"] for g in summary["groups"]) == 7921
+    assert sum(g["count"] for g in summary["groups"]) == len(selected)
     assert {p.name: digest(p) for p in files} == before
-    validation = {"passed": True, "all_unassigned_edges_read_from_actual_column_12": len(keys), "exact_review_coverage": True, "discussion_proposal_coverage": len(proposal_map), "existing_corpus_files_byte_identical": len(files), "no_new_HEAD_or_DEPREL_changes": True, "new_original_guideline_definitions_applied": False}
+    validation = {"passed": True, "all_unassigned_edges_read_from_actual_column_12": len(keys), "exact_review_coverage": True, "discussion_proposal_coverage": len(pending_proposals), "adopted_auxiliary_ccomp_verified": 2774 if adoption else 0, "existing_corpus_files_byte_identical": len(files), "no_new_HEAD_or_DEPREL_changes": True, "new_original_guideline_definitions_applied": bool(adoption), "guideline_builder_changes_corpus": False}
+    quote_groups = {
+        "verbal_finite": ("유한용언형 인용", ("302002.fid.utf8-s00014", 10)),
+        "copular_nominal": ("명사 술어·계사형 인용", ("303011.fid.utf8-s00006", 21)),
+        "source_supported_predication": ("원본이 지지하는 서술 인용", None),
+        "nominal_complement": ("명명·평가 명사 보어", ("307000.fid.utf8-s00013", 27)),
+        "nominal_name": ("이름·제목의 명사 수식", ("303006.fid.utf8-s00030", 17)),
+    }
+    quotes = [x for x in review if x["rule"] == "quotation_functional_head"]
+    assert len(quotes) == 1374
+    summary["quotation_examples"] = []
+    for kind, (name, preferred) in quote_groups.items():
+        g = [x for x in quotes if x["unresolved_reassessment"]["facts"].get("quotation_kind") == kind]
+        assert g
+        e = next((x for x in g if (x["source_sent_id"], x["token_id"]) == preferred), g[0])
+        rows = sentence_rows[e["source_sent_id"]]; marker = rows[e["head"] - 1]; outer = rows[int(marker[10]) - 1]
+        assert marker[11] in {"ccomp", "nmod", "acl", "_"} and int(outer[0]) == int(marker[10])
+        summary["quotation_examples"].append({"kind": kind, "name": name, "count": len(g), "source_sent_id": e["source_sent_id"], "sent_id": e["sent_id"], "text": e["text"], "outer": {"token_id": int(outer[0]), "form": outer[1]}, "marker": {"token_id": int(marker[0]), "form": marker[1], "head": int(marker[10]), "current_deprel": marker[11]}, "content": {"token_id": e["token_id"], "form": e["form"], "head": e["head"], "current_deprel": "_"}})
+    assert sum(x["count"] for x in summary["quotation_examples"]) == 1374
+    summary["auxiliary_policy_adoption"] = adoption
     summary["validation"] = validation
     for path, obj in [(out / "summary.json", summary), (out / "validation.json", validation), (site / "reports/new-ud-guidelines.json", summary)]:
         path.write_text(json.dumps(obj, ensure_ascii=False, indent=2) + "\n")
@@ -227,9 +254,16 @@ def render(summary, site):
         section(heading, paragraphs)
     section("현재 DEPREL이 부여되지 않은 항목", [
         f'실제 {c["files"]}파일·{c["sentences"]:,}문장·{c["tokens"]:,}토큰의 12열을 다시 읽었습니다. 관계표지가 기록된 것은 {c["labels_recorded"]:,}건, _인 것은 {c["unassigned"]:,}건입니다. 미부착 항목은 {c["affected_sentences"]:,}문장에 분포합니다. 한 건은 현재 HEAD에 대응하는 의존소 한 행입니다.',
-        f'미부착 {c["unassigned"]:,}건 가운데 {c["policy_review"]:,}건은 표기 원칙, {c["context_review"]:,}건은 문맥·구조·단위 판정입니다. 보조용언 ccomp 제안 {c["unassigned_with_discussion_proposal"]:,}건도 아직 미적용이므로 이 합계에 포함됩니다. 그 제안 대상 밖의 미부착은 {c["other_unassigned"]:,}건입니다.',
+        f'미부착 {c["unassigned"]:,}건 가운데 {c["policy_review"]:,}건은 인용 내부 표기 원칙, {c["context_review"]:,}건은 문맥·구조·단위 판정입니다. 보조용언 ccomp {c.get("adopted_auxiliary_ccomp", 0):,}건은 채택·적용되어 미부착 합계에서 제외했습니다.',
     ])
     table(["유형", "미부착 건수", "현재 상태"], [[g["name"], f'{g["count"]:,}', g["reason"]] for g in summary["groups"]] + [["합계", f'{c["unassigned"]:,}', "모두 현재 12열 _"]])
+    section("인용 기능핵 내부의 실제 예문", ["모든 화살표는 현재 HEAD 방향입니다. 아직 미정인 내부 간선은 표지 → 내용 핵이며, 그 내용 토큰의 현재 DEPREL은 _입니다. 명사 보어·이름 수식을 모두 절로 바꾸거나 이번 보조용언 ccomp 기준을 인용에 자동 적용하지 않습니다."])
+    table(["유형", "건수"], [[x["name"], f'{x["count"]:,}'] for x in summary.get("quotation_examples", [])])
+    for e in summary.get("quotation_examples", []):
+        chain = " → ".join(f'{e[k]["form"]}_{e[k]["token_id"]}' for k in ["outer", "marker", "content"])
+        fact = "외부 핵과 표지 사이의 현재 표지: " + e["marker"]["current_deprel"] + "; 표지와 내용 핵 사이: _"
+        lines.extend(["### " + e["name"], "", e["text"], "", "**" + chain + "**", "", "`" + e["source_sent_id"] + "`", "", fact, ""])
+        body += '<article class="example"><h3>' + ui.esc(e["name"]) + '</h3><p class="sentence">' + ui.esc(e["text"]) + '</p><p><strong>' + ui.esc(chain) + '</strong></p><p class="meta">' + e["source_sent_id"] + '</p><p>' + ui.esc(fact) + '</p></article>'
     section("미부착 유형의 세부 집계와 실제 예문", ["다음은 기존 판정 기록에서 가져온 대표 예문입니다. 이번 문서 작성에서 새 관계표지를 확정한 예문이 아닙니다. 사전 후보가 여러 개면 유일 어의가 확정된 것으로 표시하지 않습니다. 기존 의미역이 없는 경우 이를 새로 보충하지 않습니다."])
     table(["세부 판정 유형", "건수"], [[r["name"], f'{r["count"]:,}'] for r in summary["rules"]])
     for r in summary["rules"]:
@@ -252,7 +286,7 @@ def render(summary, site):
             lines.append("- " + text); body += '<p>' + ui.esc(text) + '</p>'
         body += '</article>'; lines.append("")
     section("미부착 목록과 보존 검증", [
-        "별도 출력의 unassigned.csv에는 전체 7,921건의 원본·공개 문장 ID, split, 토큰·HEAD, 현재 표지, 미정 유형·사유, 후보, 기존 논의안과 실제 문장을 기록했습니다. 보조용언 2,774건의 제안과 실제 미부착을 구별할 수 있습니다. 기존 전체 review.jsonl과 건별 근거는 그대로 보존합니다.",
+        f'별도 출력의 unassigned.csv에는 현재 미부착 {c["unassigned"]:,}건의 원본·공개 문장 ID, split, 토큰·HEAD, 미정 사유·후보와 실제 문장을 기록했습니다. 보조용언 2,774건의 적용 원장과 최초 제안 기록은 별도로 보존합니다.',
         "이 집계는 실제 자료 12열의 모든 _와 기존 검토 기록의 일대일 일치를 확인했습니다. 기존 112개 자료 파일은 바이트 단위로 동일합니다. 문서 작성 때문에 토큰·HEAD·원래 DEPREL·현재 DEPREL을 바꾸지 않았습니다.",
     ])
     section("관련 문서와 참조 정의", [])

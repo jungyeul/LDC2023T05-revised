@@ -11,7 +11,8 @@ def verify_auxiliary_links(db,result):
   a=json.loads(line)
   row=db.execute('SELECT evidence_json FROM dependency_deprel_examples WHERE source_sent_id=? AND token_id=?',(a['source_sent_id'],a['token_id'])).fetchone();assert row
   linked=json.loads(row[0]);assert linked['auxiliary_rejudgment']==a
-  assert (linked['head'],linked['proposed_deprel'],linked['status'])==(a['head'],a['proposed_deprel'],a['status']);n+=1
+  final=linked.get('auxiliary_policy_adoption',a)
+  assert (linked['head'],linked['proposed_deprel'],linked['status'])==(final['head'],final['proposed_deprel'],final['status']);n+=1
  assert n==2968
  return n
 
@@ -47,7 +48,8 @@ def main(source,result):
   e=json.loads(evidence)
   if e.get('unresolved_reassessment'):
    a=e['unresolved_reassessment']
-   if e.get('auxiliary_rejudgment'):assert (e['auxiliary_rejudgment']['head'],e['auxiliary_rejudgment']['proposed_deprel'])==(head,label)
+   if e.get('auxiliary_policy_adoption'):assert (e['auxiliary_policy_adoption']['head'],e['auxiliary_policy_adoption']['proposed_deprel'])==(head,label)
+   elif e.get('auxiliary_rejudgment'):assert (e['auxiliary_rejudgment']['head'],e['auxiliary_rejudgment']['proposed_deprel'])==(head,label)
    else:assert (a['head'],a['proposed_deprel'])==(head,label)
    expected_span=e['auxiliary_rejudgment']['constituency']['original_penn']['span'] if e.get('auxiliary_rejudgment') else a['facts']['original_span']
    assert e['argument_span']==expected_span;reviewed+=1
@@ -55,7 +57,8 @@ def main(source,result):
  assert checked==n
  aux_linked=verify_auxiliary_links(db,result)
  db.close();original.close()
- report={'examples_added':n,'original_tables_and_examples_preserved':True,'original_table_counts':original_counts,'new_table':'dependency_deprel_examples','dictionary_copy':target.name,'sense_status':'candidate_not_uniquely_assigned','includes_review_examples':True,'source_dictionary_unchanged':True,'links_match_final_token_decisions':checked,'reassessed_examples_with_source_scope':reviewed,'auxiliary_examples_match_final_audit':aux_linked}
+ adopted_links=sum(1 for line in (result/'dictionary-example-links.jsonl').open() if json.loads(line).get('auxiliary_policy_adoption'))
+ report={'examples_added':n,'original_tables_and_examples_preserved':True,'original_table_counts':original_counts,'new_table':'dependency_deprel_examples','dictionary_copy':target.name,'sense_status':'candidate_not_uniquely_assigned','includes_review_examples':True,'source_dictionary_unchanged':True,'links_match_final_token_decisions':checked,'reassessed_examples_with_source_scope':reviewed,'auxiliary_examples_match_final_audit':aux_linked,'adopted_auxiliary_ccomp_examples':adopted_links}
  (result/'dictionary-validation.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
  print(json.dumps({k:v for k,v in report.items() if k!='original_table_counts'},ensure_ascii=False))
 if __name__=='__main__':

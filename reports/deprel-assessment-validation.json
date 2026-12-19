@@ -6,9 +6,9 @@
     "sentences": 5010
   },
   "states": {
-    "supported": 124120,
-    "policy_review": 4148,
-    "context_review": 3773
+    "supported": 126894,
+    "context_review": 3773,
+    "policy_review": 1374
   },
   "all_11_input_fields_preserved": true,
   "original_headers_preserved_except_columns_extension": true,
@@ -54,7 +54,22 @@
     "standard_dictionary_total_queries": 148,
     "sejong_frame_patterns_checked": 4529,
     "no_new_PropBank_role_or_empty_node": true,
-    "scope": "evidence/preservation audit, not independent linguistic gold accuracy"
+    "scope": "evidence/preservation audit, not independent linguistic gold accuracy",
+    "stage": "historical_auxiliary_rejudgment_with_later_user_adopted_ccomp",
+    "later_adopted_ccomp_edges": 2774
   },
-  "current_remaining": 7921
+  "current_remaining": 5147,
+  "auxiliary_policy_adoption": {
+    "passed": true,
+    "applied_edges": 2774,
+    "only_column_12_changes": true,
+    "all_original_11_fields_and_headers_preserved": true,
+    "all_HEADs_preserved": true,
+    "all_non_target_labels_preserved": true,
+    "non_target_decision_records_byte_identical": 129267,
+    "original_and_harmonised_constituency_preserved": true,
+    "existing_PropBank_roles_preserved": true,
+    "adopted_definition": "어휘 술어 또는 기능핵이 취하는 서술 보충부의 핵을 해당 상위 핵에 ccomp로 연결한다.",
+    "standard_UD_definition_extension": true
+  }
 }

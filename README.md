@@ -43,17 +43,17 @@ Penn Korean 의존구조 **112파일·5,010문장·132,041토큰**의 원래 HEA
 
 ## 펜 한국어 관계표지 분류
 
-확정 HEAD를 유지한 132,041토큰 가운데 124,120토큰은 근거 일치 제안, 3,773토큰은 문맥·구조 검토, 4,148토큰은 표기 원칙 결정으로 분류합니다. 원래 11열을 보존하고 12열 DEPREL_PROPOSED에 제안 표지 또는 미확정 표시를 둡니다. [관계표지 분류](https://github.com/jungyeul/LDC2023T05-revised/blob/main/DEPREL_ASSESSMENT.md)와 [재현 절차](https://github.com/jungyeul/LDC2023T05-revised/blob/main/INPUTS.md#관계표지-분류)를 참고하세요. 공개 한국어 UD 지침은 변경하지 않습니다.
+확정 HEAD를 유지한 132,041토큰 가운데 126,894토큰은 근거 일치 제안, 3,773토큰은 문맥·구조 검토, 1,374토큰은 표기 원칙 결정으로 분류합니다. 원래 11열을 보존하고 12열 DEPREL_PROPOSED에 제안 표지 또는 미확정 표시를 둡니다. [관계표지 분류](https://github.com/jungyeul/LDC2023T05-revised/blob/main/DEPREL_ASSESSMENT.md)와 [재현 절차](https://github.com/jungyeul/LDC2023T05-revised/blob/main/INPUTS.md#관계표지-분류)를 참고하세요. 공개 한국어 UD 지침은 변경하지 않습니다.
 
 초기 재판정 기록에서는 미확정 23,765건 중 15,835건을 반영하고 7,930건을 남겼습니다. [유형별 건수와 대표 예문](https://github.com/jungyeul/LDC2023T05-revised/blob/main/DEPREL_REASSESSMENT.md)을 정리했으며 모든 HEAD와 이전 확정 판정은 보존했습니다.
 
-보조용언 후보 2,968건의 최신 재판정에서 9건에 ccomp를 부착했습니다. 한 어절 내부 171건과 어절 사이 2,797건을 구별했습니다. [사전 대조·처리 결과·대표 예문](https://github.com/jungyeul/LDC2023T05-revised/blob/main/AUXILIARY_REJUDGMENT.md)을 확인하세요. 앞 단락의 23,765건 재판정 집계는 이 추가 판정 이전 단계의 기록입니다.
+보조용언 후보 2,968건의 앞선 재판정에서 9건에 ccomp를 부착했고, 이후 채택한 확장 기준으로 2,774건에 추가 적용했습니다. 현재 이 집합의 부착은 2,783건이며 한 어절 내부 171건과 추가 판정 14건은 남아 있습니다. [사전 대조와 단계별 기록](https://github.com/jungyeul/LDC2023T05-revised/blob/main/AUXILIARY_REJUDGMENT.md)을 확인하세요.
 
-표기 원칙으로 남은 2,774건의 [유형별 관계표지 제안과 논의 항목](https://github.com/jungyeul/LDC2023T05-revised/blob/main/AUXILIARY_POLICY_PROPOSALS.md)을 정리했습니다. 현재 HEAD를 유지한 ccomp 확장안이며 미적용 상태입니다. [웹 문서](https://jungyeul.github.io/LDC2023T05-revised/auxiliary-policy-proposals.html)에서도 볼 수 있습니다.
+표기 원칙으로 남았던 2,774건에 사용자가 채택한 ccomp 확장 기준을 적용했습니다. 현재 HEAD와 원래 11열은 보존했습니다. [구성별 적용 기준과 근거](https://github.com/jungyeul/LDC2023T05-revised/blob/main/AUXILIARY_POLICY_PROPOSALS.md) · [웹 문서](https://jungyeul.github.io/LDC2023T05-revised/auxiliary-policy-proposals.html)
 
 ## 새로운 UD 가이드라인
 
-앞으로 새로 정의하거나 기존 「다시 쓰는 한국어 UD 주석 지침」에서 구분하지 못해 새로 제시하는 내용은 [새로운 UD 가이드라인](https://github.com/jungyeul/LDC2023T05-revised/blob/main/NEW_UD_GUIDELINES.md)에 누적합니다. [웹 문서](https://jungyeul.github.io/LDC2023T05-revised/new-ud-guidelines.html)는 채택 기준과 미적용 제안, 현재 12열 미부착 7,921건을 구별해 보여 줍니다.
+앞으로 새로 정의하거나 기존 「다시 쓰는 한국어 UD 주석 지침」에서 구분하지 못해 새로 제시하는 내용은 [새로운 UD 가이드라인](https://github.com/jungyeul/LDC2023T05-revised/blob/main/NEW_UD_GUIDELINES.md)에 누적합니다. [웹 문서](https://jungyeul.github.io/LDC2023T05-revised/new-ud-guidelines.html)는 채택 기준과 미적용 제안, 현재 12열 미부착 5,147건을 구별해 보여 줍니다.
 
 ## 재현
 

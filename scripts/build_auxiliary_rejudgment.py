@@ -24,12 +24,16 @@ def build(result,out):
   r['by_semantic_unit']={k:dict(collections.Counter(x['unit'] for x in xs if x['semantic_type']==k)) for k in source['semantic_types']}
   w=[x for x in xs if x['whole_word_lookup'] and x['whole_word_lookup']['status']=='entry_found']
   r['whole_word_context_comparison']={'entry_found_cases':len(w),'compatible_lexical_entry':sum(x['whole_word_lookup']['context_match']=='compatible_lexical_entry' for x in w),'entry_not_adopted_in_context':sum(x['whole_word_lookup']['context_match']=='not_adopted' for x in w),'not_adopted_examples':[compact(x) for x in w if x['whole_word_lookup']['context_match']=='not_adopted']}
+  if (result/'auxiliary-policy-adoption-summary.json').exists():
+   a=json.loads((result/'auxiliary-policy-adoption-summary.json').read_text());r['subsequent_adoption']={k:v for k,v in a.items() if k not in ['before_data_fingerprints','non_target_decision_digest']}
   (reports/'auxiliary-rejudgment.json').write_text(json.dumps(r,ensure_ascii=False,indent=2)+'\n')
  else:r=json.loads((reports/'auxiliary-rejudgment.json').read_text())
  title='보조용언 후보 2,968건의 재판정'
  intro='한 어절 내부 171건과 어절 사이 2,797건을 구별해 세종사전·표준국어대사전·Penn 원본·기존 PropBank를 대조했습니다. 현재 HEAD와 원래 11열은 그대로입니다.'
+ if r.get('subsequent_adoption'):intro='이 문서는 2,968건의 앞선 재판정 단계 기록입니다. 이후 사용자가 ccomp 확장안을 채택하여 추가 2,774건에 적용했고, 현재 이 집합에서 부착은 2,783건, 미부착은 185건(어절 내부 171·추가 검토 14)입니다. 아래 9건/2,774건 표는 당시 단계의 분류입니다. '+intro
  lines=['# '+title,'',intro,''];body='<div class="hero"><p class="eyebrow">PENN KOREAN · AUXILIARY REASSESSMENT</p><h1>'+title+'</h1><p>'+intro+'</p></div>'
  p='새로 ccomp를 부착한 것은 9건입니다. 나머지 2,959건의 12열은 _로 유지하되, 한 어절 내부 분석 171건, 현재 핵 방향에 맞는 표기 원칙이 필요한 2,774건, 절 기능·통제·구성 범위 확인이 필요한 14건으로 구별했습니다. 구성을 재확인한 것과 모든 관계표지를 확정한 것은 다릅니다.'
+ if r.get('subsequent_adoption'):p='해당 재판정 단계 당시: '+p
  body+='<p>'+p+'</p>';lines +=[p,'']
  rows=[('한 어절 내부',171,'내부 분석으로 구별; 행·HEAD·_ 보존'),('어절 사이: 표지 부착',9,'ccomp'),('어절 사이: 표기 원칙',2774,'구성 대조 완료; 현재 HEAD에 대응할 표지 미정'),('어절 사이: 추가 범위·통제 판정',14,'후보·사유 기록; _ 유지')]
  body+='<section><h2>처리 결과</h2><table><thead><tr><th>구분</th><th>건수</th><th>처리</th></tr></thead><tbody>';lines+=['## 처리 결과','','| 구분 | 건수 | 처리 |','| --- | ---: | --- |']

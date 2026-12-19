@@ -20,8 +20,13 @@ def validate(result,work,dictionary):
   e=json.loads(line);key=e['source_sent_id'],e['token_id']
   if key not in plan:non_target.update(line.encode());continue
   seen.add(key);a=plan[key];before=original[key];m,rs=rows[key[0]];r=rs[key[1]-1]
+  current=e
+  if e.get('auxiliary_policy_adoption'):
+   assert e['auxiliary_policy_adoption']['user_adopted'] and e['auxiliary_policy_adoption']['applied']
+   assert e['status']=='supported' and e['proposed_deprel']=='ccomp' and r[11]=='ccomp'
+   e={**e,**e['initial_auxiliary_policy_assessment']}
   assert (e['form'],e['head'],e['proposed_deprel'],e['status'],e['rule'])==(a['form'],a['head'],a['proposed_deprel'],a['status'],a['rule'])
-  assert int(r[10])==before['head']==a['head'] and r[11]==a['proposed_deprel']
+  assert int(r[10])==before['head']==a['head'] and r[11]==current['proposed_deprel']
   assert e['auxiliary_rejudgment']==a and e['native_analysis']==before['native_analysis'] and e['propbank']==before['propbank']
   assert e['unresolved_reassessment']==before['unresolved_reassessment']
   assert e['initial_auxiliary_assessment']=={k:before[k] for k in ['status','rule','group','reason','candidates','proposed_deprel','dictionary']}
@@ -53,6 +58,9 @@ def validate(result,work,dictionary):
  for row in csvrows:
   a=plan[row['source_sent_id'],int(row['token_id'])];assert row['unit']==a['unit'] and row['proposed_deprel']==a['proposed_deprel'] and int(row['head'])==a['head']
  result_report={'passed':True,'targets':len(plan),'units':dict(units),'new_labels':changes,'non_target_records_byte_identical':report['validation']['non_target_decisions'],'all_HEAD_preserved':True,'native_analyses_preserved':True,'existing_PropBank_roles_preserved':True,'standard_dictionary_references_checked':std_checked,'standard_dictionary_primary_terms':24,'standard_dictionary_total_queries':148,'sejong_frame_patterns_checked':frame_checked,'no_new_PropBank_role_or_empty_node':True,'scope':'evidence/preservation audit, not independent linguistic gold accuracy'}
+ if json.loads((result/'summary.json').read_text()).get('auxiliary_policy_adoption'):
+  result_report['stage']='historical_auxiliary_rejudgment_with_later_user_adopted_ccomp'
+  result_report['later_adopted_ccomp_edges']=2774
  (result/'auxiliary-validation.json').write_text(json.dumps(result_report,ensure_ascii=False,indent=2)+'\n');print(json.dumps(result_report,ensure_ascii=False,indent=2));return result_report
 if __name__=='__main__':
  p=argparse.ArgumentParser(description=__doc__)

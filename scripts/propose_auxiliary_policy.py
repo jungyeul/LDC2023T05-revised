@@ -51,6 +51,10 @@ def snapshots(result):
 
 
 def propose(result, head_result, dictionary, stdict, out, site):
+    if json.loads((result / "summary.json").read_text()).get("auxiliary_policy_adoption"):
+        render(json.loads((site / "reports/auxiliary-policy-proposals.json").read_text()), site)
+        print("The user-adopted ccomp rule is already applied; the initial proposal ledger is preserved.")
+        return
     out.mkdir(parents=True, exist_ok=True)
     assert result.resolve() != out.resolve()
     before = snapshots(result)
@@ -210,6 +214,10 @@ def propose(result, head_result, dictionary, stdict, out, site):
 def render(summary, site):
     title = summary["title"]
     intro = "제안 단계이며 자료에는 적용하지 않았습니다. 현재 HEAD·12열 DEPREL·원래 분석·기존 사전과 PropBank는 그대로입니다. 2,774건 모두에 대해 ccomp를 기능핵의 서술 보충부까지 확장하는 방안을 임시 권고합니다. 이는 기존 UD 정의를 그대로 적용한 확정 주석이 아닙니다."
+    adopted = summary.get("adoption")
+    if adopted:
+        title = "보조용언 2,774건의 ccomp 확장과 적용"
+        intro = "사용자가 기능핵의 서술 보충부에 ccomp를 사용하는 확장안을 채택하여 2,774건에 적용했습니다. 현재 HEAD와 원래 11열·구구조·기존 의미역은 보존했습니다. 아래 대안은 판단 근거로 남기되 현재 부착 표지는 ccomp입니다."
     lines = ["# " + title, "", intro, ""]
     body = '<div class="hero"><p class="eyebrow">PENN KOREAN · DISCUSSION ONLY</p><h1>' + title + '</h1><p>' + intro + '</p></div>'
 
@@ -278,7 +286,7 @@ def render(summary, site):
         "셋째, 현재 주어 연결을 보존한 ccomp 확장안과 이미 사용 중인 xcomp의 경계를 지침에 명시해야 합니다. 이 논의안은 기존 xcomp 판정의 일괄 변경이나 전체 자료의 정답률을 주장하지 않습니다.",
         "모든 건별 제안에는 현재 HEAD, 원래 미정 사유, 권고 표지, 적용 여부, 두 사전의 항목·문형 후보, 원본 범위, 기존 의미역 및 대안을 기록했습니다. 사전 예문과 연결할 별도 목록에도 제안 단계임을 명시했습니다.",
     ])
-    v = summary["validation"]
+    v = summary.get("proposal_creation_validation", summary["validation"])
     section("보존 검증과 결과 파일", [
         f'2,774개 대상은 중복 없이 모두 포함했습니다. 기존 {v["corpus_files_byte_identical"]}개 자료 파일과 판정·검토 목록·사전 사본을 포함한 기존 산출물 {v["all_existing_result_files_byte_identical"]}개가 바이트 단위로 동일합니다. 현재 HEAD와 12열 표지는 변경하지 않았습니다.',
         "전체 건별 파일은 별도 출력 디렉터리의 proposals.csv와 proposals.jsonl입니다. dictionary-proposal-links.jsonl은 출처·split·논항 범위와 사전 후보를 연결하며 기존 사전 예문을 덮어쓰지 않습니다. 전체 코퍼스와 건별 원문 목록은 Git에 포함하지 않습니다.",
@@ -289,7 +297,32 @@ def render(summary, site):
         lines.append("- [" + name + "](" + url + ")")
         body += '<li><a href="' + url + '">' + name + '</a></li>'
     body += '</ul><p><a href="AUXILIARY_POLICY_PROPOSALS.md">GitHub 문서</a> · <a href="reports/auxiliary-policy-proposals.json">집계와 대표 예문</a> · <a href="INPUTS.md">재현 절차</a></p></section>'
-    (site / "AUXILIARY_POLICY_PROPOSALS.md").write_text(ui.markdown_document_links("\n".join(lines) + "\n"))
+    if adopted:
+        replacements = {
+            "권고하는 해석": "채택한 해석",
+            "유형별 제안": "유형별 적용",
+            "권고 표지": "적용 표지",
+            "전체 대상에 같은 표지를 제안하되": "전체 대상에 같은 표지를 부착하되",
+            "권고 정의는": "채택한 정의는",
+            "기능핵이 취하는 비독립적 서술까지 포함한다는 부분이 추가 논의 대상입니다.": "기능핵이 취하는 비독립적 서술까지 포함한다는 부분을 명시적으로 채택했습니다.",
+            "아래 간선의 ccomp는 모두 논의안이며 현재 12열은 _입니다.": "아래 간선의 현재 12열은 모두 ccomp입니다.",
+            "제안 `ccomp` · 현재 `_`": "부착 `ccomp` · 이전 `_`",
+            "제안 <code>ccomp</code> · 현재 <code>_</code>": "부착 <code>ccomp</code> · 이전 <code>_</code>",
+            "이후 논의에서 결정할 사항": "채택한 기준과 보존한 대안",
+            "첫째, ccomp를 현재 기능핵 분석의 서술 보충부까지 확장할지 결정해야 합니다. 채택해도 표준 UD의 aux 분석과 동일한 주석이라고 설명하지 않습니다.": "ccomp를 현재 기능핵 분석의 서술 보충부까지 확장하는 기준을 채택했습니다. 표준 UD의 aux 분석과 동일한 주석이라고 설명하지 않습니다.",
+            "둘째, 수/것을 포함한 581건에서 복합 구성의 선택 관계를 마지막 기능핵에 투영하는 해석을 채택할지 결정해야 합니다. 만하다의 csubj 대안과 되다의 조건·허용 분석도 별도 항목으로 남겼습니다.": "수/것을 포함한 581건도 같은 해석으로 적용했습니다. 만하다의 csubj 대안과 되다의 조건·허용 분석은 검토한 대안으로 보존하며 현재 ccomp 적용에서 제외하지 않았습니다.",
+            "이번에는 다른 기능핵과 같은 ccomp를 임시 권고하되 이 12건을 별도 논의 대상으로 표시했습니다.": "이번에는 다른 기능핵과 같은 ccomp를 적용하고 이 12건의 대안 분석 근거를 보존했습니다.",
+            "사전 예문과 연결할 별도 목록에도 제안 단계임을 명시했습니다.": "최초 제안 기록은 보존하고 적용 원장과 사전 예문 연결에 채택·적용 상태를 기록했습니다.",
+        }
+        old_preservation = f'2,774개 대상은 중복 없이 모두 포함했습니다. 기존 {v["corpus_files_byte_identical"]}개 자료 파일과 판정·검토 목록·사전 사본을 포함한 기존 산출물 {v["all_existing_result_files_byte_identical"]}개가 바이트 단위로 동일합니다. 현재 HEAD와 12열 표지는 변경하지 않았습니다.'
+        replacements[old_preservation] = '2,774개 대상의 12열만 _에서 ccomp로 변경했습니다. 모든 HEAD와 원래 11열·헤더를 보존했고 대상 밖 129,267개 판정 기록도 바이트 단위로 동일합니다. 사전 사본의 같은 용례 2,774건에도 적용 근거를 연결했습니다.'
+        text = "\n".join(lines)
+        for old_text, new_text in replacements.items():
+            text = text.replace(old_text, new_text); body = body.replace(old_text, new_text)
+        lines = text.split("\n")
+        body += '<section><h2>적용 검증</h2><p>현재 부착 126,894건, 미부착 5,147건입니다. 인용 기능핵 1,374건은 이번 적용 대상이 아닙니다.</p><p><a href="reports/auxiliary-policy-adoption.json">채택 기준과 적용 검증</a></p></section>'
+        lines.extend(["", "## 적용 검증", "", "현재 부착 126,894건, 미부착 5,147건입니다. 인용 기능핵 1,374건은 이번 적용 대상이 아닙니다.", "", "[채택 기준과 적용 검증](reports/auxiliary-policy-adoption.json)", ""])
+    (site / "AUXILIARY_POLICY_PROPOSALS.md").write_text(ui.markdown_document_links("\n".join(lines)).rstrip() + "\n")
     ui.page(site, "auxiliary-policy-proposals.html", title, body)
 
 

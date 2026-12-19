@@ -3,15 +3,15 @@
   "scope": "Penn Korean only; existing final HEAD has priority; public UD guide unchanged.",
   "counts": {
     "tokens": 132041,
-    "supported": 124120,
-    "policy_review": 4148,
+    "supported": 126894,
     "context_review": 3773,
+    "policy_review": 1374,
     "files": 112,
     "sentences": 5010
   },
   "sentence_status": {
-    "fully_supported": 1537,
-    "has_review": 3473
+    "fully_supported": 2342,
+    "has_review": 2668
   },
   "supported_labels": {
     "nmod": 15152,
@@ -20,7 +20,7 @@
     "obl": 15773,
     "flat": 1658,
     "obj": 9324,
-    "ccomp": 3720,
+    "ccomp": 6494,
     "nummod": 7336,
     "root": 5010,
     "punct": 13785,
@@ -46,8 +46,8 @@
     "vocative": 1
   },
   "supported_vs_original": {
-    "label_retained": 90375,
-    "label_changed": 33745
+    "label_retained": 90424,
+    "label_changed": 36470
   },
   "original_labels": {
     "nmod": 5501,
@@ -602,7 +602,7 @@
       "label": null,
       "group": "확인된 보조 구성의 내부 표지",
       "reason": "두 사전과 원본에서 보조 구성을 확인했다. 현재 기능핵 방향과 본용언 논항을 보존할 때 aux를 역방향으로 붙이거나 ccomp/xcomp를 강제할 수 없다.",
-      "tokens": 2193
+      "tokens": 0
     },
     {
       "id": "aux_nominal_modal_policy",
@@ -610,7 +610,7 @@
       "label": null,
       "group": "의존명사·형용사 복합 구성의 내부 표지",
       "reason": "표준국어대사전은 가능·추정의 해당 용법을 형용사로 기술한다. 실제 수·것 등의 성분과 현재 술어 HEAD를 보존하며 보조용언·관형절의 표지를 일괄 강제하지 않는다.",
-      "tokens": 581
+      "tokens": 0
     },
     {
       "id": "aux_selected_control_review",
@@ -627,6 +627,14 @@
       "group": "원본 구성 범위와 어휘 대응",
       "reason": "본용언·보조용언 또는 분리된 구성의 어휘 대응을 기록했다. 동결된 기본 간선에서 관계표지를 고르는 추가 원칙을 명시해야 한다.",
       "tokens": 6
+    },
+    {
+      "id": "aux_functional_ccomp_adopted",
+      "status": "supported",
+      "label": "ccomp",
+      "group": "채택한 기능핵의 서술 보충부",
+      "reason": "사용자가 채택한 기능핵 서술 보충부 기준을 적용했다. 기존 두 사전·원본 판정을 보존하고 현재 HEAD와 본용언 논항을 이동하지 않은 채 ccomp를 부착한다. 표준 UD의 aux를 역방향 부착한 것이 아니라 ccomp의 프로젝트별 정의 확장이다.",
+      "tokens": 2774
     }
   ],
   "guide_inventory": [
@@ -1510,5 +1518,56 @@
     "all_targets_have_stdict_source": true,
     "new_PropBank_roles": 0,
     "scope": "2,968 initial unresolved auxiliary candidates only; not a new tokenization release"
+  },
+  "auxiliary_policy_adoption": {
+    "status": "user_adopted_and_applied",
+    "targets": 2774,
+    "definition": "어휘 술어 또는 기능핵이 취하는 서술 보충부의 핵을 해당 상위 핵에 ccomp로 연결한다.",
+    "rule": "aux_functional_ccomp_adopted",
+    "counts_before": {
+      "tokens": 132041,
+      "supported": 124120,
+      "policy_review": 4148,
+      "context_review": 3773,
+      "files": 112,
+      "sentences": 5010
+    },
+    "counts_after": {
+      "tokens": 132041,
+      "supported": 126894,
+      "context_review": 3773,
+      "policy_review": 1374,
+      "files": 112,
+      "sentences": 5010
+    },
+    "all_HEADs_preserved": true,
+    "only_column_12_changed": true,
+    "standard_UD_definition_extension": true,
+    "semantic_types": {
+      "ability": 433,
+      "progressive": 1153,
+      "affirmation": 50,
+      "inability_negative": 60,
+      "obligation": 162,
+      "negative": 308,
+      "retention": 6,
+      "epistemic": 18,
+      "inability": 132,
+      "change": 134,
+      "continuation_past": 83,
+      "result_state": 132,
+      "request": 11,
+      "intention": 28,
+      "benefactive": 22,
+      "desire": 3,
+      "prohibitive": 5,
+      "completion": 2,
+      "worth": 12,
+      "trial": 5,
+      "continuation": 9,
+      "permission": 1,
+      "sufficiency": 3,
+      "posterior_completion": 2
+    }
   }
 }
