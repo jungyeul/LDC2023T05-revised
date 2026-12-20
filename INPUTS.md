@@ -429,3 +429,32 @@ python3 scripts/build_site.py --result output/penn-dependency-heads
 최종 미부착 판정 다음에 분리된 서술 보어·명칭 표지를 재검토합니다. [기준과 실제 예문](https://github.com/jungyeul/LDC2023T05-revised/blob/main/SEPARATED_MARKER_REVISION.md)의 재현 명령을 사용합니다. `--prepare`는 검토 대상과 `stdict-terms.json`을 만들고, 표준국어대사전 조회 도구로 실제 항목과 의미·문법·URL을 `stdict/entries.json`에 확보한 뒤 `--plan --apply`를 실행합니다. 기존 조회 스냅숏은 `collect_residual_dictionary.py --merge`로 재사용할 수 있습니다. `--validate`는 이전 단계 전체 산출물의 정확 복원과 현재 연결을 확인하며, `--report`는 공개 집계와 선별 예문만 재생성합니다. 판정 원장은 `resources/separated-marker-adjudications.json`이고 전체 검토·원본·사전 근거는 별도 출력에 보존합니다.
 
 수정 시 `separated-marker-rejudgment.jsonl`(80행), `separated-marker-reviews.jsonl`(66표지), `separated-marker-validation.json`과 사전 용례 사본을 함께 갱신합니다. 기존 HEAD/DEPREL 판정 원장은 이전 단계의 증거로 보존합니다. 공개 k-ud-deprel 사이트의 원문은 변경하지 않습니다.
+
+
+## 공통 구성 기준의 Penn 적용
+
+`resources/klue-policy-penn-adjudications.json`에는 사전·원본을 대조한 186개 셀 판정과 후보 보존 이유를 기록합니다. 제목 8구성, 실제 분리 계사 10구성, 공유 술어 52문장, 첫의 수식 범위 1곳과 병렬 인용의 순수 계사 오분류 1곳입니다. 현재 HEAD·DEPREL만 변경하고 원래 10열·토큰·ID·split·구구조·기존 의미역은 보존합니다. `cop`의 기능핵 방향은 현재 지침의 확장 기준입니다.
+
+이미 수정된 자료에서는 `--validate`만 실행합니다. 적용 직전 자료에서 계획을 생성할 때는 표준국어대사전 실제 조회 사본을 작업 폴더의 `stdict/entries.json`에 제공해야 합니다. 확인하지 못한 항목은 계획 단계에서 중단하며 조회된 것으로 기록하지 않습니다. 앞선 분리 표지 단계의 조회 사본을 함께 사용합니다.
+
+```sh
+python3 scripts/apply_klue_policy_to_penn.py --plan --apply \
+  --result output/penn-dependency-deprel --heads output/penn-dependency-heads \
+  --work output/penn-klue-policy-transfer --dictionary "$SEJONG_DICTIONARY" \
+  --propbank "$PENN_PROPBANK" --harmonised "$PENN_HARMONISED"
+python3 scripts/link_deprel_dictionary.py \
+  --source output/penn-dependency-heads/sejong-valency-with-penn-dependency-examples.sqlite \
+  --result output/penn-dependency-deprel
+python3 scripts/apply_klue_policy_to_penn.py --validate \
+  --result output/penn-dependency-deprel --heads output/penn-dependency-heads
+python3 scripts/audit_guideline_heads.py \
+  --result output/penn-dependency-heads --guide "$K_UD_GUIDE_HTML"
+python3 scripts/publish_klue_policy_transfer.py --result output/penn-dependency-deprel
+python3 scripts/build_new_ud_guidelines.py \
+  --result output/penn-dependency-deprel \
+  --proposals output/penn-auxiliary-policy-proposals/proposals.jsonl \
+  --out output/penn-new-ud-guidelines
+python3 scripts/build_site.py --result output/penn-dependency-heads
+```
+
+적용 검증은 직전 자료의 정확 복원, 현재 두 층의 동일한 HEAD, 전체 단일 루트·순환 부재, 실제 행·판정 원장·사전 예문 간의 일치를 확인합니다. 원본 보존을 확정한 Penn 3문장은 변경 대상에서 제외합니다. 전체 접속 기록 4,474범위 가운데 공유 술어로 재분석한 6범위와 나머지 접속 4,468범위를 구별합니다. 전수 그래프 검증은 독립 수작업 주석 정확도 평가가 아닙니다.

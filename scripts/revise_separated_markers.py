@@ -173,6 +173,9 @@ def dictionary_links(heads,result,ps):
  write_json(result/'separated-marker-dictionary-validation.json',{'passed':True,'changed_rows_linked':80,'all_marker_reviews_linked':66,'original_tables_preserved':True,'source_dictionary_unchanged':True,'original_table_counts':counts})
 
 def validate(result,heads=None):
+ if (result/'klue-policy-transfer-rejudgment-summary.json').exists():
+  from apply_klue_policy_to_penn import validate as validate_current
+  return validate_current(result,heads)
  report=json.loads((result/'separated-marker-rejudgment-summary.json').read_text());heads=heads or result/report['head_output_relative_to_deprel']
  ps={key(p):p for p in read(result/'separated-marker-rejudgment.jsonl')};reviews=read(result/'separated-marker-reviews.jsonl');backup=result/'separated-marker-preimages';assert len(ps)==80 and len(reviews)==66
  pre={key(x):x['line'] for x in read(backup/'before-token-records.jsonl')};back=hashlib.sha256();decisions={};states=collections.Counter();allowed={r['label'] for r in json.loads((result/'summary.json').read_text())['guide_inventory']}

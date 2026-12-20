@@ -1,23 +1,24 @@
 # Penn Korean HEAD 변경 유형과 실제 예문
 
-원래 HEAD와 최종 수정 HEAD가 다른 **14,093개 토큰**을 **11개 유형·34개 세부 유형**으로 구분합니다.
+원래 HEAD와 최종 수정 HEAD가 다른 **14,245개 토큰**을 **12개 유형·42개 세부 유형**으로 구분합니다.
 
 7열과 11열이 다른 토큰만 세고, 각 토큰은 최종 근거에 따라 한 번만 분류합니다. 문장 수는 유형 간에 겹칠 수 있습니다.
 
 | 변경 유형 | 변경 토큰 | 변경 문장 |
 | --- | ---: | ---: |
 | [보조용언 복합체](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#auxiliary) | 7,567 | 2,629 |
-| [인용 표지와 내부 핵](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#quotative) | 2,741 | 1,003 |
+| [인용 표지와 내부 핵](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#quotative) | 2,733 | 1,003 |
 | [인용부호와 괄호](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#paired) | 876 | 401 |
 | [종결 문장부호](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#terminal) | 752 | 751 |
 | [쉼표의 구문 범위](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#comma) | 1,898 | 1,192 |
 | [연도 생략 부호](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#year) | 2 | 1 |
 | [문장부호를 거친 연결](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#punctuation-head) | 33 | 25 |
 | [논항의 지배소](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#argument) | 5 | 5 |
-| [원본 의존그래프의 오류](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#graph) | 11 | 11 |
-| [사전·원본에 따른 연결 재판정](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#source-review) | 128 | 97 |
+| [원본 의존그래프의 오류](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#graph) | 10 | 10 |
+| [사전·원본에 따른 연결 재판정](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#source-review) | 105 | 85 |
 | [분리 표지의 중개 구조](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#detached-marker) | 80 | 40 |
-| **고유 변경 토큰 합계** | **14,093** | **3,550** |
+| [공통 구성 기준의 Penn 적용](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#klue-transfer) | 184 | 71 |
+| **고유 변경 토큰 합계** | **14,245** | **3,556** |
 
 화살표는 **핵 → 의존소**입니다. 그림은 변경 간선과 필요한 토큰을 발췌하며, 정수는 원본 토큰 번호입니다. 사전 문형 후보와 특정 어의의 확정은 구별합니다.
 
@@ -117,7 +118,7 @@
 
 분리된 인용 표지가 외부 핵과 인용 내부 핵을 연결합니다. 절 인용, 명사 보어, 이름 수식의 범주는 각각 유지합니다.
 
-**변경 토큰 2,741개 · 변경 문장 1,003개**
+**변경 토큰 2,733개 · 변경 문장 1,003개**
 
 ### 종결형 용언의 절 인용
 
@@ -162,7 +163,7 @@
 
 ### 명사 술어를 포함한 내용 인용
 
-변경 토큰 **890개** · 변경 문장 407개
+변경 토큰 **888개** · 변경 문장 407개
 
 것·계획·예정 등의 명사적 핵을 가진 내용 인용에도 같은 표지 연결을 적용합니다. 원본의 NP-COMP·NP 범주와 내부 논항은 보존합니다.
 
@@ -285,7 +286,7 @@ native 태그의 종결형 표지만으로 확인되지 않는 경우에도 원�
 
 ### 이름·제목·인용 표현의 명사 수식
 
-변경 토큰 **106개** · 변경 문장 53개
+변경 토큰 **100개** · 변경 문장 53개
 
 후행 명사구 핵 → 표지 → 인용 표현의 원래 내부 핵으로 연결합니다. 괄호 설명이 뒤따르더라도 마지막 단어를 새 핵으로 삼지 않습니다.
 
@@ -964,43 +965,46 @@ UD의 접속 구분 문장부호 원칙에 따라 쉼표를 뒤 접속항의 현
 
 원래 HEAD의 자기 지배와 순환을 원본 구구조에 근거해 해소합니다.
 
-**변경 토큰 11개 · 변경 문장 11개**
+**변경 토큰 10개 · 변경 문장 10개**
 
 ### 자기 지배 해소
 
-변경 토큰 **2개** · 변경 문장 2개
+변경 토큰 **1개** · 변경 문장 1개
 
 토큰이 자기 자신을 HEAD로 삼은 연결을 원본 구구조가 지지하는 외부 핵으로 바꿉니다.
 
-**원문** 카다피 역시 실질적인 국가 통치자로서의 권력을 행사하고 있지만 직책은 단순히 `혁명지도자'일 뿐이다.
+**원문** 올브라이트 장관은 이날 상원의 한 세출소위원회 증언을 통해, 중국이 지난달 발표한 대만문제 백서에는 대만이 통일을 거부할 경우 침공에 직면할 것이라는 경고가 담긴 문맥을 보아야 한다면서, "우리가 우려하고 있는 것은 분명하지만 백서의 일부 내용은 대만의 선거 문제와 관련돼 있다"고 말했다.
 
-`303010.fid.utf8-s00030` · penn-test-s133 · test
+`303002.fid.utf8-s00015` · penn-train-s316 · train
 
 | HEAD가 바뀐 토큰 | 원래 HEAD · 7열 | 수정 HEAD · 11열 |
 | --- | --- | --- |
-| 혁명지도자 (12) | 혁명지도자 (12) | 뿐이다 (15) |
+| 직면할 (20) | 직면할 (20) | 것이라는 (21) |
 
-원래 순환 · 핵 → 의존소 **혁명지도자 (12) → 혁명지도자 (12)**
+원래 순환 · 핵 → 의존소 **직면할 (20) → 직면할 (20)**
 
 **원래 HEAD**
 
-![원래 HEAD · 303010.fid.utf8-s00030](assets/changes/graph-self-303010-fid-utf8-s00030-original.svg)
+![원래 HEAD · 303002.fid.utf8-s00015](assets/changes/graph-self-303002-fid-utf8-s00015-original.svg)
 
 **수정 HEAD**
 
-![수정 HEAD · 303010.fid.utf8-s00030](assets/changes/graph-self-303010-fid-utf8-s00030-revised.svg)
+![수정 HEAD · 303002.fid.utf8-s00015](assets/changes/graph-self-303002-fid-utf8-s00015-revised.svg)
 
 <details>
 <summary>원본 구구조·사전 근거</summary>
 
-- 통합 구구조 `VP` · 토큰 [10, 15]
-- Penn 원본 `VP` · 토큰 [10, 15]
+- 통합 구구조 `VP` · 토큰 [16, 21]
+- Penn 원본 `VP` · 토큰 [16, 21]
 
 **이다** · 항목·문형 있음 · 가능한 문형 26개
 - `va:이다:1.1.1.1` · X=N0-이 Y=N1 A
 - `va:이다:1.2.1.1` · X=N0-이 Y=N1 A
 
-혁명지도자의 자기 지배를 제거하고 명사화 제한 구문의 상위 핵 뿐이다에 연결한다. 분리 계사 일은 원래 연결을 유지한다.
+**직면하다** · 항목·문형 있음 · 가능한 문형 1개
+- `vv:직면하다:1.1.1.1` · X=N0-이 Y=N1-에\|을 V
+
+직면할의 자기 지배를 제거하고 원본 VP의 뒤따르는 것이라는에 연결한다. 것이라는는 경고가의 수식절 핵으로 남는다.
 
 </details>
 
@@ -1052,7 +1056,7 @@ UD의 접속 구분 문장부호 원칙에 따라 쉼표를 뒤 접속항의 현
 
 직전 미부착 사례의 HEAD와 필요한 동반 연결을 사전·Penn 원본·기존 의미역으로 판정합니다.
 
-**변경 토큰 128개 · 변경 문장 97개**
+**변경 토큰 105개 · 변경 문장 85개**
 
 ### 부가절의 지배 범위
 
@@ -1161,35 +1165,37 @@ UD의 접속 구분 문장부호 원칙에 따라 쉼표를 뒤 접속항의 현
 
 ### 원본의 술어 생략
 
-변경 토큰 **26개** · 변경 문장 14개
+변경 토큰 **3개** · 변경 문장 1개
 
 사전과 원본의 실제 범위에 따른 HEAD 판정입니다. 전체 기준과 근거는 마지막 113건의 재판정 문서에 기록합니다.
 
-**원문** 경기선행지수는 3 개월 연속, 동행지수는 4 개월 연속 증가세를 나타낸 것이라고 컨퍼런스 보드는 덧붙였다.
+**원문** 실험에 참가한 사람들중 하루 20-190의 비타민 C 보충제를 복용한 사람들은 관상동맥 벽의 두께가 비복용자의 평균 1.2 배, 480을 복용한 사람들은 2.1 배가 각각 두꺼워졌다.
 
-`303003.fid.utf8-s00031` · penn-train-s376 · train
+`320001.fid.utf8-s00018` · penn-train-s3511 · train
 
 | HEAD가 바뀐 토큰 | 원래 HEAD · 7열 | 수정 HEAD · 11열 |
 | --- | --- | --- |
-| 경기선행지수는 (1) | 연속 (4) | 나타낸 (11) |
+| 사람들은 (10) | 배 (17) | 두꺼워졌다 (25) |
 
 **원래 HEAD**
 
-![원래 HEAD · 303003.fid.utf8-s00031](assets/changes/reviewed-gapping-303003-fid-utf8-s00031-original.svg)
+![원래 HEAD · 320001.fid.utf8-s00018](assets/changes/reviewed-gapping-320001-fid-utf8-s00018-original.svg)
 
 **수정 HEAD**
 
-![수정 HEAD · 303003.fid.utf8-s00031](assets/changes/reviewed-gapping-303003-fid-utf8-s00031-revised.svg)
+![수정 HEAD · 320001.fid.utf8-s00018](assets/changes/reviewed-gapping-320001-fid-utf8-s00018-revised.svg)
 
 <details>
 <summary>원본 구구조·사전 근거</summary>
 
 
-**나타내다** · 항목·문형 있음 · 가능한 문형 7개
-- `vv:나타내다:1.1.1.1` · X=N0-이 Y=N1-을 V
-- `vv:나타내다:1.2.1.1` · X=N0-이 Y=N1-을 V
+**두껍다** · 항목·문형 있음 · 가능한 문형 4개
+- `va:두껍다:1.1.1.1` · X=N0-이 A
+- `va:두껍다:1.2.1.1` · X=N0-이 A
 
-생략절의 대표 주어를 마지막 서술 나타낸에 연결해 원본 S 병렬을 보존한다.
+**두껍어지다** · 술어 항목 없음 · 가능한 문형 0개
+
+원본 첫 생략절의 바깥 주어를 마지막 두꺼워졌다에 연결한다. 뒤 절 주어 사람들은이 아니라 명시 술어를 지배소로 삼는다.
 
 </details>
 
@@ -1531,5 +1537,277 @@ UD의 접속 구분 문장부호 원칙에 따라 쉼표를 뒤 접속항의 현
 
 
 사용자 확정 원본 보존 문장이다. 원본의 목적어 정부를과 명사 보충어 정부로를 유지한다. 생략절 대표 정부를 아래 로를 orphan으로 두고 로→정부는 xcomp로 연결한다. 구구조·문법 기능·계층을 바꾸거나 빈 술어를 추가하지 않는다.
+
+</details>
+
+<a id="klue-transfer"></a>
+
+## 12. 공통 구성 기준의 Penn 적용
+
+앞 제목·분리 계사·실제 공유 술어·첫의 의미적 수식 범위를 사전·Penn 원본에서 개별 확인합니다.
+
+**변경 토큰 184개 · 변경 문장 71개**
+
+### 앞 제목과 부제
+
+변경 토큰 **16개** · 변경 문장 7개
+
+KLUE에서 확정한 구성 기준을 실제 Penn 원본·사전·기존 의미역과 대조한 판정입니다. 적용과 보존 근거는 공통 기준 적용 문서에 기록합니다.
+
+**원문** 또 서강대 이상우 (정치외교학) 교수는 '북한의 대남전략 : 불변요소와 가변요소'라는 연구논문에서 "북한의 현 대남전략은 북한을 지키고 한국내에서 투쟁을 전개하여 승리하자는 것"이라고 분석했다.
+
+`320005.fid.utf8-s00041` · penn-train-s3726 · train
+
+| HEAD가 바뀐 토큰 | 원래 HEAD · 7열 | 수정 HEAD · 11열 |
+| --- | --- | --- |
+| 대남전략 (10) | 가변요소 (13) | 라는 (15) |
+
+**원래 HEAD**
+
+![원래 HEAD · 320005.fid.utf8-s00041](assets/changes/transfer-title_subtitle-320005-fid-utf8-s00041-original.svg)
+
+**수정 HEAD**
+
+![수정 HEAD · 320005.fid.utf8-s00041](assets/changes/transfer-title_subtitle-320005-fid-utf8-s00041-revised.svg)
+
+<details>
+<summary>원본 구구조·사전 근거</summary>
+
+
+원본 명사구와 실제 서명을 대조하여 앞 주제목을 전체 제목의 핵으로 삼고 뒤 부제는 appos로 연결한다. 제목 내 실제 병렬·수식은 보존한다.
+
+</details>
+
+### 전체 제목의 짝 부호
+
+변경 토큰 **16개** · 변경 문장 7개
+
+KLUE에서 확정한 구성 기준을 실제 Penn 원본·사전·기존 의미역과 대조한 판정입니다. 적용과 보존 근거는 공통 기준 적용 문서에 기록합니다.
+
+**원문** 또 서강대 이상우 (정치외교학) 교수는 '북한의 대남전략 : 불변요소와 가변요소'라는 연구논문에서 "북한의 현 대남전략은 북한을 지키고 한국내에서 투쟁을 전개하여 승리하자는 것"이라고 분석했다.
+
+`320005.fid.utf8-s00041` · penn-train-s3726 · train
+
+| HEAD가 바뀐 토큰 | 원래 HEAD · 7열 | 수정 HEAD · 11열 |
+| --- | --- | --- |
+| ' (8) | 가변요소 (13) | 대남전략 (10) |
+
+**원래 HEAD**
+
+![원래 HEAD · 320005.fid.utf8-s00041](assets/changes/transfer-title_delimiters-320005-fid-utf8-s00041-original.svg)
+
+**수정 HEAD**
+
+![수정 HEAD · 320005.fid.utf8-s00041](assets/changes/transfer-title_delimiters-320005-fid-utf8-s00041-revised.svg)
+
+<details>
+<summary>원본 구구조·사전 근거</summary>
+
+
+짝 인용부호는 전체 제목의 새 핵인 앞 주제목에 함께 연결한다. 내부 콜론·대시는 부제를 여는 현재 연결을 보존한다.
+
+</details>
+
+### 제목 전체의 수식과 격
+
+변경 토큰 **5개** · 변경 문장 3개
+
+KLUE에서 확정한 구성 기준을 실제 Penn 원본·사전·기존 의미역과 대조한 판정입니다. 적용과 보존 근거는 공통 기준 적용 문서에 기록합니다.
+
+**원문** 영국 BBC 방송이 처음 입수한 이 매카시 보고서는 9 일 가디언을 통해 처음 폭로됐으며, 보고서에 관한 자세한 내용이 오는 12 일 BBC의 특별 프로그램을 통해 `전쟁터의 나토-윤리전'이라는 제목으로 방영될 계획이다.
+
+`310007.fid.utf8-s00037` · penn-train-s2574 · train
+
+| HEAD가 바뀐 토큰 | 원래 HEAD · 7열 | 수정 HEAD · 11열 |
+| --- | --- | --- |
+| 전쟁터의 (28) | 윤리전 (31) | 나토 (29) |
+
+**원래 HEAD**
+
+![원래 HEAD · 310007.fid.utf8-s00037](assets/changes/transfer-title_external_dependents-310007-fid-utf8-s00037-original.svg)
+
+**수정 HEAD**
+
+![수정 HEAD · 310007.fid.utf8-s00037](assets/changes/transfer-title_external_dependents-310007-fid-utf8-s00037-revised.svg)
+
+<details>
+<summary>원본 구구조·사전 근거</summary>
+
+
+앞 주제목의 원래 수식 또는 제목 전체의 격표지를 새 제목 핵에 연결하고 부제 내부 수식은 그대로 둔다.
+
+</details>
+
+### 분리 계사 기능핵
+
+변경 토큰 **9개** · 변경 문장 9개
+
+KLUE에서 확정한 구성 기준을 실제 Penn 원본·사전·기존 의미역과 대조한 판정입니다. 적용과 보존 근거는 공통 기준 적용 문서에 기록합니다.
+
+**원문** 카다피 역시 실질적인 국가 통치자로서의 권력을 행사하고 있지만 직책은 단순히 `혁명지도자'일 뿐이다.
+
+`303010.fid.utf8-s00030` · penn-test-s133 · test
+
+| HEAD가 바뀐 토큰 | 원래 HEAD · 7열 | 수정 HEAD · 11열 |
+| --- | --- | --- |
+| 일 (14) | 혁명지도자 (12) | 뿐이다 (15) |
+
+**원래 HEAD**
+
+![원래 HEAD · 303010.fid.utf8-s00030](assets/changes/transfer-split_copula_head-303010-fid-utf8-s00030-original.svg)
+
+**수정 HEAD**
+
+![수정 HEAD · 303010.fid.utf8-s00030](assets/changes/transfer-split_copula_head-303010-fid-utf8-s00030-revised.svg)
+
+<details>
+<summary>원본 구구조·사전 근거</summary>
+
+
+**이다** · 항목·문형 있음 · 가능한 문형 26개
+- `va:이다:1.1.1.1` · X=N0-이 Y=N1 A
+- `va:이다:1.2.1.1` · X=N0-이 Y=N1 A
+
+native CO와 세종 va:이다 문형·표준국어대사전 서술격 조사를 대조한다. 분리 계사를 기능핵으로 승격하고 명사 서술부의 외부 절 관계를 계사가 이어받는다.
+
+</details>
+
+### 계사 내부 명사 서술
+
+변경 토큰 **10개** · 변경 문장 10개
+
+KLUE에서 확정한 구성 기준을 실제 Penn 원본·사전·기존 의미역과 대조한 판정입니다. 적용과 보존 근거는 공통 기준 적용 문서에 기록합니다.
+
+**원문** 카다피 역시 실질적인 국가 통치자로서의 권력을 행사하고 있지만 직책은 단순히 `혁명지도자'일 뿐이다.
+
+`303010.fid.utf8-s00030` · penn-test-s133 · test
+
+| HEAD가 바뀐 토큰 | 원래 HEAD · 7열 | 수정 HEAD · 11열 |
+| --- | --- | --- |
+| 혁명지도자 (12) | 혁명지도자 (12) | 일 (14) |
+
+**원래 HEAD**
+
+![원래 HEAD · 303010.fid.utf8-s00030](assets/changes/transfer-copular_complement-303010-fid-utf8-s00030-original.svg)
+
+**수정 HEAD**
+
+![수정 HEAD · 303010.fid.utf8-s00030](assets/changes/transfer-copular_complement-303010-fid-utf8-s00030-revised.svg)
+
+<details>
+<summary>원본 구구조·사전 근거</summary>
+
+
+**이다** · 항목·문형 있음 · 가능한 문형 26개
+- `va:이다:1.1.1.1` · X=N0-이 Y=N1 A
+- `va:이다:1.2.1.1` · X=N0-이 Y=N1 A
+
+KLUE 챗의 최신 사용자 지시에 따라 계사 기능핵이 취하는 명사 서술 성분의 내부 연결에 cop를 사용한다. 인용 기능핵의 ccomp와 구별한다.
+
+</details>
+
+### 실제 공유 술어의 논항
+
+변경 토큰 **126개** · 변경 문장 52개
+
+KLUE에서 확정한 구성 기준을 실제 Penn 원본·사전·기존 의미역과 대조한 판정입니다. 적용과 보존 근거는 공통 기준 적용 문서에 기록합니다.
+
+**원문** 이 중 현대가 858 대, 대우가 642 대를 팔았다.
+
+`303000.fid.utf8-s00051` · penn-test-s94 · test
+
+| HEAD가 바뀐 토큰 | 원래 HEAD · 7열 | 수정 HEAD · 11열 |
+| --- | --- | --- |
+| 현대가 (3) | 대 (5) | 팔았다 (10) |
+
+**원래 HEAD**
+
+![원래 HEAD · 303000.fid.utf8-s00051](assets/changes/transfer-shared_overt_predicate-303000-fid-utf8-s00051-original.svg)
+
+**수정 HEAD**
+
+![수정 HEAD · 303000.fid.utf8-s00051](assets/changes/transfer-shared_overt_predicate-303000-fid-utf8-s00051-revised.svg)
+
+<details>
+<summary>원본 구구조·사전 근거</summary>
+
+
+**팔다** · 항목·문형 있음 · 가능한 문형 12개
+- `vv:팔다:1.1.1.1` · X=N0-이 Z=N2-에\|에게 Y=N1-을 W=N3-에 V
+- `vv:팔다:1.2.1.1` · X=N0-이 Z=N2-에\|에게 Y=N1-을 W=N3-에 V
+
+사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다.
+
+</details>
+
+### 첫의 의미적 수식 범위
+
+변경 토큰 **1개** · 변경 문장 1개
+
+KLUE에서 확정한 구성 기준을 실제 Penn 원본·사전·기존 의미역과 대조한 판정입니다. 적용과 보존 근거는 공통 기준 적용 문서에 기록합니다.
+
+**원문** 유럽 4 개국 순방길에 오른 김대중 대통령은 3 일 새벽(한국시간) 첫 방문국인 이탈리아 로마의 대통령궁에서 카를로 아첼리오 참피 대통령과 정상회담을 갖고 중소기업 분야에서 양국이 전략적 제휴를 하기로 했다.
+
+`303001.fid.utf8-s00022` · penn-train-s271 · train
+
+| HEAD가 바뀐 토큰 | 원래 HEAD · 7열 | 수정 HEAD · 11열 |
+| --- | --- | --- |
+| 첫 (14) | 대통령궁에서 (18) | 방문국인 (15) |
+
+**원래 HEAD**
+
+![원래 HEAD · 303001.fid.utf8-s00022](assets/changes/transfer-first_scope-303001-fid-utf8-s00022-original.svg)
+
+**수정 HEAD**
+
+![수정 HEAD · 303001.fid.utf8-s00022](assets/changes/transfer-first_scope-303001-fid-utf8-s00022-revised.svg)
+
+<details>
+<summary>원본 구구조·사전 근거</summary>
+
+
+**이다** · 항목·문형 있음 · 가능한 문형 26개
+- `va:이다:1.1.1.1` · X=N0-이 Y=N1 A
+- `va:이다:1.2.1.1` · X=N0-이 Y=N1 A
+
+첫 방문국인 이탈리아에서 첫은 방문국인에 종속된다. 대통령궁의 수식과 구별하며 기존 표지·형태·토큰은 그대로 둔다.
+
+</details>
+
+### 병렬 인용의 외부 연결
+
+변경 토큰 **1개** · 변경 문장 1개
+
+KLUE에서 확정한 구성 기준을 실제 Penn 원본·사전·기존 의미역과 대조한 판정입니다. 적용과 보존 근거는 공통 기준 적용 문서에 기록합니다.
+
+**원문** 최공보관은 "따지자면 중국측에 문제가 있는 것"이라며 "우리는 우리국익을 지키는 데 최선을 다하면 되는 것"이라고 말했다.
+
+`320003.fid.utf8-s00008` · penn-train-s3596 · train
+
+| HEAD가 바뀐 토큰 | 원래 HEAD · 7열 | 수정 HEAD · 11열 |
+| --- | --- | --- |
+| 이라며 (9) | 것 (7) | 이라고 (20) |
+
+**원래 HEAD**
+
+![원래 HEAD · 320003.fid.utf8-s00008](assets/changes/transfer-quotation_scope-320003-fid-utf8-s00008-original.svg)
+
+**수정 HEAD**
+
+![수정 HEAD · 320003.fid.utf8-s00008](assets/changes/transfer-quotation_scope-320003-fid-utf8-s00008-revised.svg)
+
+<details>
+<summary>원본 구구조·사전 근거</summary>
+
+
+**말하다** · 항목·문형 있음 · 가능한 문형 8개
+- `vv:말하다:1.1.1.1` · X=N0-이 Z=N2-에게 Y=N1-을\|에대해 V
+- `vv:말하다:1.1.2.1` · X=N0-이 Z=N2-에게 Y=S1-고 V
+
+**이다** · 항목·문형 있음 · 가능한 문형 26개
+- `va:이다:1.1.1.1` · X=N0-이 Y=N1 A
+- `va:이다:1.2.1.1` · X=N0-이 Y=N1 A
+
+말하다의 세종 내용절 문형과 표준국어대사전, 원본 S-COMP 아래 두 인용 S를 대조했다. 이라며는 순수 계사가 아니라 앞 인용 내용의 연결 표지이다. 뒤 내용 핵 것에 cop로 종속시키지 않고 마지막 인용 대표 이라고에 conj로 연결한다. 말하다→이라고→것 및 첫 내부 내용 것→이라며의 기존 기능핵 방향과 부호·논항을 유지한다.
 
 </details>

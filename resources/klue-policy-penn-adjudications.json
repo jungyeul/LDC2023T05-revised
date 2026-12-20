@@ -1,0 +1,4945 @@
+{
+  "authority": "User asked to apply the latest decisions from KLUE 수정 및 변환 to Penn, including its latest title/cop/shared-predicate corrections and semantic first-scope correction.",
+  "original_annotations_preserved": true,
+  "changes": [
+    {
+      "source_sent_id": "302003.fid.utf8-s00041",
+      "token_id": 8,
+      "form": "노동자군",
+      "previous_head": 13,
+      "previous_deprel": "compound",
+      "head": 15,
+      "label": "nmod",
+      "kind": "title_subtitle",
+      "reason": "원본 명사구와 실제 서명을 대조하여 앞 주제목을 전체 제목의 핵으로 삼고 뒤 부제는 appos로 연결한다. 제목 내 실제 병렬·수식은 보존한다."
+    },
+    {
+      "source_sent_id": "302003.fid.utf8-s00041",
+      "token_id": 13,
+      "form": "영향",
+      "previous_head": 15,
+      "previous_deprel": "nmod",
+      "head": 8,
+      "label": "appos",
+      "kind": "title_subtitle",
+      "reason": "콜론·대시 뒤 부분은 제목의 부가 설명인 부제이다. 앞 제목에 appos로 연결하고 별도 술어를 만들지 않는다."
+    },
+    {
+      "source_sent_id": "302003.fid.utf8-s00041",
+      "token_id": 5,
+      "form": "`",
+      "previous_head": 13,
+      "previous_deprel": "punct",
+      "head": 8,
+      "label": "punct",
+      "kind": "title_delimiters",
+      "reason": "짝 인용부호는 전체 제목의 새 핵인 앞 주제목에 함께 연결한다. 내부 콜론·대시는 부제를 여는 현재 연결을 보존한다."
+    },
+    {
+      "source_sent_id": "302003.fid.utf8-s00041",
+      "token_id": 14,
+      "form": "'",
+      "previous_head": 13,
+      "previous_deprel": "punct",
+      "head": 8,
+      "label": "punct",
+      "kind": "title_delimiters",
+      "reason": "짝 인용부호는 전체 제목의 새 핵인 앞 주제목에 함께 연결한다. 내부 콜론·대시는 부제를 여는 현재 연결을 보존한다."
+    },
+    {
+      "source_sent_id": "306009.fid.utf8-s00002",
+      "token_id": 31,
+      "form": "이미지",
+      "previous_head": 36,
+      "previous_deprel": "compound",
+      "head": 38,
+      "label": "nmod",
+      "kind": "title_subtitle",
+      "reason": "원본 명사구와 실제 서명을 대조하여 앞 주제목을 전체 제목의 핵으로 삼고 뒤 부제는 appos로 연결한다. 제목 내 실제 병렬·수식은 보존한다."
+    },
+    {
+      "source_sent_id": "306009.fid.utf8-s00002",
+      "token_id": 36,
+      "form": "안보정책",
+      "previous_head": 38,
+      "previous_deprel": "nmod",
+      "head": 31,
+      "label": "appos",
+      "kind": "title_subtitle",
+      "reason": "콜론·대시 뒤 부분은 제목의 부가 설명인 부제이다. 앞 제목에 appos로 연결하고 별도 술어를 만들지 않는다."
+    },
+    {
+      "source_sent_id": "306009.fid.utf8-s00002",
+      "token_id": 29,
+      "form": "'",
+      "previous_head": 36,
+      "previous_deprel": "punct",
+      "head": 31,
+      "label": "punct",
+      "kind": "title_delimiters",
+      "reason": "짝 인용부호는 전체 제목의 새 핵인 앞 주제목에 함께 연결한다. 내부 콜론·대시는 부제를 여는 현재 연결을 보존한다."
+    },
+    {
+      "source_sent_id": "306009.fid.utf8-s00002",
+      "token_id": 37,
+      "form": "'",
+      "previous_head": 36,
+      "previous_deprel": "punct",
+      "head": 31,
+      "label": "punct",
+      "kind": "title_delimiters",
+      "reason": "짝 인용부호는 전체 제목의 새 핵인 앞 주제목에 함께 연결한다. 내부 콜론·대시는 부제를 여는 현재 연결을 보존한다."
+    },
+    {
+      "source_sent_id": "307005.fid.utf8-s00044",
+      "token_id": 36,
+      "form": "줄리아니",
+      "previous_head": 39,
+      "previous_deprel": "nmod",
+      "head": 43,
+      "label": "conj",
+      "kind": "title_subtitle",
+      "reason": "원본 명사구와 실제 서명을 대조하여 앞 주제목을 전체 제목의 핵으로 삼고 뒤 부제는 appos로 연결한다. 제목 내 실제 병렬·수식은 보존한다."
+    },
+    {
+      "source_sent_id": "307005.fid.utf8-s00044",
+      "token_id": 39,
+      "form": "황제",
+      "previous_head": 46,
+      "previous_deprel": "nmod",
+      "head": 36,
+      "label": "appos",
+      "kind": "title_subtitle",
+      "reason": "콜론·대시 뒤 부분은 제목의 부가 설명인 부제이다. 앞 제목에 appos로 연결하고 별도 술어를 만들지 않는다."
+    },
+    {
+      "source_sent_id": "307005.fid.utf8-s00044",
+      "token_id": 34,
+      "form": "'",
+      "previous_head": 39,
+      "previous_deprel": "punct",
+      "head": 36,
+      "label": "punct",
+      "kind": "title_delimiters",
+      "reason": "짝 인용부호는 전체 제목의 새 핵인 앞 주제목에 함께 연결한다. 내부 콜론·대시는 부제를 여는 현재 연결을 보존한다."
+    },
+    {
+      "source_sent_id": "307005.fid.utf8-s00044",
+      "token_id": 40,
+      "form": "'",
+      "previous_head": 39,
+      "previous_deprel": "punct",
+      "head": 36,
+      "label": "punct",
+      "kind": "title_delimiters",
+      "reason": "짝 인용부호는 전체 제목의 새 핵인 앞 주제목에 함께 연결한다. 내부 콜론·대시는 부제를 여는 현재 연결을 보존한다."
+    },
+    {
+      "source_sent_id": "307005.fid.utf8-s00044",
+      "token_id": 41,
+      "form": "와",
+      "previous_head": 39,
+      "previous_deprel": "case",
+      "head": 36,
+      "label": "case",
+      "kind": "title_external_dependents",
+      "reason": "앞 주제목의 원래 수식 또는 제목 전체의 격표지를 새 제목 핵에 연결하고 부제 내부 수식은 그대로 둔다."
+    },
+    {
+      "source_sent_id": "307005.fid.utf8-s00044",
+      "token_id": 43,
+      "form": "루디",
+      "previous_head": 46,
+      "previous_deprel": "flat",
+      "head": 52,
+      "label": "nsubj",
+      "kind": "title_subtitle",
+      "reason": "원본 명사구와 실제 서명을 대조하여 앞 주제목을 전체 제목의 핵으로 삼고 뒤 부제는 appos로 연결한다. 제목 내 실제 병렬·수식은 보존한다."
+    },
+    {
+      "source_sent_id": "307005.fid.utf8-s00044",
+      "token_id": 46,
+      "form": "골리앗",
+      "previous_head": 52,
+      "previous_deprel": "nsubj",
+      "head": 43,
+      "label": "appos",
+      "kind": "title_subtitle",
+      "reason": "콜론·대시 뒤 부분은 제목의 부가 설명인 부제이다. 앞 제목에 appos로 연결하고 별도 술어를 만들지 않는다."
+    },
+    {
+      "source_sent_id": "307005.fid.utf8-s00044",
+      "token_id": 42,
+      "form": "'",
+      "previous_head": 46,
+      "previous_deprel": "punct",
+      "head": 43,
+      "label": "punct",
+      "kind": "title_delimiters",
+      "reason": "짝 인용부호는 전체 제목의 새 핵인 앞 주제목에 함께 연결한다. 내부 콜론·대시는 부제를 여는 현재 연결을 보존한다."
+    },
+    {
+      "source_sent_id": "307005.fid.utf8-s00044",
+      "token_id": 47,
+      "form": "'",
+      "previous_head": 46,
+      "previous_deprel": "punct",
+      "head": 43,
+      "label": "punct",
+      "kind": "title_delimiters",
+      "reason": "짝 인용부호는 전체 제목의 새 핵인 앞 주제목에 함께 연결한다. 내부 콜론·대시는 부제를 여는 현재 연결을 보존한다."
+    },
+    {
+      "source_sent_id": "307005.fid.utf8-s00044",
+      "token_id": 33,
+      "form": "저술한",
+      "previous_head": 46,
+      "previous_deprel": "acl:relcl",
+      "head": 43,
+      "label": "acl:relcl",
+      "kind": "title_external_dependents",
+      "reason": "앞 주제목의 원래 수식 또는 제목 전체의 격표지를 새 제목 핵에 연결하고 부제 내부 수식은 그대로 둔다."
+    },
+    {
+      "source_sent_id": "307005.fid.utf8-s00044",
+      "token_id": 48,
+      "form": "은",
+      "previous_head": 46,
+      "previous_deprel": "case",
+      "head": 43,
+      "label": "case",
+      "kind": "title_external_dependents",
+      "reason": "앞 주제목의 원래 수식 또는 제목 전체의 격표지를 새 제목 핵에 연결하고 부제 내부 수식은 그대로 둔다."
+    },
+    {
+      "source_sent_id": "308003.fid.utf8-s00040",
+      "token_id": 17,
+      "form": "화해",
+      "previous_head": 20,
+      "previous_deprel": "compound",
+      "head": 22,
+      "label": "nmod",
+      "kind": "title_subtitle",
+      "reason": "원본 명사구와 실제 서명을 대조하여 앞 주제목을 전체 제목의 핵으로 삼고 뒤 부제는 appos로 연결한다. 제목 내 실제 병렬·수식은 보존한다."
+    },
+    {
+      "source_sent_id": "308003.fid.utf8-s00040",
+      "token_id": 20,
+      "form": "과거실수",
+      "previous_head": 22,
+      "previous_deprel": "nmod",
+      "head": 17,
+      "label": "appos",
+      "kind": "title_subtitle",
+      "reason": "콜론·대시 뒤 부분은 제목의 부가 설명인 부제이다. 앞 제목에 appos로 연결하고 별도 술어를 만들지 않는다."
+    },
+    {
+      "source_sent_id": "308003.fid.utf8-s00040",
+      "token_id": 15,
+      "form": "`",
+      "previous_head": 20,
+      "previous_deprel": "punct",
+      "head": 17,
+      "label": "punct",
+      "kind": "title_delimiters",
+      "reason": "짝 인용부호는 전체 제목의 새 핵인 앞 주제목에 함께 연결한다. 내부 콜론·대시는 부제를 여는 현재 연결을 보존한다."
+    },
+    {
+      "source_sent_id": "308003.fid.utf8-s00040",
+      "token_id": 21,
+      "form": "'",
+      "previous_head": 20,
+      "previous_deprel": "punct",
+      "head": 17,
+      "label": "punct",
+      "kind": "title_delimiters",
+      "reason": "짝 인용부호는 전체 제목의 새 핵인 앞 주제목에 함께 연결한다. 내부 콜론·대시는 부제를 여는 현재 연결을 보존한다."
+    },
+    {
+      "source_sent_id": "308003.fid.utf8-s00040",
+      "token_id": 14,
+      "form": "인정하는",
+      "previous_head": 20,
+      "previous_deprel": "acl",
+      "head": 17,
+      "label": "acl",
+      "kind": "title_external_dependents",
+      "reason": "앞 주제목의 원래 수식 또는 제목 전체의 격표지를 새 제목 핵에 연결하고 부제 내부 수식은 그대로 둔다."
+    },
+    {
+      "source_sent_id": "308004.fid.utf8-s00015",
+      "token_id": 12,
+      "form": "정치",
+      "previous_head": 15,
+      "previous_deprel": "compound",
+      "head": 17,
+      "label": "nmod",
+      "kind": "title_subtitle",
+      "reason": "원본 명사구와 실제 서명을 대조하여 앞 주제목을 전체 제목의 핵으로 삼고 뒤 부제는 appos로 연결한다. 제목 내 실제 병렬·수식은 보존한다."
+    },
+    {
+      "source_sent_id": "308004.fid.utf8-s00015",
+      "token_id": 15,
+      "form": "통찰력",
+      "previous_head": 17,
+      "previous_deprel": "nmod",
+      "head": 12,
+      "label": "appos",
+      "kind": "title_subtitle",
+      "reason": "콜론·대시 뒤 부분은 제목의 부가 설명인 부제이다. 앞 제목에 appos로 연결하고 별도 술어를 만들지 않는다."
+    },
+    {
+      "source_sent_id": "308004.fid.utf8-s00015",
+      "token_id": 11,
+      "form": "`",
+      "previous_head": 15,
+      "previous_deprel": "punct",
+      "head": 12,
+      "label": "punct",
+      "kind": "title_delimiters",
+      "reason": "짝 인용부호는 전체 제목의 새 핵인 앞 주제목에 함께 연결한다. 내부 콜론·대시는 부제를 여는 현재 연결을 보존한다."
+    },
+    {
+      "source_sent_id": "308004.fid.utf8-s00015",
+      "token_id": 16,
+      "form": "'",
+      "previous_head": 15,
+      "previous_deprel": "punct",
+      "head": 12,
+      "label": "punct",
+      "kind": "title_delimiters",
+      "reason": "짝 인용부호는 전체 제목의 새 핵인 앞 주제목에 함께 연결한다. 내부 콜론·대시는 부제를 여는 현재 연결을 보존한다."
+    },
+    {
+      "source_sent_id": "310007.fid.utf8-s00037",
+      "token_id": 29,
+      "form": "나토",
+      "previous_head": 31,
+      "previous_deprel": "nmod",
+      "head": 33,
+      "label": "nmod",
+      "kind": "title_subtitle",
+      "reason": "원본 명사구와 실제 서명을 대조하여 앞 주제목을 전체 제목의 핵으로 삼고 뒤 부제는 appos로 연결한다. 제목 내 실제 병렬·수식은 보존한다."
+    },
+    {
+      "source_sent_id": "310007.fid.utf8-s00037",
+      "token_id": 31,
+      "form": "윤리전",
+      "previous_head": 33,
+      "previous_deprel": "nmod",
+      "head": 29,
+      "label": "appos",
+      "kind": "title_subtitle",
+      "reason": "콜론·대시 뒤 부분은 제목의 부가 설명인 부제이다. 앞 제목에 appos로 연결하고 별도 술어를 만들지 않는다."
+    },
+    {
+      "source_sent_id": "310007.fid.utf8-s00037",
+      "token_id": 27,
+      "form": "`",
+      "previous_head": 31,
+      "previous_deprel": "punct",
+      "head": 29,
+      "label": "punct",
+      "kind": "title_delimiters",
+      "reason": "짝 인용부호는 전체 제목의 새 핵인 앞 주제목에 함께 연결한다. 내부 콜론·대시는 부제를 여는 현재 연결을 보존한다."
+    },
+    {
+      "source_sent_id": "310007.fid.utf8-s00037",
+      "token_id": 32,
+      "form": "'",
+      "previous_head": 31,
+      "previous_deprel": "punct",
+      "head": 29,
+      "label": "punct",
+      "kind": "title_delimiters",
+      "reason": "짝 인용부호는 전체 제목의 새 핵인 앞 주제목에 함께 연결한다. 내부 콜론·대시는 부제를 여는 현재 연결을 보존한다."
+    },
+    {
+      "source_sent_id": "310007.fid.utf8-s00037",
+      "token_id": 28,
+      "form": "전쟁터의",
+      "previous_head": 31,
+      "previous_deprel": "nmod",
+      "head": 29,
+      "label": "nmod",
+      "kind": "title_external_dependents",
+      "reason": "앞 주제목의 원래 수식 또는 제목 전체의 격표지를 새 제목 핵에 연결하고 부제 내부 수식은 그대로 둔다."
+    },
+    {
+      "source_sent_id": "320005.fid.utf8-s00041",
+      "token_id": 10,
+      "form": "대남전략",
+      "previous_head": 13,
+      "previous_deprel": "compound",
+      "head": 15,
+      "label": "nmod",
+      "kind": "title_subtitle",
+      "reason": "원본 명사구와 실제 서명을 대조하여 앞 주제목을 전체 제목의 핵으로 삼고 뒤 부제는 appos로 연결한다. 제목 내 실제 병렬·수식은 보존한다."
+    },
+    {
+      "source_sent_id": "320005.fid.utf8-s00041",
+      "token_id": 13,
+      "form": "가변요소",
+      "previous_head": 15,
+      "previous_deprel": "nmod",
+      "head": 10,
+      "label": "appos",
+      "kind": "title_subtitle",
+      "reason": "콜론·대시 뒤 부분은 제목의 부가 설명인 부제이다. 앞 제목에 appos로 연결하고 별도 술어를 만들지 않는다."
+    },
+    {
+      "source_sent_id": "320005.fid.utf8-s00041",
+      "token_id": 8,
+      "form": "'",
+      "previous_head": 13,
+      "previous_deprel": "punct",
+      "head": 10,
+      "label": "punct",
+      "kind": "title_delimiters",
+      "reason": "짝 인용부호는 전체 제목의 새 핵인 앞 주제목에 함께 연결한다. 내부 콜론·대시는 부제를 여는 현재 연결을 보존한다."
+    },
+    {
+      "source_sent_id": "320005.fid.utf8-s00041",
+      "token_id": 14,
+      "form": "'",
+      "previous_head": 13,
+      "previous_deprel": "punct",
+      "head": 10,
+      "label": "punct",
+      "kind": "title_delimiters",
+      "reason": "짝 인용부호는 전체 제목의 새 핵인 앞 주제목에 함께 연결한다. 내부 콜론·대시는 부제를 여는 현재 연결을 보존한다."
+    },
+    {
+      "source_sent_id": "303003.fid.utf8-s00003",
+      "token_id": 16,
+      "form": "인",
+      "previous_head": 14,
+      "previous_deprel": "cop",
+      "head": 17,
+      "label": "acl",
+      "kind": "split_copula_head",
+      "reason": "native CO와 세종 va:이다 문형·표준국어대사전 서술격 조사를 대조한다. 분리 계사를 기능핵으로 승격하고 명사 서술부의 외부 절 관계를 계사가 이어받는다."
+    },
+    {
+      "source_sent_id": "303003.fid.utf8-s00003",
+      "token_id": 14,
+      "form": "효과적",
+      "previous_head": 17,
+      "previous_deprel": "acl",
+      "head": 16,
+      "label": "cop",
+      "kind": "copular_complement",
+      "reason": "KLUE 챗의 최신 사용자 지시에 따라 계사 기능핵이 취하는 명사 서술 성분의 내부 연결에 cop를 사용한다. 인용 기능핵의 ccomp와 구별한다."
+    },
+    {
+      "source_sent_id": "303005.fid.utf8-s00017",
+      "token_id": 14,
+      "form": "이었으며",
+      "previous_head": 7,
+      "previous_deprel": "cop",
+      "head": 37,
+      "label": "conj",
+      "kind": "split_copula_head",
+      "reason": "native CO와 세종 va:이다 문형·표준국어대사전 서술격 조사를 대조한다. 분리 계사를 기능핵으로 승격하고 명사 서술부의 외부 절 관계를 계사가 이어받는다."
+    },
+    {
+      "source_sent_id": "303005.fid.utf8-s00017",
+      "token_id": 7,
+      "form": "일본",
+      "previous_head": 37,
+      "previous_deprel": "conj",
+      "head": 14,
+      "label": "cop",
+      "kind": "copular_complement",
+      "reason": "KLUE 챗의 최신 사용자 지시에 따라 계사 기능핵이 취하는 명사 서술 성분의 내부 연결에 cop를 사용한다. 인용 기능핵의 ccomp와 구별한다."
+    },
+    {
+      "source_sent_id": "303010.fid.utf8-s00030",
+      "token_id": 14,
+      "form": "일",
+      "previous_head": 12,
+      "previous_deprel": "cop",
+      "head": 15,
+      "label": "acl",
+      "kind": "split_copula_head",
+      "reason": "native CO와 세종 va:이다 문형·표준국어대사전 서술격 조사를 대조한다. 분리 계사를 기능핵으로 승격하고 명사 서술부의 외부 절 관계를 계사가 이어받는다."
+    },
+    {
+      "source_sent_id": "303010.fid.utf8-s00030",
+      "token_id": 12,
+      "form": "혁명지도자",
+      "previous_head": 15,
+      "previous_deprel": "nmod",
+      "head": 14,
+      "label": "cop",
+      "kind": "copular_complement",
+      "reason": "KLUE 챗의 최신 사용자 지시에 따라 계사 기능핵이 취하는 명사 서술 성분의 내부 연결에 cop를 사용한다. 인용 기능핵의 ccomp와 구별한다."
+    },
+    {
+      "source_sent_id": "306010.fid.utf8-s00013",
+      "token_id": 25,
+      "form": "이었던",
+      "previous_head": 11,
+      "previous_deprel": "cop",
+      "head": 27,
+      "label": "acl",
+      "kind": "split_copula_head",
+      "reason": "native CO와 세종 va:이다 문형·표준국어대사전 서술격 조사를 대조한다. 분리 계사를 기능핵으로 승격하고 명사 서술부의 외부 절 관계를 계사가 이어받는다."
+    },
+    {
+      "source_sent_id": "306010.fid.utf8-s00013",
+      "token_id": 11,
+      "form": "억원",
+      "previous_head": 27,
+      "previous_deprel": "acl",
+      "head": 25,
+      "label": "cop",
+      "kind": "copular_complement",
+      "reason": "KLUE 챗의 최신 사용자 지시에 따라 계사 기능핵이 취하는 명사 서술 성분의 내부 연결에 cop를 사용한다. 인용 기능핵의 ccomp와 구별한다."
+    },
+    {
+      "source_sent_id": "307001.fid.utf8-s00013",
+      "token_id": 5,
+      "form": "인",
+      "previous_head": 1,
+      "previous_deprel": "cop",
+      "head": 6,
+      "label": "acl",
+      "kind": "split_copula_head",
+      "reason": "native CO와 세종 va:이다 문형·표준국어대사전 서술격 조사를 대조한다. 분리 계사를 기능핵으로 승격하고 명사 서술부의 외부 절 관계를 계사가 이어받는다."
+    },
+    {
+      "source_sent_id": "307001.fid.utf8-s00013",
+      "token_id": 1,
+      "form": "비정부기구",
+      "previous_head": 6,
+      "previous_deprel": "acl",
+      "head": 5,
+      "label": "cop",
+      "kind": "copular_complement",
+      "reason": "KLUE 챗의 최신 사용자 지시에 따라 계사 기능핵이 취하는 명사 서술 성분의 내부 연결에 cop를 사용한다. 인용 기능핵의 ccomp와 구별한다."
+    },
+    {
+      "source_sent_id": "309000.fid.utf8-s00024",
+      "token_id": 8,
+      "form": "인",
+      "previous_head": 6,
+      "previous_deprel": "cop",
+      "head": 10,
+      "label": "acl",
+      "kind": "split_copula_head",
+      "reason": "native CO와 세종 va:이다 문형·표준국어대사전 서술격 조사를 대조한다. 분리 계사를 기능핵으로 승격하고 명사 서술부의 외부 절 관계를 계사가 이어받는다."
+    },
+    {
+      "source_sent_id": "309000.fid.utf8-s00024",
+      "token_id": 6,
+      "form": "화요일",
+      "previous_head": 10,
+      "previous_deprel": "acl",
+      "head": 8,
+      "label": "cop",
+      "kind": "copular_complement",
+      "reason": "KLUE 챗의 최신 사용자 지시에 따라 계사 기능핵이 취하는 명사 서술 성분의 내부 연결에 cop를 사용한다. 인용 기능핵의 ccomp와 구별한다."
+    },
+    {
+      "source_sent_id": "309002.fid.utf8-s00007",
+      "token_id": 19,
+      "form": "인",
+      "previous_head": 17,
+      "previous_deprel": "cop",
+      "head": 21,
+      "label": "acl",
+      "kind": "split_copula_head",
+      "reason": "native CO와 세종 va:이다 문형·표준국어대사전 서술격 조사를 대조한다. 분리 계사를 기능핵으로 승격하고 명사 서술부의 외부 절 관계를 계사가 이어받는다."
+    },
+    {
+      "source_sent_id": "309002.fid.utf8-s00007",
+      "token_id": 17,
+      "form": "날",
+      "previous_head": 21,
+      "previous_deprel": "acl",
+      "head": 19,
+      "label": "cop",
+      "kind": "copular_complement",
+      "reason": "KLUE 챗의 최신 사용자 지시에 따라 계사 기능핵이 취하는 명사 서술 성분의 내부 연결에 cop를 사용한다. 인용 기능핵의 ccomp와 구별한다."
+    },
+    {
+      "source_sent_id": "310007.fid.utf8-s00012",
+      "token_id": 12,
+      "form": "잠자기",
+      "previous_head": 14,
+      "previous_deprel": "ccomp",
+      "head": 14,
+      "label": "cop",
+      "kind": "copular_complement",
+      "reason": "이미 분리 계사가 기능핵인 구성이다. 최신 채택에 따라 그 명사 서술 성분만 cop로 표시하며 외부 관계와 인용 표지는 그대로 둔다."
+    },
+    {
+      "source_sent_id": "310008.fid.utf8-s00001",
+      "token_id": 14,
+      "form": "인",
+      "previous_head": 8,
+      "previous_deprel": "cop",
+      "head": 15,
+      "label": "acl",
+      "kind": "split_copula_head",
+      "reason": "native CO와 세종 va:이다 문형·표준국어대사전 서술격 조사를 대조한다. 분리 계사를 기능핵으로 승격하고 명사 서술부의 외부 절 관계를 계사가 이어받는다."
+    },
+    {
+      "source_sent_id": "310008.fid.utf8-s00001",
+      "token_id": 8,
+      "form": "달러",
+      "previous_head": 15,
+      "previous_deprel": "acl",
+      "head": 14,
+      "label": "cop",
+      "kind": "copular_complement",
+      "reason": "KLUE 챗의 최신 사용자 지시에 따라 계사 기능핵이 취하는 명사 서술 성분의 내부 연결에 cop를 사용한다. 인용 기능핵의 ccomp와 구별한다."
+    },
+    {
+      "source_sent_id": "320001.fid.utf8-s00024",
+      "token_id": 11,
+      "form": "인데",
+      "previous_head": 9,
+      "previous_deprel": "cop",
+      "head": 12,
+      "label": "ccomp",
+      "kind": "split_copula_head",
+      "reason": "native CO와 세종 va:이다 문형·표준국어대사전 서술격 조사를 대조한다. 분리 계사를 기능핵으로 승격하고 명사 서술부의 외부 절 관계를 계사가 이어받는다."
+    },
+    {
+      "source_sent_id": "320001.fid.utf8-s00024",
+      "token_id": 9,
+      "form": "시장중심",
+      "previous_head": 12,
+      "previous_deprel": "ccomp",
+      "head": 11,
+      "label": "cop",
+      "kind": "copular_complement",
+      "reason": "KLUE 챗의 최신 사용자 지시에 따라 계사 기능핵이 취하는 명사 서술 성분의 내부 연결에 cop를 사용한다. 인용 기능핵의 ccomp와 구별한다."
+    },
+    {
+      "source_sent_id": "303001.fid.utf8-s00022",
+      "token_id": 14,
+      "form": "첫",
+      "previous_head": 18,
+      "previous_deprel": "nummod",
+      "head": 15,
+      "label": "nummod",
+      "kind": "first_scope",
+      "reason": "첫 방문국인 이탈리아에서 첫은 방문국인에 종속된다. 대통령궁의 수식과 구별하며 기존 표지·형태·토큰은 그대로 둔다."
+    },
+    {
+      "source_sent_id": "302002.fid.utf8-s00007",
+      "token_id": 7,
+      "form": "월",
+      "previous_head": 4,
+      "previous_deprel": "orphan",
+      "head": 23,
+      "label": "obl",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "302002.fid.utf8-s00007",
+      "token_id": 9,
+      "form": "지구에",
+      "previous_head": 4,
+      "previous_deprel": "orphan",
+      "head": 23,
+      "label": "obl",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "303000.fid.utf8-s00051",
+      "token_id": 3,
+      "form": "현대가",
+      "previous_head": 5,
+      "previous_deprel": "nsubj",
+      "head": 10,
+      "label": "nsubj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "303000.fid.utf8-s00051",
+      "token_id": 5,
+      "form": "대",
+      "previous_head": 9,
+      "previous_deprel": "obj",
+      "head": 10,
+      "label": "obj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "303001.fid.utf8-s00038",
+      "token_id": 7,
+      "form": "대통령은",
+      "previous_head": 10,
+      "previous_deprel": "nsubj",
+      "head": 19,
+      "label": "nsubj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "303001.fid.utf8-s00038",
+      "token_id": 9,
+      "form": "대통령에게",
+      "previous_head": 10,
+      "previous_deprel": "orphan",
+      "head": 19,
+      "label": "obl:arg",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "303001.fid.utf8-s00038",
+      "token_id": 10,
+      "form": "무궁화대훈장을",
+      "previous_head": 17,
+      "previous_deprel": "obj",
+      "head": 19,
+      "label": "obj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "303003.fid.utf8-s00031",
+      "token_id": 4,
+      "form": "연속",
+      "previous_head": 1,
+      "previous_deprel": "orphan",
+      "head": 11,
+      "label": "obl",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "303006.fid.utf8-s00005",
+      "token_id": 2,
+      "form": "경우",
+      "previous_head": 11,
+      "previous_deprel": "nsubj",
+      "head": 16,
+      "label": "nsubj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "303006.fid.utf8-s00005",
+      "token_id": 11,
+      "form": "퍼센트",
+      "previous_head": 15,
+      "previous_deprel": "obj",
+      "head": 16,
+      "label": "obl",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "303007.fid.utf8-s00015",
+      "token_id": 9,
+      "form": "요금을",
+      "previous_head": 13,
+      "previous_deprel": "obj",
+      "head": 24,
+      "label": "obj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "303007.fid.utf8-s00015",
+      "token_id": 11,
+      "form": "만원에서",
+      "previous_head": 13,
+      "previous_deprel": "obl",
+      "head": 24,
+      "label": "obl",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "303007.fid.utf8-s00015",
+      "token_id": 13,
+      "form": "만원으로",
+      "previous_head": 21,
+      "previous_deprel": "obl",
+      "head": 24,
+      "label": "obl",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "303008.fid.utf8-s00033",
+      "token_id": 20,
+      "form": "총재에게",
+      "previous_head": 22,
+      "previous_deprel": "orphan",
+      "head": 30,
+      "label": "iobj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "303008.fid.utf8-s00033",
+      "token_id": 22,
+      "form": "억원",
+      "previous_head": 29,
+      "previous_deprel": "obj",
+      "head": 30,
+      "label": "obj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "303010.fid.utf8-s00017",
+      "token_id": 18,
+      "form": "총재에게",
+      "previous_head": 20,
+      "previous_deprel": "orphan",
+      "head": 28,
+      "label": "iobj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "303010.fid.utf8-s00017",
+      "token_id": 20,
+      "form": "억원",
+      "previous_head": 27,
+      "previous_deprel": "obj",
+      "head": 28,
+      "label": "obj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "303010.fid.utf8-s00025",
+      "token_id": 13,
+      "form": "달러",
+      "previous_head": 19,
+      "previous_deprel": "obj",
+      "head": 21,
+      "label": "obj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "303011.fid.utf8-s00003",
+      "token_id": 1,
+      "form": "우리나라는",
+      "previous_head": 10,
+      "previous_deprel": "nsubj",
+      "head": 18,
+      "label": "nsubj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "303011.fid.utf8-s00003",
+      "token_id": 2,
+      "form": "양허안에서",
+      "previous_head": 10,
+      "previous_deprel": "obl",
+      "head": 18,
+      "label": "obl",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "303011.fid.utf8-s00003",
+      "token_id": 10,
+      "form": "부문을",
+      "previous_head": 16,
+      "previous_deprel": "obj",
+      "head": 18,
+      "label": "obj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "306001.fid.utf8-s00009",
+      "token_id": 26,
+      "form": "월에",
+      "previous_head": 28,
+      "previous_deprel": "orphan",
+      "head": 38,
+      "label": "obl",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "306003.fid.utf8-s00023",
+      "token_id": 28,
+      "form": "다음은",
+      "previous_head": 29,
+      "previous_deprel": "nsubj",
+      "head": 33,
+      "label": "nsubj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "306011.fid.utf8-s00002",
+      "token_id": 3,
+      "form": "중국측에서",
+      "previous_head": 16,
+      "previous_deprel": "orphan",
+      "head": 26,
+      "label": "obl",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "307002.fid.utf8-s00022",
+      "token_id": 13,
+      "form": "노선에",
+      "previous_head": 6,
+      "previous_deprel": "orphan",
+      "head": 26,
+      "label": "obl",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "307004.fid.utf8-s00008",
+      "token_id": 3,
+      "form": "미쓰비시가",
+      "previous_head": 6,
+      "previous_deprel": "nsubj",
+      "head": 19,
+      "label": "nsubj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "307004.fid.utf8-s00008",
+      "token_id": 6,
+      "form": "공장을",
+      "previous_head": 18,
+      "previous_deprel": "obj",
+      "head": 19,
+      "label": "obj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "307004.fid.utf8-s00013",
+      "token_id": 11,
+      "form": "눈을",
+      "previous_head": 16,
+      "previous_deprel": "obj",
+      "head": 17,
+      "label": "obj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "307004.fid.utf8-s00054",
+      "token_id": 7,
+      "form": "상표를",
+      "previous_head": 18,
+      "previous_deprel": "obj",
+      "head": 19,
+      "label": "obj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "307005.fid.utf8-s00002",
+      "token_id": 23,
+      "form": "SGE사는",
+      "previous_head": 34,
+      "previous_deprel": "nsubj",
+      "head": 43,
+      "label": "nsubj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "307005.fid.utf8-s00002",
+      "token_id": 32,
+      "form": "사업에",
+      "previous_head": 34,
+      "previous_deprel": "obl",
+      "head": 43,
+      "label": "obl",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "307007.fid.utf8-s00060",
+      "token_id": 16,
+      "form": "억원",
+      "previous_head": 22,
+      "previous_deprel": "obj",
+      "head": 23,
+      "label": "obj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "308001.fid.utf8-s00016",
+      "token_id": 6,
+      "form": "중순",
+      "previous_head": 10,
+      "previous_deprel": "orphan",
+      "head": 18,
+      "label": "obl",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "308001.fid.utf8-s00016",
+      "token_id": 8,
+      "form": "습격으로",
+      "previous_head": 10,
+      "previous_deprel": "orphan",
+      "head": 18,
+      "label": "obl",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "308006.fid.utf8-s00007",
+      "token_id": 3,
+      "form": "선대위부의장에",
+      "previous_head": 6,
+      "previous_deprel": "obl",
+      "head": 18,
+      "label": "obl",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "308006.fid.utf8-s00007",
+      "token_id": 6,
+      "form": "최고위원",
+      "previous_head": 12,
+      "previous_deprel": "obj",
+      "head": 18,
+      "label": "obj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "308006.fid.utf8-s00007",
+      "token_id": 8,
+      "form": "상임고문에는",
+      "previous_head": 12,
+      "previous_deprel": "obl",
+      "head": 18,
+      "label": "obl",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "308006.fid.utf8-s00008",
+      "token_id": 4,
+      "form": "조직위원장",
+      "previous_head": 11,
+      "previous_deprel": "nsubj",
+      "head": 31,
+      "label": "nsubj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "308006.fid.utf8-s00008",
+      "token_id": 11,
+      "form": "최고위원",
+      "previous_head": 16,
+      "previous_deprel": "nsubj",
+      "head": 31,
+      "label": "nsubj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "308006.fid.utf8-s00008",
+      "token_id": 16,
+      "form": "사무총장",
+      "previous_head": 23,
+      "previous_deprel": "nsubj",
+      "head": 31,
+      "label": "nsubj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "308006.fid.utf8-s00008",
+      "token_id": 23,
+      "form": "최고위원",
+      "previous_head": 29,
+      "previous_deprel": "nsubj",
+      "head": 31,
+      "label": "nsubj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "308006.fid.utf8-s00009",
+      "token_id": 3,
+      "form": "중앙선대본부장에",
+      "previous_head": 5,
+      "previous_deprel": "obl",
+      "head": 18,
+      "label": "obl",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "308006.fid.utf8-s00009",
+      "token_id": 5,
+      "form": "사무총장",
+      "previous_head": 9,
+      "previous_deprel": "obj",
+      "head": 18,
+      "label": "obj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "308006.fid.utf8-s00009",
+      "token_id": 7,
+      "form": "직능정책본부장에",
+      "previous_head": 9,
+      "previous_deprel": "obl",
+      "head": 18,
+      "label": "obl",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "308006.fid.utf8-s00009",
+      "token_id": 9,
+      "form": "정책위의장",
+      "previous_head": 13,
+      "previous_deprel": "obj",
+      "head": 18,
+      "label": "obj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "308006.fid.utf8-s00009",
+      "token_id": 11,
+      "form": "상황실장에",
+      "previous_head": 13,
+      "previous_deprel": "obl",
+      "head": 18,
+      "label": "obl",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "308006.fid.utf8-s00009",
+      "token_id": 13,
+      "form": "사무부총장",
+      "previous_head": 17,
+      "previous_deprel": "obj",
+      "head": 18,
+      "label": "obj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "308006.fid.utf8-s00010",
+      "token_id": 7,
+      "form": "부산시장",
+      "previous_head": 14,
+      "previous_deprel": "nsubj",
+      "head": 21,
+      "label": "nsubj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "308006.fid.utf8-s00010",
+      "token_id": 14,
+      "form": "위원장",
+      "previous_head": 19,
+      "previous_deprel": "nsubj",
+      "head": 21,
+      "label": "nsubj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "308008.fid.utf8-s00014",
+      "token_id": 17,
+      "form": "현대건설은",
+      "previous_head": 28,
+      "previous_deprel": "nsubj",
+      "head": 39,
+      "label": "nsubj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "308008.fid.utf8-s00014",
+      "token_id": 26,
+      "form": "사업에",
+      "previous_head": 28,
+      "previous_deprel": "obl",
+      "head": 39,
+      "label": "obl",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "308008.fid.utf8-s00014",
+      "token_id": 28,
+      "form": "억달러를",
+      "previous_head": 38,
+      "previous_deprel": "obj",
+      "head": 39,
+      "label": "obj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "308009.fid.utf8-s00013",
+      "token_id": 14,
+      "form": "퍼센트",
+      "previous_head": 18,
+      "previous_deprel": "obj",
+      "head": 20,
+      "label": "obj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "308010.fid.utf8-s00026",
+      "token_id": 12,
+      "form": "미국은",
+      "previous_head": 14,
+      "previous_deprel": "nsubj",
+      "head": 29,
+      "label": "nsubj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "308010.fid.utf8-s00026",
+      "token_id": 14,
+      "form": "퍼센트",
+      "previous_head": 18,
+      "previous_deprel": "obj",
+      "head": 29,
+      "label": "obj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "308010.fid.utf8-s00026",
+      "token_id": 16,
+      "form": "프랑스",
+      "previous_head": 18,
+      "previous_deprel": "nsubj",
+      "head": 29,
+      "label": "nsubj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "308010.fid.utf8-s00026",
+      "token_id": 18,
+      "form": "퍼센트",
+      "previous_head": 22,
+      "previous_deprel": "obj",
+      "head": 29,
+      "label": "obj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "308010.fid.utf8-s00026",
+      "token_id": 20,
+      "form": "독일",
+      "previous_head": 22,
+      "previous_deprel": "nsubj",
+      "head": 29,
+      "label": "nsubj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "308010.fid.utf8-s00026",
+      "token_id": 22,
+      "form": "퍼센트",
+      "previous_head": 27,
+      "previous_deprel": "obj",
+      "head": 29,
+      "label": "obj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "309004.fid.utf8-s00003",
+      "token_id": 18,
+      "form": "회담까지는",
+      "previous_head": 22,
+      "previous_deprel": "orphan",
+      "head": 40,
+      "label": "obl",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "309005.fid.utf8-s00035",
+      "token_id": 17,
+      "form": "위반죄로",
+      "previous_head": 21,
+      "previous_deprel": "orphan",
+      "head": 29,
+      "label": "obl",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "309009.fid.utf8-s00075",
+      "token_id": 21,
+      "form": "서비스를",
+      "previous_head": 28,
+      "previous_deprel": "obj",
+      "head": 29,
+      "label": "obj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "310001.fid.utf8-s00010",
+      "token_id": 17,
+      "form": "년",
+      "previous_head": 13,
+      "previous_deprel": "orphan",
+      "head": 29,
+      "label": "obl",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "310002.fid.utf8-s00062",
+      "token_id": 16,
+      "form": "분야",
+      "previous_head": 24,
+      "previous_deprel": "nsubj",
+      "head": 36,
+      "label": "nsubj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "310002.fid.utf8-s00062",
+      "token_id": 24,
+      "form": "투자",
+      "previous_head": 33,
+      "previous_deprel": "nsubj",
+      "head": 36,
+      "label": "nsubj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "310008.fid.utf8-s00028",
+      "token_id": 5,
+      "form": "세가는",
+      "previous_head": 7,
+      "previous_deprel": "nsubj",
+      "head": 18,
+      "label": "nsubj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "310008.fid.utf8-s00028",
+      "token_id": 7,
+      "form": "드램캐스트",
+      "previous_head": 13,
+      "previous_deprel": "obj",
+      "head": 18,
+      "label": "obj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "310009.fid.utf8-s00019",
+      "token_id": 7,
+      "form": "양도성예금증서",
+      "previous_head": 16,
+      "previous_deprel": "nsubj",
+      "head": 30,
+      "label": "nsubj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "310009.fid.utf8-s00019",
+      "token_id": 16,
+      "form": "퍼센트",
+      "previous_head": 29,
+      "previous_deprel": "obj",
+      "head": 30,
+      "label": "obj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "310009.fid.utf8-s00027",
+      "token_id": 8,
+      "form": "자동차가",
+      "previous_head": 12,
+      "previous_deprel": "nsubj",
+      "head": 20,
+      "label": "nsubj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "310009.fid.utf8-s00027",
+      "token_id": 10,
+      "form": "르노로부터",
+      "previous_head": 12,
+      "previous_deprel": "obl",
+      "head": 20,
+      "label": "obl",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "310009.fid.utf8-s00027",
+      "token_id": 12,
+      "form": "퍼센트",
+      "previous_head": 19,
+      "previous_deprel": "obj",
+      "head": 20,
+      "label": "obj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "316000.fid.utf8-s00025",
+      "token_id": 11,
+      "form": "측에서는",
+      "previous_head": 15,
+      "previous_deprel": "nsubj",
+      "head": 22,
+      "label": "nsubj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "316000.fid.utf8-s00025",
+      "token_id": 15,
+      "form": "기본설계를",
+      "previous_head": 21,
+      "previous_deprel": "obj",
+      "head": 22,
+      "label": "obj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "316006.fid.utf8-s00025",
+      "token_id": 13,
+      "form": "0.48",
+      "previous_head": 11,
+      "previous_deprel": "orphan",
+      "head": 18,
+      "label": "obl",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "316006.fid.utf8-s00054",
+      "token_id": 8,
+      "form": "외국은행지점은",
+      "previous_head": 10,
+      "previous_deprel": "nsubj",
+      "head": 21,
+      "label": "nsubj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "316007.fid.utf8-s00033",
+      "token_id": 10,
+      "form": "부통령은",
+      "previous_head": 12,
+      "previous_deprel": "nsubj",
+      "head": 21,
+      "label": "nsubj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "316007.fid.utf8-s00033",
+      "token_id": 12,
+      "form": "머리",
+      "previous_head": 18,
+      "previous_deprel": "obj",
+      "head": 21,
+      "label": "obj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "316008.fid.utf8-s00014",
+      "token_id": 23,
+      "form": "건",
+      "previous_head": 17,
+      "previous_deprel": "orphan",
+      "head": 32,
+      "label": "obl",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "317000.fid.utf8-s00031",
+      "token_id": 9,
+      "form": "다우지수는",
+      "previous_head": 10,
+      "previous_deprel": "nsubj",
+      "head": 16,
+      "label": "nsubj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "317000.fid.utf8-s00031",
+      "token_id": 10,
+      "form": "폭등세",
+      "previous_head": 14,
+      "previous_deprel": "obj",
+      "head": 16,
+      "label": "obj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "317001.fid.utf8-s00006",
+      "token_id": 22,
+      "form": "GM이",
+      "previous_head": 23,
+      "previous_deprel": "nsubj",
+      "head": 30,
+      "label": "nsubj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "317001.fid.utf8-s00006",
+      "token_id": 23,
+      "form": "대우차를",
+      "previous_head": 26,
+      "previous_deprel": "obj",
+      "head": 30,
+      "label": "obj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "317001.fid.utf8-s00006",
+      "token_id": 25,
+      "form": "다임러크라이슬러가",
+      "previous_head": 26,
+      "previous_deprel": "nsubj",
+      "head": 30,
+      "label": "nsubj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "317001.fid.utf8-s00009",
+      "token_id": 18,
+      "form": "일부는",
+      "previous_head": 19,
+      "previous_deprel": "obj",
+      "head": 29,
+      "label": "obj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "317001.fid.utf8-s00009",
+      "token_id": 19,
+      "form": "현금으로",
+      "previous_head": 22,
+      "previous_deprel": "obl",
+      "head": 29,
+      "label": "obl",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "317001.fid.utf8-s00009",
+      "token_id": 21,
+      "form": "일부는",
+      "previous_head": 22,
+      "previous_deprel": "obj",
+      "head": 29,
+      "label": "obj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "317001.fid.utf8-s00009",
+      "token_id": 22,
+      "form": "출자전환으로",
+      "previous_head": 28,
+      "previous_deprel": "obl",
+      "head": 29,
+      "label": "obl",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "317003.fid.utf8-s00028",
+      "token_id": 9,
+      "form": "파리가",
+      "previous_head": 11,
+      "previous_deprel": "nsubj",
+      "head": 23,
+      "label": "nsubj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "317003.fid.utf8-s00028",
+      "token_id": 11,
+      "form": "우량주",
+      "previous_head": 16,
+      "previous_deprel": "obj",
+      "head": 23,
+      "label": "obj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "317003.fid.utf8-s00028",
+      "token_id": 15,
+      "form": "암스테르담이",
+      "previous_head": 16,
+      "previous_deprel": "nsubj",
+      "head": 23,
+      "label": "nsubj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "317003.fid.utf8-s00028",
+      "token_id": 16,
+      "form": "파생상품",
+      "previous_head": 22,
+      "previous_deprel": "obj",
+      "head": 23,
+      "label": "obj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "317009.fid.utf8-s00048",
+      "token_id": 4,
+      "form": "당수는",
+      "previous_head": 6,
+      "previous_deprel": "nsubj",
+      "head": 17,
+      "label": "nsubj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "317009.fid.utf8-s00048",
+      "token_id": 6,
+      "form": "퍼센트",
+      "previous_head": 16,
+      "previous_deprel": "obj",
+      "head": 17,
+      "label": "obj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "317010.fid.utf8-s00015",
+      "token_id": 13,
+      "form": "지역예선전을",
+      "previous_head": 19,
+      "previous_deprel": "obj",
+      "head": 20,
+      "label": "obj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "320002.fid.utf8-s00023",
+      "token_id": 6,
+      "form": "석",
+      "previous_head": 4,
+      "previous_deprel": "orphan",
+      "head": 12,
+      "label": "obl",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "320003.fid.utf8-s00027",
+      "token_id": 11,
+      "form": "부에서",
+      "previous_head": 7,
+      "previous_deprel": "orphan",
+      "head": 23,
+      "label": "obl",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "320004.fid.utf8-s00006",
+      "token_id": 8,
+      "form": "기숙사가",
+      "previous_head": 10,
+      "previous_deprel": "nsubj",
+      "head": 19,
+      "label": "nsubj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "320004.fid.utf8-s00006",
+      "token_id": 10,
+      "form": "서울에",
+      "previous_head": 16,
+      "previous_deprel": "obl",
+      "head": 19,
+      "label": "obl",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "320004.fid.utf8-s00032",
+      "token_id": 16,
+      "form": "증여세법을",
+      "previous_head": 21,
+      "previous_deprel": "obj",
+      "head": 22,
+      "label": "obj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "320008.fid.utf8-s00061",
+      "token_id": 28,
+      "form": "총리",
+      "previous_head": 7,
+      "previous_deprel": "orphan",
+      "head": 36,
+      "label": "iobj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "320008.fid.utf8-s00062",
+      "token_id": 13,
+      "form": "자신이",
+      "previous_head": 14,
+      "previous_deprel": "nsubj",
+      "head": 21,
+      "label": "nsubj",
+      "kind": "shared_overt_predicate",
+      "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+    },
+    {
+      "source_sent_id": "308009.fid.utf8-s00013",
+      "token_id": 12,
+      "form": "하원에서",
+      "previous_head": 14,
+      "previous_deprel": "nmod",
+      "head": 20,
+      "label": "obl",
+      "kind": "shared_overt_predicate",
+      "reason": "같은 실제 술어의 원본 주어·목적어·수신자 또는 절 외부 병렬 출구를 함께 정리한다. 대응 항의 문법 기능과 세종 문형을 확인하고 새 술어나 의미역을 추가하지 않는다."
+    },
+    {
+      "source_sent_id": "302002.fid.utf8-s00007",
+      "token_id": 4,
+      "form": "그룹이",
+      "previous_head": 24,
+      "previous_deprel": "conj",
+      "head": 23,
+      "label": "nsubj",
+      "kind": "shared_overt_predicate",
+      "reason": "같은 실제 술어의 원본 주어·목적어·수신자 또는 절 외부 병렬 출구를 함께 정리한다. 대응 항의 문법 기능과 세종 문형을 확인하고 새 술어나 의미역을 추가하지 않는다."
+    },
+    {
+      "source_sent_id": "303003.fid.utf8-s00031",
+      "token_id": 1,
+      "form": "경기선행지수는",
+      "previous_head": 11,
+      "previous_deprel": "conj",
+      "head": 11,
+      "label": "nsubj",
+      "kind": "shared_overt_predicate",
+      "reason": "같은 실제 술어의 원본 주어·목적어·수신자 또는 절 외부 병렬 출구를 함께 정리한다. 대응 항의 문법 기능과 세종 문형을 확인하고 새 술어나 의미역을 추가하지 않는다."
+    },
+    {
+      "source_sent_id": "303006.fid.utf8-s00005",
+      "token_id": 15,
+      "form": "퍼센트",
+      "previous_head": 16,
+      "previous_deprel": "obj",
+      "head": 16,
+      "label": "obl",
+      "kind": "shared_overt_predicate",
+      "reason": "같은 실제 술어의 원본 주어·목적어·수신자 또는 절 외부 병렬 출구를 함께 정리한다. 대응 항의 문법 기능과 세종 문형을 확인하고 새 술어나 의미역을 추가하지 않는다."
+    },
+    {
+      "source_sent_id": "306001.fid.utf8-s00009",
+      "token_id": 28,
+      "form": "조원",
+      "previous_head": 38,
+      "previous_deprel": "conj",
+      "head": 38,
+      "label": "nsubj",
+      "kind": "shared_overt_predicate",
+      "reason": "같은 실제 술어의 원본 주어·목적어·수신자 또는 절 외부 병렬 출구를 함께 정리한다. 대응 항의 문법 기능과 세종 문형을 확인하고 새 술어나 의미역을 추가하지 않는다."
+    },
+    {
+      "source_sent_id": "306001.fid.utf8-s00009",
+      "token_id": 23,
+      "form": "빠졌고",
+      "previous_head": 28,
+      "previous_deprel": "conj",
+      "head": 38,
+      "label": "conj",
+      "kind": "shared_overt_predicate",
+      "reason": "같은 실제 술어의 원본 주어·목적어·수신자 또는 절 외부 병렬 출구를 함께 정리한다. 대응 항의 문법 기능과 세종 문형을 확인하고 새 술어나 의미역을 추가하지 않는다."
+    },
+    {
+      "source_sent_id": "306011.fid.utf8-s00002",
+      "token_id": 16,
+      "form": "대표단이",
+      "previous_head": 26,
+      "previous_deprel": "conj",
+      "head": 26,
+      "label": "nsubj",
+      "kind": "shared_overt_predicate",
+      "reason": "같은 실제 술어의 원본 주어·목적어·수신자 또는 절 외부 병렬 출구를 함께 정리한다. 대응 항의 문법 기능과 세종 문형을 확인하고 새 술어나 의미역을 추가하지 않는다."
+    },
+    {
+      "source_sent_id": "307002.fid.utf8-s00022",
+      "token_id": 6,
+      "form": "대한항공이",
+      "previous_head": 27,
+      "previous_deprel": "conj",
+      "head": 27,
+      "label": "nsubj",
+      "kind": "shared_overt_predicate",
+      "reason": "같은 실제 술어의 원본 주어·목적어·수신자 또는 절 외부 병렬 출구를 함께 정리한다. 대응 항의 문법 기능과 세종 문형을 확인하고 새 술어나 의미역을 추가하지 않는다."
+    },
+    {
+      "source_sent_id": "308001.fid.utf8-s00016",
+      "token_id": 10,
+      "form": "명",
+      "previous_head": 18,
+      "previous_deprel": "conj",
+      "head": 18,
+      "label": "nsubj",
+      "kind": "shared_overt_predicate",
+      "reason": "같은 실제 술어의 원본 주어·목적어·수신자 또는 절 외부 병렬 출구를 함께 정리한다. 대응 항의 문법 기능과 세종 문형을 확인하고 새 술어나 의미역을 추가하지 않는다."
+    },
+    {
+      "source_sent_id": "309004.fid.utf8-s00003",
+      "token_id": 22,
+      "form": "부상이",
+      "previous_head": 40,
+      "previous_deprel": "conj",
+      "head": 40,
+      "label": "nsubj",
+      "kind": "shared_overt_predicate",
+      "reason": "같은 실제 술어의 원본 주어·목적어·수신자 또는 절 외부 병렬 출구를 함께 정리한다. 대응 항의 문법 기능과 세종 문형을 확인하고 새 술어나 의미역을 추가하지 않는다."
+    },
+    {
+      "source_sent_id": "309005.fid.utf8-s00035",
+      "token_id": 21,
+      "form": "이상",
+      "previous_head": 29,
+      "previous_deprel": "conj",
+      "head": 29,
+      "label": "nsubj",
+      "kind": "shared_overt_predicate",
+      "reason": "같은 실제 술어의 원본 주어·목적어·수신자 또는 절 외부 병렬 출구를 함께 정리한다. 대응 항의 문법 기능과 세종 문형을 확인하고 새 술어나 의미역을 추가하지 않는다."
+    },
+    {
+      "source_sent_id": "310001.fid.utf8-s00010",
+      "token_id": 13,
+      "form": "세계의사회",
+      "previous_head": 29,
+      "previous_deprel": "conj",
+      "head": 29,
+      "label": "nsubj",
+      "kind": "shared_overt_predicate",
+      "reason": "같은 실제 술어의 원본 주어·목적어·수신자 또는 절 외부 병렬 출구를 함께 정리한다. 대응 항의 문법 기능과 세종 문형을 확인하고 새 술어나 의미역을 추가하지 않는다."
+    },
+    {
+      "source_sent_id": "316006.fid.utf8-s00025",
+      "token_id": 11,
+      "form": "코스닥종합지수는",
+      "previous_head": 18,
+      "previous_deprel": "conj",
+      "head": 18,
+      "label": "nsubj",
+      "kind": "shared_overt_predicate",
+      "reason": "같은 실제 술어의 원본 주어·목적어·수신자 또는 절 외부 병렬 출구를 함께 정리한다. 대응 항의 문법 기능과 세종 문형을 확인하고 새 술어나 의미역을 추가하지 않는다."
+    },
+    {
+      "source_sent_id": "316008.fid.utf8-s00014",
+      "token_id": 17,
+      "form": "뎅기열이",
+      "previous_head": 32,
+      "previous_deprel": "conj",
+      "head": 32,
+      "label": "nsubj",
+      "kind": "shared_overt_predicate",
+      "reason": "같은 실제 술어의 원본 주어·목적어·수신자 또는 절 외부 병렬 출구를 함께 정리한다. 대응 항의 문법 기능과 세종 문형을 확인하고 새 술어나 의미역을 추가하지 않는다."
+    },
+    {
+      "source_sent_id": "320002.fid.utf8-s00023",
+      "token_id": 4,
+      "form": "공화당은",
+      "previous_head": 14,
+      "previous_deprel": "conj",
+      "head": 12,
+      "label": "nsubj",
+      "kind": "shared_overt_predicate",
+      "reason": "같은 실제 술어의 원본 주어·목적어·수신자 또는 절 외부 병렬 출구를 함께 정리한다. 대응 항의 문법 기능과 세종 문형을 확인하고 새 술어나 의미역을 추가하지 않는다."
+    },
+    {
+      "source_sent_id": "320003.fid.utf8-s00027",
+      "token_id": 7,
+      "form": "조사는",
+      "previous_head": 23,
+      "previous_deprel": "conj",
+      "head": 23,
+      "label": "nsubj",
+      "kind": "shared_overt_predicate",
+      "reason": "같은 실제 술어의 원본 주어·목적어·수신자 또는 절 외부 병렬 출구를 함께 정리한다. 대응 항의 문법 기능과 세종 문형을 확인하고 새 술어나 의미역을 추가하지 않는다."
+    },
+    {
+      "source_sent_id": "320008.fid.utf8-s00061",
+      "token_id": 7,
+      "form": "총비서가",
+      "previous_head": 36,
+      "previous_deprel": "conj",
+      "head": 36,
+      "label": "nsubj",
+      "kind": "shared_overt_predicate",
+      "reason": "같은 실제 술어의 원본 주어·목적어·수신자 또는 절 외부 병렬 출구를 함께 정리한다. 대응 항의 문법 기능과 세종 문형을 확인하고 새 술어나 의미역을 추가하지 않는다."
+    },
+    {
+      "source_sent_id": "320008.fid.utf8-s00062",
+      "token_id": 14,
+      "form": "김정일에게",
+      "previous_head": 20,
+      "previous_deprel": "conj",
+      "head": 21,
+      "label": "iobj",
+      "kind": "shared_overt_predicate",
+      "reason": "같은 실제 술어의 원본 주어·목적어·수신자 또는 절 외부 병렬 출구를 함께 정리한다. 대응 항의 문법 기능과 세종 문형을 확인하고 새 술어나 의미역을 추가하지 않는다."
+    },
+    {
+      "source_sent_id": "308006.fid.utf8-s00010",
+      "token_id": 4,
+      "form": "전당대회의장에",
+      "previous_head": 7,
+      "previous_deprel": "obl",
+      "head": 21,
+      "label": "obl",
+      "kind": "shared_overt_predicate",
+      "reason": "같은 원본 생략 도메인의 나머지 직접 논항도 실제 공유 술어에 연결한다. 명사 내부 수식·격표지·내포절은 제외한다."
+    },
+    {
+      "source_sent_id": "308006.fid.utf8-s00010",
+      "token_id": 10,
+      "form": "부의장에",
+      "previous_head": 14,
+      "previous_deprel": "obl",
+      "head": 21,
+      "label": "obl",
+      "kind": "shared_overt_predicate",
+      "reason": "같은 원본 생략 도메인의 나머지 직접 논항도 실제 공유 술어에 연결한다. 명사 내부 수식·격표지·내포절은 제외한다."
+    },
+    {
+      "source_sent_id": "308006.fid.utf8-s00008",
+      "token_id": 2,
+      "form": "선대위원장에는",
+      "previous_head": 4,
+      "previous_deprel": "obl",
+      "head": 31,
+      "label": "obl",
+      "kind": "shared_overt_predicate",
+      "reason": "같은 원본 생략 도메인의 나머지 직접 논항도 실제 공유 술어에 연결한다. 명사 내부 수식·격표지·내포절은 제외한다."
+    },
+    {
+      "source_sent_id": "308006.fid.utf8-s00008",
+      "token_id": 9,
+      "form": "선대위원장에",
+      "previous_head": 11,
+      "previous_deprel": "obl",
+      "head": 31,
+      "label": "obl",
+      "kind": "shared_overt_predicate",
+      "reason": "같은 원본 생략 도메인의 나머지 직접 논항도 실제 공유 술어에 연결한다. 명사 내부 수식·격표지·내포절은 제외한다."
+    },
+    {
+      "source_sent_id": "308006.fid.utf8-s00008",
+      "token_id": 14,
+      "form": "선대위원장에",
+      "previous_head": 16,
+      "previous_deprel": "obl",
+      "head": 31,
+      "label": "obl",
+      "kind": "shared_overt_predicate",
+      "reason": "같은 원본 생략 도메인의 나머지 직접 논항도 실제 공유 술어에 연결한다. 명사 내부 수식·격표지·내포절은 제외한다."
+    },
+    {
+      "source_sent_id": "308006.fid.utf8-s00008",
+      "token_id": 21,
+      "form": "선대위원장에",
+      "previous_head": 23,
+      "previous_deprel": "obl",
+      "head": 31,
+      "label": "obl",
+      "kind": "shared_overt_predicate",
+      "reason": "같은 원본 생략 도메인의 나머지 직접 논항도 실제 공유 술어에 연결한다. 명사 내부 수식·격표지·내포절은 제외한다."
+    },
+    {
+      "source_sent_id": "310002.fid.utf8-s00062",
+      "token_id": 19,
+      "form": "분야에는",
+      "previous_head": 24,
+      "previous_deprel": "obl",
+      "head": 36,
+      "label": "obl",
+      "kind": "shared_overt_predicate",
+      "reason": "같은 원본 생략 도메인의 나머지 직접 논항도 실제 공유 술어에 연결한다. 명사 내부 수식·격표지·내포절은 제외한다."
+    },
+    {
+      "source_sent_id": "310002.fid.utf8-s00062",
+      "token_id": 2,
+      "form": "분야에는",
+      "previous_head": 8,
+      "previous_deprel": "obl",
+      "head": 36,
+      "label": "obl",
+      "kind": "shared_overt_predicate",
+      "reason": "분야에는–분야가 병렬 명사구 하나를 이루는 것이 아니라 원본 S의 분야별 논항 대응이다. 포함되다의 세종 문형을 확인하여 첫 분야에는도 뒤 대응 논항들과 같은 실제 포함돼에 obl로 직접 연결한다. 투자와 사업 분야의 실제 명사구 병렬은 보존한다."
+    },
+    {
+      "source_sent_id": "320003.fid.utf8-s00008",
+      "token_id": 9,
+      "form": "이라며",
+      "previous_head": 18,
+      "previous_deprel": "cop",
+      "head": 20,
+      "label": "conj",
+      "kind": "quotation_scope",
+      "reason": "말하다의 세종 내용절 문형과 표준국어대사전, 원본 S-COMP 아래 두 인용 S를 대조했다. 이라며는 순수 계사가 아니라 앞 인용 내용의 연결 표지이다. 뒤 내용 핵 것에 cop로 종속시키지 않고 마지막 인용 대표 이라고에 conj로 연결한다. 말하다→이라고→것 및 첫 내부 내용 것→이라며의 기존 기능핵 방향과 부호·논항을 유지한다."
+    }
+  ],
+  "reviews": [
+    {
+      "group": "pure_copula",
+      "source_sent_id": "303003.fid.utf8-s00003",
+      "token_id": 16,
+      "status": "apply"
+    },
+    {
+      "group": "pure_copula",
+      "source_sent_id": "303005.fid.utf8-s00017",
+      "token_id": 14,
+      "status": "apply"
+    },
+    {
+      "group": "pure_copula",
+      "source_sent_id": "303010.fid.utf8-s00030",
+      "token_id": 14,
+      "status": "apply"
+    },
+    {
+      "group": "pure_copula",
+      "source_sent_id": "306010.fid.utf8-s00013",
+      "token_id": 25,
+      "status": "apply"
+    },
+    {
+      "group": "pure_copula",
+      "source_sent_id": "307001.fid.utf8-s00013",
+      "token_id": 5,
+      "status": "apply"
+    },
+    {
+      "group": "pure_copula",
+      "source_sent_id": "309000.fid.utf8-s00024",
+      "token_id": 8,
+      "status": "apply"
+    },
+    {
+      "group": "pure_copula",
+      "source_sent_id": "309002.fid.utf8-s00007",
+      "token_id": 19,
+      "status": "apply"
+    },
+    {
+      "group": "pure_copula",
+      "source_sent_id": "310007.fid.utf8-s00012",
+      "token_id": 14,
+      "status": "apply"
+    },
+    {
+      "group": "pure_copula",
+      "source_sent_id": "310008.fid.utf8-s00001",
+      "token_id": 14,
+      "status": "apply"
+    },
+    {
+      "group": "pure_copula",
+      "source_sent_id": "320001.fid.utf8-s00024",
+      "token_id": 11,
+      "status": "apply"
+    },
+    {
+      "group": "first",
+      "source_sent_id": "302001.fid.utf8-s00013",
+      "token_id": 15,
+      "status": "preserve",
+      "reason": "문맥의 순서 대상과 기존 명사구·부사적 범위 및 결합형을 보존한다. 가장 가까운/오른쪽 명사로 일괄 변경하지 않는다."
+    },
+    {
+      "group": "first",
+      "source_sent_id": "302003.fid.utf8-s00024",
+      "token_id": 4,
+      "status": "preserve",
+      "reason": "문맥의 순서 대상과 기존 명사구·부사적 범위 및 결합형을 보존한다. 가장 가까운/오른쪽 명사로 일괄 변경하지 않는다."
+    },
+    {
+      "group": "first",
+      "source_sent_id": "302004.fid.utf8-s00011",
+      "token_id": 9,
+      "status": "preserve",
+      "reason": "문맥의 순서 대상과 기존 명사구·부사적 범위 및 결합형을 보존한다. 가장 가까운/오른쪽 명사로 일괄 변경하지 않는다."
+    },
+    {
+      "group": "first",
+      "source_sent_id": "302004.fid.utf8-s00013",
+      "token_id": 18,
+      "status": "preserve",
+      "reason": "문맥의 순서 대상과 기존 명사구·부사적 범위 및 결합형을 보존한다. 가장 가까운/오른쪽 명사로 일괄 변경하지 않는다."
+    },
+    {
+      "group": "first",
+      "source_sent_id": "303001.fid.utf8-s00013",
+      "token_id": 10,
+      "status": "preserve",
+      "reason": "문맥의 순서 대상과 기존 명사구·부사적 범위 및 결합형을 보존한다. 가장 가까운/오른쪽 명사로 일괄 변경하지 않는다."
+    },
+    {
+      "group": "first",
+      "source_sent_id": "303001.fid.utf8-s00022",
+      "token_id": 14,
+      "status": "apply",
+      "reason": "첫 방문국의 순서가 대상이며 로마의 대통령궁을 서수화하는 표현이 아니다."
+    },
+    {
+      "group": "first",
+      "source_sent_id": "303001.fid.utf8-s00026",
+      "token_id": 12,
+      "status": "preserve",
+      "reason": "문맥의 순서 대상과 기존 명사구·부사적 범위 및 결합형을 보존한다. 가장 가까운/오른쪽 명사로 일괄 변경하지 않는다."
+    },
+    {
+      "group": "first",
+      "source_sent_id": "303006.fid.utf8-s00010",
+      "token_id": 28,
+      "status": "preserve",
+      "reason": "문맥의 순서 대상과 기존 명사구·부사적 범위 및 결합형을 보존한다. 가장 가까운/오른쪽 명사로 일괄 변경하지 않는다."
+    },
+    {
+      "group": "first",
+      "source_sent_id": "303007.fid.utf8-s00036",
+      "token_id": 6,
+      "status": "preserve",
+      "reason": "문맥의 순서 대상과 기존 명사구·부사적 범위 및 결합형을 보존한다. 가장 가까운/오른쪽 명사로 일괄 변경하지 않는다."
+    },
+    {
+      "group": "first",
+      "source_sent_id": "306001.fid.utf8-s00032",
+      "token_id": 9,
+      "status": "preserve",
+      "reason": "문맥의 순서 대상과 기존 명사구·부사적 범위 및 결합형을 보존한다. 가장 가까운/오른쪽 명사로 일괄 변경하지 않는다."
+    },
+    {
+      "group": "first",
+      "source_sent_id": "306002.fid.utf8-s00025",
+      "token_id": 8,
+      "status": "preserve",
+      "reason": "문맥의 순서 대상과 기존 명사구·부사적 범위 및 결합형을 보존한다. 가장 가까운/오른쪽 명사로 일괄 변경하지 않는다."
+    },
+    {
+      "group": "first",
+      "source_sent_id": "306002.fid.utf8-s00052",
+      "token_id": 7,
+      "status": "preserve",
+      "reason": "문맥의 순서 대상과 기존 명사구·부사적 범위 및 결합형을 보존한다. 가장 가까운/오른쪽 명사로 일괄 변경하지 않는다."
+    },
+    {
+      "group": "first",
+      "source_sent_id": "306003.fid.utf8-s00015",
+      "token_id": 9,
+      "status": "preserve",
+      "reason": "문맥의 순서 대상과 기존 명사구·부사적 범위 및 결합형을 보존한다. 가장 가까운/오른쪽 명사로 일괄 변경하지 않는다."
+    },
+    {
+      "group": "first",
+      "source_sent_id": "306006.fid.utf8-s00032",
+      "token_id": 6,
+      "status": "preserve",
+      "reason": "문맥의 순서 대상과 기존 명사구·부사적 범위 및 결합형을 보존한다. 가장 가까운/오른쪽 명사로 일괄 변경하지 않는다."
+    },
+    {
+      "group": "first",
+      "source_sent_id": "306006.fid.utf8-s00047",
+      "token_id": 5,
+      "status": "preserve",
+      "reason": "문맥의 순서 대상과 기존 명사구·부사적 범위 및 결합형을 보존한다. 가장 가까운/오른쪽 명사로 일괄 변경하지 않는다."
+    },
+    {
+      "group": "first",
+      "source_sent_id": "307002.fid.utf8-s00044",
+      "token_id": 17,
+      "status": "preserve",
+      "reason": "문맥의 순서 대상과 기존 명사구·부사적 범위 및 결합형을 보존한다. 가장 가까운/오른쪽 명사로 일괄 변경하지 않는다."
+    },
+    {
+      "group": "first",
+      "source_sent_id": "307003.fid.utf8-s00017",
+      "token_id": 8,
+      "status": "preserve",
+      "reason": "문맥의 순서 대상과 기존 명사구·부사적 범위 및 결합형을 보존한다. 가장 가까운/오른쪽 명사로 일괄 변경하지 않는다."
+    },
+    {
+      "group": "first",
+      "source_sent_id": "307005.fid.utf8-s00019",
+      "token_id": 18,
+      "status": "preserve",
+      "reason": "문맥의 순서 대상과 기존 명사구·부사적 범위 및 결합형을 보존한다. 가장 가까운/오른쪽 명사로 일괄 변경하지 않는다."
+    },
+    {
+      "group": "first",
+      "source_sent_id": "307008.fid.utf8-s00016",
+      "token_id": 1,
+      "status": "preserve",
+      "reason": "문맥의 순서 대상과 기존 명사구·부사적 범위 및 결합형을 보존한다. 가장 가까운/오른쪽 명사로 일괄 변경하지 않는다."
+    },
+    {
+      "group": "first",
+      "source_sent_id": "308000.fid.utf8-s00016",
+      "token_id": 17,
+      "status": "preserve",
+      "reason": "문맥의 순서 대상과 기존 명사구·부사적 범위 및 결합형을 보존한다. 가장 가까운/오른쪽 명사로 일괄 변경하지 않는다."
+    },
+    {
+      "group": "first",
+      "source_sent_id": "308001.fid.utf8-s00002",
+      "token_id": 24,
+      "status": "preserve",
+      "reason": "문맥의 순서 대상과 기존 명사구·부사적 범위 및 결합형을 보존한다. 가장 가까운/오른쪽 명사로 일괄 변경하지 않는다."
+    },
+    {
+      "group": "first",
+      "source_sent_id": "308003.fid.utf8-s00006",
+      "token_id": 10,
+      "status": "preserve",
+      "reason": "문맥의 순서 대상과 기존 명사구·부사적 범위 및 결합형을 보존한다. 가장 가까운/오른쪽 명사로 일괄 변경하지 않는다."
+    },
+    {
+      "group": "first",
+      "source_sent_id": "308004.fid.utf8-s00002",
+      "token_id": 12,
+      "status": "preserve",
+      "reason": "문맥의 순서 대상과 기존 명사구·부사적 범위 및 결합형을 보존한다. 가장 가까운/오른쪽 명사로 일괄 변경하지 않는다."
+    },
+    {
+      "group": "first",
+      "source_sent_id": "308004.fid.utf8-s00008",
+      "token_id": 20,
+      "status": "preserve",
+      "reason": "문맥의 순서 대상과 기존 명사구·부사적 범위 및 결합형을 보존한다. 가장 가까운/오른쪽 명사로 일괄 변경하지 않는다."
+    },
+    {
+      "group": "first",
+      "source_sent_id": "308004.fid.utf8-s00043",
+      "token_id": 11,
+      "status": "preserve",
+      "reason": "문맥의 순서 대상과 기존 명사구·부사적 범위 및 결합형을 보존한다. 가장 가까운/오른쪽 명사로 일괄 변경하지 않는다."
+    },
+    {
+      "group": "first",
+      "source_sent_id": "308004.fid.utf8-s00050",
+      "token_id": 24,
+      "status": "preserve",
+      "reason": "문맥의 순서 대상과 기존 명사구·부사적 범위 및 결합형을 보존한다. 가장 가까운/오른쪽 명사로 일괄 변경하지 않는다."
+    },
+    {
+      "group": "first",
+      "source_sent_id": "308009.fid.utf8-s00007",
+      "token_id": 12,
+      "status": "preserve",
+      "reason": "문맥의 순서 대상과 기존 명사구·부사적 범위 및 결합형을 보존한다. 가장 가까운/오른쪽 명사로 일괄 변경하지 않는다."
+    },
+    {
+      "group": "first",
+      "source_sent_id": "308010.fid.utf8-s00017",
+      "token_id": 6,
+      "status": "preserve",
+      "reason": "문맥의 순서 대상과 기존 명사구·부사적 범위 및 결합형을 보존한다. 가장 가까운/오른쪽 명사로 일괄 변경하지 않는다."
+    },
+    {
+      "group": "first",
+      "source_sent_id": "308011.fid.utf8-s00005",
+      "token_id": 25,
+      "status": "preserve",
+      "reason": "문맥의 순서 대상과 기존 명사구·부사적 범위 및 결합형을 보존한다. 가장 가까운/오른쪽 명사로 일괄 변경하지 않는다."
+    },
+    {
+      "group": "first",
+      "source_sent_id": "309003.fid.utf8-s00010",
+      "token_id": 12,
+      "status": "preserve",
+      "reason": "문맥의 순서 대상과 기존 명사구·부사적 범위 및 결합형을 보존한다. 가장 가까운/오른쪽 명사로 일괄 변경하지 않는다."
+    },
+    {
+      "group": "first",
+      "source_sent_id": "309009.fid.utf8-s00023",
+      "token_id": 17,
+      "status": "preserve",
+      "reason": "문맥의 순서 대상과 기존 명사구·부사적 범위 및 결합형을 보존한다. 가장 가까운/오른쪽 명사로 일괄 변경하지 않는다."
+    },
+    {
+      "group": "first",
+      "source_sent_id": "310006.fid.utf8-s00031",
+      "token_id": 9,
+      "status": "preserve",
+      "reason": "문맥의 순서 대상과 기존 명사구·부사적 범위 및 결합형을 보존한다. 가장 가까운/오른쪽 명사로 일괄 변경하지 않는다."
+    },
+    {
+      "group": "first",
+      "source_sent_id": "310007.fid.utf8-s00001",
+      "token_id": 17,
+      "status": "preserve",
+      "reason": "문맥의 순서 대상과 기존 명사구·부사적 범위 및 결합형을 보존한다. 가장 가까운/오른쪽 명사로 일괄 변경하지 않는다."
+    },
+    {
+      "group": "first",
+      "source_sent_id": "310008.fid.utf8-s00038",
+      "token_id": 22,
+      "status": "preserve",
+      "reason": "문맥의 순서 대상과 기존 명사구·부사적 범위 및 결합형을 보존한다. 가장 가까운/오른쪽 명사로 일괄 변경하지 않는다."
+    },
+    {
+      "group": "first",
+      "source_sent_id": "310008.fid.utf8-s00042",
+      "token_id": 13,
+      "status": "preserve",
+      "reason": "문맥의 순서 대상과 기존 명사구·부사적 범위 및 결합형을 보존한다. 가장 가까운/오른쪽 명사로 일괄 변경하지 않는다."
+    },
+    {
+      "group": "first",
+      "source_sent_id": "316000.fid.utf8-s00017",
+      "token_id": 6,
+      "status": "preserve",
+      "reason": "문맥의 순서 대상과 기존 명사구·부사적 범위 및 결합형을 보존한다. 가장 가까운/오른쪽 명사로 일괄 변경하지 않는다."
+    },
+    {
+      "group": "first",
+      "source_sent_id": "316001.fid.utf8-s00013",
+      "token_id": 9,
+      "status": "preserve",
+      "reason": "문맥의 순서 대상과 기존 명사구·부사적 범위 및 결합형을 보존한다. 가장 가까운/오른쪽 명사로 일괄 변경하지 않는다."
+    },
+    {
+      "group": "first",
+      "source_sent_id": "316001.fid.utf8-s00032",
+      "token_id": 17,
+      "status": "preserve",
+      "reason": "문맥의 순서 대상과 기존 명사구·부사적 범위 및 결합형을 보존한다. 가장 가까운/오른쪽 명사로 일괄 변경하지 않는다."
+    },
+    {
+      "group": "first",
+      "source_sent_id": "316003.fid.utf8-s00041",
+      "token_id": 23,
+      "status": "preserve",
+      "reason": "문맥의 순서 대상과 기존 명사구·부사적 범위 및 결합형을 보존한다. 가장 가까운/오른쪽 명사로 일괄 변경하지 않는다."
+    },
+    {
+      "group": "first",
+      "source_sent_id": "317003.fid.utf8-s00014",
+      "token_id": 10,
+      "status": "preserve",
+      "reason": "문맥의 순서 대상과 기존 명사구·부사적 범위 및 결합형을 보존한다. 가장 가까운/오른쪽 명사로 일괄 변경하지 않는다."
+    },
+    {
+      "group": "first",
+      "source_sent_id": "317005.fid.utf8-s00036",
+      "token_id": 10,
+      "status": "preserve",
+      "reason": "문맥의 순서 대상과 기존 명사구·부사적 범위 및 결합형을 보존한다. 가장 가까운/오른쪽 명사로 일괄 변경하지 않는다."
+    },
+    {
+      "group": "first",
+      "source_sent_id": "317008.fid.utf8-s00053",
+      "token_id": 28,
+      "status": "preserve",
+      "reason": "문맥의 순서 대상과 기존 명사구·부사적 범위 및 결합형을 보존한다. 가장 가까운/오른쪽 명사로 일괄 변경하지 않는다."
+    },
+    {
+      "group": "first",
+      "source_sent_id": "320000.fid.utf8-s00001",
+      "token_id": 13,
+      "status": "preserve",
+      "reason": "문맥의 순서 대상과 기존 명사구·부사적 범위 및 결합형을 보존한다. 가장 가까운/오른쪽 명사로 일괄 변경하지 않는다."
+    },
+    {
+      "group": "first",
+      "source_sent_id": "320000.fid.utf8-s00008",
+      "token_id": 13,
+      "status": "preserve",
+      "reason": "문맥의 순서 대상과 기존 명사구·부사적 범위 및 결합형을 보존한다. 가장 가까운/오른쪽 명사로 일괄 변경하지 않는다."
+    },
+    {
+      "group": "first",
+      "source_sent_id": "320001.fid.utf8-s00004",
+      "token_id": 14,
+      "status": "preserve",
+      "reason": "문맥의 순서 대상과 기존 명사구·부사적 범위 및 결합형을 보존한다. 가장 가까운/오른쪽 명사로 일괄 변경하지 않는다."
+    },
+    {
+      "group": "first",
+      "source_sent_id": "320002.fid.utf8-s00002",
+      "token_id": 21,
+      "status": "preserve",
+      "reason": "문맥의 순서 대상과 기존 명사구·부사적 범위 및 결합형을 보존한다. 가장 가까운/오른쪽 명사로 일괄 변경하지 않는다."
+    },
+    {
+      "group": "first",
+      "source_sent_id": "320005.fid.utf8-s00029",
+      "token_id": 10,
+      "status": "preserve",
+      "reason": "문맥의 순서 대상과 기존 명사구·부사적 범위 및 결합형을 보존한다. 가장 가까운/오른쪽 명사로 일괄 변경하지 않는다."
+    },
+    {
+      "group": "first",
+      "source_sent_id": "320007.fid.utf8-s00001",
+      "token_id": 12,
+      "status": "preserve",
+      "reason": "문맥의 순서 대상과 기존 명사구·부사적 범위 및 결합형을 보존한다. 가장 가까운/오른쪽 명사로 일괄 변경하지 않는다."
+    },
+    {
+      "group": "first",
+      "source_sent_id": "320007.fid.utf8-s00003",
+      "token_id": 9,
+      "status": "preserve",
+      "reason": "문맥의 순서 대상과 기존 명사구·부사적 범위 및 결합형을 보존한다. 가장 가까운/오른쪽 명사로 일괄 변경하지 않는다."
+    },
+    {
+      "group": "first",
+      "source_sent_id": "320007.fid.utf8-s00013",
+      "token_id": 9,
+      "status": "preserve",
+      "reason": "문맥의 순서 대상과 기존 명사구·부사적 범위 및 결합형을 보존한다. 가장 가까운/오른쪽 명사로 일괄 변경하지 않는다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "302001.fid.utf8-s00027",
+      "status": "reviewed",
+      "reason": "세종 문형을 먼저 확인하고 Penn 원본의 생략 도메인·같은 표면 술어·논항 대응을 대조했다. 실제 NP 내부 병렬을 공유 논항과 구별한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "302002.fid.utf8-s00007",
+      "status": "reviewed",
+      "reason": "세종 문형을 먼저 확인하고 Penn 원본의 생략 도메인·같은 표면 술어·논항 대응을 대조했다. 실제 NP 내부 병렬을 공유 논항과 구별한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "303000.fid.utf8-s00051",
+      "status": "reviewed",
+      "reason": "세종 문형을 먼저 확인하고 Penn 원본의 생략 도메인·같은 표면 술어·논항 대응을 대조했다. 실제 NP 내부 병렬을 공유 논항과 구별한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "303001.fid.utf8-s00038",
+      "status": "reviewed",
+      "reason": "세종 문형을 먼저 확인하고 Penn 원본의 생략 도메인·같은 표면 술어·논항 대응을 대조했다. 실제 NP 내부 병렬을 공유 논항과 구별한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "303003.fid.utf8-s00031",
+      "status": "reviewed",
+      "reason": "세종 문형을 먼저 확인하고 Penn 원본의 생략 도메인·같은 표면 술어·논항 대응을 대조했다. 실제 NP 내부 병렬을 공유 논항과 구별한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "303003.fid.utf8-s00040",
+      "status": "reviewed",
+      "reason": "세종 문형을 먼저 확인하고 Penn 원본의 생략 도메인·같은 표면 술어·논항 대응을 대조했다. 실제 NP 내부 병렬을 공유 논항과 구별한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "303006.fid.utf8-s00005",
+      "status": "reviewed",
+      "reason": "세종 문형을 먼저 확인하고 Penn 원본의 생략 도메인·같은 표면 술어·논항 대응을 대조했다. 실제 NP 내부 병렬을 공유 논항과 구별한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "303007.fid.utf8-s00015",
+      "status": "reviewed",
+      "reason": "세종 문형을 먼저 확인하고 Penn 원본의 생략 도메인·같은 표면 술어·논항 대응을 대조했다. 실제 NP 내부 병렬을 공유 논항과 구별한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "303008.fid.utf8-s00033",
+      "status": "reviewed",
+      "reason": "세종 문형을 먼저 확인하고 Penn 원본의 생략 도메인·같은 표면 술어·논항 대응을 대조했다. 실제 NP 내부 병렬을 공유 논항과 구별한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "303010.fid.utf8-s00017",
+      "status": "reviewed",
+      "reason": "세종 문형을 먼저 확인하고 Penn 원본의 생략 도메인·같은 표면 술어·논항 대응을 대조했다. 실제 NP 내부 병렬을 공유 논항과 구별한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "303010.fid.utf8-s00025",
+      "status": "reviewed",
+      "reason": "세종 문형을 먼저 확인하고 Penn 원본의 생략 도메인·같은 표면 술어·논항 대응을 대조했다. 실제 NP 내부 병렬을 공유 논항과 구별한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "303011.fid.utf8-s00003",
+      "status": "reviewed",
+      "reason": "세종 문형을 먼저 확인하고 Penn 원본의 생략 도메인·같은 표면 술어·논항 대응을 대조했다. 실제 NP 내부 병렬을 공유 논항과 구별한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "306001.fid.utf8-s00009",
+      "status": "reviewed",
+      "reason": "세종 문형을 먼저 확인하고 Penn 원본의 생략 도메인·같은 표면 술어·논항 대응을 대조했다. 실제 NP 내부 병렬을 공유 논항과 구별한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "306003.fid.utf8-s00023",
+      "status": "reviewed",
+      "reason": "세종 문형을 먼저 확인하고 Penn 원본의 생략 도메인·같은 표면 술어·논항 대응을 대조했다. 실제 NP 내부 병렬을 공유 논항과 구별한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "306011.fid.utf8-s00002",
+      "status": "reviewed",
+      "reason": "세종 문형을 먼저 확인하고 Penn 원본의 생략 도메인·같은 표면 술어·논항 대응을 대조했다. 실제 NP 내부 병렬을 공유 논항과 구별한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "307002.fid.utf8-s00022",
+      "status": "reviewed",
+      "reason": "세종 문형을 먼저 확인하고 Penn 원본의 생략 도메인·같은 표면 술어·논항 대응을 대조했다. 실제 NP 내부 병렬을 공유 논항과 구별한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "307004.fid.utf8-s00008",
+      "status": "reviewed",
+      "reason": "세종 문형을 먼저 확인하고 Penn 원본의 생략 도메인·같은 표면 술어·논항 대응을 대조했다. 실제 NP 내부 병렬을 공유 논항과 구별한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "307004.fid.utf8-s00013",
+      "status": "reviewed",
+      "reason": "세종 문형을 먼저 확인하고 Penn 원본의 생략 도메인·같은 표면 술어·논항 대응을 대조했다. 실제 NP 내부 병렬을 공유 논항과 구별한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "307004.fid.utf8-s00054",
+      "status": "reviewed",
+      "reason": "세종 문형을 먼저 확인하고 Penn 원본의 생략 도메인·같은 표면 술어·논항 대응을 대조했다. 실제 NP 내부 병렬을 공유 논항과 구별한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "307005.fid.utf8-s00002",
+      "status": "reviewed",
+      "reason": "세종 문형을 먼저 확인하고 Penn 원본의 생략 도메인·같은 표면 술어·논항 대응을 대조했다. 실제 NP 내부 병렬을 공유 논항과 구별한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "307007.fid.utf8-s00034",
+      "status": "reviewed",
+      "reason": "세종 문형을 먼저 확인하고 Penn 원본의 생략 도메인·같은 표면 술어·논항 대응을 대조했다. 실제 NP 내부 병렬을 공유 논항과 구별한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "307007.fid.utf8-s00060",
+      "status": "reviewed",
+      "reason": "세종 문형을 먼저 확인하고 Penn 원본의 생략 도메인·같은 표면 술어·논항 대응을 대조했다. 실제 NP 내부 병렬을 공유 논항과 구별한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "308001.fid.utf8-s00016",
+      "status": "reviewed",
+      "reason": "세종 문형을 먼저 확인하고 Penn 원본의 생략 도메인·같은 표면 술어·논항 대응을 대조했다. 실제 NP 내부 병렬을 공유 논항과 구별한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "308006.fid.utf8-s00007",
+      "status": "reviewed",
+      "reason": "세종 문형을 먼저 확인하고 Penn 원본의 생략 도메인·같은 표면 술어·논항 대응을 대조했다. 실제 NP 내부 병렬을 공유 논항과 구별한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "308006.fid.utf8-s00008",
+      "status": "reviewed",
+      "reason": "세종 문형을 먼저 확인하고 Penn 원본의 생략 도메인·같은 표면 술어·논항 대응을 대조했다. 실제 NP 내부 병렬을 공유 논항과 구별한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "308006.fid.utf8-s00009",
+      "status": "reviewed",
+      "reason": "세종 문형을 먼저 확인하고 Penn 원본의 생략 도메인·같은 표면 술어·논항 대응을 대조했다. 실제 NP 내부 병렬을 공유 논항과 구별한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "308006.fid.utf8-s00010",
+      "status": "reviewed",
+      "reason": "세종 문형을 먼저 확인하고 Penn 원본의 생략 도메인·같은 표면 술어·논항 대응을 대조했다. 실제 NP 내부 병렬을 공유 논항과 구별한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "308008.fid.utf8-s00014",
+      "status": "reviewed",
+      "reason": "세종 문형을 먼저 확인하고 Penn 원본의 생략 도메인·같은 표면 술어·논항 대응을 대조했다. 실제 NP 내부 병렬을 공유 논항과 구별한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "308009.fid.utf8-s00013",
+      "status": "reviewed",
+      "reason": "세종 문형을 먼저 확인하고 Penn 원본의 생략 도메인·같은 표면 술어·논항 대응을 대조했다. 실제 NP 내부 병렬을 공유 논항과 구별한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "308010.fid.utf8-s00026",
+      "status": "reviewed",
+      "reason": "세종 문형을 먼저 확인하고 Penn 원본의 생략 도메인·같은 표면 술어·논항 대응을 대조했다. 실제 NP 내부 병렬을 공유 논항과 구별한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "309004.fid.utf8-s00003",
+      "status": "reviewed",
+      "reason": "세종 문형을 먼저 확인하고 Penn 원본의 생략 도메인·같은 표면 술어·논항 대응을 대조했다. 실제 NP 내부 병렬을 공유 논항과 구별한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "309005.fid.utf8-s00035",
+      "status": "reviewed",
+      "reason": "세종 문형을 먼저 확인하고 Penn 원본의 생략 도메인·같은 표면 술어·논항 대응을 대조했다. 실제 NP 내부 병렬을 공유 논항과 구별한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "309009.fid.utf8-s00075",
+      "status": "reviewed",
+      "reason": "세종 문형을 먼저 확인하고 Penn 원본의 생략 도메인·같은 표면 술어·논항 대응을 대조했다. 실제 NP 내부 병렬을 공유 논항과 구별한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "310001.fid.utf8-s00010",
+      "status": "reviewed",
+      "reason": "세종 문형을 먼저 확인하고 Penn 원본의 생략 도메인·같은 표면 술어·논항 대응을 대조했다. 실제 NP 내부 병렬을 공유 논항과 구별한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "310002.fid.utf8-s00062",
+      "status": "reviewed",
+      "reason": "세종 문형을 먼저 확인하고 Penn 원본의 생략 도메인·같은 표면 술어·논항 대응을 대조했다. 실제 NP 내부 병렬을 공유 논항과 구별한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "310008.fid.utf8-s00028",
+      "status": "reviewed",
+      "reason": "세종 문형을 먼저 확인하고 Penn 원본의 생략 도메인·같은 표면 술어·논항 대응을 대조했다. 실제 NP 내부 병렬을 공유 논항과 구별한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "310009.fid.utf8-s00019",
+      "status": "reviewed",
+      "reason": "세종 문형을 먼저 확인하고 Penn 원본의 생략 도메인·같은 표면 술어·논항 대응을 대조했다. 실제 NP 내부 병렬을 공유 논항과 구별한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "310009.fid.utf8-s00027",
+      "status": "reviewed",
+      "reason": "세종 문형을 먼저 확인하고 Penn 원본의 생략 도메인·같은 표면 술어·논항 대응을 대조했다. 실제 NP 내부 병렬을 공유 논항과 구별한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "310010.fid.utf8-s00051",
+      "status": "preserve",
+      "reason": "인구의 명사 서술과 면적에 대한 불과하다 서술은 같은 술어라고 강제할 수 없다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "316000.fid.utf8-s00025",
+      "status": "reviewed",
+      "reason": "세종 문형을 먼저 확인하고 Penn 원본의 생략 도메인·같은 표면 술어·논항 대응을 대조했다. 실제 NP 내부 병렬을 공유 논항과 구별한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "316006.fid.utf8-s00025",
+      "status": "reviewed",
+      "reason": "세종 문형을 먼저 확인하고 Penn 원본의 생략 도메인·같은 표면 술어·논항 대응을 대조했다. 실제 NP 내부 병렬을 공유 논항과 구별한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "316006.fid.utf8-s00054",
+      "status": "reviewed",
+      "reason": "세종 문형을 먼저 확인하고 Penn 원본의 생략 도메인·같은 표면 술어·논항 대응을 대조했다. 실제 NP 내부 병렬을 공유 논항과 구별한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "316007.fid.utf8-s00033",
+      "status": "reviewed",
+      "reason": "세종 문형을 먼저 확인하고 Penn 원본의 생략 도메인·같은 표면 술어·논항 대응을 대조했다. 실제 NP 내부 병렬을 공유 논항과 구별한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "316008.fid.utf8-s00014",
+      "status": "reviewed",
+      "reason": "세종 문형을 먼저 확인하고 Penn 원본의 생략 도메인·같은 표면 술어·논항 대응을 대조했다. 실제 NP 내부 병렬을 공유 논항과 구별한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "317000.fid.utf8-s00031",
+      "status": "reviewed",
+      "reason": "세종 문형을 먼저 확인하고 Penn 원본의 생략 도메인·같은 표면 술어·논항 대응을 대조했다. 실제 NP 내부 병렬을 공유 논항과 구별한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "317001.fid.utf8-s00006",
+      "status": "reviewed",
+      "reason": "세종 문형을 먼저 확인하고 Penn 원본의 생략 도메인·같은 표면 술어·논항 대응을 대조했다. 실제 NP 내부 병렬을 공유 논항과 구별한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "317001.fid.utf8-s00009",
+      "status": "reviewed",
+      "reason": "세종 문형을 먼저 확인하고 Penn 원본의 생략 도메인·같은 표면 술어·논항 대응을 대조했다. 실제 NP 내부 병렬을 공유 논항과 구별한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "317003.fid.utf8-s00028",
+      "status": "reviewed",
+      "reason": "세종 문형을 먼저 확인하고 Penn 원본의 생략 도메인·같은 표면 술어·논항 대응을 대조했다. 실제 NP 내부 병렬을 공유 논항과 구별한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "317009.fid.utf8-s00048",
+      "status": "reviewed",
+      "reason": "세종 문형을 먼저 확인하고 Penn 원본의 생략 도메인·같은 표면 술어·논항 대응을 대조했다. 실제 NP 내부 병렬을 공유 논항과 구별한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "317010.fid.utf8-s00015",
+      "status": "reviewed",
+      "reason": "세종 문형을 먼저 확인하고 Penn 원본의 생략 도메인·같은 표면 술어·논항 대응을 대조했다. 실제 NP 내부 병렬을 공유 논항과 구별한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "320000.fid.utf8-s00004",
+      "status": "preserve",
+      "reason": "미국과 일본, 가능하다면 싱가포르와 관련 국가들은 목적어 명사구의 병렬이다. 절의 대응 논항 쌍과 구별해 현재 범위를 유지한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "320001.fid.utf8-s00017",
+      "status": "preserve",
+      "reason": "나이는 수치 서술이고 관련한은 뒤 명사구의 별도 관형 술어이다. 현 HEAD 사슬만으로 관련하다의 공유 논항으로 바꾸지 않는다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "320001.fid.utf8-s00018",
+      "status": "preserve",
+      "reason": "사람들은과 두께가의 외부 화제·내부 주어 및 배율의 비대칭 범위를 원본대로 보존한다. 누락된 신체 부위나 주어를 보충하여 대칭 문형으로 만들지 않는다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "320002.fid.utf8-s00023",
+      "status": "reviewed",
+      "reason": "세종 문형을 먼저 확인하고 Penn 원본의 생략 도메인·같은 표면 술어·논항 대응을 대조했다. 실제 NP 내부 병렬을 공유 논항과 구별한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "320003.fid.utf8-s00027",
+      "status": "reviewed",
+      "reason": "세종 문형을 먼저 확인하고 Penn 원본의 생략 도메인·같은 표면 술어·논항 대응을 대조했다. 실제 NP 내부 병렬을 공유 논항과 구별한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "320004.fid.utf8-s00006",
+      "status": "reviewed",
+      "reason": "세종 문형을 먼저 확인하고 Penn 원본의 생략 도메인·같은 표면 술어·논항 대응을 대조했다. 실제 NP 내부 병렬을 공유 논항과 구별한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "320004.fid.utf8-s00032",
+      "status": "reviewed",
+      "reason": "세종 문형을 먼저 확인하고 Penn 원본의 생략 도메인·같은 표면 술어·논항 대응을 대조했다. 실제 NP 내부 병렬을 공유 논항과 구별한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "320005.fid.utf8-s00040",
+      "status": "preserve",
+      "reason": "사용자가 원본 보존을 확정한 3건 중 하나이다. 첫 명사 보어의 생략을 뒤 가능·인용 범위의 술어 공유로 강제하지 않고 기존 구조와 빈 노드 비추가를 유지한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "320008.fid.utf8-s00061",
+      "status": "reviewed",
+      "reason": "세종 문형을 먼저 확인하고 Penn 원본의 생략 도메인·같은 표면 술어·논항 대응을 대조했다. 실제 NP 내부 병렬을 공유 논항과 구별한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "320008.fid.utf8-s00062",
+      "status": "reviewed",
+      "reason": "세종 문형을 먼저 확인하고 Penn 원본의 생략 도메인·같은 표면 술어·논항 대응을 대조했다. 실제 NP 내부 병렬을 공유 논항과 구별한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "317002.fid.utf8-s00011",
+      "token_id": 11,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "317002.fid.utf8-s00015",
+      "token_id": 6,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "317002.fid.utf8-s00019",
+      "token_id": 4,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "317002.fid.utf8-s00019",
+      "token_id": 14,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "317002.fid.utf8-s00019",
+      "token_id": 18,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "317002.fid.utf8-s00022",
+      "token_id": 2,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "317002.fid.utf8-s00032",
+      "token_id": 8,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "317002.fid.utf8-s00051",
+      "token_id": 3,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "317002.fid.utf8-s00051",
+      "token_id": 10,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "308003.fid.utf8-s00019",
+      "token_id": 13,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "308003.fid.utf8-s00040",
+      "token_id": 18,
+      "status": "apply_title_structure",
+      "reason": "원본의 제목과 부제 범위를 대조한 주제목 우선."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "316001.fid.utf8-s00044",
+      "token_id": 28,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "316001.fid.utf8-s00052",
+      "token_id": 22,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "309000.fid.utf8-s00004",
+      "token_id": 5,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "309000.fid.utf8-s00018",
+      "token_id": 5,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "309000.fid.utf8-s00020",
+      "token_id": 8,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "309000.fid.utf8-s00028",
+      "token_id": 5,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "309000.fid.utf8-s00029",
+      "token_id": 24,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "303007.fid.utf8-s00012",
+      "token_id": 3,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "303007.fid.utf8-s00013",
+      "token_id": 3,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "303007.fid.utf8-s00013",
+      "token_id": 12,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "303007.fid.utf8-s00014",
+      "token_id": 2,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "303007.fid.utf8-s00014",
+      "token_id": 6,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "303007.fid.utf8-s00015",
+      "token_id": 3,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "303007.fid.utf8-s00015",
+      "token_id": 16,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "303007.fid.utf8-s00016",
+      "token_id": 5,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "303007.fid.utf8-s00029",
+      "token_id": 25,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "303007.fid.utf8-s00044",
+      "token_id": 23,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "302004.fid.utf8-s00006",
+      "token_id": 14,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "302004.fid.utf8-s00026",
+      "token_id": 2,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "302004.fid.utf8-s00029",
+      "token_id": 26,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "302004.fid.utf8-s00033",
+      "token_id": 9,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "320005.fid.utf8-s00032",
+      "token_id": 14,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "320005.fid.utf8-s00036",
+      "token_id": 13,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "320005.fid.utf8-s00037",
+      "token_id": 3,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "320005.fid.utf8-s00041",
+      "token_id": 11,
+      "status": "apply_title_structure",
+      "reason": "원본의 제목과 부제 범위를 대조한 주제목 우선."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "320005.fid.utf8-s00045",
+      "token_id": 5,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "320005.fid.utf8-s00052",
+      "token_id": 4,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "306004.fid.utf8-s00013",
+      "token_id": 16,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "306004.fid.utf8-s00022",
+      "token_id": 25,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "310007.fid.utf8-s00037",
+      "token_id": 30,
+      "status": "apply_title_structure",
+      "reason": "원본의 제목과 부제 범위를 대조한 주제목 우선."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "310007.fid.utf8-s00056",
+      "token_id": 13,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "306009.fid.utf8-s00002",
+      "token_id": 32,
+      "status": "apply_title_structure",
+      "reason": "원본의 제목과 부제 범위를 대조한 주제목 우선."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "306009.fid.utf8-s00038",
+      "token_id": 6,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "316010.fid.utf8-s00007",
+      "token_id": 12,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "316010.fid.utf8-s00007",
+      "token_id": 24,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "316010.fid.utf8-s00016",
+      "token_id": 5,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "320008.fid.utf8-s00034",
+      "token_id": 2,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "320008.fid.utf8-s00057",
+      "token_id": 19,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "320008.fid.utf8-s00059",
+      "token_id": 29,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "309008.fid.utf8-s00001",
+      "token_id": 14,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "309008.fid.utf8-s00001",
+      "token_id": 24,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "309008.fid.utf8-s00003",
+      "token_id": 9,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "309008.fid.utf8-s00005",
+      "token_id": 2,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "309008.fid.utf8-s00027",
+      "token_id": 18,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "309008.fid.utf8-s00062",
+      "token_id": 2,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "309008.fid.utf8-s00064",
+      "token_id": 14,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "316009.fid.utf8-s00017",
+      "token_id": 6,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "316009.fid.utf8-s00052",
+      "token_id": 19,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "316009.fid.utf8-s00053",
+      "token_id": 14,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "316009.fid.utf8-s00060",
+      "token_id": 21,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "306010.fid.utf8-s00023",
+      "token_id": 14,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "306010.fid.utf8-s00024",
+      "token_id": 16,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "306010.fid.utf8-s00047",
+      "token_id": 4,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "303002.fid.utf8-s00002",
+      "token_id": 6,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "303002.fid.utf8-s00021",
+      "token_id": 21,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "303002.fid.utf8-s00022",
+      "token_id": 10,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "303002.fid.utf8-s00023",
+      "token_id": 10,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "303002.fid.utf8-s00024",
+      "token_id": 2,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "303002.fid.utf8-s00025",
+      "token_id": 14,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "303002.fid.utf8-s00026",
+      "token_id": 27,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "303002.fid.utf8-s00028",
+      "token_id": 2,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "303002.fid.utf8-s00028",
+      "token_id": 12,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "303002.fid.utf8-s00029",
+      "token_id": 20,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "303002.fid.utf8-s00030",
+      "token_id": 5,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "303002.fid.utf8-s00030",
+      "token_id": 17,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "303002.fid.utf8-s00033",
+      "token_id": 13,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "303002.fid.utf8-s00034",
+      "token_id": 2,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "302001.fid.utf8-s00012",
+      "token_id": 25,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "302001.fid.utf8-s00013",
+      "token_id": 4,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "302001.fid.utf8-s00026",
+      "token_id": 17,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "302001.fid.utf8-s00027",
+      "token_id": 15,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "302001.fid.utf8-s00033",
+      "token_id": 2,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "302001.fid.utf8-s00041",
+      "token_id": 3,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "308006.fid.utf8-s00008",
+      "token_id": 7,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "308006.fid.utf8-s00008",
+      "token_id": 19,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "308006.fid.utf8-s00013",
+      "token_id": 27,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "309005.fid.utf8-s00015",
+      "token_id": 10,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "309005.fid.utf8-s00022",
+      "token_id": 9,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "309005.fid.utf8-s00054",
+      "token_id": 16,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "316004.fid.utf8-s00023",
+      "token_id": 15,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "316004.fid.utf8-s00024",
+      "token_id": 10,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "316004.fid.utf8-s00026",
+      "token_id": 2,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "310002.fid.utf8-s00001",
+      "token_id": 4,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "310002.fid.utf8-s00004",
+      "token_id": 4,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "310002.fid.utf8-s00006",
+      "token_id": 9,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "310002.fid.utf8-s00006",
+      "token_id": 11,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "310002.fid.utf8-s00010",
+      "token_id": 4,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "310002.fid.utf8-s00015",
+      "token_id": 12,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "310002.fid.utf8-s00019",
+      "token_id": 11,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "310002.fid.utf8-s00024",
+      "token_id": 27,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "310002.fid.utf8-s00025",
+      "token_id": 29,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "310002.fid.utf8-s00050",
+      "token_id": 40,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "310002.fid.utf8-s00063",
+      "token_id": 13,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "310002.fid.utf8-s00063",
+      "token_id": 22,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "310002.fid.utf8-s00064",
+      "token_id": 3,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "307002.fid.utf8-s00016",
+      "token_id": 3,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "307002.fid.utf8-s00017",
+      "token_id": 7,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "307002.fid.utf8-s00018",
+      "token_id": 6,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "307002.fid.utf8-s00018",
+      "token_id": 20,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "307002.fid.utf8-s00019",
+      "token_id": 6,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "307002.fid.utf8-s00020",
+      "token_id": 5,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "307002.fid.utf8-s00021",
+      "token_id": 8,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "307002.fid.utf8-s00021",
+      "token_id": 24,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "307002.fid.utf8-s00021",
+      "token_id": 37,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "307002.fid.utf8-s00022",
+      "token_id": 8,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "307002.fid.utf8-s00022",
+      "token_id": 18,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "307002.fid.utf8-s00023",
+      "token_id": 5,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "307002.fid.utf8-s00023",
+      "token_id": 22,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "307002.fid.utf8-s00025",
+      "token_id": 25,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "320000.fid.utf8-s00014",
+      "token_id": 31,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "304000.fid.utf8-s00002",
+      "token_id": 6,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "304000.fid.utf8-s00002",
+      "token_id": 23,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "304000.fid.utf8-s00003",
+      "token_id": 7,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "304000.fid.utf8-s00004",
+      "token_id": 11,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "304000.fid.utf8-s00004",
+      "token_id": 22,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "320007.fid.utf8-s00013",
+      "token_id": 34,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "310005.fid.utf8-s00042",
+      "token_id": 4,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "310005.fid.utf8-s00042",
+      "token_id": 21,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "310005.fid.utf8-s00044",
+      "token_id": 6,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "310005.fid.utf8-s00051",
+      "token_id": 7,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "307005.fid.utf8-s00002",
+      "token_id": 25,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "307005.fid.utf8-s00004",
+      "token_id": 19,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "307005.fid.utf8-s00004",
+      "token_id": 21,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "307005.fid.utf8-s00010",
+      "token_id": 8,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "307005.fid.utf8-s00037",
+      "token_id": 13,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "307005.fid.utf8-s00044",
+      "token_id": 37,
+      "status": "apply_title_structure",
+      "reason": "원본의 제목과 부제 범위를 대조한 주제목 우선."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "307005.fid.utf8-s00044",
+      "token_id": 44,
+      "status": "apply_title_structure",
+      "reason": "원본의 제목과 부제 범위를 대조한 주제목 우선."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "308001.fid.utf8-s00007",
+      "token_id": 10,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "308001.fid.utf8-s00037",
+      "token_id": 12,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "316003.fid.utf8-s00061",
+      "token_id": 23,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "316003.fid.utf8-s00066",
+      "token_id": 13,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "307008.fid.utf8-s00006",
+      "token_id": 17,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "307008.fid.utf8-s00009",
+      "token_id": 6,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "307008.fid.utf8-s00051",
+      "token_id": 2,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "307008.fid.utf8-s00053",
+      "token_id": 2,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "310008.fid.utf8-s00018",
+      "token_id": 27,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "310008.fid.utf8-s00021",
+      "token_id": 14,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "310008.fid.utf8-s00023",
+      "token_id": 10,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "310008.fid.utf8-s00024",
+      "token_id": 16,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "310008.fid.utf8-s00025",
+      "token_id": 8,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "310008.fid.utf8-s00026",
+      "token_id": 2,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "310008.fid.utf8-s00027",
+      "token_id": 5,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "310008.fid.utf8-s00036",
+      "token_id": 7,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "303008.fid.utf8-s00002",
+      "token_id": 17,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "303008.fid.utf8-s00003",
+      "token_id": 18,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "303008.fid.utf8-s00023",
+      "token_id": 21,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "303008.fid.utf8-s00024",
+      "token_id": 14,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "303008.fid.utf8-s00036",
+      "token_id": 14,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "303008.fid.utf8-s00040",
+      "token_id": 14,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "303008.fid.utf8-s00041",
+      "token_id": 2,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "303011.fid.utf8-s00006",
+      "token_id": 4,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "317008.fid.utf8-s00040",
+      "token_id": 3,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "317008.fid.utf8-s00051",
+      "token_id": 12,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "317008.fid.utf8-s00054",
+      "token_id": 14,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "317008.fid.utf8-s00054",
+      "token_id": 18,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "317008.fid.utf8-s00054",
+      "token_id": 22,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "307011.fid.utf8-s00022",
+      "token_id": 17,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "310000.fid.utf8-s00014",
+      "token_id": 6,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "310000.fid.utf8-s00014",
+      "token_id": 8,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "307000.fid.utf8-s00011",
+      "token_id": 9,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "320002.fid.utf8-s00018",
+      "token_id": 7,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "320002.fid.utf8-s00018",
+      "token_id": 11,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "303000.fid.utf8-s00048",
+      "token_id": 4,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "303000.fid.utf8-s00055",
+      "token_id": 7,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "302003.fid.utf8-s00003",
+      "token_id": 17,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "302003.fid.utf8-s00041",
+      "token_id": 9,
+      "status": "apply_title_structure",
+      "reason": "원본의 제목과 부제 범위를 대조한 주제목 우선."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "302003.fid.utf8-s00042",
+      "token_id": 8,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "308004.fid.utf8-s00015",
+      "token_id": 13,
+      "status": "apply_title_structure",
+      "reason": "원본의 제목과 부제 범위를 대조한 주제목 우선."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "309007.fid.utf8-s00017",
+      "token_id": 33,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "316006.fid.utf8-s00004",
+      "token_id": 2,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "306011.fid.utf8-s00003",
+      "token_id": 4,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "306011.fid.utf8-s00005",
+      "token_id": 3,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "306011.fid.utf8-s00007",
+      "token_id": 18,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "306011.fid.utf8-s00008",
+      "token_id": 2,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "309009.fid.utf8-s00007",
+      "token_id": 13,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "309009.fid.utf8-s00007",
+      "token_id": 19,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "309009.fid.utf8-s00011",
+      "token_id": 2,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "309009.fid.utf8-s00065",
+      "token_id": 14,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "309009.fid.utf8-s00066",
+      "token_id": 6,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "309009.fid.utf8-s00067",
+      "token_id": 25,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "316008.fid.utf8-s00045",
+      "token_id": 9,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "316008.fid.utf8-s00047",
+      "token_id": 27,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "316008.fid.utf8-s00047",
+      "token_id": 36,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "308007.fid.utf8-s00005",
+      "token_id": 6,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "308007.fid.utf8-s00007",
+      "token_id": 12,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "308007.fid.utf8-s00050",
+      "token_id": 9,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "317006.fid.utf8-s00007",
+      "token_id": 16,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "317006.fid.utf8-s00040",
+      "token_id": 8,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "309004.fid.utf8-s00001",
+      "token_id": 5,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "309004.fid.utf8-s00026",
+      "token_id": 24,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "309004.fid.utf8-s00057",
+      "token_id": 8,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "303003.fid.utf8-s00036",
+      "token_id": 3,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "302000.fid.utf8-s00002",
+      "token_id": 7,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "302000.fid.utf8-s00044",
+      "token_id": 12,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "310003.fid.utf8-s00020",
+      "token_id": 2,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "307003.fid.utf8-s00029",
+      "token_id": 17,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "302005.fid.utf8-s00001",
+      "token_id": 11,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "302005.fid.utf8-s00003",
+      "token_id": 9,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "317003.fid.utf8-s00015",
+      "token_id": 8,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "317003.fid.utf8-s00015",
+      "token_id": 13,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "317003.fid.utf8-s00015",
+      "token_id": 17,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "308002.fid.utf8-s00009",
+      "token_id": 5,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "316000.fid.utf8-s00015",
+      "token_id": 10,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "316000.fid.utf8-s00016",
+      "token_id": 14,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "309001.fid.utf8-s00003",
+      "token_id": 6,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "306005.fid.utf8-s00032",
+      "token_id": 27,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "306005.fid.utf8-s00032",
+      "token_id": 36,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "306005.fid.utf8-s00035",
+      "token_id": 2,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "310006.fid.utf8-s00022",
+      "token_id": 22,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "310006.fid.utf8-s00060",
+      "token_id": 25,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "320009.fid.utf8-s00013",
+      "token_id": 8,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "303010.fid.utf8-s00034",
+      "token_id": 13,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "303010.fid.utf8-s00035",
+      "token_id": 3,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "303010.fid.utf8-s00035",
+      "token_id": 10,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "303010.fid.utf8-s00050",
+      "token_id": 28,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "317009.fid.utf8-s00008",
+      "token_id": 33,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "317009.fid.utf8-s00020",
+      "token_id": 7,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "317009.fid.utf8-s00029",
+      "token_id": 10,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "317009.fid.utf8-s00032",
+      "token_id": 5,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "317009.fid.utf8-s00050",
+      "token_id": 42,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "317009.fid.utf8-s00075",
+      "token_id": 6,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "317009.fid.utf8-s00075",
+      "token_id": 13,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "320003.fid.utf8-s00016",
+      "token_id": 38,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "320003.fid.utf8-s00035",
+      "token_id": 25,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "310001.fid.utf8-s00037",
+      "token_id": 6,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "306002.fid.utf8-s00009",
+      "token_id": 3,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "306002.fid.utf8-s00030",
+      "token_id": 22,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "306002.fid.utf8-s00031",
+      "token_id": 11,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "306002.fid.utf8-s00032",
+      "token_id": 2,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "306002.fid.utf8-s00049",
+      "token_id": 7,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "306002.fid.utf8-s00050",
+      "token_id": 5,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "307001.fid.utf8-s00026",
+      "token_id": 2,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "307001.fid.utf8-s00027",
+      "token_id": 8,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "308005.fid.utf8-s00005",
+      "token_id": 4,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "308005.fid.utf8-s00011",
+      "token_id": 4,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "308005.fid.utf8-s00021",
+      "token_id": 5,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "308005.fid.utf8-s00028",
+      "token_id": 6,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "308005.fid.utf8-s00043",
+      "token_id": 14,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "308005.fid.utf8-s00044",
+      "token_id": 2,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "309006.fid.utf8-s00038",
+      "token_id": 11,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "309006.fid.utf8-s00038",
+      "token_id": 26,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "303001.fid.utf8-s00001",
+      "token_id": 6,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "303001.fid.utf8-s00004",
+      "token_id": 10,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "303001.fid.utf8-s00007",
+      "token_id": 15,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "303001.fid.utf8-s00008",
+      "token_id": 6,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "303001.fid.utf8-s00009",
+      "token_id": 7,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "303001.fid.utf8-s00017",
+      "token_id": 30,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "303001.fid.utf8-s00020",
+      "token_id": 10,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "303001.fid.utf8-s00024",
+      "token_id": 28,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "303001.fid.utf8-s00042",
+      "token_id": 36,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "303001.fid.utf8-s00044",
+      "token_id": 9,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "302002.fid.utf8-s00032",
+      "token_id": 15,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "302002.fid.utf8-s00033",
+      "token_id": 7,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "302002.fid.utf8-s00033",
+      "token_id": 15,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "302002.fid.utf8-s00033",
+      "token_id": 20,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "302002.fid.utf8-s00038",
+      "token_id": 5,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "302002.fid.utf8-s00038",
+      "token_id": 25,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "306007.fid.utf8-s00023",
+      "token_id": 15,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "306007.fid.utf8-s00025",
+      "token_id": 17,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "310004.fid.utf8-s00036",
+      "token_id": 27,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "307004.fid.utf8-s00006",
+      "token_id": 7,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "307004.fid.utf8-s00039",
+      "token_id": 29,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "307004.fid.utf8-s00049",
+      "token_id": 7,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "307004.fid.utf8-s00049",
+      "token_id": 13,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "307004.fid.utf8-s00051",
+      "token_id": 2,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "307004.fid.utf8-s00052",
+      "token_id": 2,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "307004.fid.utf8-s00054",
+      "token_id": 5,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "307004.fid.utf8-s00054",
+      "token_id": 16,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "320006.fid.utf8-s00019",
+      "token_id": 5,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "320006.fid.utf8-s00019",
+      "token_id": 14,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "320006.fid.utf8-s00019",
+      "token_id": 23,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "320006.fid.utf8-s00019",
+      "token_id": 30,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "320006.fid.utf8-s00019",
+      "token_id": 37,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "320006.fid.utf8-s00019",
+      "token_id": 51,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "320006.fid.utf8-s00019",
+      "token_id": 60,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "320006.fid.utf8-s00019",
+      "token_id": 73,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "320006.fid.utf8-s00019",
+      "token_id": 85,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "303004.fid.utf8-s00006",
+      "token_id": 25,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "303004.fid.utf8-s00034",
+      "token_id": 15,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "317001.fid.utf8-s00016",
+      "token_id": 11,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "317001.fid.utf8-s00031",
+      "token_id": 6,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "308000.fid.utf8-s00006",
+      "token_id": 18,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "308000.fid.utf8-s00010",
+      "token_id": 6,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "309003.fid.utf8-s00008",
+      "token_id": 5,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "309003.fid.utf8-s00008",
+      "token_id": 15,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "309003.fid.utf8-s00009",
+      "token_id": 9,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "309003.fid.utf8-s00013",
+      "token_id": 2,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "317010.fid.utf8-s00037",
+      "token_id": 7,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "307009.fid.utf8-s00016",
+      "token_id": 10,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "307009.fid.utf8-s00017",
+      "token_id": 5,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "title_delimiter",
+      "source_sent_id": "310009.fid.utf8-s00021",
+      "token_id": 11,
+      "status": "preserve_other_construction",
+      "reason": "주제목–부제로 확인되지 않은 숫자 범위·국가/인명·상품명 결합·신상 정보·URL 또는 비절성 결합은 기존 범위를 보존한다."
+    },
+    {
+      "group": "quotation_scope",
+      "source_sent_id": "320003.fid.utf8-s00008",
+      "token_id": 9,
+      "status": "apply",
+      "reason": "원본 병렬 인용과 말하다 문형을 확인하여 이라며의 기존 순수 계사 오분류를 바로잡는다."
+    }
+  ]
+}

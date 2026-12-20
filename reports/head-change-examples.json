@@ -2006,21 +2006,21 @@
     "revised_diagram": "assets/changes/argument-governor-306007-fid-utf8-s00026-revised.svg"
   },
   {
-    "id": "graph-self-303010-fid-utf8-s00030",
+    "id": "graph-self-303002-fid-utf8-s00015",
     "subtype": "graph-self",
-    "source_sent_id": "303010.fid.utf8-s00030",
-    "sent_id": "penn-test-s133",
-    "source_file": "303010.fid.conllu",
-    "split": "test",
-    "text": "카다피 역시 실질적인 국가 통치자로서의 권력을 행사하고 있지만 직책은 단순히 `혁명지도자'일 뿐이다.",
+    "source_sent_id": "303002.fid.utf8-s00015",
+    "sent_id": "penn-train-s316",
+    "source_file": "303002.fid.conllu",
+    "split": "train",
+    "text": "올브라이트 장관은 이날 상원의 한 세출소위원회 증언을 통해, 중국이 지난달 발표한 대만문제 백서에는 대만이 통일을 거부할 경우 침공에 직면할 것이라는 경고가 담긴 문맥을 보아야 한다면서, \"우리가 우려하고 있는 것은 분명하지만 백서의 일부 내용은 대만의 선거 문제와 관련돼 있다\"고 말했다.",
     "changes": [
       {
-        "token_id": 12,
-        "form": "혁명지도자",
-        "original_head": 12,
-        "original_governor": "혁명지도자 (12)",
-        "revised_head": 15,
-        "revised_governor": "뿐이다 (15)",
+        "token_id": 20,
+        "form": "직면할",
+        "original_head": 20,
+        "original_governor": "직면할 (20)",
+        "revised_head": 21,
+        "revised_governor": "것이라는 (21)",
         "subtype": "graph-self"
       }
     ],
@@ -2030,8 +2030,8 @@
           "source": "harmonised",
           "domain": "VP",
           "span": [
-            10,
-            15
+            16,
+            21
           ],
           "quotation_branch": ""
         },
@@ -2039,8 +2039,8 @@
           "source": "original_penn",
           "domain": "VP",
           "span": [
-            10,
-            15
+            16,
+            21
           ],
           "quotation_branch": ""
         }
@@ -2062,24 +2062,37 @@
               "pattern": "X=N0-이 Y=N1 A"
             }
           ]
+        },
+        {
+          "lemma": "직면하다",
+          "statuses": [
+            "entry_with_frames"
+          ],
+          "candidate_count": 1,
+          "example_frame_candidates": [
+            {
+              "frame_id": "vv:직면하다:1.1.1.1",
+              "pattern": "X=N0-이 Y=N1-에|을 V"
+            }
+          ]
         }
       ],
       "recorded_reasons": [
-        "혁명지도자의 자기 지배를 제거하고 명사화 제한 구문의 상위 핵 뿐이다에 연결한다. 분리 계사 일은 원래 연결을 유지한다."
+        "직면할의 자기 지배를 제거하고 원본 VP의 뒤따르는 것이라는에 연결한다. 것이라는는 경고가의 수식절 핵으로 남는다."
       ]
     },
     "original_cycle": [
       {
-        "id": 12,
-        "form": "혁명지도자"
+        "id": 20,
+        "form": "직면할"
       },
       {
-        "id": 12,
-        "form": "혁명지도자"
+        "id": 20,
+        "form": "직면할"
       }
     ],
-    "original_diagram": "assets/changes/graph-self-303010-fid-utf8-s00030-original.svg",
-    "revised_diagram": "assets/changes/graph-self-303010-fid-utf8-s00030-revised.svg"
+    "original_diagram": "assets/changes/graph-self-303002-fid-utf8-s00015-original.svg",
+    "revised_diagram": "assets/changes/graph-self-303002-fid-utf8-s00015-revised.svg"
   },
   {
     "id": "graph-cycle-302003-fid-utf8-s00052",
@@ -2336,21 +2349,21 @@
     "revised_diagram": "assets/changes/reviewed-coordination-303010-fid-utf8-s00030-revised.svg"
   },
   {
-    "id": "reviewed-gapping-303003-fid-utf8-s00031",
+    "id": "reviewed-gapping-320001-fid-utf8-s00018",
     "subtype": "reviewed-gapping",
-    "source_sent_id": "303003.fid.utf8-s00031",
-    "sent_id": "penn-train-s376",
-    "source_file": "303003.fid.conllu",
+    "source_sent_id": "320001.fid.utf8-s00018",
+    "sent_id": "penn-train-s3511",
+    "source_file": "320001.fid.conllu",
     "split": "train",
-    "text": "경기선행지수는 3 개월 연속, 동행지수는 4 개월 연속 증가세를 나타낸 것이라고 컨퍼런스 보드는 덧붙였다.",
+    "text": "실험에 참가한 사람들중 하루 20-190의 비타민 C 보충제를 복용한 사람들은 관상동맥 벽의 두께가 비복용자의 평균 1.2 배, 480을 복용한 사람들은 2.1 배가 각각 두꺼워졌다.",
     "changes": [
       {
-        "token_id": 1,
-        "form": "경기선행지수는",
-        "original_head": 4,
-        "original_governor": "연속 (4)",
-        "revised_head": 11,
-        "revised_governor": "나타낸 (11)",
+        "token_id": 10,
+        "form": "사람들은",
+        "original_head": 17,
+        "original_governor": "배 (17)",
+        "revised_head": 25,
+        "revised_governor": "두꺼워졌다 (25)",
         "subtype": "reviewed-gapping"
       }
     ],
@@ -2358,30 +2371,38 @@
       "constituency": [],
       "dictionary": [
         {
-          "lemma": "나타내다",
+          "lemma": "두껍다",
           "statuses": [
             "entry_with_frames"
           ],
-          "candidate_count": 7,
+          "candidate_count": 4,
           "example_frame_candidates": [
             {
-              "frame_id": "vv:나타내다:1.1.1.1",
-              "pattern": "X=N0-이 Y=N1-을 V"
+              "frame_id": "va:두껍다:1.1.1.1",
+              "pattern": "X=N0-이 A"
             },
             {
-              "frame_id": "vv:나타내다:1.2.1.1",
-              "pattern": "X=N0-이 Y=N1-을 V"
+              "frame_id": "va:두껍다:1.2.1.1",
+              "pattern": "X=N0-이 A"
             }
           ]
+        },
+        {
+          "lemma": "두껍어지다",
+          "statuses": [
+            "predicate_absent"
+          ],
+          "candidate_count": 0,
+          "example_frame_candidates": []
         }
       ],
       "recorded_reasons": [
-        "생략절의 대표 주어를 마지막 서술 나타낸에 연결해 원본 S 병렬을 보존한다."
+        "원본 첫 생략절의 바깥 주어를 마지막 두꺼워졌다에 연결한다. 뒤 절 주어 사람들은이 아니라 명시 술어를 지배소로 삼는다."
       ]
     },
     "original_cycle": [],
-    "original_diagram": "assets/changes/reviewed-gapping-303003-fid-utf8-s00031-original.svg",
-    "revised_diagram": "assets/changes/reviewed-gapping-303003-fid-utf8-s00031-revised.svg"
+    "original_diagram": "assets/changes/reviewed-gapping-320001-fid-utf8-s00018-original.svg",
+    "revised_diagram": "assets/changes/reviewed-gapping-320001-fid-utf8-s00018-revised.svg"
   },
   {
     "id": "reviewed-nominal_predication-303005-fid-utf8-s00016",
@@ -2853,5 +2874,352 @@
     "original_cycle": [],
     "original_diagram": "assets/changes/marker-source_preserved_gapping-320005-fid-utf8-s00040-original.svg",
     "revised_diagram": "assets/changes/marker-source_preserved_gapping-320005-fid-utf8-s00040-revised.svg"
+  },
+  {
+    "id": "transfer-title_subtitle-320005-fid-utf8-s00041",
+    "subtype": "transfer-title_subtitle",
+    "source_sent_id": "320005.fid.utf8-s00041",
+    "sent_id": "penn-train-s3726",
+    "source_file": "320005.fid.conllu",
+    "split": "train",
+    "text": "또 서강대 이상우 (정치외교학) 교수는 '북한의 대남전략 : 불변요소와 가변요소'라는 연구논문에서 \"북한의 현 대남전략은 북한을 지키고 한국내에서 투쟁을 전개하여 승리하자는 것\"이라고 분석했다.",
+    "changes": [
+      {
+        "token_id": 10,
+        "form": "대남전략",
+        "original_head": 13,
+        "original_governor": "가변요소 (13)",
+        "revised_head": 15,
+        "revised_governor": "라는 (15)",
+        "subtype": "transfer-title_subtitle"
+      }
+    ],
+    "evidence": {
+      "constituency": [],
+      "dictionary": [],
+      "recorded_reasons": [
+        "원본 명사구와 실제 서명을 대조하여 앞 주제목을 전체 제목의 핵으로 삼고 뒤 부제는 appos로 연결한다. 제목 내 실제 병렬·수식은 보존한다."
+      ]
+    },
+    "original_cycle": [],
+    "original_diagram": "assets/changes/transfer-title_subtitle-320005-fid-utf8-s00041-original.svg",
+    "revised_diagram": "assets/changes/transfer-title_subtitle-320005-fid-utf8-s00041-revised.svg"
+  },
+  {
+    "id": "transfer-title_delimiters-320005-fid-utf8-s00041",
+    "subtype": "transfer-title_delimiters",
+    "source_sent_id": "320005.fid.utf8-s00041",
+    "sent_id": "penn-train-s3726",
+    "source_file": "320005.fid.conllu",
+    "split": "train",
+    "text": "또 서강대 이상우 (정치외교학) 교수는 '북한의 대남전략 : 불변요소와 가변요소'라는 연구논문에서 \"북한의 현 대남전략은 북한을 지키고 한국내에서 투쟁을 전개하여 승리하자는 것\"이라고 분석했다.",
+    "changes": [
+      {
+        "token_id": 8,
+        "form": "'",
+        "original_head": 13,
+        "original_governor": "가변요소 (13)",
+        "revised_head": 10,
+        "revised_governor": "대남전략 (10)",
+        "subtype": "transfer-title_delimiters"
+      }
+    ],
+    "evidence": {
+      "constituency": [],
+      "dictionary": [],
+      "recorded_reasons": [
+        "짝 인용부호는 전체 제목의 새 핵인 앞 주제목에 함께 연결한다. 내부 콜론·대시는 부제를 여는 현재 연결을 보존한다."
+      ]
+    },
+    "original_cycle": [],
+    "original_diagram": "assets/changes/transfer-title_delimiters-320005-fid-utf8-s00041-original.svg",
+    "revised_diagram": "assets/changes/transfer-title_delimiters-320005-fid-utf8-s00041-revised.svg"
+  },
+  {
+    "id": "transfer-title_external_dependents-310007-fid-utf8-s00037",
+    "subtype": "transfer-title_external_dependents",
+    "source_sent_id": "310007.fid.utf8-s00037",
+    "sent_id": "penn-train-s2574",
+    "source_file": "310007.fid.conllu",
+    "split": "train",
+    "text": "영국 BBC 방송이 처음 입수한 이 매카시 보고서는 9 일 가디언을 통해 처음 폭로됐으며, 보고서에 관한 자세한 내용이 오는 12 일 BBC의 특별 프로그램을 통해 `전쟁터의 나토-윤리전'이라는 제목으로 방영될 계획이다.",
+    "changes": [
+      {
+        "token_id": 28,
+        "form": "전쟁터의",
+        "original_head": 31,
+        "original_governor": "윤리전 (31)",
+        "revised_head": 29,
+        "revised_governor": "나토 (29)",
+        "subtype": "transfer-title_external_dependents"
+      }
+    ],
+    "evidence": {
+      "constituency": [],
+      "dictionary": [],
+      "recorded_reasons": [
+        "앞 주제목의 원래 수식 또는 제목 전체의 격표지를 새 제목 핵에 연결하고 부제 내부 수식은 그대로 둔다."
+      ]
+    },
+    "original_cycle": [],
+    "original_diagram": "assets/changes/transfer-title_external_dependents-310007-fid-utf8-s00037-original.svg",
+    "revised_diagram": "assets/changes/transfer-title_external_dependents-310007-fid-utf8-s00037-revised.svg"
+  },
+  {
+    "id": "transfer-split_copula_head-303010-fid-utf8-s00030",
+    "subtype": "transfer-split_copula_head",
+    "source_sent_id": "303010.fid.utf8-s00030",
+    "sent_id": "penn-test-s133",
+    "source_file": "303010.fid.conllu",
+    "split": "test",
+    "text": "카다피 역시 실질적인 국가 통치자로서의 권력을 행사하고 있지만 직책은 단순히 `혁명지도자'일 뿐이다.",
+    "changes": [
+      {
+        "token_id": 14,
+        "form": "일",
+        "original_head": 12,
+        "original_governor": "혁명지도자 (12)",
+        "revised_head": 15,
+        "revised_governor": "뿐이다 (15)",
+        "subtype": "transfer-split_copula_head"
+      }
+    ],
+    "evidence": {
+      "constituency": [],
+      "dictionary": [
+        {
+          "lemma": "이다",
+          "statuses": [
+            "entry_with_frames"
+          ],
+          "candidate_count": 26,
+          "example_frame_candidates": [
+            {
+              "frame_id": "va:이다:1.1.1.1",
+              "pattern": "X=N0-이 Y=N1 A"
+            },
+            {
+              "frame_id": "va:이다:1.2.1.1",
+              "pattern": "X=N0-이 Y=N1 A"
+            }
+          ]
+        }
+      ],
+      "recorded_reasons": [
+        "native CO와 세종 va:이다 문형·표준국어대사전 서술격 조사를 대조한다. 분리 계사를 기능핵으로 승격하고 명사 서술부의 외부 절 관계를 계사가 이어받는다."
+      ]
+    },
+    "original_cycle": [],
+    "original_diagram": "assets/changes/transfer-split_copula_head-303010-fid-utf8-s00030-original.svg",
+    "revised_diagram": "assets/changes/transfer-split_copula_head-303010-fid-utf8-s00030-revised.svg"
+  },
+  {
+    "id": "transfer-copular_complement-303010-fid-utf8-s00030",
+    "subtype": "transfer-copular_complement",
+    "source_sent_id": "303010.fid.utf8-s00030",
+    "sent_id": "penn-test-s133",
+    "source_file": "303010.fid.conllu",
+    "split": "test",
+    "text": "카다피 역시 실질적인 국가 통치자로서의 권력을 행사하고 있지만 직책은 단순히 `혁명지도자'일 뿐이다.",
+    "changes": [
+      {
+        "token_id": 12,
+        "form": "혁명지도자",
+        "original_head": 12,
+        "original_governor": "혁명지도자 (12)",
+        "revised_head": 14,
+        "revised_governor": "일 (14)",
+        "subtype": "transfer-copular_complement"
+      }
+    ],
+    "evidence": {
+      "constituency": [],
+      "dictionary": [
+        {
+          "lemma": "이다",
+          "statuses": [
+            "entry_with_frames"
+          ],
+          "candidate_count": 26,
+          "example_frame_candidates": [
+            {
+              "frame_id": "va:이다:1.1.1.1",
+              "pattern": "X=N0-이 Y=N1 A"
+            },
+            {
+              "frame_id": "va:이다:1.2.1.1",
+              "pattern": "X=N0-이 Y=N1 A"
+            }
+          ]
+        }
+      ],
+      "recorded_reasons": [
+        "KLUE 챗의 최신 사용자 지시에 따라 계사 기능핵이 취하는 명사 서술 성분의 내부 연결에 cop를 사용한다. 인용 기능핵의 ccomp와 구별한다."
+      ]
+    },
+    "original_cycle": [],
+    "original_diagram": "assets/changes/transfer-copular_complement-303010-fid-utf8-s00030-original.svg",
+    "revised_diagram": "assets/changes/transfer-copular_complement-303010-fid-utf8-s00030-revised.svg"
+  },
+  {
+    "id": "transfer-shared_overt_predicate-303000-fid-utf8-s00051",
+    "subtype": "transfer-shared_overt_predicate",
+    "source_sent_id": "303000.fid.utf8-s00051",
+    "sent_id": "penn-test-s94",
+    "source_file": "303000.fid.conllu",
+    "split": "test",
+    "text": "이 중 현대가 858 대, 대우가 642 대를 팔았다.",
+    "changes": [
+      {
+        "token_id": 3,
+        "form": "현대가",
+        "original_head": 5,
+        "original_governor": "대 (5)",
+        "revised_head": 10,
+        "revised_governor": "팔았다 (10)",
+        "subtype": "transfer-shared_overt_predicate"
+      }
+    ],
+    "evidence": {
+      "constituency": [],
+      "dictionary": [
+        {
+          "lemma": "팔다",
+          "statuses": [
+            "entry_with_frames"
+          ],
+          "candidate_count": 12,
+          "example_frame_candidates": [
+            {
+              "frame_id": "vv:팔다:1.1.1.1",
+              "pattern": "X=N0-이 Z=N2-에|에게 Y=N1-을 W=N3-에 V"
+            },
+            {
+              "frame_id": "vv:팔다:1.2.1.1",
+              "pattern": "X=N0-이 Z=N2-에|에게 Y=N1-을 W=N3-에 V"
+            }
+          ]
+        }
+      ],
+      "recorded_reasons": [
+        "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다."
+      ]
+    },
+    "original_cycle": [],
+    "original_diagram": "assets/changes/transfer-shared_overt_predicate-303000-fid-utf8-s00051-original.svg",
+    "revised_diagram": "assets/changes/transfer-shared_overt_predicate-303000-fid-utf8-s00051-revised.svg"
+  },
+  {
+    "id": "transfer-first_scope-303001-fid-utf8-s00022",
+    "subtype": "transfer-first_scope",
+    "source_sent_id": "303001.fid.utf8-s00022",
+    "sent_id": "penn-train-s271",
+    "source_file": "303001.fid.conllu",
+    "split": "train",
+    "text": "유럽 4 개국 순방길에 오른 김대중 대통령은 3 일 새벽(한국시간) 첫 방문국인 이탈리아 로마의 대통령궁에서 카를로 아첼리오 참피 대통령과 정상회담을 갖고 중소기업 분야에서 양국이 전략적 제휴를 하기로 했다.",
+    "changes": [
+      {
+        "token_id": 14,
+        "form": "첫",
+        "original_head": 18,
+        "original_governor": "대통령궁에서 (18)",
+        "revised_head": 15,
+        "revised_governor": "방문국인 (15)",
+        "subtype": "transfer-first_scope"
+      }
+    ],
+    "evidence": {
+      "constituency": [],
+      "dictionary": [
+        {
+          "lemma": "이다",
+          "statuses": [
+            "entry_with_frames"
+          ],
+          "candidate_count": 26,
+          "example_frame_candidates": [
+            {
+              "frame_id": "va:이다:1.1.1.1",
+              "pattern": "X=N0-이 Y=N1 A"
+            },
+            {
+              "frame_id": "va:이다:1.2.1.1",
+              "pattern": "X=N0-이 Y=N1 A"
+            }
+          ]
+        }
+      ],
+      "recorded_reasons": [
+        "첫 방문국인 이탈리아에서 첫은 방문국인에 종속된다. 대통령궁의 수식과 구별하며 기존 표지·형태·토큰은 그대로 둔다."
+      ]
+    },
+    "original_cycle": [],
+    "original_diagram": "assets/changes/transfer-first_scope-303001-fid-utf8-s00022-original.svg",
+    "revised_diagram": "assets/changes/transfer-first_scope-303001-fid-utf8-s00022-revised.svg"
+  },
+  {
+    "id": "transfer-quotation_scope-320003-fid-utf8-s00008",
+    "subtype": "transfer-quotation_scope",
+    "source_sent_id": "320003.fid.utf8-s00008",
+    "sent_id": "penn-train-s3596",
+    "source_file": "320003.fid.conllu",
+    "split": "train",
+    "text": "최공보관은 \"따지자면 중국측에 문제가 있는 것\"이라며 \"우리는 우리국익을 지키는 데 최선을 다하면 되는 것\"이라고 말했다.",
+    "changes": [
+      {
+        "token_id": 9,
+        "form": "이라며",
+        "original_head": 7,
+        "original_governor": "것 (7)",
+        "revised_head": 20,
+        "revised_governor": "이라고 (20)",
+        "subtype": "transfer-quotation_scope"
+      }
+    ],
+    "evidence": {
+      "constituency": [],
+      "dictionary": [
+        {
+          "lemma": "말하다",
+          "statuses": [
+            "entry_with_frames"
+          ],
+          "candidate_count": 8,
+          "example_frame_candidates": [
+            {
+              "frame_id": "vv:말하다:1.1.1.1",
+              "pattern": "X=N0-이 Z=N2-에게 Y=N1-을|에대해 V"
+            },
+            {
+              "frame_id": "vv:말하다:1.1.2.1",
+              "pattern": "X=N0-이 Z=N2-에게 Y=S1-고 V"
+            }
+          ]
+        },
+        {
+          "lemma": "이다",
+          "statuses": [
+            "entry_with_frames"
+          ],
+          "candidate_count": 26,
+          "example_frame_candidates": [
+            {
+              "frame_id": "va:이다:1.1.1.1",
+              "pattern": "X=N0-이 Y=N1 A"
+            },
+            {
+              "frame_id": "va:이다:1.2.1.1",
+              "pattern": "X=N0-이 Y=N1 A"
+            }
+          ]
+        }
+      ],
+      "recorded_reasons": [
+        "말하다의 세종 내용절 문형과 표준국어대사전, 원본 S-COMP 아래 두 인용 S를 대조했다. 이라며는 순수 계사가 아니라 앞 인용 내용의 연결 표지이다. 뒤 내용 핵 것에 cop로 종속시키지 않고 마지막 인용 대표 이라고에 conj로 연결한다. 말하다→이라고→것 및 첫 내부 내용 것→이라며의 기존 기능핵 방향과 부호·논항을 유지한다."
+      ]
+    },
+    "original_cycle": [],
+    "original_diagram": "assets/changes/transfer-quotation_scope-320003-fid-utf8-s00008-original.svg",
+    "revised_diagram": "assets/changes/transfer-quotation_scope-320003-fid-utf8-s00008-revised.svg"
   }
 ]

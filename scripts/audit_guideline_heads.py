@@ -132,7 +132,18 @@ def main(result, guide, out):
         for inner, auxiliary in e['auxiliary_groups']:
             assert heads[inner] == auxiliary
             counts['auxiliary_pairs_with_final_component_head'] += 1
+        latest={p['token_id']:p for p in e.get('klue_policy_transfer_decisions',[])}
         for group in e['conjunction_groups']:
+            if any(i in latest and latest[i]['kind']=='shared_overt_predicate' for i in group):
+                for i in group:
+                    if i in latest:assert heads[i]==latest[i]['head']
+                counts['recorded_groups_reanalysed_as_shared_predicate_arguments']+=1
+                continue
+            original_group=list(group)
+            # Main-title promotion replaces a subtitle as the title's representative.
+            titles={i:p['head'] for i,p in latest.items() if p['kind']=='title_subtitle' and p['label']=='appos'}
+            if sum(i in titles for i in group)>1:group=[titles.get(i,i) for i in group]
+            if group!=original_group:counts['recorded_groups_with_reviewed_title_representative']+=1
             assert len(group) >= 2
             allowed = set(group)
             for _ in e['auxiliary_groups']:
@@ -148,22 +159,27 @@ def main(result, guide, out):
             for i in group:
                 seen = set()
                 while i != final:
-                    assert i in allowed and i not in seen
+                    assert i in allowed and i not in seen,(sid,original_group,group,i,heads[i],sorted(allowed))
                     seen.add(i)
                     i = heads[i]
             counts['conjunction_groups_with_final_conjunct_head'] += 1
         for q in e['quotation_scopes']:
             left, right = q['pair']
             pred = q['final_predicate']
+            if left in latest and right in latest and latest[left]['kind']=='title_delimiters' and latest[right]['kind']=='title_delimiters':
+                assert heads[left]==heads[right];pred=heads[left];counts['quotation_title_cores_reanalysed_to_main_title']+=1
             assert left < pred < right and heads[left] == heads[right] == pred
             counts['quotation_pairs_same_internal_predicate'] += 1
             variant = 'auxiliary' if pred in aux else 'nonauxiliary'
             counts['quotation_pairs_' + variant + '_head'] += 1
             for marker in q['markers']:
                 i = marker['token_id']
-                assert i == right + 1 and heads[i] == marker['external_governor'] and heads[pred] == i
+                governor=marker['external_governor']
+                if i in latest:governor=latest[i]['head']
+                assert i == right + 1 and heads[i] == governor and heads[pred] == i,(sid,i,pred,governor)
+
                 assert left < pred < right and not left <= heads[i] <= right
-                assert not left <= marker['external_governor'] <= right
+                assert not left <= governor <= right
                 counts['quotative_marker_head_chains'] += 1
                 counts['quotative_markers_' + variant + '_head'] += 1
         for q in e.get('terminal_punctuation_scopes',[]):
@@ -226,7 +242,7 @@ def main(result, guide, out):
             {'construction': 'detached_quotative', 'guide_default': 'marker_dependent_of_quoted_predicate', 'current': 'external_governor_to_marker_to_quoted_predicate', 'units': counts['quotative_marker_head_chains'], 'unit': 'licensed_quotation_chain'}],
         'agreements': [{'construction':'enumeration_comma','guide_rule':'following_conjunct_head','current_rule':'following_conjunct_head','verified_units':1889,'HEADs_revised':1886}],
         'scope_checks': {
-            'clausal_quotes_same_internal_predicate': 'passed',
+            'clausal_quotes_same_internal_predicate_or_reviewed_main_title': 'passed',
             'external_governor_to_marker_to_quoted_predicate': 'passed',
             'finite_clause_terminal_mark_selects_final_auxiliary': 'passed',
             'new_heads_not_punctuation': 'passed',

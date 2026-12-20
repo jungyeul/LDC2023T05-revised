@@ -90,11 +90,15 @@ TYPES += [('reviewed-'+kind, 'source-review', name, '사전과 원본의 실제 
 GROUPS.append(('detached-marker','분리 표지의 중개 구조','서술 보어·명칭 표지를 거치는 연결과 일반 격조사를 사전·원본에 따라 구별합니다.'))
 MARKER_TYPES={'nominal_predication':'명사 이차 서술의 로·으로','name_or_nominal_modifier':'명칭·자격 수식의 분리 표지','quoted_content':'분리 표지의 인용 내용','category_result':'범주명 결과의 분리 표지','source_preserved_gapping':'원본 보존 생략절의 분리 표지'}
 TYPES += [('marker-'+k,'detached-marker',v,'외부 핵 → 표지 → 내용 핵으로 연결하며 일반 격조사와 원본의 내부 관계는 구별합니다.','302002.fid.utf8-s00029' if k=='nominal_predication' else None) for k,v in MARKER_TYPES.items()]
+GROUPS.append(('klue-transfer','공통 구성 기준의 Penn 적용','앞 제목·분리 계사·실제 공유 술어·첫의 의미적 수식 범위를 사전·Penn 원본에서 개별 확인합니다.'))
+TRANSFER_TYPES={'title_subtitle':'앞 제목과 부제','title_delimiters':'전체 제목의 짝 부호','title_external_dependents':'제목 전체의 수식과 격','split_copula_head':'분리 계사 기능핵','copular_complement':'계사 내부 명사 서술','shared_overt_predicate':'실제 공유 술어의 논항','first_scope':'첫의 의미적 수식 범위','quotation_scope':'병렬 인용의 외부 연결'}
+TYPES += [('transfer-'+k,'klue-transfer',v,'KLUE에서 확정한 구성 기준을 실제 Penn 원본·사전·기존 의미역과 대조한 판정입니다. 적용과 보존 근거는 공통 기준 적용 문서에 기록합니다.',None) for k,v in TRANSFER_TYPES.items()]
 TYPE_BY_ID = {t[0]: t for t in TYPES}
 
 
 def classify(edit):
     b = edit['basis']; rule = b['rule']
+    if rule == 'source_reviewed_klue_policy_transfer': return 'transfer-'+b['kind']
     if rule == 'source_reviewed_separated_marker': return 'marker-'+b['kind']
     if rule == 'source_reviewed_head_and_deprel_repair': return 'reviewed-'+b['kind']
     if rule == 'enumeration_comma_following_conjunct': return 'comma-enumeration'
@@ -350,7 +354,8 @@ def main(result, out):
     new_guide_section = '<section><h2>새로운 UD 가이드라인</h2><p>앞으로 새로 정의하거나 기존 한국어 UD 지침에서 구분하지 못해 제시하는 내용을 모으는 문서입니다. 채택한 HEAD 기준, 현재 DEPREL 판정, 미적용 제안과 미정 항목을 구별합니다.</p><p><a href="new-ud-guidelines.html">가이드라인과 현재 미부착 항목</a> · <a href="NEW_UD_GUIDELINES.md">GitHub 문서</a></p></section>' if (out/'reports/new-ud-guidelines.json').exists() else ''
     if (out/'reports/open-head-rejudgment.json').exists():
         residual_section='<section><h2>HEAD·DEPREL 최종 판정</h2><p>마지막 113건 모두에 관계표지를 부착하여 현재 미부착은 0건입니다. 대상 HEAD 99건과 필요한 동반 HEAD 30건을 수정했습니다. 원래 10열·형태·품사·기존 의미역은 보존했습니다.</p><p><a href="OPEN_HEAD_DEPREL_REJUDGMENT.md">유형별 판정과 실제 근거</a> · <a href="new-ud-guidelines.html">새로운 UD 가이드라인</a></p></section>'
-    page(out,'index.html','Penn Korean HEAD 변경',lead+intro+counting+overview_table+proposal_section+quote_section+residual_section+new_guide_section+('<section><h2>분리 표지의 중개 구조</h2><p>보고 → 로 → 이단자: 같은 구성 40건을 수정하고 일반 격조사 26건은 보존했습니다. <a href="SEPARATED_MARKER_REVISION.md">기준과 실제 예문</a> · <a href="reports/separated-marker-revision.json">집계와 검증</a></p></section>' if (out/'reports/separated-marker-revision.json').exists() else '')+'<section><h2>공개 UD 지침과 현재 HEAD 기준</h2><p>보조용언·대등접속·인용 표지의 핵 방향 차이와 열거 쉼표의 UD 기준 일치를 실제 Penn 예문과 논거로 설명합니다. 지침의 기본 정의와의 차이, 수록 예문과의 차이, 일치하는 기준을 구별합니다.</p><p><a href="guideline-comparison.html">공개 UD 지침과의 비교 웹 문서</a> · <a href="GUIDELINE_COMPARISON.md">비교 GitHub 문서</a></p></section><section><h2>펜 한국어 관계표지 부착</h2><p>확정 HEAD를 유지하면서 세종사전·수정 PropBank·원본 및 통합 구구조로 관계표지를 검토했습니다. 부착 가능한 제안과 문맥 검토, 표기 원칙이 필요한 간선을 구별합니다.</p><p><a href="deprel-assessment.html">관계표지 분류와 실제 예문</a> · <a href="DEPREL_ASSESSMENT.md">GitHub 문서</a> · <a href="deprel-reassessment.html">초기 재판정 결과</a> · <a href="auxiliary-rejudgment.html">보조용언 최신 재판정</a></p></section><p class="button-row"><a class="button" href="changes.html">유형별 설명과 실제 예문</a><a href="HEAD_CHANGES.md">GitHub Markdown 문서</a></p><section><h2>자료의 범위</h2><p>112개 원래 파일을 유지합니다. 통합 Penn에 대응하는 4,990문장과 추가 보존 20문장을 구분하며, 분할은 문장 헤더에 기록합니다.</p><h2>검증</h2><p>모든 변경 토큰을 실제 7열·11열과 대조하고, 원본 주석 보존·단일 루트·순환 부재·문장부호 범위를 확인했습니다.</p><p><a href="reports/head-change-summary.json">유형별 집계 JSON</a> · <a href="reports/validation.json">전체 검증 JSON</a> · <a href="INPUTS.md">입력·출력 형식과 재현</a></p></section>')
+    transfer_section='<section><h2>공통 구성 기준의 Penn 적용</h2><p>앞 제목·분리 계사·실제 공유 술어·첫의 의미 범위를 대조해 71문장186행을 수정했습니다. 원래 열과 원본 보존 건은 유지합니다.</p><p><a href="klue-policy-transfer.html">기준·실제 예문·보존 이유</a> · <a href="KLUE_POLICY_TRANSFER.md">GitHub 문서</a></p></section>' if (out/'reports/klue-policy-transfer.json').exists() else ''
+    page(out,'index.html','Penn Korean HEAD 변경',lead+intro+counting+overview_table+proposal_section+quote_section+residual_section+new_guide_section+transfer_section+('<section><h2>분리 표지의 중개 구조</h2><p>보고 → 로 → 이단자: 같은 구성 40건을 수정하고 일반 격조사 26건은 보존했습니다. <a href="SEPARATED_MARKER_REVISION.md">기준과 실제 예문</a> · <a href="reports/separated-marker-revision.json">집계와 검증</a></p></section>' if (out/'reports/separated-marker-revision.json').exists() else '')+'<section><h2>공개 UD 지침과 현재 HEAD 기준</h2><p>보조용언·대등접속·인용 표지의 핵 방향 차이와 열거 쉼표의 UD 기준 일치를 실제 Penn 예문과 논거로 설명합니다. 지침의 기본 정의와의 차이, 수록 예문과의 차이, 일치하는 기준을 구별합니다.</p><p><a href="guideline-comparison.html">공개 UD 지침과의 비교 웹 문서</a> · <a href="GUIDELINE_COMPARISON.md">비교 GitHub 문서</a></p></section><section><h2>펜 한국어 관계표지 부착</h2><p>확정 HEAD를 유지하면서 세종사전·수정 PropBank·원본 및 통합 구구조로 관계표지를 검토했습니다. 부착 가능한 제안과 문맥 검토, 표기 원칙이 필요한 간선을 구별합니다.</p><p><a href="deprel-assessment.html">관계표지 분류와 실제 예문</a> · <a href="DEPREL_ASSESSMENT.md">GitHub 문서</a> · <a href="deprel-reassessment.html">초기 재판정 결과</a> · <a href="auxiliary-rejudgment.html">보조용언 최신 재판정</a></p></section><p class="button-row"><a class="button" href="changes.html">유형별 설명과 실제 예문</a><a href="HEAD_CHANGES.md">GitHub Markdown 문서</a></p><section><h2>자료의 범위</h2><p>112개 원래 파일을 유지합니다. 통합 Penn에 대응하는 4,990문장과 추가 보존 20문장을 구분하며, 분할은 문장 헤더에 기록합니다.</p><h2>검증</h2><p>모든 변경 토큰을 실제 7열·11열과 대조하고, 원본 주석 보존·단일 루트·순환 부재·문장부호 범위를 확인했습니다.</p><p><a href="reports/head-change-summary.json">유형별 집계 JSON</a> · <a href="reports/validation.json">전체 검증 JSON</a> · <a href="INPUTS.md">입력·출력 형식과 재현</a></p></section>')
     html_doc='<div class="hero"><h1>HEAD 변경 유형과 실제 예문</h1><p>표와 그림은 최종 자료에서 실제 HEAD가 바뀐 토큰을 보여줍니다.</p></div>'+counting+overview_table
     html_doc+='<p class="reading">화살표는 <strong>핵 → 의존소</strong>입니다. 그림은 변경 간선과 필요한 토큰을 발췌합니다. ⋯은 생략한 토큰 구간이며 정수 번호는 원본 그대로입니다. 사전 문형은 가능한 후보로 제시하며 특정 어의의 확정과 구별합니다.</p>'
     md_doc=['# Penn Korean HEAD 변경 유형과 실제 예문','',f'원래 HEAD와 최종 수정 HEAD가 다른 **{len(actual):,}개 토큰**을 **{len(groups)}개 유형·{len(TYPES)}개 세부 유형**으로 구분합니다.','', '7열과 11열이 다른 토큰만 세고, 각 토큰은 최종 근거에 따라 한 번만 분류합니다. 문장 수는 유형 간에 겹칠 수 있습니다.','',*rows_md,'','화살표는 **핵 → 의존소**입니다. 그림은 변경 간선과 필요한 토큰을 발췌하며, 정수는 원본 토큰 번호입니다. 사전 문형 후보와 특정 어의의 확정은 구별합니다.','']
@@ -406,6 +411,8 @@ def main(result, out):
         where=readme.index('## 재현')
         readme[where:where]=['## 마지막 미부착의 HEAD·DEPREL 판정','', '남은 113건 모두에 부착하여 현재 미부착은 **0건**입니다. 대상 HEAD 99건과 동반 HEAD 30건을 수정했고 동반 표지 판정까지 147건을 기록했습니다. 원래 10열·토큰·품사·기존 의미역은 보존했습니다. [전체 판정과 대표 예문](OPEN_HEAD_DEPREL_REJUDGMENT.md) · [집계와 검증](reports/open-head-rejudgment.json) · [새로운 UD 가이드라인](NEW_UD_GUIDELINES.md)','']
         readme=[x.replace('원래 11열을 보존하고 12열 DEPREL_PROPOSED에 제안 표지 또는 미확정 표시를 둡니다.', '원래 10열을 보존하고 현재 HEAD는 11열, 해당 관계표지는 12열 DEPREL_PROPOSED에 기록합니다.').replace('확정 HEAD를 유지한 ', '현재 HEAD에 대한 ').replace('미부착 113건은 현재 HEAD와 원본 범위의 대응 사유를 보존했습니다.', '앞선 단계에서 보류한 113건도 후속 HEAD 재판정으로 모두 처리했습니다.') for x in readme]
+    if (out/'reports/klue-policy-transfer.json').exists():
+        where=readme.index('## 재현');readme[where:where]=['## 공통 구성 기준의 Penn 적용','','KLUE에서 확정한 구성 기준을 사전·Penn 원본·수정 PropBank와 대조해 71문장186행에 적용했습니다. HEAD172셀·DEPREL72셀을 수정했고 미부착은0입니다. [기준과 실제 예문](KLUE_POLICY_TRANSFER.md) · [웹 문서](klue-policy-transfer.html) · [집계와 검증](reports/klue-policy-transfer.json)','']
     (out/'README.md').write_text(markdown_document_links('\n'.join(readme)))
     if (out/'INPUTS.md').exists():
         inputs=out/'INPUTS.md'
@@ -427,6 +434,9 @@ def main(result, out):
     if (out/'reports/new-ud-guidelines.json').exists():
         from build_new_ud_guidelines import render as build_new_guidelines
         build_new_guidelines(json.loads((out/'reports/new-ud-guidelines.json').read_text()),out)
+    if (out/'reports/klue-policy-transfer.json').exists():
+        from publish_klue_policy_transfer import render as build_transfer
+        build_transfer(json.loads((out/'reports/klue-policy-transfer.json').read_text()),out)
     print(json.dumps({'changed_tokens':len(actual),'changed_sentences':changed_sentence_count,'groups':len(groups),'subtypes':len(TYPES),'example_sentences':len({c['source_sent_id'] for c in cases}),'examples':len(cases),'diagrams':len(cases)*2,'all_final_differences_accounted_for':True,'guideline_comparison':comparison},ensure_ascii=False,indent=2))
 
 

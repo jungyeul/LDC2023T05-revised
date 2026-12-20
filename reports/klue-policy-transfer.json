@@ -1,0 +1,505 @@
+{
+  "counts": {
+    "changed_rows": 186,
+    "HEAD_cells_changed": 172,
+    "DEPREL_cells_changed": 72,
+    "affected_sentences": 71,
+    "by_type": {
+      "title_subtitle": 16,
+      "title_delimiters": 16,
+      "title_external_dependents": 5,
+      "split_copula_head": 9,
+      "copular_complement": 10,
+      "first_scope": 1,
+      "shared_overt_predicate": 128,
+      "quotation_scope": 1
+    },
+    "source_empty_predicate_domains": 63,
+    "source_empty_predicate_sentences": 49,
+    "shared_predicate_audited_sentences": 60,
+    "shared_predicate_changed_sentences": 52,
+    "title_delimiters_audited": 302,
+    "title_constructions_revised": 8,
+    "pure_copular_tokens_audited": 422,
+    "actual_separate_copulas_revised": 10,
+    "quotation_morphology_preserved": 412,
+    "first_containing_tokens_audited": 50,
+    "first_HEAD_changes": 1,
+    "original_10_fields_preserved": true,
+    "new_empty_nodes": 0,
+    "new_PropBank_roles": 0,
+    "protected_Penn_source_analyses_preserved": true,
+    "existing_public_k_ud_guideline_modified": false,
+    "head_output_relative_to_deprel": "../penn-dependency-heads",
+    "current_original_to_revised_HEAD_differences": 14245,
+    "current_changed_sentences": 3556
+  },
+  "validation": {
+    "passed": true,
+    "changed_rows": 186,
+    "HEAD_cells_changed": 172,
+    "DEPREL_cells_changed": 72,
+    "affected_sentences": 71,
+    "current_unassigned": 0,
+    "counts": {
+      "files": 112,
+      "sentences": 5010,
+      "tokens": 132041
+    },
+    "all_graphs_single_root_acyclic": true,
+    "two_layers_share_current_HEADs": true,
+    "original_10_fields_and_non_target_annotations_preserved": true,
+    "pre_stage_corpus_and_token_records_exactly_reconstructed": true,
+    "current_labels_match_all_token_records": true,
+    "all_changed_dictionary_links_match_final_decisions": true,
+    "existing_PropBank_roles_and_constituency_preserved": true,
+    "protected_original_Penn_analyses_preserved": true,
+    "new_empty_nodes": 0,
+    "new_PropBank_roles": 0,
+    "current_original_to_revised_HEAD_differences": 14245,
+    "current_changed_sentences": 3556,
+    "remaining_orphan": 3,
+    "current_label_counts": {
+      "nmod": 15745,
+      "compound": 11483,
+      "nsubj": 11656,
+      "obl": 15971,
+      "flat": 2338,
+      "obj": 9329,
+      "ccomp": 8275,
+      "nummod": 7460,
+      "root": 5010,
+      "punct": 13785,
+      "xcomp": 1204,
+      "acl": 7207,
+      "iobj": 157,
+      "acl:relcl": 2966,
+      "advcl": 4436,
+      "det": 2276,
+      "fixed": 571,
+      "conj": 5666,
+      "obl:arg": 464,
+      "advmod": 3577,
+      "amod": 1004,
+      "cc": 346,
+      "csubj": 70,
+      "case": 762,
+      "appos": 247,
+      "compound:lvc": 18,
+      "cop": 10,
+      "obl:agent": 4,
+      "vocative": 1,
+      "orphan": 3
+    },
+    "dictionary_frame_status": {
+      "no_lexical_selector_applicable": 34,
+      "possible_frames_checked_source_scope_selected": 148,
+      "entry_absent_source_based_prediction": 4
+    }
+  },
+  "examples": [
+    {
+      "source_sent_id": "303000.fid.utf8-s00051",
+      "split": "test",
+      "text": "이 중 현대가 858 대, 대우가 642 대를 팔았다.",
+      "rows": [
+        {
+          "token_id": 3,
+          "form": "현대가",
+          "previous_head": 5,
+          "previous_deprel": "nsubj",
+          "head": 10,
+          "head_form": "팔았다",
+          "label": "nsubj",
+          "kind": "shared_overt_predicate",
+          "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다.",
+          "previous_head_form": "대"
+        },
+        {
+          "token_id": 5,
+          "form": "대",
+          "previous_head": 9,
+          "previous_deprel": "obj",
+          "head": 10,
+          "head_form": "팔았다",
+          "label": "obj",
+          "kind": "shared_overt_predicate",
+          "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다.",
+          "previous_head_form": "대를"
+        }
+      ],
+      "frames": [
+        {
+          "frame_id": "vv:팔다:1.1.1.1",
+          "pattern": "X=N0-이 Z=N2-에|에게 Y=N1-을 W=N3-에 V",
+          "sem_class": "수여"
+        },
+        {
+          "frame_id": "vv:팔다:1.2.1.1",
+          "pattern": "X=N0-이 Z=N2-에|에게 Y=N1-을 W=N3-에 V",
+          "sem_class": "범죄및비행"
+        }
+      ],
+      "stdict_references": [
+        {
+          "word_no": 498265,
+          "headword": "팔다",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=498265&searchKeywordTo=3"
+        }
+      ]
+    },
+    {
+      "source_sent_id": "303003.fid.utf8-s00003",
+      "split": "train",
+      "text": "그는 일본의 지원이 아시아 위기국들의 회복에 중요한 역할을 했다면서 미야자와 플랜이 \"매우 효과적\"인 것으로 판단한다고 덧붙였다.",
+      "rows": [
+        {
+          "token_id": 16,
+          "form": "인",
+          "previous_head": 14,
+          "previous_deprel": "cop",
+          "head": 17,
+          "head_form": "것으로",
+          "label": "acl",
+          "kind": "split_copula_head",
+          "reason": "native CO와 세종 va:이다 문형·표준국어대사전 서술격 조사를 대조한다. 분리 계사를 기능핵으로 승격하고 명사 서술부의 외부 절 관계를 계사가 이어받는다.",
+          "previous_head_form": "효과적"
+        },
+        {
+          "token_id": 14,
+          "form": "효과적",
+          "previous_head": 17,
+          "previous_deprel": "acl",
+          "head": 16,
+          "head_form": "인",
+          "label": "cop",
+          "kind": "copular_complement",
+          "reason": "KLUE 챗의 최신 사용자 지시에 따라 계사 기능핵이 취하는 명사 서술 성분의 내부 연결에 cop를 사용한다. 인용 기능핵의 ccomp와 구별한다.",
+          "previous_head_form": "것으로"
+        }
+      ],
+      "frames": [
+        {
+          "frame_id": "va:이다:1.1.1.1",
+          "pattern": "X=N0-이 Y=N1 A",
+          "sem_class": "속성"
+        },
+        {
+          "frame_id": "va:이다:1.2.1.1",
+          "pattern": "X=N0-이 Y=N1 A",
+          "sem_class": "속성"
+        }
+      ],
+      "stdict_references": [
+        {
+          "word_no": 469854,
+          "headword": "이다 1",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=469854&searchKeywordTo=3"
+        },
+        {
+          "word_no": 266206,
+          "headword": "이다 2",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=266206&searchKeywordTo=3"
+        },
+        {
+          "word_no": 469673,
+          "headword": "이다 3",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=469673&searchKeywordTo=3"
+        },
+        {
+          "word_no": 266469,
+          "headword": "이다 4",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=266469&searchKeywordTo=3"
+        },
+        {
+          "word_no": 265959,
+          "headword": "-이다 5",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=265959&searchKeywordTo=3"
+        }
+      ]
+    },
+    {
+      "source_sent_id": "308004.fid.utf8-s00015",
+      "split": "train",
+      "text": "유엔의 국제의회연맹(IPU)이 지난 6 일 발표한 `정치: 여성의 통찰력'이라는 제목의 보고서는 세계 65 개국 의회의원 중 13 퍼센트만이 여성이며 남성이 지배하는 정당들의 완고한 자세가 여성들의 의회진출을 방해하고 있다고 지적했다.",
+      "rows": [
+        {
+          "token_id": 12,
+          "form": "정치",
+          "previous_head": 15,
+          "previous_deprel": "compound",
+          "head": 17,
+          "head_form": "이라는",
+          "label": "nmod",
+          "kind": "title_subtitle",
+          "reason": "원본 명사구와 실제 서명을 대조하여 앞 주제목을 전체 제목의 핵으로 삼고 뒤 부제는 appos로 연결한다. 제목 내 실제 병렬·수식은 보존한다.",
+          "previous_head_form": "통찰력"
+        },
+        {
+          "token_id": 15,
+          "form": "통찰력",
+          "previous_head": 17,
+          "previous_deprel": "nmod",
+          "head": 12,
+          "head_form": "정치",
+          "label": "appos",
+          "kind": "title_subtitle",
+          "reason": "콜론·대시 뒤 부분은 제목의 부가 설명인 부제이다. 앞 제목에 appos로 연결하고 별도 술어를 만들지 않는다.",
+          "previous_head_form": "이라는"
+        },
+        {
+          "token_id": 11,
+          "form": "`",
+          "previous_head": 15,
+          "previous_deprel": "punct",
+          "head": 12,
+          "head_form": "정치",
+          "label": "punct",
+          "kind": "title_delimiters",
+          "reason": "짝 인용부호는 전체 제목의 새 핵인 앞 주제목에 함께 연결한다. 내부 콜론·대시는 부제를 여는 현재 연결을 보존한다.",
+          "previous_head_form": "통찰력"
+        },
+        {
+          "token_id": 16,
+          "form": "'",
+          "previous_head": 15,
+          "previous_deprel": "punct",
+          "head": 12,
+          "head_form": "정치",
+          "label": "punct",
+          "kind": "title_delimiters",
+          "reason": "짝 인용부호는 전체 제목의 새 핵인 앞 주제목에 함께 연결한다. 내부 콜론·대시는 부제를 여는 현재 연결을 보존한다.",
+          "previous_head_form": "통찰력"
+        }
+      ],
+      "frames": [],
+      "stdict_references": []
+    },
+    {
+      "source_sent_id": "303001.fid.utf8-s00022",
+      "split": "train",
+      "text": "유럽 4 개국 순방길에 오른 김대중 대통령은 3 일 새벽(한국시간) 첫 방문국인 이탈리아 로마의 대통령궁에서 카를로 아첼리오 참피 대통령과 정상회담을 갖고 중소기업 분야에서 양국이 전략적 제휴를 하기로 했다.",
+      "rows": [
+        {
+          "token_id": 14,
+          "form": "첫",
+          "previous_head": 18,
+          "previous_deprel": "nummod",
+          "head": 15,
+          "head_form": "방문국인",
+          "label": "nummod",
+          "kind": "first_scope",
+          "reason": "첫 방문국인 이탈리아에서 첫은 방문국인에 종속된다. 대통령궁의 수식과 구별하며 기존 표지·형태·토큰은 그대로 둔다.",
+          "previous_head_form": "대통령궁에서"
+        }
+      ],
+      "frames": [
+        {
+          "frame_id": "va:이다:1.1.1.1",
+          "pattern": "X=N0-이 Y=N1 A",
+          "sem_class": "속성"
+        },
+        {
+          "frame_id": "va:이다:1.2.1.1",
+          "pattern": "X=N0-이 Y=N1 A",
+          "sem_class": "속성"
+        }
+      ],
+      "stdict_references": [
+        {
+          "word_no": 469854,
+          "headword": "이다 1",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=469854&searchKeywordTo=3"
+        },
+        {
+          "word_no": 266206,
+          "headword": "이다 2",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=266206&searchKeywordTo=3"
+        },
+        {
+          "word_no": 469673,
+          "headword": "이다 3",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=469673&searchKeywordTo=3"
+        },
+        {
+          "word_no": 266469,
+          "headword": "이다 4",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=266469&searchKeywordTo=3"
+        },
+        {
+          "word_no": 265959,
+          "headword": "-이다 5",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=265959&searchKeywordTo=3"
+        }
+      ]
+    },
+    {
+      "source_sent_id": "310002.fid.utf8-s00062",
+      "split": "train",
+      "text": "사회간접시설 분야에는 프랑스의 비벤디 그룹의 상하수도 시설 투자와 SGE사의 도로, 교량 철도 등 사업 분야, 석유화학 분야에는 독일 바스프사의 4 억달러 투자, 생명, 공학 분야에서는 라인바이오텍사의 단백질 대량생산기술 투자 1 억달러등이 포함돼 있다.",
+      "rows": [
+        {
+          "token_id": 24,
+          "form": "투자",
+          "previous_head": 33,
+          "previous_deprel": "nsubj",
+          "head": 36,
+          "head_form": "포함돼",
+          "label": "nsubj",
+          "kind": "shared_overt_predicate",
+          "reason": "사전의 실제 술어와 원본 대응 논항·기존 의미역 범위를 대조해 표면에 나타난 공유 술어에 직접 연결한다. 명사 논항을 경유하는 연결을 해소하되 실제 명사구 병렬과 내포절 구조는 보존한다.",
+          "previous_head_form": "투자"
+        },
+        {
+          "token_id": 19,
+          "form": "분야에는",
+          "previous_head": 24,
+          "previous_deprel": "obl",
+          "head": 36,
+          "head_form": "포함돼",
+          "label": "obl",
+          "kind": "shared_overt_predicate",
+          "reason": "같은 원본 생략 도메인의 나머지 직접 논항도 실제 공유 술어에 연결한다. 명사 내부 수식·격표지·내포절은 제외한다.",
+          "previous_head_form": "투자"
+        },
+        {
+          "token_id": 2,
+          "form": "분야에는",
+          "previous_head": 8,
+          "previous_deprel": "obl",
+          "head": 36,
+          "head_form": "포함돼",
+          "label": "obl",
+          "kind": "shared_overt_predicate",
+          "reason": "분야에는–분야가 병렬 명사구 하나를 이루는 것이 아니라 원본 S의 분야별 논항 대응이다. 포함되다의 세종 문형을 확인하여 첫 분야에는도 뒤 대응 논항들과 같은 실제 포함돼에 obl로 직접 연결한다. 투자와 사업 분야의 실제 명사구 병렬은 보존한다.",
+          "previous_head_form": "투자와"
+        }
+      ],
+      "frames": [
+        {
+          "frame_id": "vv:포함되다:1.1.1.1",
+          "pattern": "X=N0-이 Y=N1-에 V",
+          "sem_class": "관계속성값"
+        }
+      ],
+      "stdict_references": [
+        {
+          "word_no": 356583,
+          "headword": "포함-되다 1",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=356583&searchKeywordTo=3"
+        },
+        {
+          "word_no": 356585,
+          "headword": "포함-되다 2",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=356585&searchKeywordTo=3"
+        }
+      ]
+    },
+    {
+      "source_sent_id": "320003.fid.utf8-s00008",
+      "split": "train",
+      "text": "최공보관은 \"따지자면 중국측에 문제가 있는 것\"이라며 \"우리는 우리국익을 지키는 데 최선을 다하면 되는 것\"이라고 말했다.",
+      "rows": [
+        {
+          "token_id": 9,
+          "form": "이라며",
+          "previous_head": 18,
+          "previous_deprel": "cop",
+          "head": 20,
+          "head_form": "이라고",
+          "label": "conj",
+          "kind": "quotation_scope",
+          "reason": "말하다의 세종 내용절 문형과 표준국어대사전, 원본 S-COMP 아래 두 인용 S를 대조했다. 이라며는 순수 계사가 아니라 앞 인용 내용의 연결 표지이다. 뒤 내용 핵 것에 cop로 종속시키지 않고 마지막 인용 대표 이라고에 conj로 연결한다. 말하다→이라고→것 및 첫 내부 내용 것→이라며의 기존 기능핵 방향과 부호·논항을 유지한다.",
+          "previous_head_form": "것"
+        }
+      ],
+      "frames": [
+        {
+          "frame_id": "va:이다:1.1.1.1",
+          "pattern": "X=N0-이 Y=N1 A",
+          "sem_class": "속성"
+        },
+        {
+          "frame_id": "va:이다:1.2.1.1",
+          "pattern": "X=N0-이 Y=N1 A",
+          "sem_class": "속성"
+        },
+        {
+          "frame_id": "vv:말하다:1.1.1.1",
+          "pattern": "X=N0-이 Z=N2-에게 Y=N1-을|에대해 V",
+          "sem_class": "이야기"
+        },
+        {
+          "frame_id": "vv:말하다:1.1.2.1",
+          "pattern": "X=N0-이 Z=N2-에게 Y=S1-고 V",
+          "sem_class": "이야기"
+        }
+      ],
+      "stdict_references": [
+        {
+          "word_no": 109565,
+          "headword": "말-하다",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=109565&searchKeywordTo=3"
+        },
+        {
+          "word_no": 469854,
+          "headword": "이다 1",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=469854&searchKeywordTo=3"
+        },
+        {
+          "word_no": 266206,
+          "headword": "이다 2",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=266206&searchKeywordTo=3"
+        },
+        {
+          "word_no": 469673,
+          "headword": "이다 3",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=469673&searchKeywordTo=3"
+        },
+        {
+          "word_no": 266469,
+          "headword": "이다 4",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=266469&searchKeywordTo=3"
+        },
+        {
+          "word_no": 265959,
+          "headword": "-이다 5",
+          "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=265959&searchKeywordTo=3"
+        }
+      ]
+    }
+  ],
+  "preserved": [
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "310010.fid.utf8-s00051",
+      "status": "preserve",
+      "reason": "인구의 명사 서술과 면적에 대한 불과하다 서술은 같은 술어라고 강제할 수 없다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "320000.fid.utf8-s00004",
+      "status": "preserve",
+      "reason": "미국과 일본, 가능하다면 싱가포르와 관련 국가들은 목적어 명사구의 병렬이다. 절의 대응 논항 쌍과 구별해 현재 범위를 유지한다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "320001.fid.utf8-s00017",
+      "status": "preserve",
+      "reason": "나이는 수치 서술이고 관련한은 뒤 명사구의 별도 관형 술어이다. 현 HEAD 사슬만으로 관련하다의 공유 논항으로 바꾸지 않는다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "320001.fid.utf8-s00018",
+      "status": "preserve",
+      "reason": "사람들은과 두께가의 외부 화제·내부 주어 및 배율의 비대칭 범위를 원본대로 보존한다. 누락된 신체 부위나 주어를 보충하여 대칭 문형으로 만들지 않는다."
+    },
+    {
+      "group": "source_predicate_sharing",
+      "source_sent_id": "320005.fid.utf8-s00040",
+      "status": "preserve",
+      "reason": "사용자가 원본 보존을 확정한 3건 중 하나이다. 첫 명사 보어의 생략을 뒤 가능·인용 범위의 술어 공유로 강제하지 않고 기존 구조와 빈 노드 비추가를 유지한다."
+    }
+  ],
+  "scope": "Reviewed Penn transfer only; no KLUE or old public k-ud-deprel edits; no full corpus distributed."
+}
