@@ -132,9 +132,9 @@ def main(result, guide, out):
         for inner, auxiliary in e['auxiliary_groups']:
             assert heads[inner] == auxiliary
             counts['auxiliary_pairs_with_final_component_head'] += 1
-        latest={p['token_id']:p for p in e.get('klue_policy_transfer_decisions',[])}
+        latest={p['token_id']:p for p in e.get('klue_policy_transfer_decisions',[])+e.get('detached_function_decisions',[])}
         for group in e['conjunction_groups']:
-            if any(i in latest and latest[i]['kind']=='shared_overt_predicate' for i in group):
+            if any(i in latest and latest[i]['kind'] in {'shared_overt_predicate','shared_counterpart'} for i in group):
                 for i in group:
                     if i in latest:assert heads[i]==latest[i]['head']
                 counts['recorded_groups_reanalysed_as_shared_predicate_arguments']+=1
@@ -155,6 +155,8 @@ def main(result, guide, out):
                     for m in q['markers']:
                         if q['final_predicate'] in allowed and m['external_governor'] in allowed:
                             allowed.add(m['token_id'])
+            for p in e.get('detached_function_decisions',[]):
+                if p['kind'] in {'case_content','existing_case_content'} and p['token_id'] in allowed:allowed.add(p['head'])
             final = max(group)
             for i in group:
                 seen = set()

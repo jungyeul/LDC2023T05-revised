@@ -1,0 +1,263 @@
+{
+  "counts": {
+    "changed_rows": 1560,
+    "HEAD_cells_changed": 1525,
+    "DEPREL_cells_changed": 1559,
+    "affected_sentences": 684,
+    "by_type": {
+      "case_marker_head": 761,
+      "case_content": 761,
+      "existing_case_content": 34,
+      "shared_counterpart": 4
+    },
+    "punctuation_boundary_functions_audited": 2197,
+    "all_function_only_tokens_audited": 2200,
+    "previous_orphans_audited": 3,
+    "protected_original_constituency_preserved": true,
+    "new_empty_nodes": 0,
+    "new_PropBank_roles": 0,
+    "head_output_relative_to_deprel": "../penn-dependency-heads",
+    "current_original_to_revised_HEAD_differences": 15745,
+    "current_changed_sentences": 3757,
+    "original_orphan_rows_audited": 9
+  },
+  "validation": {
+    "passed": true,
+    "changed_rows": 1560,
+    "HEAD_cells_changed": 1525,
+    "DEPREL_cells_changed": 1559,
+    "affected_sentences": 684,
+    "current_unassigned": 0,
+    "counts": {
+      "files": 112,
+      "sentences": 5010,
+      "tokens": 132041
+    },
+    "all_graphs_single_root_acyclic": true,
+    "two_layers_share_current_HEADs": true,
+    "original_10_fields_and_non_target_annotations_preserved": true,
+    "pre_stage_corpus_and_token_records_exactly_reconstructed": true,
+    "current_labels_match_all_token_records": true,
+    "all_changed_dictionary_links_match_final_decisions": true,
+    "existing_PropBank_roles_and_constituency_preserved": true,
+    "protected_original_Penn_analyses_preserved": true,
+    "new_empty_nodes": 0,
+    "new_PropBank_roles": 0,
+    "current_original_to_revised_HEAD_differences": 15745,
+    "current_changed_sentences": 3757,
+    "remaining_orphan": 1,
+    "current_label_counts": {
+      "nmod": 15744,
+      "compound": 11483,
+      "nsubj": 11658,
+      "obl": 15972,
+      "flat": 2338,
+      "obj": 9329,
+      "ccomp": 8273,
+      "nummod": 7460,
+      "root": 5010,
+      "punct": 13785,
+      "xcomp": 1173,
+      "acl": 7207,
+      "iobj": 157,
+      "acl:relcl": 2966,
+      "advcl": 4436,
+      "det": 2276,
+      "fixed": 571,
+      "conj": 5665,
+      "obl:arg": 464,
+      "advmod": 3577,
+      "amod": 1004,
+      "cc": 346,
+      "csubj": 70,
+      "case": 796,
+      "appos": 247,
+      "compound:lvc": 18,
+      "cop": 10,
+      "obl:agent": 4,
+      "vocative": 1,
+      "orphan": 1
+    },
+    "dictionary_frame_status": {
+      "possible_frames_checked_source_scope_selected": 1222,
+      "no_lexical_selector_applicable": 334,
+      "entry_absent_source_based_prediction": 4
+    }
+  },
+  "examples": [
+    {
+      "source_sent_id": "320005.fid.utf8-s00040",
+      "split": "train",
+      "text": "그는 북한의 현 정부를 \"구세대와 신세대 지도자들의 조화가 잘된 정부\"로, 정치체제에 대해서는 \"내용적으로는 1 인 독재체제이나 구조상으로는 집단지도 또는 집체적 지도정치로 볼 수 있다\"고 말했다.",
+      "rows": [
+        {
+          "token_id": 11,
+          "form": "정부",
+          "head": 13,
+          "head_form": "로",
+          "label": "case"
+        },
+        {
+          "token_id": 13,
+          "form": "로",
+          "head": 4,
+          "head_form": "정부를",
+          "label": "orphan"
+        },
+        {
+          "token_id": 27,
+          "form": "볼",
+          "head": 29,
+          "head_form": "있다",
+          "label": "ccomp"
+        }
+      ],
+      "reason": "사용자가 원본 보존을 확정한 첫 NP-COMP와 빈 VV는 뒤 볼 수 있다의 modal/인용 영역과 구별한다. 외부 로→정부를의 orphan을 보존하며 빈 술어를 추가하거나 고정 유형을 강제하지 않았다."
+    },
+    {
+      "source_sent_id": "302001.fid.utf8-s00027",
+      "split": "train",
+      "text": "관례적으로 IMF 총재직은 유럽인이, 세계은행 총재직은 미국인이 맡아왔으나 미국은 이미 독일인인 코흐-베저를 인정할 수 없다는 입장을 밝혔으며 일본과 다른 국가들은 이러한 배분이 부당하다며 미국과 유럽외 지역에서도 총재가 나올 수 있어야 한다고 주장하고 있다.",
+      "rows": [
+        {
+          "token_id": 3,
+          "form": "총재직은",
+          "head": 9,
+          "head_form": "맡아",
+          "label": "obj"
+        },
+        {
+          "token_id": 4,
+          "form": "유럽인이",
+          "head": 9,
+          "head_form": "맡아",
+          "label": "nsubj"
+        },
+        {
+          "token_id": 7,
+          "form": "총재직은",
+          "head": 9,
+          "head_form": "맡아",
+          "label": "obj"
+        },
+        {
+          "token_id": 8,
+          "form": "미국인이",
+          "head": 9,
+          "head_form": "맡아",
+          "label": "nsubj"
+        },
+        {
+          "token_id": 9,
+          "form": "맡아",
+          "head": 10,
+          "head_form": "왔으나",
+          "label": "ccomp"
+        },
+        {
+          "token_id": 10,
+          "form": "왔으나",
+          "head": 21,
+          "head_form": "밝혔으며",
+          "label": "advcl"
+        }
+      ],
+      "reason": "원본 orphan을 해소한 기존 obj 표지만으로 완료라 보지 않고 실제 지배소까지 점검했다. IMF 총재직은과 뒤 세계은행 총재직은은 모두 실제 맡아의 obj이며 유럽인이·미국인이는 같은 본용언의 nsubj이다. 앞 목적어가 주어 유럽인이에 매달린 연결을 직접 맡아로 고쳤다."
+    },
+    {
+      "source_sent_id": "320001.fid.utf8-s00018",
+      "split": "train",
+      "text": "실험에 참가한 사람들중 하루 20-190의 비타민 C 보충제를 복용한 사람들은 관상동맥 벽의 두께가 비복용자의 평균 1.2 배, 480을 복용한 사람들은 2.1 배가 각각 두꺼워졌다.",
+      "rows": [
+        {
+          "token_id": 10,
+          "form": "사람들은",
+          "head": 25,
+          "head_form": "두꺼워졌다",
+          "label": "nsubj"
+        },
+        {
+          "token_id": 13,
+          "form": "두께가",
+          "head": 25,
+          "head_form": "두꺼워졌다",
+          "label": "nsubj"
+        },
+        {
+          "token_id": 17,
+          "form": "배",
+          "head": 25,
+          "head_form": "두꺼워졌다",
+          "label": "obl"
+        },
+        {
+          "token_id": 21,
+          "form": "사람들은",
+          "head": 25,
+          "head_form": "두꺼워졌다",
+          "label": "nsubj"
+        },
+        {
+          "token_id": 23,
+          "form": "배가",
+          "head": 25,
+          "head_form": "두꺼워졌다",
+          "label": "obl"
+        },
+        {
+          "token_id": 25,
+          "form": "두꺼워졌다",
+          "head": 0,
+          "head_form": "ROOT",
+          "label": "root"
+        }
+      ],
+      "reason": "원본은 두께가를 NP-SBJ, 배를 NP-ADV로 기록한다. 두껍다의 문형과 뒤 사람들은·2.1 배가 및 두꺼워졌다를 확인해 주어·정도 성분을 실제 술어에 직접 연결했다. native 배가의 주격 형태를 이유로 원본 NP-ADV를 주어로 재해석하지 않았다."
+    },
+    {
+      "source_sent_id": "302002.fid.utf8-s00029",
+      "split": "train",
+      "text": "많은 공화당원들은 아직도 매케인을 조직에서 이탈한 `이단자'로 보고 있기 때문이다.",
+      "rows": [
+        {
+          "token_id": 8,
+          "form": "이단자",
+          "head": 10,
+          "head_form": "로",
+          "label": "case"
+        },
+        {
+          "token_id": 10,
+          "form": "로",
+          "head": 11,
+          "head_form": "보고",
+          "label": "xcomp"
+        }
+      ],
+      "reason": "외부 기능을 분리 지표가 이어받고 실제 체언 핵을 case로 지배한다."
+    },
+    {
+      "source_sent_id": "310004.fid.utf8-s00001",
+      "split": "train",
+      "text": "그리스가 9 일 유럽연합(EU)의 단일통화인 유로 가맹을 신청했다.",
+      "rows": [
+        {
+          "token_id": 4,
+          "form": "유럽연합",
+          "head": 8,
+          "head_form": "의",
+          "label": "case"
+        },
+        {
+          "token_id": 8,
+          "form": "의",
+          "head": 9,
+          "head_form": "단일통화인",
+          "label": "nmod"
+        }
+      ],
+      "reason": "외부 기능을 분리 지표가 이어받고 실제 체언 핵을 case로 지배한다."
+    }
+  ],
+  "scope": "Penn only; unchanged raw constituency and existing semantic roles. KLUE implementation is a separate task."
+}

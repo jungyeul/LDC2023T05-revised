@@ -3,14 +3,14 @@
   "files": 112,
   "sentences": 5010,
   "tokens": 132041,
-  "changed_tokens": 14245,
-  "changed_sentences": 3556,
+  "changed_tokens": 15745,
+  "changed_sentences": 3757,
   "groups": [
     {
       "id": "auxiliary",
       "label": "보조용언 복합체",
       "description": "본용언과 보조용언의 내부 연결 및 복합체의 외부 핵을 조정합니다. 본용언 자체의 논항은 해당 어휘적 지배 범위에 둡니다.",
-      "changed_tokens": 7567,
+      "changed_tokens": 7566,
       "changed_sentences": 2629,
       "subtypes": [
         {
@@ -29,7 +29,7 @@
           "group": "auxiliary",
           "label": "복합체의 외부 연결",
           "description": "마지막 보조용언이 복합체 바깥의 지배소에 연결됩니다. 내부 연결 변경과 구별해 셉니다.",
-          "changed_tokens": 3509,
+          "changed_tokens": 3508,
           "changed_sentences": 2456,
           "example_ids": [
             "aux-external-302000-fid-utf8-s00003"
@@ -232,18 +232,18 @@
       "id": "punctuation-head",
       "label": "문장부호를 거친 연결",
       "description": "어휘·기능 토큰이 문장부호를 HEAD로 삼은 경우, 원본 구구조가 지지하는 표현의 핵에 직접 연결합니다.",
-      "changed_tokens": 33,
-      "changed_sentences": 25,
+      "changed_tokens": 21,
+      "changed_sentences": 17,
       "subtypes": [
         {
           "id": "punctuation-bypass",
           "group": "punctuation-head",
           "label": "부호 대신 표현의 핵에 연결",
           "description": "닫는 부호나 구분 기호를 지배소로 삼은 토큰을 그 부호가 속한 표현의 실제 핵에 연결합니다.",
-          "changed_tokens": 33,
-          "changed_sentences": 25,
+          "changed_tokens": 21,
+          "changed_sentences": 17,
           "example_ids": [
-            "punctuation-bypass-302001-fid-utf8-s00025"
+            "punctuation-bypass-306002-fid-utf8-s00058"
           ]
         }
       ]
@@ -276,8 +276,8 @@
       "id": "graph",
       "label": "원본 의존그래프의 오류",
       "description": "원래 HEAD의 자기 지배와 순환을 원본 구구조에 근거해 해소합니다.",
-      "changed_tokens": 10,
-      "changed_sentences": 10,
+      "changed_tokens": 8,
+      "changed_sentences": 8,
       "subtypes": [
         {
           "id": "graph-self",
@@ -295,8 +295,8 @@
           "group": "graph",
           "label": "순환 해소",
           "description": "원래 연결의 순환을 끊되, 원본의 명사화절·수식절·명사구 내부 구조가 지지하는 범위를 유지합니다.",
-          "changed_tokens": 9,
-          "changed_sentences": 9,
+          "changed_tokens": 7,
+          "changed_sentences": 7,
           "example_ids": [
             "graph-cycle-302003-fid-utf8-s00052"
           ]
@@ -307,8 +307,8 @@
       "id": "source-review",
       "label": "사전·원본에 따른 연결 재판정",
       "description": "직전 미부착 사례의 HEAD와 필요한 동반 연결을 사전·Penn 원본·기존 의미역으로 판정합니다.",
-      "changed_tokens": 105,
-      "changed_sentences": 85,
+      "changed_tokens": 102,
+      "changed_sentences": 84,
       "subtypes": [
         {
           "id": "reviewed-adverbial_clause",
@@ -341,17 +341,6 @@
           "changed_sentences": 17,
           "example_ids": [
             "reviewed-coordination-303010-fid-utf8-s00030"
-          ]
-        },
-        {
-          "id": "reviewed-gapping",
-          "group": "source-review",
-          "label": "원본의 술어 생략",
-          "description": "사전과 원본의 실제 범위에 따른 HEAD 판정입니다. 전체 기준과 근거는 마지막 113건의 재판정 문서에 기록합니다.",
-          "changed_tokens": 3,
-          "changed_sentences": 1,
-          "example_ids": [
-            "reviewed-gapping-320001-fid-utf8-s00018"
           ]
         },
         {
@@ -415,7 +404,7 @@
       "id": "detached-marker",
       "label": "분리 표지의 중개 구조",
       "description": "서술 보어·명칭 표지를 거치는 연결과 일반 격조사를 사전·원본에 따라 구별합니다.",
-      "changed_tokens": 80,
+      "changed_tokens": 46,
       "changed_sentences": 40,
       "subtypes": [
         {
@@ -423,7 +412,7 @@
           "group": "detached-marker",
           "label": "명사 이차 서술의 로·으로",
           "description": "외부 핵 → 표지 → 내용 핵으로 연결하며 일반 격조사와 원본의 내부 관계는 구별합니다.",
-          "changed_tokens": 60,
+          "changed_tokens": 30,
           "changed_sentences": 30,
           "example_ids": [
             "marker-nominal_predication-302002-fid-utf8-s00029"
@@ -445,7 +434,7 @@
           "group": "detached-marker",
           "label": "분리 표지의 인용 내용",
           "description": "외부 핵 → 표지 → 내용 핵으로 연결하며 일반 격조사와 원본의 내부 관계는 구별합니다.",
-          "changed_tokens": 4,
+          "changed_tokens": 2,
           "changed_sentences": 2,
           "example_ids": [
             "marker-quoted_content-306006-fid-utf8-s00005"
@@ -456,7 +445,7 @@
           "group": "detached-marker",
           "label": "범주명 결과의 분리 표지",
           "description": "외부 핵 → 표지 → 내용 핵으로 연결하며 일반 격조사와 원본의 내부 관계는 구별합니다.",
-          "changed_tokens": 2,
+          "changed_tokens": 1,
           "changed_sentences": 1,
           "example_ids": [
             "marker-category_result-303006-fid-utf8-s00002"
@@ -467,7 +456,7 @@
           "group": "detached-marker",
           "label": "원본 보존 생략절의 분리 표지",
           "description": "외부 핵 → 표지 → 내용 핵으로 연결하며 일반 격조사와 원본의 내부 관계는 구별합니다.",
-          "changed_tokens": 2,
+          "changed_tokens": 1,
           "changed_sentences": 1,
           "example_ids": [
             "marker-source_preserved_gapping-320005-fid-utf8-s00040"
@@ -479,7 +468,7 @@
       "id": "klue-transfer",
       "label": "공통 구성 기준의 Penn 적용",
       "description": "앞 제목·분리 계사·실제 공유 술어·첫의 의미적 수식 범위를 사전·Penn 원본에서 개별 확인합니다.",
-      "changed_tokens": 184,
+      "changed_tokens": 177,
       "changed_sentences": 71,
       "subtypes": [
         {
@@ -487,7 +476,7 @@
           "group": "klue-transfer",
           "label": "앞 제목과 부제",
           "description": "KLUE에서 확정한 구성 기준을 실제 Penn 원본·사전·기존 의미역과 대조한 판정입니다. 적용과 보존 근거는 공통 기준 적용 문서에 기록합니다.",
-          "changed_tokens": 16,
+          "changed_tokens": 14,
           "changed_sentences": 7,
           "example_ids": [
             "transfer-title_subtitle-320005-fid-utf8-s00041"
@@ -509,7 +498,7 @@
           "group": "klue-transfer",
           "label": "제목 전체의 수식과 격",
           "description": "KLUE에서 확정한 구성 기준을 실제 Penn 원본·사전·기존 의미역과 대조한 판정입니다. 적용과 보존 근거는 공통 기준 적용 문서에 기록합니다.",
-          "changed_tokens": 5,
+          "changed_tokens": 3,
           "changed_sentences": 3,
           "example_ids": [
             "transfer-title_external_dependents-310007-fid-utf8-s00037"
@@ -542,7 +531,7 @@
           "group": "klue-transfer",
           "label": "실제 공유 술어의 논항",
           "description": "KLUE에서 확정한 구성 기준을 실제 Penn 원본·사전·기존 의미역과 대조한 판정입니다. 적용과 보존 근거는 공통 기준 적용 문서에 기록합니다.",
-          "changed_tokens": 126,
+          "changed_tokens": 123,
           "changed_sentences": 52,
           "example_ids": [
             "transfer-shared_overt_predicate-303000-fid-utf8-s00051"
@@ -571,31 +560,84 @@
           ]
         }
       ]
+    },
+    {
+      "id": "detached-function",
+      "label": "분리 형식형태소와 대응 논항",
+      "description": "문장부호 뒤의 일반 조사·격기능 지표를 대표 핵으로 두고 체언과의 case 및 외부 문법 기능을 구별합니다.",
+      "changed_tokens": 1559,
+      "changed_sentences": 684,
+      "subtypes": [
+        {
+          "id": "detached-case_marker_head",
+          "group": "detached-function",
+          "label": "분리 조사의 외부 관계",
+          "description": "사전·Penn 원본·기존 의미역과 대조한 분리 지표 및 대응 항 판정입니다.",
+          "changed_tokens": 761,
+          "changed_sentences": 654,
+          "example_ids": [
+            "detached-case_marker_head-310004-fid-utf8-s00001"
+          ]
+        },
+        {
+          "id": "detached-case_content",
+          "group": "detached-function",
+          "label": "조사가 지배하는 체언",
+          "description": "사전·Penn 원본·기존 의미역과 대조한 분리 지표 및 대응 항 판정입니다.",
+          "changed_tokens": 760,
+          "changed_sentences": 653,
+          "example_ids": [
+            "detached-case_content-310004-fid-utf8-s00001"
+          ]
+        },
+        {
+          "id": "detached-existing_case_content",
+          "group": "detached-function",
+          "label": "기존 기능핵 내부 case",
+          "description": "사전·Penn 원본·기존 의미역과 대조한 분리 지표 및 대응 항 판정입니다.",
+          "changed_tokens": 34,
+          "changed_sentences": 34,
+          "example_ids": [
+            "detached-existing_case_content-302002-fid-utf8-s00029"
+          ]
+        },
+        {
+          "id": "detached-shared_counterpart",
+          "group": "detached-function",
+          "label": "뒤 대응 항과 공유 술어",
+          "description": "사전·Penn 원본·기존 의미역과 대조한 분리 지표 및 대응 항 판정입니다.",
+          "changed_tokens": 4,
+          "changed_sentences": 2,
+          "example_ids": [
+            "detached-shared_counterpart-320001-fid-utf8-s00018"
+          ]
+        }
+      ]
     }
   ],
   "by_split": {
     "train": {
       "sentences": 3877,
       "tokens": 102613,
-      "changed_tokens": 10943
+      "changed_tokens": 12113
     },
     "test": {
       "sentences": 685,
       "tokens": 17354,
-      "changed_tokens": 1867
+      "changed_tokens": 2084
     },
     "dev": {
       "sentences": 428,
       "tokens": 11435,
-      "changed_tokens": 1345
+      "changed_tokens": 1454
     },
     "additional": {
       "sentences": 20,
       "tokens": 639,
-      "changed_tokens": 90
+      "changed_tokens": 94
     }
   },
-  "examples": 48,
+  "examples": 51,
   "preserved_fields": [
     "original HEAD",
     "UPOS",

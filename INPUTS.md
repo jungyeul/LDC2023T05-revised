@@ -458,3 +458,23 @@ python3 scripts/build_site.py --result output/penn-dependency-heads
 ```
 
 적용 검증은 직전 자료의 정확 복원, 현재 두 층의 동일한 HEAD, 전체 단일 루트·순환 부재, 실제 행·판정 원장·사전 예문 간의 일치를 확인합니다. 원본 보존을 확정한 Penn 3문장은 변경 대상에서 제외합니다. 전체 접속 기록 4,474범위 가운데 공유 술어로 재분석한 6범위와 나머지 접속 4,468범위를 구별합니다. 전수 그래프 검증은 독립 수작업 주석 정확도 평가가 아닙니다.
+
+## 분리 형식형태소와 orphan 재점검
+
+셀별 근거와 이전 값은 `resources/detached-function-adjudications.json`에 있습니다. 새 관계는 원래10열·토큰·split·구구조·기존 의미역을 보존하고11·12열에 적용합니다. 일반 분리 지표는 내부 case와 실제 외부 문법 기능을 구별합니다. 인용절 안에 보조용언이 있으면 그 전체 현재 핵을 지배하며 하위 본용언 관계는 유지합니다.
+
+```sh
+python3 scripts/revise_detached_functions.py --plan --apply \
+  --result output/penn-dependency-deprel --heads output/penn-dependency-heads \
+  --work output/penn-detached-function-audit --dictionary "$SEJONG_DICTIONARY" \
+  --propbank "$PENN_PROPBANK" --harmonised "$PENN_HARMONISED"
+python3 scripts/link_deprel_dictionary.py \
+  --source output/penn-dependency-heads/sejong-valency-with-penn-dependency-examples.sqlite \
+  --result output/penn-dependency-deprel
+python3 scripts/revise_detached_functions.py --validate \
+  --result output/penn-dependency-deprel --heads output/penn-dependency-heads
+python3 scripts/publish_detached_function_review.py --result output/penn-dependency-deprel
+python3 scripts/build_site.py --result output/penn-dependency-heads
+```
+
+계획 생성에는 작업 폴더의 `stdict/entries.json`에 실제 사전 조회 근거가 필요합니다. 조회 실패를 사전 부재로 처리하지 않습니다.

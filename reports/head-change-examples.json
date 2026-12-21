@@ -1632,21 +1632,21 @@
     "revised_diagram": "assets/changes/year-apostrophe-307004-fid-utf8-s00039-revised.svg"
   },
   {
-    "id": "punctuation-bypass-302001-fid-utf8-s00025",
+    "id": "punctuation-bypass-306002-fid-utf8-s00058",
     "subtype": "punctuation-bypass",
-    "source_sent_id": "302001.fid.utf8-s00025",
-    "sent_id": "penn-train-s25",
-    "source_file": "302001.fid.conllu",
+    "source_sent_id": "306002.fid.utf8-s00058",
+    "sent_id": "penn-train-s719",
+    "source_file": "306002.fid.conllu",
     "split": "train",
-    "text": "캉드쉬 전 총재는 IMF 총재의 가장 이상적인 자질로 \"유머 감각, 독립적인 정신, IMF에 대한 광범위한 지식\"을 꼽았다.",
+    "text": "그는 외교정책의 사령탑으로 \"조종사가 필요할 때가 있고 회사 경영자 같은 인물이 요구될 때가 있다\"고 덧붙였다.",
     "changes": [
       {
-        "token_id": 21,
-        "form": "을",
-        "original_head": 20,
-        "original_governor": "\" (20)",
-        "revised_head": 19,
-        "revised_governor": "지식 (19)",
+        "token_id": 3,
+        "form": "사령탑으로",
+        "original_head": 4,
+        "original_governor": "\" (4)",
+        "revised_head": 15,
+        "revised_governor": "있다 (15)",
         "subtype": "punctuation-bypass"
       }
     ],
@@ -1654,29 +1654,47 @@
       "constituency": [
         {
           "source": "harmonised",
-          "domain": "NP-OBJ",
+          "domain": "S-COMP",
           "span": [
-            9,
-            21
+            2,
+            17
           ],
           "quotation_branch": ""
         },
         {
           "source": "original_penn",
-          "domain": "NP-OBJ",
+          "domain": "S-COMP",
           "span": [
-            9,
-            21
+            2,
+            17
           ],
           "quotation_branch": ""
         }
       ],
-      "dictionary": [],
+      "dictionary": [
+        {
+          "lemma": "있다",
+          "statuses": [
+            "entry_with_frames"
+          ],
+          "candidate_count": 27,
+          "example_frame_candidates": [
+            {
+              "frame_id": "va:있다:1.1.1.1",
+              "pattern": "X=N0-이 A"
+            },
+            {
+              "frame_id": "va:있다:1.10.1.1",
+              "pattern": "Y=N1-에|에게|이 X=N0-이 A"
+            }
+          ]
+        }
+      ],
       "recorded_reasons": []
     },
     "original_cycle": [],
-    "original_diagram": "assets/changes/punctuation-bypass-302001-fid-utf8-s00025-original.svg",
-    "revised_diagram": "assets/changes/punctuation-bypass-302001-fid-utf8-s00025-revised.svg"
+    "original_diagram": "assets/changes/punctuation-bypass-306002-fid-utf8-s00058-original.svg",
+    "revised_diagram": "assets/changes/punctuation-bypass-306002-fid-utf8-s00058-revised.svg"
   },
   {
     "id": "argument-governor-302001-fid-utf8-s00047",
@@ -2349,62 +2367,6 @@
     "revised_diagram": "assets/changes/reviewed-coordination-303010-fid-utf8-s00030-revised.svg"
   },
   {
-    "id": "reviewed-gapping-320001-fid-utf8-s00018",
-    "subtype": "reviewed-gapping",
-    "source_sent_id": "320001.fid.utf8-s00018",
-    "sent_id": "penn-train-s3511",
-    "source_file": "320001.fid.conllu",
-    "split": "train",
-    "text": "실험에 참가한 사람들중 하루 20-190의 비타민 C 보충제를 복용한 사람들은 관상동맥 벽의 두께가 비복용자의 평균 1.2 배, 480을 복용한 사람들은 2.1 배가 각각 두꺼워졌다.",
-    "changes": [
-      {
-        "token_id": 10,
-        "form": "사람들은",
-        "original_head": 17,
-        "original_governor": "배 (17)",
-        "revised_head": 25,
-        "revised_governor": "두꺼워졌다 (25)",
-        "subtype": "reviewed-gapping"
-      }
-    ],
-    "evidence": {
-      "constituency": [],
-      "dictionary": [
-        {
-          "lemma": "두껍다",
-          "statuses": [
-            "entry_with_frames"
-          ],
-          "candidate_count": 4,
-          "example_frame_candidates": [
-            {
-              "frame_id": "va:두껍다:1.1.1.1",
-              "pattern": "X=N0-이 A"
-            },
-            {
-              "frame_id": "va:두껍다:1.2.1.1",
-              "pattern": "X=N0-이 A"
-            }
-          ]
-        },
-        {
-          "lemma": "두껍어지다",
-          "statuses": [
-            "predicate_absent"
-          ],
-          "candidate_count": 0,
-          "example_frame_candidates": []
-        }
-      ],
-      "recorded_reasons": [
-        "원본 첫 생략절의 바깥 주어를 마지막 두꺼워졌다에 연결한다. 뒤 절 주어 사람들은이 아니라 명시 술어를 지배소로 삼는다."
-      ]
-    },
-    "original_cycle": [],
-    "original_diagram": "assets/changes/reviewed-gapping-320001-fid-utf8-s00018-original.svg",
-    "revised_diagram": "assets/changes/reviewed-gapping-320001-fid-utf8-s00018-revised.svg"
-  },
-  {
     "id": "reviewed-nominal_predication-303005-fid-utf8-s00016",
     "subtype": "reviewed-nominal_predication",
     "source_sent_id": "303005.fid.utf8-s00016",
@@ -2636,15 +2598,6 @@
     "text": "많은 공화당원들은 아직도 매케인을 조직에서 이탈한 `이단자'로 보고 있기 때문이다.",
     "changes": [
       {
-        "token_id": 8,
-        "form": "이단자",
-        "original_head": 11,
-        "original_governor": "보고 (11)",
-        "revised_head": 10,
-        "revised_governor": "로 (10)",
-        "subtype": "marker-nominal_predication"
-      },
-      {
         "token_id": 10,
         "form": "로",
         "original_head": 8,
@@ -2732,15 +2685,6 @@
     "text": "대만 신문들은 \"리 원장이 특정 후보 지지를 선언할 경우 적어도 3-7 퍼센트의 유권자 표를 끌어올 수 있을 것\"으로 보고 있다.",
     "changes": [
       {
-        "token_id": 19,
-        "form": "것",
-        "original_head": 22,
-        "original_governor": "보고 (22)",
-        "revised_head": 21,
-        "revised_governor": "으로 (21)",
-        "subtype": "marker-quoted_content"
-      },
-      {
         "token_id": 21,
         "form": "으로",
         "original_head": 19,
@@ -2789,15 +2733,6 @@
     "text": "모건스탠리 증권 서울지점은 3 일 모건스탠리 딘위터 증권이 지난 2 일자 '아시아 태평양 투자 보고서'에서 삼성전자와 현대전자의 투자등급을 '실적호전(Outperform)'에서 '적극 매수(Strong buy)'로 높였다고 밝혔다.",
     "changes": [
       {
-        "token_id": 34,
-        "form": "buy",
-        "original_head": 38,
-        "original_governor": "높였다고 (38)",
-        "revised_head": 37,
-        "revised_governor": "로 (37)",
-        "subtype": "marker-category_result"
-      },
-      {
         "token_id": 37,
         "form": "로",
         "original_head": 34,
@@ -2845,15 +2780,6 @@
     "split": "train",
     "text": "그는 북한의 현 정부를 \"구세대와 신세대 지도자들의 조화가 잘된 정부\"로, 정치체제에 대해서는 \"내용적으로는 1 인 독재체제이나 구조상으로는 집단지도 또는 집체적 지도정치로 볼 수 있다\"고 말했다.",
     "changes": [
-      {
-        "token_id": 11,
-        "form": "정부",
-        "original_head": 15,
-        "original_governor": "정치체제에 (15)",
-        "revised_head": 13,
-        "revised_governor": "로 (13)",
-        "subtype": "marker-source_preserved_gapping"
-      },
       {
         "token_id": 13,
         "form": "로",
@@ -3221,5 +3147,222 @@
     "original_cycle": [],
     "original_diagram": "assets/changes/transfer-quotation_scope-320003-fid-utf8-s00008-original.svg",
     "revised_diagram": "assets/changes/transfer-quotation_scope-320003-fid-utf8-s00008-revised.svg"
+  },
+  {
+    "id": "detached-case_marker_head-310004-fid-utf8-s00001",
+    "subtype": "detached-case_marker_head",
+    "source_sent_id": "310004.fid.utf8-s00001",
+    "sent_id": "penn-train-s2373",
+    "source_file": "310004.fid.conllu",
+    "split": "train",
+    "text": "그리스가 9 일 유럽연합(EU)의 단일통화인 유로 가맹을 신청했다.",
+    "changes": [
+      {
+        "token_id": 8,
+        "form": "의",
+        "original_head": 4,
+        "original_governor": "유럽연합 (4)",
+        "revised_head": 9,
+        "revised_governor": "단일통화인 (9)",
+        "subtype": "detached-case_marker_head"
+      }
+    ],
+    "evidence": {
+      "constituency": [],
+      "dictionary": [
+        {
+          "lemma": "이다",
+          "statuses": [
+            "entry_with_frames"
+          ],
+          "candidate_count": 26,
+          "example_frame_candidates": [
+            {
+              "frame_id": "va:이다:1.1.1.1",
+              "pattern": "X=N0-이 Y=N1 A"
+            },
+            {
+              "frame_id": "va:이다:1.2.1.1",
+              "pattern": "X=N0-이 Y=N1 A"
+            }
+          ]
+        }
+      ],
+      "recorded_reasons": [
+        "문장부호 뒤의 분리 조사·격기능 지표가 체언을 지배한다. 체언의 기존 외부 문법 기능과 지배소는 분리 지표가 이어받으며 다른 내부 수식은 보존한다."
+      ]
+    },
+    "original_cycle": [],
+    "original_diagram": "assets/changes/detached-case_marker_head-310004-fid-utf8-s00001-original.svg",
+    "revised_diagram": "assets/changes/detached-case_marker_head-310004-fid-utf8-s00001-revised.svg"
+  },
+  {
+    "id": "detached-case_content-310004-fid-utf8-s00001",
+    "subtype": "detached-case_content",
+    "source_sent_id": "310004.fid.utf8-s00001",
+    "sent_id": "penn-train-s2373",
+    "source_file": "310004.fid.conllu",
+    "split": "train",
+    "text": "그리스가 9 일 유럽연합(EU)의 단일통화인 유로 가맹을 신청했다.",
+    "changes": [
+      {
+        "token_id": 4,
+        "form": "유럽연합",
+        "original_head": 9,
+        "original_governor": "단일통화인 (9)",
+        "revised_head": 8,
+        "revised_governor": "의 (8)",
+        "subtype": "detached-case_content"
+      }
+    ],
+    "evidence": {
+      "constituency": [],
+      "dictionary": [
+        {
+          "lemma": "이다",
+          "statuses": [
+            "entry_with_frames"
+          ],
+          "candidate_count": 26,
+          "example_frame_candidates": [
+            {
+              "frame_id": "va:이다:1.1.1.1",
+              "pattern": "X=N0-이 Y=N1 A"
+            },
+            {
+              "frame_id": "va:이다:1.2.1.1",
+              "pattern": "X=N0-이 Y=N1 A"
+            }
+          ]
+        }
+      ],
+      "recorded_reasons": [
+        "새 기준에 따라 분리 조사·격기능 지표에서 그 체언 핵으로 향하는 내부 연결에 case를 부착한다. native 형태소·품사와 문장부호 범위는 보존한다."
+      ]
+    },
+    "original_cycle": [],
+    "original_diagram": "assets/changes/detached-case_content-310004-fid-utf8-s00001-original.svg",
+    "revised_diagram": "assets/changes/detached-case_content-310004-fid-utf8-s00001-revised.svg"
+  },
+  {
+    "id": "detached-existing_case_content-302002-fid-utf8-s00029",
+    "subtype": "detached-existing_case_content",
+    "source_sent_id": "302002.fid.utf8-s00029",
+    "sent_id": "penn-train-s82",
+    "source_file": "302002.fid.conllu",
+    "split": "train",
+    "text": "많은 공화당원들은 아직도 매케인을 조직에서 이탈한 `이단자'로 보고 있기 때문이다.",
+    "changes": [
+      {
+        "token_id": 8,
+        "form": "이단자",
+        "original_head": 11,
+        "original_governor": "보고 (11)",
+        "revised_head": 10,
+        "revised_governor": "로 (10)",
+        "subtype": "detached-existing_case_content"
+      }
+    ],
+    "evidence": {
+      "constituency": [],
+      "dictionary": [
+        {
+          "lemma": "보다",
+          "statuses": [
+            "entry_with_frames"
+          ],
+          "candidate_count": 39,
+          "example_frame_candidates": [
+            {
+              "frame_id": "vv:보다:1.1.1.1",
+              "pattern": "X=N0-이 Y=N1-을 V"
+            },
+            {
+              "frame_id": "vv:보다:1.10.1.1",
+              "pattern": "X=N0-이 Y=N1-을 V"
+            }
+          ]
+        }
+      ],
+      "recorded_reasons": [
+        "이미 외부 핵→분리 로/으로→체언인 방향을 유지한다. 내부 체언 간선만 case로 바꾸고 외부 xcomp/ccomp/obl 및 원본 보존 생략절의 orphan은 보존한다."
+      ]
+    },
+    "original_cycle": [],
+    "original_diagram": "assets/changes/detached-existing_case_content-302002-fid-utf8-s00029-original.svg",
+    "revised_diagram": "assets/changes/detached-existing_case_content-302002-fid-utf8-s00029-revised.svg"
+  },
+  {
+    "id": "detached-shared_counterpart-320001-fid-utf8-s00018",
+    "subtype": "detached-shared_counterpart",
+    "source_sent_id": "320001.fid.utf8-s00018",
+    "sent_id": "penn-train-s3511",
+    "source_file": "320001.fid.conllu",
+    "split": "train",
+    "text": "실험에 참가한 사람들중 하루 20-190의 비타민 C 보충제를 복용한 사람들은 관상동맥 벽의 두께가 비복용자의 평균 1.2 배, 480을 복용한 사람들은 2.1 배가 각각 두꺼워졌다.",
+    "changes": [
+      {
+        "token_id": 10,
+        "form": "사람들은",
+        "original_head": 17,
+        "original_governor": "배 (17)",
+        "revised_head": 25,
+        "revised_governor": "두꺼워졌다 (25)",
+        "subtype": "detached-shared_counterpart"
+      }
+    ],
+    "evidence": {
+      "constituency": [],
+      "dictionary": [
+        {
+          "lemma": "두꺼워지다",
+          "statuses": [
+            "predicate_absent"
+          ],
+          "candidate_count": 0,
+          "example_frame_candidates": []
+        },
+        {
+          "lemma": "두껍다",
+          "statuses": [
+            "entry_with_frames"
+          ],
+          "candidate_count": 4,
+          "example_frame_candidates": [
+            {
+              "frame_id": "va:두껍다:1.1.1.1",
+              "pattern": "X=N0-이 A"
+            },
+            {
+              "frame_id": "va:두껍다:1.2.1.1",
+              "pattern": "X=N0-이 A"
+            }
+          ]
+        },
+        {
+          "lemma": "지다",
+          "statuses": [
+            "entry_with_frames"
+          ],
+          "candidate_count": 15,
+          "example_frame_candidates": [
+            {
+              "frame_id": "vv:지다:1.1.1.1",
+              "pattern": "X=N0-이 V"
+            },
+            {
+              "frame_id": "vv:지다:1.2.1.1",
+              "pattern": "X=N0-이 V"
+            }
+          ]
+        }
+      ],
+      "recorded_reasons": [
+        "두껍다의 세종 문형을 먼저 확인하고 Penn 원본의 NP-SBJ 두께가와 NP-ADV 배, 뒤 사람들은·2.1 배가 및 표면 술어 두꺼워졌다를 대조했다. 동일 술어의 원본 주어·정도 부가어를 직접 연결하며 두께나 술어를 새로 복원하지 않는다."
+      ]
+    },
+    "original_cycle": [],
+    "original_diagram": "assets/changes/detached-shared_counterpart-320001-fid-utf8-s00018-original.svg",
+    "revised_diagram": "assets/changes/detached-shared_counterpart-320001-fid-utf8-s00018-revised.svg"
   }
 ]
