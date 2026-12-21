@@ -15,18 +15,19 @@
     "terminal_punctuation_final_auxiliary_verified": 745,
     "quotation_title_cores_reanalysed_to_main_title": 6,
     "recorded_groups_reanalysed_as_shared_predicate_arguments": 6,
-    "changed_heads": 15745,
+    "changed_heads": 16584,
     "changed_edges_with_punctuation_governor": 0,
-    "auxiliary_convention_changed_tokens": 7566
+    "auxiliary_convention_changed_tokens": 7564
   },
   "revised_head_rule_counts": {
-    "source_reviewed_detached_function": 1559,
+    "source_reviewed_detached_function": 1558,
     "auxiliary_internal_edge": 4058,
-    "auxiliary_external_edge": 3508,
+    "auxiliary_external_edge": 3506,
     "enumeration_comma_following_conjunct": 1875,
     "quotation_marks_to_final_predicate": 706,
     "quotation_predicate_under_marker": 1362,
     "quotation_marker_to_external_governor": 1371,
+    "source_reviewed_coordination_star": 842,
     "content_head_bypasses_punctuation": 21,
     "terminal_punctuation_to_final_auxiliary": 745,
     "punctuation_scope_source_review": 196,
@@ -112,12 +113,12 @@
       "current": "last_auxiliary_head",
       "units": 4058,
       "unit": "predicate_auxiliary_pair",
-      "affected_changed_tokens": 7566
+      "affected_changed_tokens": 7564
     },
     {
       "construction": "coordination",
       "guide_default": "first_conjunct_head",
-      "current": "final_conjunct_head_with_original_internal_path",
+      "current": "final_conjunct_head_with_direct_conj_dependents",
       "units": 4468,
       "unit": "recorded_coordination_group",
       "qualification": "The guide also presents head-final analyses from earlier Korean studies."
@@ -275,7 +276,7 @@
           "id": 1,
           "form": "법무장관",
           "original_head": 3,
-          "revised_head": 3,
+          "revised_head": 5,
           "guide_projection_head": 6
         },
         {
@@ -314,7 +315,9 @@
             ]
           }
         ],
-        "recorded_reasons": []
+        "recorded_reasons": [
+          "사용자 확정 접속 기준에 따라 기존 conj 사슬의 마지막 접속항에 직접 연결한다. 접속항 내부 논항·수식, 외부 지배소와 원본 구구조는 유지한다."
+        ]
       },
       "original_argument_scopes": [
         {

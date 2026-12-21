@@ -49,7 +49,7 @@ def comparison_examples(sentences, evidence, by_sentence, db):
     # id, sentence, compared token IDs, hypothetical guide HEADs, actual HEADs.
     specs = [
         ('auxiliary', '303002.fid.utf8-s00031', [5, 6], {5: 0, 6: 5}, {5: 6, 6: 0}),
-        ('nominal-coordination', '302005.fid.utf8-s00004', [1, 3, 5], {1: 6, 3: 1, 5: 1}, {1: 3, 3: 5, 5: 6}),
+        ('nominal-coordination', '302005.fid.utf8-s00004', [1, 3, 5], {1: 6, 3: 1, 5: 1}, {1: 5, 3: 5, 5: 6}),
         ('verbal-coordination', '306003.fid.utf8-s00020', [5, 7], {5: 0, 7: 5}, {5: 7, 7: 0}),
         ('clausal-quotation', '302002.fid.utf8-s00014', [10, 12], {10: 14, 12: 10}, {10: 12, 12: 14}),
         ('nominal-content', '317006.fid.utf8-s00029', [18, 20], {18: 21, 20: 18}, {18: 20, 20: 21}),
@@ -112,6 +112,10 @@ def main(result, guide, out):
     evidence = {e['source_sent_id']: e for e in
                 map(json.loads, (result / 'sentence-evidence.jsonl').open())}
     edits = list(map(json.loads, (result / 'head-changes.jsonl').open()))
+    current_labels={}
+    deprel=result.parent/'penn-dependency-deprel'
+    if (deprel/'coordination-star-validation.json').exists():
+        current_labels={h['source_sent_id']:{int(r[0]):r[11] for r in rs} for path in (deprel/'data').glob('*.conllu') for h,rs in blocks(path)}
     counts = collections.Counter()
     rules = collections.Counter()
     for sid, (h, rows) in sentences.items():
@@ -128,11 +132,14 @@ def main(result, guide, out):
                 seen.add(j)
                 j = heads[j]
         e = evidence[sid]
+        label={int(r[0]):r[11] for r in rows} if len(rows[0])>11 else None
+        # HEAD-only layer uses the same guarded current plan; DEPREL topology
+        # is checked by revise_coordination_stars across all 132,041 rows.
         aux = {b for a, b in e['auxiliary_groups']}
         for inner, auxiliary in e['auxiliary_groups']:
             assert heads[inner] == auxiliary
             counts['auxiliary_pairs_with_final_component_head'] += 1
-        latest={p['token_id']:p for p in e.get('klue_policy_transfer_decisions',[])+e.get('detached_function_decisions',[])}
+        latest={p['token_id']:p for p in e.get('klue_policy_transfer_decisions',[])+e.get('detached_function_decisions',[])+e.get('coordination_star_decisions',[])}
         for group in e['conjunction_groups']:
             if any(i in latest and latest[i]['kind'] in {'shared_overt_predicate','shared_counterpart'} for i in group):
                 for i in group:
@@ -155,9 +162,17 @@ def main(result, guide, out):
                     for m in q['markers']:
                         if q['final_predicate'] in allowed and m['external_governor'] in allowed:
                             allowed.add(m['token_id'])
-            for p in e.get('detached_function_decisions',[]):
+            for p in e.get('detached_function_decisions',[])+e.get('coordination_star_decisions',[]):
                 if p['kind'] in {'case_content','existing_case_content'} and p['token_id'] in allowed:allowed.add(p['head'])
             final = max(group)
+            if sid in current_labels:
+                # A recorded subgroup can itself be part of a larger existing
+                # coordination. Direct stars share that component's final head.
+                while current_labels[sid][final]=='conj':
+                    allowed.add(heads[final]);final=heads[final]
+                for i in group:
+                    if current_labels[sid][i]=='conj':
+                        assert current_labels[sid][heads[i]]!='conj'
             for i in group:
                 seen = set()
                 while i != final:
@@ -237,7 +252,7 @@ def main(result, guide, out):
              'unit': 'predicate_auxiliary_pair',
              'affected_changed_tokens': counts['auxiliary_convention_changed_tokens']},
             {'construction': 'coordination', 'guide_default': 'first_conjunct_head',
-             'current': 'final_conjunct_head_with_original_internal_path',
+             'current': 'final_conjunct_head_with_direct_conj_dependents',
              'units': counts['conjunction_groups_with_final_conjunct_head'],
              'unit': 'recorded_coordination_group',
              'qualification': 'The guide also presents head-final analyses from earlier Korean studies.'},

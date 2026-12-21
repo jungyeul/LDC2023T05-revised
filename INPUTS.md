@@ -478,3 +478,22 @@ python3 scripts/build_site.py --result output/penn-dependency-heads
 ```
 
 계획 생성에는 작업 폴더의 `stdict/entries.json`에 실제 사전 조회 근거가 필요합니다. 조회 실패를 사전 부재로 처리하지 않습니다.
+
+## 마지막 접속항 직접 연결
+
+`resources/coordination-star-adjudications.json`은 직전 단계의 토큰·HEAD·표지를 검사한 뒤 기존 conj 사슬의 마지막 대표에 직접 연결합니다. 이전 사슬 보존 기준을 대체하며 원래10열·원본 구구조·의미역·문장부호·다른 논항은 보존합니다.
+
+```sh
+python3 scripts/revise_coordination_stars.py --plan --apply \
+  --result output/penn-dependency-deprel --heads output/penn-dependency-heads \
+  --work output/penn-coordination-star-audit --dictionary "$SEJONG_DICTIONARY" \
+  --propbank "$PENN_PROPBANK" --harmonised "$PENN_HARMONISED"
+python3 scripts/link_deprel_dictionary.py \
+  --source output/penn-dependency-heads/sejong-valency-with-penn-dependency-examples.sqlite \
+  --result output/penn-dependency-deprel
+python3 scripts/revise_coordination_stars.py --validate \
+  --result output/penn-dependency-deprel --heads output/penn-dependency-heads
+python3 scripts/publish_coordination_stars.py --result output/penn-dependency-deprel
+```
+
+작업 폴더의 `stdict/entries.json`에는 실제 조회한 표준국어대사전 근거가 필요합니다. 전체 자료와 원장은 Git에 포함하지 않습니다.

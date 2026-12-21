@@ -3364,5 +3364,53 @@
     "original_cycle": [],
     "original_diagram": "assets/changes/detached-shared_counterpart-320001-fid-utf8-s00018-original.svg",
     "revised_diagram": "assets/changes/detached-shared_counterpart-320001-fid-utf8-s00018-revised.svg"
+  },
+  {
+    "id": "coordination-star-302005-fid-utf8-s00004",
+    "subtype": "coordination-star",
+    "source_sent_id": "302005.fid.utf8-s00004",
+    "sent_id": "penn-train-s224",
+    "source_file": "302005.fid.conllu",
+    "split": "train",
+    "text": "법무장관 및 재무, 공보장관은 유임됐다.",
+    "changes": [
+      {
+        "token_id": 1,
+        "form": "법무장관",
+        "original_head": 3,
+        "original_governor": "재무 (3)",
+        "revised_head": 5,
+        "revised_governor": "공보장관은 (5)",
+        "subtype": "coordination-star"
+      }
+    ],
+    "evidence": {
+      "constituency": [],
+      "dictionary": [
+        {
+          "lemma": "유임되다",
+          "statuses": [
+            "entry_with_frames"
+          ],
+          "candidate_count": 2,
+          "example_frame_candidates": [
+            {
+              "frame_id": "vv:유임되다:1.1.1.1",
+              "pattern": "X=N0-이 V"
+            },
+            {
+              "frame_id": "vv:유임되다:1.1.2.1",
+              "pattern": "X=N0-이 Y=N1-에|로 V"
+            }
+          ]
+        }
+      ],
+      "recorded_reasons": [
+        "사용자 확정 접속 기준에 따라 기존 conj 사슬의 마지막 접속항에 직접 연결한다. 접속항 내부 논항·수식, 외부 지배소와 원본 구구조는 유지한다."
+      ]
+    },
+    "original_cycle": [],
+    "original_diagram": "assets/changes/coordination-star-302005-fid-utf8-s00004-original.svg",
+    "revised_diagram": "assets/changes/coordination-star-302005-fid-utf8-s00004-revised.svg"
   }
 ]

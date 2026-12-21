@@ -1,12 +1,12 @@
 # Penn Korean HEAD 변경 유형과 실제 예문
 
-원래 HEAD와 최종 수정 HEAD가 다른 **15,745개 토큰**을 **13개 유형·46개 세부 유형**으로 구분합니다.
+원래 HEAD와 최종 수정 HEAD가 다른 **16,584개 토큰**을 **14개 유형·47개 세부 유형**으로 구분합니다.
 
 7열과 11열이 다른 토큰만 세고, 각 토큰은 최종 근거에 따라 한 번만 분류합니다. 문장 수는 유형 간에 겹칠 수 있습니다.
 
 | 변경 유형 | 변경 토큰 | 변경 문장 |
 | --- | ---: | ---: |
-| [보조용언 복합체](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#auxiliary) | 7,566 | 2,629 |
+| [보조용언 복합체](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#auxiliary) | 7,564 | 2,629 |
 | [인용 표지와 내부 핵](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#quotative) | 2,733 | 1,003 |
 | [인용부호와 괄호](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#paired) | 876 | 401 |
 | [종결 문장부호](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#terminal) | 752 | 751 |
@@ -18,8 +18,9 @@
 | [사전·원본에 따른 연결 재판정](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#source-review) | 102 | 84 |
 | [분리 표지의 중개 구조](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#detached-marker) | 46 | 40 |
 | [공통 구성 기준의 Penn 적용](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#klue-transfer) | 177 | 71 |
-| [분리 형식형태소와 대응 논항](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#detached-function) | 1,559 | 684 |
-| **고유 변경 토큰 합계** | **15,745** | **3,757** |
+| [분리 형식형태소와 대응 논항](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#detached-function) | 1,558 | 684 |
+| [마지막 접속항 직접 연결](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#coordination-star) | 842 | 556 |
+| **고유 변경 토큰 합계** | **16,584** | **3,779** |
 
 화살표는 **핵 → 의존소**입니다. 그림은 변경 간선과 필요한 토큰을 발췌하며, 정수는 원본 토큰 번호입니다. 사전 문형 후보와 특정 어의의 확정은 구별합니다.
 
@@ -29,7 +30,7 @@
 
 본용언과 보조용언의 내부 연결 및 복합체의 외부 핵을 조정합니다. 본용언 자체의 논항은 해당 어휘적 지배 범위에 둡니다.
 
-**변경 토큰 7,566개 · 변경 문장 2,629개**
+**변경 토큰 7,564개 · 변경 문장 2,629개**
 
 ### 본용언·보조용언의 내부 연결
 
@@ -72,7 +73,7 @@
 
 ### 복합체의 외부 연결
 
-변경 토큰 **3,508개** · 변경 문장 2,456개
+변경 토큰 **3,506개** · 변경 문장 2,454개
 
 마지막 보조용언이 복합체 바깥의 지배소에 연결됩니다. 내부 연결 변경과 구별해 셉니다.
 
@@ -1783,11 +1784,11 @@ KLUE에서 확정한 구성 기준을 실제 Penn 원본·사전·기존 의미�
 
 문장부호 뒤의 일반 조사·격기능 지표를 대표 핵으로 두고 체언과의 case 및 외부 문법 기능을 구별합니다.
 
-**변경 토큰 1,559개 · 변경 문장 684개**
+**변경 토큰 1,558개 · 변경 문장 684개**
 
 ### 분리 조사의 외부 관계
 
-변경 토큰 **761개** · 변경 문장 654개
+변경 토큰 **760개** · 변경 문장 653개
 
 사전·Penn 원본·기존 의미역과 대조한 분리 지표 및 대응 항 판정입니다.
 
@@ -1924,5 +1925,47 @@ KLUE에서 확정한 구성 기준을 실제 Penn 원본·사전·기존 의미�
 - `vv:지다:1.2.1.1` · X=N0-이 V
 
 두껍다의 세종 문형을 먼저 확인하고 Penn 원본의 NP-SBJ 두께가와 NP-ADV 배, 뒤 사람들은·2.1 배가 및 표면 술어 두꺼워졌다를 대조했다. 동일 술어의 원본 주어·정도 부가어를 직접 연결하며 두께나 술어를 새로 복원하지 않는다.
+
+</details>
+
+<a id="coordination-star"></a>
+
+## 14. 마지막 접속항 직접 연결
+
+앞선 접속항을 마지막 접속항의 현재 핵에 직접 연결하며 쉼표는 바로 뒤 접속항을 따른다.
+
+**변경 토큰 842개 · 변경 문장 556개**
+
+### 접속항의 직접 conj 연결
+
+변경 토큰 **842개** · 변경 문장 556개
+
+중간 접속항을 우회하여 마지막 핵에 직접 연결한다. 논항·수식과 문장부호는 보존한다.
+
+**원문** 법무장관 및 재무, 공보장관은 유임됐다.
+
+`302005.fid.utf8-s00004` · penn-train-s224 · train
+
+| HEAD가 바뀐 토큰 | 원래 HEAD · 7열 | 수정 HEAD · 11열 |
+| --- | --- | --- |
+| 법무장관 (1) | 재무 (3) | 공보장관은 (5) |
+
+**원래 HEAD**
+
+![원래 HEAD · 302005.fid.utf8-s00004](assets/changes/coordination-star-302005-fid-utf8-s00004-original.svg)
+
+**수정 HEAD**
+
+![수정 HEAD · 302005.fid.utf8-s00004](assets/changes/coordination-star-302005-fid-utf8-s00004-revised.svg)
+
+<details>
+<summary>원본 구구조·사전 근거</summary>
+
+
+**유임되다** · 항목·문형 있음 · 가능한 문형 2개
+- `vv:유임되다:1.1.1.1` · X=N0-이 V
+- `vv:유임되다:1.1.2.1` · X=N0-이 Y=N1-에\|로 V
+
+사용자 확정 접속 기준에 따라 기존 conj 사슬의 마지막 접속항에 직접 연결한다. 접속항 내부 논항·수식, 외부 지배소와 원본 구구조는 유지한다.
 
 </details>

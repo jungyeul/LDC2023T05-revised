@@ -1,6 +1,6 @@
 # Penn Korean HEAD 변경
 
-Penn Korean 의존구조 **112파일·5,010문장·132,041토큰**의 원래 HEAD와 최종 수정 HEAD를 비교합니다. 실제 HEAD 차이가 있는 **15,745개 토큰**을 유형별로 설명합니다.
+Penn Korean 의존구조 **112파일·5,010문장·132,041토큰**의 원래 HEAD와 최종 수정 HEAD를 비교합니다. 실제 HEAD 차이가 있는 **16,584개 토큰**을 유형별로 설명합니다.
 
 원본 Penn 구구조·통합 구구조·세종사전 문형 및 기존 PropBank를 판정 근거로 사용합니다. 원래 HEAD는 7열에 보존하고 수정 HEAD를 11열에 기록합니다. UPOS·XPOS·DEPREL·DEPS는 원래 값을 유지합니다.
 
@@ -8,7 +8,7 @@ Penn Korean 의존구조 **112파일·5,010문장·132,041토큰**의 원래 HEA
 
 | 변경 유형 | 변경 토큰 | 변경 문장 |
 | --- | ---: | ---: |
-| [보조용언 복합체](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#auxiliary) | 7,566 | 2,629 |
+| [보조용언 복합체](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#auxiliary) | 7,564 | 2,629 |
 | [인용 표지와 내부 핵](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#quotative) | 2,733 | 1,003 |
 | [인용부호와 괄호](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#paired) | 876 | 401 |
 | [종결 문장부호](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#terminal) | 752 | 751 |
@@ -20,8 +20,9 @@ Penn Korean 의존구조 **112파일·5,010문장·132,041토큰**의 원래 HEA
 | [사전·원본에 따른 연결 재판정](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#source-review) | 102 | 84 |
 | [분리 표지의 중개 구조](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#detached-marker) | 46 | 40 |
 | [공통 구성 기준의 Penn 적용](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#klue-transfer) | 177 | 71 |
-| [분리 형식형태소와 대응 논항](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#detached-function) | 1,559 | 684 |
-| **고유 변경 토큰 합계** | **15,745** | **3,757** |
+| [분리 형식형태소와 대응 논항](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#detached-function) | 1,558 | 684 |
+| [마지막 접속항 직접 연결](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#coordination-star) | 842 | 556 |
+| **고유 변경 토큰 합계** | **16,584** | **3,779** |
 
 한 토큰은 최종 변경 근거에 따라 한 번만 셉니다. 문장은 여러 유형에 나타날 수 있으므로 유형별 문장 수를 합산하지 않습니다.
 

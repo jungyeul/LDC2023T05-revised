@@ -1,0 +1,160 @@
+{
+  "counts": {
+    "changed_rows": 842,
+    "HEAD_cells_changed": 842,
+    "DEPREL_cells_changed": 0,
+    "affected_sentences": 556,
+    "by_type": {
+      "direct_final_conjunct": 842
+    },
+    "scope": "existing conj components; arguments and native constituency unchanged",
+    "protected_original_constituency_preserved": true,
+    "new_empty_nodes": 0,
+    "new_PropBank_roles": 0,
+    "head_output_relative_to_deprel": "../penn-dependency-heads",
+    "current_original_to_revised_HEAD_differences": 16584,
+    "current_changed_sentences": 3779
+  },
+  "examples": [
+    {
+      "source_sent_id": "317002.fid.utf8-s00046",
+      "split": "train",
+      "text": "볼리비아의 비상대책기구는 피라이강 등 2 개 강이 범람하면서 10 개 마을을 휩쓸어 교량과 도로 등이 파손됐으며 1 만 4 천헥타르 (3 만 5 천에이커)의 옥수수와 콩 등 작물이 침수되고 9 만마리의 가축이 몰살 위기에 놓여 있다고 전했다.",
+      "rows": [
+        {
+          "token_id": 13,
+          "form": "교량과",
+          "previous_head": 14,
+          "previous_head_form": "도로",
+          "head": 14,
+          "head_form": "도로",
+          "label": "conj"
+        },
+        {
+          "token_id": 16,
+          "form": "파손됐으며",
+          "previous_head": 32,
+          "previous_head_form": "침수되고",
+          "head": 38,
+          "head_form": "놓여",
+          "label": "conj"
+        },
+        {
+          "token_id": 28,
+          "form": "옥수수와",
+          "previous_head": 29,
+          "previous_head_form": "콩",
+          "head": 29,
+          "head_form": "콩",
+          "label": "conj"
+        },
+        {
+          "token_id": 32,
+          "form": "침수되고",
+          "previous_head": 38,
+          "previous_head_form": "놓여",
+          "head": 38,
+          "head_form": "놓여",
+          "label": "conj"
+        }
+      ]
+    },
+    {
+      "source_sent_id": "302005.fid.utf8-s00004",
+      "split": "train",
+      "text": "법무장관 및 재무, 공보장관은 유임됐다.",
+      "rows": [
+        {
+          "token_id": 1,
+          "form": "법무장관",
+          "previous_head": 3,
+          "previous_head_form": "재무",
+          "head": 5,
+          "head_form": "공보장관은",
+          "label": "conj"
+        },
+        {
+          "token_id": 3,
+          "form": "재무",
+          "previous_head": 5,
+          "previous_head_form": "공보장관은",
+          "head": 5,
+          "head_form": "공보장관은",
+          "label": "conj"
+        },
+        {
+          "token_id": 4,
+          "form": ",",
+          "previous_head": 5,
+          "previous_head_form": "공보장관은",
+          "head": 5,
+          "head_form": "공보장관은",
+          "label": "punct"
+        }
+      ]
+    }
+  ],
+  "validation": {
+    "passed": true,
+    "changed_rows": 842,
+    "HEAD_cells_changed": 842,
+    "DEPREL_cells_changed": 0,
+    "affected_sentences": 556,
+    "current_unassigned": 0,
+    "counts": {
+      "files": 112,
+      "sentences": 5010,
+      "tokens": 132041
+    },
+    "all_graphs_single_root_acyclic": true,
+    "two_layers_share_current_HEADs": true,
+    "original_10_fields_and_non_target_annotations_preserved": true,
+    "pre_stage_corpus_and_token_records_exactly_reconstructed": true,
+    "current_labels_match_all_token_records": true,
+    "all_changed_dictionary_links_match_final_decisions": true,
+    "existing_PropBank_roles_and_constituency_preserved": true,
+    "protected_original_Penn_analyses_preserved": true,
+    "new_empty_nodes": 0,
+    "new_PropBank_roles": 0,
+    "current_original_to_revised_HEAD_differences": 16584,
+    "current_changed_sentences": 3779,
+    "remaining_orphan": 1,
+    "current_label_counts": {
+      "nmod": 15744,
+      "compound": 11483,
+      "nsubj": 11658,
+      "obl": 15972,
+      "flat": 2338,
+      "obj": 9329,
+      "ccomp": 8273,
+      "nummod": 7460,
+      "root": 5010,
+      "punct": 13785,
+      "xcomp": 1173,
+      "acl": 7207,
+      "iobj": 157,
+      "acl:relcl": 2966,
+      "advcl": 4436,
+      "det": 2276,
+      "fixed": 571,
+      "conj": 5665,
+      "obl:arg": 464,
+      "advmod": 3577,
+      "amod": 1004,
+      "cc": 346,
+      "csubj": 70,
+      "case": 796,
+      "appos": 247,
+      "compound:lvc": 18,
+      "cop": 10,
+      "obl:agent": 4,
+      "vocative": 1,
+      "orphan": 1
+    },
+    "dictionary_frame_status": {
+      "no_lexical_selector_applicable": 478,
+      "possible_frames_checked_source_scope_selected": 358,
+      "entry_absent_source_based_prediction": 6
+    }
+  }
+}

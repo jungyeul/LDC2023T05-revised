@@ -3,14 +3,14 @@
   "files": 112,
   "sentences": 5010,
   "tokens": 132041,
-  "changed_tokens": 15745,
-  "changed_sentences": 3757,
+  "changed_tokens": 16584,
+  "changed_sentences": 3779,
   "groups": [
     {
       "id": "auxiliary",
       "label": "보조용언 복합체",
       "description": "본용언과 보조용언의 내부 연결 및 복합체의 외부 핵을 조정합니다. 본용언 자체의 논항은 해당 어휘적 지배 범위에 둡니다.",
-      "changed_tokens": 7566,
+      "changed_tokens": 7564,
       "changed_sentences": 2629,
       "subtypes": [
         {
@@ -29,8 +29,8 @@
           "group": "auxiliary",
           "label": "복합체의 외부 연결",
           "description": "마지막 보조용언이 복합체 바깥의 지배소에 연결됩니다. 내부 연결 변경과 구별해 셉니다.",
-          "changed_tokens": 3508,
-          "changed_sentences": 2456,
+          "changed_tokens": 3506,
+          "changed_sentences": 2454,
           "example_ids": [
             "aux-external-302000-fid-utf8-s00003"
           ]
@@ -565,7 +565,7 @@
       "id": "detached-function",
       "label": "분리 형식형태소와 대응 논항",
       "description": "문장부호 뒤의 일반 조사·격기능 지표를 대표 핵으로 두고 체언과의 case 및 외부 문법 기능을 구별합니다.",
-      "changed_tokens": 1559,
+      "changed_tokens": 1558,
       "changed_sentences": 684,
       "subtypes": [
         {
@@ -573,8 +573,8 @@
           "group": "detached-function",
           "label": "분리 조사의 외부 관계",
           "description": "사전·Penn 원본·기존 의미역과 대조한 분리 지표 및 대응 항 판정입니다.",
-          "changed_tokens": 761,
-          "changed_sentences": 654,
+          "changed_tokens": 760,
+          "changed_sentences": 653,
           "example_ids": [
             "detached-case_marker_head-310004-fid-utf8-s00001"
           ]
@@ -613,31 +613,51 @@
           ]
         }
       ]
+    },
+    {
+      "id": "coordination-star",
+      "label": "마지막 접속항 직접 연결",
+      "description": "앞선 접속항을 마지막 접속항의 현재 핵에 직접 연결하며 쉼표는 바로 뒤 접속항을 따른다.",
+      "changed_tokens": 842,
+      "changed_sentences": 556,
+      "subtypes": [
+        {
+          "id": "coordination-star",
+          "group": "coordination-star",
+          "label": "접속항의 직접 conj 연결",
+          "description": "중간 접속항을 우회하여 마지막 핵에 직접 연결한다. 논항·수식과 문장부호는 보존한다.",
+          "changed_tokens": 842,
+          "changed_sentences": 556,
+          "example_ids": [
+            "coordination-star-302005-fid-utf8-s00004"
+          ]
+        }
+      ]
     }
   ],
   "by_split": {
     "train": {
       "sentences": 3877,
       "tokens": 102613,
-      "changed_tokens": 12113
+      "changed_tokens": 12805
     },
     "test": {
       "sentences": 685,
       "tokens": 17354,
-      "changed_tokens": 2084
+      "changed_tokens": 2170
     },
     "dev": {
       "sentences": 428,
       "tokens": 11435,
-      "changed_tokens": 1454
+      "changed_tokens": 1512
     },
     "additional": {
       "sentences": 20,
       "tokens": 639,
-      "changed_tokens": 94
+      "changed_tokens": 97
     }
   },
-  "examples": 51,
+  "examples": 52,
   "preserved_fields": [
     "original HEAD",
     "UPOS",
