@@ -139,7 +139,16 @@ def main(result, guide, out):
         for inner, auxiliary in e['auxiliary_groups']:
             assert heads[inner] == auxiliary
             counts['auxiliary_pairs_with_final_component_head'] += 1
-        latest={p['token_id']:p for p in e.get('klue_policy_transfer_decisions',[])+e.get('detached_function_decisions',[])+e.get('coordination_star_decisions',[])}
+        latest={p['token_id']:p for p in e.get('klue_policy_transfer_decisions',[])+e.get('detached_function_decisions',[])+e.get('coordination_star_decisions',[])+e.get('name_parenthetical_decisions',[])}
+        aliases={}
+        for p in e.get('name_parenthetical_decisions',[]):
+            for i in p.get('name_members',[]):aliases[i]=p['entity_representative']
+            if p['kind']=='parenthetical_antecedent':aliases[p['parenthetical_core']]=p['antecedent']
+        def representative(i):
+            seen=set()
+            while i in aliases and aliases[i]!=i:
+                assert i not in seen;seen.add(i);i=aliases[i]
+            return i
         for group in e['conjunction_groups']:
             if any(i in latest and latest[i]['kind'] in {'shared_overt_predicate','shared_counterpart'} for i in group):
                 for i in group:
@@ -151,6 +160,10 @@ def main(result, guide, out):
             titles={i:p['head'] for i,p in latest.items() if p['kind']=='title_subtitle' and p['label']=='appos'}
             if sum(i in titles for i in group)>1:group=[titles.get(i,i) for i in group]
             if group!=original_group:counts['recorded_groups_with_reviewed_title_representative']+=1
+            group=list(dict.fromkeys(representative(i) for i in group))
+            if len(group)==1:
+                counts['recorded_groups_reanalysed_as_single_entity']+=1
+                continue
             assert len(group) >= 2
             allowed = set(group)
             for _ in e['auxiliary_groups']:
@@ -185,6 +198,8 @@ def main(result, guide, out):
             pred = q['final_predicate']
             if left in latest and right in latest and latest[left]['kind']=='title_delimiters' and latest[right]['kind']=='title_delimiters':
                 assert heads[left]==heads[right];pred=heads[left];counts['quotation_title_cores_reanalysed_to_main_title']+=1
+            if left in latest and right in latest and latest[left]['kind'] in {'entity_dependent','parenthetical_external','parenthetical_punctuation'}:
+                assert heads[left]==heads[right];pred=heads[left];counts['quotation_pairs_with_reviewed_entity_or_antecedent']+=1
             assert left < pred < right and heads[left] == heads[right] == pred
             counts['quotation_pairs_same_internal_predicate'] += 1
             variant = 'auxiliary' if pred in aux else 'nonauxiliary'

@@ -1,0 +1,160 @@
+{
+  "counts": {
+    "changed_rows": 3171,
+    "HEAD_cells_changed": 2741,
+    "DEPREL_cells_changed": 2104,
+    "affected_sentences": 1254,
+    "by_type": {
+      "entity_representative": 789,
+      "entity_internal": 1293,
+      "entity_dependent": 511,
+      "parenthetical_content": 569,
+      "parenthetical_external": 6,
+      "parenthetical_antecedent": 3
+    },
+    "scope": "source-checked entity cores and nominal parenthetical explanations; affiliations, titles, clause roles and original constituency preserved",
+    "protected_original_constituency_preserved": true,
+    "new_empty_nodes": 0,
+    "new_PropBank_roles": 0,
+    "head_output_relative_to_deprel": "../penn-dependency-heads",
+    "current_original_to_revised_HEAD_differences": 19218,
+    "current_changed_sentences": 4098
+  },
+  "examples": [
+    {
+      "source_sent_id": "310011.fid.utf8-s00002",
+      "split": "train",
+      "text": "너멀 앤드루스 UNEP 아태국장은 금주 초 약 1 천 200 군데의 산불이 수마트라와 보르네오의 칼리만탄에서 발견됐다고 말하고 이들 지역의 오염은 건강에 위험한 수준인 오염기준지수(PSI) 300을 넘었다고 지적했다.",
+      "rows": [
+        {
+          "token_id": 1,
+          "form": "너멀",
+          "head": 4,
+          "head_form": "아태국장은",
+          "label": "nmod"
+        },
+        {
+          "token_id": 2,
+          "form": "앤드루스",
+          "head": 1,
+          "head_form": "너멀",
+          "label": "flat"
+        },
+        {
+          "token_id": 3,
+          "form": "UNEP",
+          "head": 4,
+          "head_form": "아태국장은",
+          "label": "nmod"
+        },
+        {
+          "token_id": 4,
+          "form": "아태국장은",
+          "head": 30,
+          "head_form": "지적했다",
+          "label": "nsubj"
+        },
+        {
+          "token_id": 24,
+          "form": "오염기준지수",
+          "head": 28,
+          "head_form": "300을",
+          "label": "nmod"
+        },
+        {
+          "token_id": 25,
+          "form": "(",
+          "head": 26,
+          "head_form": "PSI",
+          "label": "punct"
+        },
+        {
+          "token_id": 26,
+          "form": "PSI",
+          "head": 24,
+          "head_form": "오염기준지수",
+          "label": "appos"
+        },
+        {
+          "token_id": 27,
+          "form": ")",
+          "head": 26,
+          "head_form": "PSI",
+          "label": "punct"
+        },
+        {
+          "token_id": 28,
+          "form": "300을",
+          "head": 29,
+          "head_form": "넘었다고",
+          "label": "obj"
+        }
+      ]
+    }
+  ],
+  "validation": {
+    "passed": true,
+    "changed_rows": 3171,
+    "HEAD_cells_changed": 2741,
+    "DEPREL_cells_changed": 2104,
+    "affected_sentences": 1254,
+    "current_unassigned": 0,
+    "counts": {
+      "files": 112,
+      "sentences": 5010,
+      "tokens": 132041
+    },
+    "all_graphs_single_root_acyclic": true,
+    "two_layers_share_current_HEADs": true,
+    "original_10_fields_and_non_target_annotations_preserved": true,
+    "pre_stage_corpus_and_token_records_exactly_reconstructed": true,
+    "current_labels_match_all_token_records": true,
+    "all_changed_dictionary_links_match_final_decisions": true,
+    "existing_PropBank_roles_and_constituency_preserved": true,
+    "protected_original_Penn_analyses_preserved": true,
+    "new_empty_nodes": 0,
+    "new_PropBank_roles": 0,
+    "proper_name_first_component_policy": true,
+    "nominal_parenthetical_antecedent_policy": true,
+    "current_original_to_revised_HEAD_differences": 19218,
+    "current_changed_sentences": 4098,
+    "remaining_orphan": 1,
+    "current_label_counts": {
+      "nmod": 15137,
+      "compound": 11483,
+      "nsubj": 11658,
+      "obl": 15972,
+      "flat": 2489,
+      "obj": 9329,
+      "ccomp": 8273,
+      "nummod": 7460,
+      "root": 5010,
+      "punct": 13785,
+      "xcomp": 1173,
+      "acl": 7207,
+      "iobj": 157,
+      "acl:relcl": 2966,
+      "advcl": 4436,
+      "det": 2276,
+      "fixed": 571,
+      "conj": 5665,
+      "obl:arg": 464,
+      "advmod": 3577,
+      "amod": 1004,
+      "cc": 346,
+      "csubj": 70,
+      "case": 796,
+      "appos": 703,
+      "compound:lvc": 18,
+      "cop": 10,
+      "obl:agent": 4,
+      "vocative": 1,
+      "orphan": 1
+    },
+    "dictionary_frame_status": {
+      "possible_frames_checked_source_scope_selected": 3137,
+      "entry_absent_source_based_prediction": 33,
+      "no_lexical_selector_applicable": 1
+    }
+  }
+}

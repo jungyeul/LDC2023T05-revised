@@ -1,28 +1,43 @@
 # Penn Korean HEAD 변경
 
-Penn Korean 의존구조 **112파일·5,010문장·132,041토큰**의 원래 HEAD와 최종 수정 HEAD를 비교합니다. 실제 HEAD 차이가 있는 **16,584개 토큰**을 유형별로 설명합니다.
+<!-- release-patch:start -->
+## 수정본 패치 다운로드
 
-원본 Penn 구구조·통합 구구조·세종사전 문형 및 기존 PropBank를 판정 근거로 사용합니다. 원래 HEAD는 7열에 보존하고 수정 HEAD를 11열에 기록합니다. UPOS·XPOS·DEPREL·DEPS는 원래 값을 유지합니다.
+**[패치 다운로드 (00-penn-korean-dependencies.patch.json.gz, 약 565 KiB)](https://github.com/jungyeul/LDC2023T05-revised/raw/refs/heads/main/00-penn-korean-dependencies.patch.json.gz)** · [적용 도구 apply_patch.py](https://github.com/jungyeul/LDC2023T05-revised/raw/refs/heads/main/apply_patch.py) · [사용 방법](https://github.com/jungyeul/LDC2023T05-revised/blob/main/PATCH.md)
+
+원래 LDC2023T05의 파일별 `.conllu`만 있으면 현재 수정 HEAD·DEPREL과 문장 헤더를 복원할 수 있습니다. 두 파일을 같은 폴더에 저장한 뒤 실행합니다. Python 3.9 이상이며 추가 패키지는 필요하지 않습니다.
+
+```sh
+python3 apply_patch.py --input /path/to/original/data --output ./revised-data
+```
+
+기본 출력은 원래 주석과 수정 주석을 함께 보존하는 **12열**입니다. 표준 10열 CoNLL-U는 `--format conllu`로 선택합니다. **112개 파일·5,010문장·132,041토큰** 전체에서 현재 수정본의 정확한 복원을 검증했습니다. 원본은 덮어쓰지 않으며 전체 코퍼스는 저장소에 포함하지 않습니다.
+<!-- release-patch:end -->
+
+Penn Korean 의존구조 **112파일·5,010문장·132,041토큰**의 원래 HEAD와 최종 수정 HEAD를 비교합니다. 실제 HEAD 차이가 있는 **19,218개 토큰**을 유형별로 설명합니다.
+
+원본 Penn 구구조·통합 구구조·세종사전 문형 및 기존 PropBank를 판정 근거로 사용합니다. 원래 HEAD·DEPREL은 7·8열에 보존하고 수정 HEAD·DEPREL은 11·12열에 기록합니다. 형태·품사·DEPS는 유지합니다.
 
 ## 변경 유형
 
 | 변경 유형 | 변경 토큰 | 변경 문장 |
 | --- | ---: | ---: |
-| [보조용언 복합체](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#auxiliary) | 7,564 | 2,629 |
-| [인용 표지와 내부 핵](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#quotative) | 2,733 | 1,003 |
+| [보조용언 복합체](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#auxiliary) | 7,548 | 2,629 |
+| [인용 표지와 내부 핵](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#quotative) | 2,730 | 1,003 |
 | [인용부호와 괄호](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#paired) | 876 | 401 |
 | [종결 문장부호](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#terminal) | 752 | 751 |
-| [쉼표의 구문 범위](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#comma) | 1,898 | 1,192 |
+| [쉼표의 구문 범위](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#comma) | 1,872 | 1,185 |
 | [연도 생략 부호](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#year) | 2 | 1 |
-| [문장부호를 거친 연결](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#punctuation-head) | 21 | 17 |
+| [문장부호를 거친 연결](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#punctuation-head) | 20 | 16 |
 | [논항의 지배소](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#argument) | 5 | 5 |
 | [원본 의존그래프의 오류](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#graph) | 8 | 8 |
-| [사전·원본에 따른 연결 재판정](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#source-review) | 102 | 84 |
-| [분리 표지의 중개 구조](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#detached-marker) | 46 | 40 |
-| [공통 구성 기준의 Penn 적용](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#klue-transfer) | 177 | 71 |
-| [분리 형식형태소와 대응 논항](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#detached-function) | 1,558 | 684 |
-| [마지막 접속항 직접 연결](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#coordination-star) | 842 | 556 |
-| **고유 변경 토큰 합계** | **16,584** | **3,779** |
+| [사전·원본에 따른 연결 재판정](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#source-review) | 101 | 84 |
+| [분리 표지의 중개 구조](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#detached-marker) | 45 | 40 |
+| [공통 구성 기준의 Penn 적용](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#klue-transfer) | 174 | 71 |
+| [분리 형식형태소와 대응 논항](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#detached-function) | 1,525 | 683 |
+| [마지막 접속항 직접 연결](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#coordination-star) | 819 | 543 |
+| [개체명과 괄호 설명](https://github.com/jungyeul/LDC2023T05-revised/blob/main/HEAD_CHANGES.md#name-parenthetical) | 2,741 | 1,187 |
+| **고유 변경 토큰 합계** | **19,218** | **4,098** |
 
 한 토큰은 최종 변경 근거에 따라 한 번만 셉니다. 문장은 여러 유형에 나타날 수 있으므로 유형별 문장 수를 합산하지 않습니다.
 
@@ -108,4 +123,4 @@ python3 scripts/build_site.py --result output/penn-dependency-heads
 
 Git에는 변환·검증 코드, 항목별 판정 근거, 집계와 대표 예문을 둡니다. 전체 코퍼스와 사전은 별도 입력 자료입니다. [Penn Korean Universal Dependency Treebank](https://catalog.ldc.upenn.edu/LDC2023T05) 및 다른 원자료의 이용 조건을 따릅니다.
 
-GitHub Pages는 main 브랜치의 /(root)를 게시 위치로 사용할 수 있습니다. 이 문서는 최종 HEAD 차이를 설명하며, 새로운 DEPREL 주석을 제공하는 문서가 아닙니다.
+GitHub Pages는 main 브랜치의 /(root)를 게시 위치로 사용할 수 있습니다. 이 문서는 최종 HEAD 차이를 설명하며, HEAD 차이의 설명이며, 현재 HEAD·DEPREL 수정본은 최상위 패치로 제공합니다.

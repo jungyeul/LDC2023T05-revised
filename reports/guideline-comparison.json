@@ -15,26 +15,28 @@
     "terminal_punctuation_final_auxiliary_verified": 745,
     "quotation_title_cores_reanalysed_to_main_title": 6,
     "recorded_groups_reanalysed_as_shared_predicate_arguments": 6,
-    "changed_heads": 16584,
+    "quotation_pairs_with_reviewed_entity_or_antecedent": 3,
+    "changed_heads": 19218,
     "changed_edges_with_punctuation_governor": 0,
-    "auxiliary_convention_changed_tokens": 7564
+    "auxiliary_convention_changed_tokens": 7548
   },
   "revised_head_rule_counts": {
-    "source_reviewed_detached_function": 1558,
+    "source_reviewed_name_parenthetical": 2741,
+    "source_reviewed_detached_function": 1525,
     "auxiliary_internal_edge": 4058,
-    "auxiliary_external_edge": 3506,
-    "enumeration_comma_following_conjunct": 1875,
+    "auxiliary_external_edge": 3490,
+    "enumeration_comma_following_conjunct": 1849,
     "quotation_marks_to_final_predicate": 706,
-    "quotation_predicate_under_marker": 1362,
+    "quotation_predicate_under_marker": 1359,
     "quotation_marker_to_external_governor": 1371,
-    "source_reviewed_coordination_star": 842,
-    "content_head_bypasses_punctuation": 21,
+    "source_reviewed_coordination_star": 819,
+    "content_head_bypasses_punctuation": 20,
     "terminal_punctuation_to_final_auxiliary": 745,
     "punctuation_scope_source_review": 196,
-    "source_reviewed_klue_policy_transfer": 177,
-    "source_reviewed_head_and_deprel_repair": 102,
+    "source_reviewed_klue_policy_transfer": 174,
+    "source_reviewed_head_and_deprel_repair": 101,
     "source_graph_error_constituency_repair": 8,
-    "source_reviewed_separated_marker": 46,
+    "source_reviewed_separated_marker": 45,
     "joint_source_constituency_PB_dictionary_repair": 5,
     "mismatched_pair_original_content_scope_repair": 6
   },
@@ -113,7 +115,7 @@
       "current": "last_auxiliary_head",
       "units": 4058,
       "unit": "predicate_auxiliary_pair",
-      "affected_changed_tokens": 7564
+      "affected_changed_tokens": 7548
     },
     {
       "construction": "coordination",

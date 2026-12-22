@@ -1,0 +1,30 @@
+{
+  "patch": "00-penn-korean-dependencies.patch.json.gz",
+  "patch_sha256": "fa620f85d6a40d8afbe0e236c39c8b55c1f0135290b185bd6b3a957a03066785",
+  "patch_bytes": 578383,
+  "counts": {
+    "deprels_changed": 40716,
+    "sentences": 5010,
+    "tokens": 132041,
+    "heads_changed": 19218,
+    "text_headers_adjusted": 474,
+    "text_characters_inserted": 75,
+    "files": 112,
+    "forms_adjusted": 12
+  },
+  "checks": {
+    "input_preflight": true,
+    "all_audit_files_byte_identical": true,
+    "standard_export_exact_field_mapping": true,
+    "standard_export_complete_labels_single_roots": true,
+    "bom_and_crlf_input_recovery": true,
+    "modified_input_rejected_without_output": true,
+    "missing_input_rejected_without_output": true,
+    "existing_output_preserved": true,
+    "incorrect_target_rejected_and_staging_removed": true,
+    "unsafe_patch_path_rejected": true,
+    "official_original_files_unchanged": true,
+    "no_complete_sentence_text_literals_in_patch": true
+  },
+  "passed": true
+}

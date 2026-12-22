@@ -3,14 +3,14 @@
   "files": 112,
   "sentences": 5010,
   "tokens": 132041,
-  "changed_tokens": 16584,
-  "changed_sentences": 3779,
+  "changed_tokens": 19218,
+  "changed_sentences": 4098,
   "groups": [
     {
       "id": "auxiliary",
       "label": "보조용언 복합체",
       "description": "본용언과 보조용언의 내부 연결 및 복합체의 외부 핵을 조정합니다. 본용언 자체의 논항은 해당 어휘적 지배 범위에 둡니다.",
-      "changed_tokens": 7564,
+      "changed_tokens": 7548,
       "changed_sentences": 2629,
       "subtypes": [
         {
@@ -29,8 +29,8 @@
           "group": "auxiliary",
           "label": "복합체의 외부 연결",
           "description": "마지막 보조용언이 복합체 바깥의 지배소에 연결됩니다. 내부 연결 변경과 구별해 셉니다.",
-          "changed_tokens": 3506,
-          "changed_sentences": 2454,
+          "changed_tokens": 3490,
+          "changed_sentences": 2445,
           "example_ids": [
             "aux-external-302000-fid-utf8-s00003"
           ]
@@ -41,7 +41,7 @@
       "id": "quotative",
       "label": "인용 표지와 내부 핵",
       "description": "분리된 인용 표지가 외부 핵과 인용 내부 핵을 연결합니다. 절 인용, 명사 보어, 이름 수식의 범주는 각각 유지합니다.",
-      "changed_tokens": 2733,
+      "changed_tokens": 2730,
       "changed_sentences": 1003,
       "subtypes": [
         {
@@ -93,7 +93,7 @@
           "group": "quotative",
           "label": "이름·제목·인용 표현의 명사 수식",
           "description": "후행 명사구 핵 → 표지 → 인용 표현의 원래 내부 핵으로 연결합니다. 괄호 설명이 뒤따르더라도 마지막 단어를 새 핵으로 삼지 않습니다.",
-          "changed_tokens": 100,
+          "changed_tokens": 97,
           "changed_sentences": 53,
           "example_ids": [
             "quote-name-303006-fid-utf8-s00030",
@@ -170,16 +170,16 @@
       "id": "comma",
       "label": "쉼표의 구문 범위",
       "description": "열거 구분 쉼표는 뒤 접속항의 핵에 연결하고 부가절·동격·상술의 쉼표는 해당 범위를 보존합니다.",
-      "changed_tokens": 1898,
-      "changed_sentences": 1192,
+      "changed_tokens": 1872,
+      "changed_sentences": 1185,
       "subtypes": [
         {
           "id": "comma-enumeration",
           "group": "comma",
           "label": "열거를 구분하는 쉼표",
           "description": "UD 구분 문장부호 원칙에 따라 뒤 접속항의 현재 핵에 연결합니다. 마지막 접속항 대표 핵과 모든 내용어 간선은 유지합니다.",
-          "changed_tokens": 1875,
-          "changed_sentences": 1178,
+          "changed_tokens": 1849,
+          "changed_sentences": 1171,
           "example_ids": [
             "comma-enumeration-302005-fid-utf8-s00004"
           ]
@@ -232,16 +232,16 @@
       "id": "punctuation-head",
       "label": "문장부호를 거친 연결",
       "description": "어휘·기능 토큰이 문장부호를 HEAD로 삼은 경우, 원본 구구조가 지지하는 표현의 핵에 직접 연결합니다.",
-      "changed_tokens": 21,
-      "changed_sentences": 17,
+      "changed_tokens": 20,
+      "changed_sentences": 16,
       "subtypes": [
         {
           "id": "punctuation-bypass",
           "group": "punctuation-head",
           "label": "부호 대신 표현의 핵에 연결",
           "description": "닫는 부호나 구분 기호를 지배소로 삼은 토큰을 그 부호가 속한 표현의 실제 핵에 연결합니다.",
-          "changed_tokens": 21,
-          "changed_sentences": 17,
+          "changed_tokens": 20,
+          "changed_sentences": 16,
           "example_ids": [
             "punctuation-bypass-306002-fid-utf8-s00058"
           ]
@@ -307,7 +307,7 @@
       "id": "source-review",
       "label": "사전·원본에 따른 연결 재판정",
       "description": "직전 미부착 사례의 HEAD와 필요한 동반 연결을 사전·Penn 원본·기존 의미역으로 판정합니다.",
-      "changed_tokens": 102,
+      "changed_tokens": 101,
       "changed_sentences": 84,
       "subtypes": [
         {
@@ -381,7 +381,7 @@
           "group": "source-review",
           "label": "인명·직함·약칭",
           "description": "사전과 원본의 실제 범위에 따른 HEAD 판정입니다. 전체 기준과 근거는 마지막 113건의 재판정 문서에 기록합니다.",
-          "changed_tokens": 4,
+          "changed_tokens": 3,
           "changed_sentences": 1,
           "example_ids": [
             "reviewed-name_scope-316009-fid-utf8-s00001"
@@ -404,7 +404,7 @@
       "id": "detached-marker",
       "label": "분리 표지의 중개 구조",
       "description": "서술 보어·명칭 표지를 거치는 연결과 일반 격조사를 사전·원본에 따라 구별합니다.",
-      "changed_tokens": 46,
+      "changed_tokens": 45,
       "changed_sentences": 40,
       "subtypes": [
         {
@@ -423,7 +423,7 @@
           "group": "detached-marker",
           "label": "명칭·자격 수식의 분리 표지",
           "description": "외부 핵 → 표지 → 내용 핵으로 연결하며 일반 격조사와 원본의 내부 관계는 구별합니다.",
-          "changed_tokens": 12,
+          "changed_tokens": 11,
           "changed_sentences": 6,
           "example_ids": [
             "marker-name_or_nominal_modifier-308004-fid-utf8-s00050"
@@ -468,7 +468,7 @@
       "id": "klue-transfer",
       "label": "공통 구성 기준의 Penn 적용",
       "description": "앞 제목·분리 계사·실제 공유 술어·첫의 의미적 수식 범위를 사전·Penn 원본에서 개별 확인합니다.",
-      "changed_tokens": 177,
+      "changed_tokens": 174,
       "changed_sentences": 71,
       "subtypes": [
         {
@@ -476,7 +476,7 @@
           "group": "klue-transfer",
           "label": "앞 제목과 부제",
           "description": "KLUE에서 확정한 구성 기준을 실제 Penn 원본·사전·기존 의미역과 대조한 판정입니다. 적용과 보존 근거는 공통 기준 적용 문서에 기록합니다.",
-          "changed_tokens": 14,
+          "changed_tokens": 13,
           "changed_sentences": 7,
           "example_ids": [
             "transfer-title_subtitle-320005-fid-utf8-s00041"
@@ -487,7 +487,7 @@
           "group": "klue-transfer",
           "label": "전체 제목의 짝 부호",
           "description": "KLUE에서 확정한 구성 기준을 실제 Penn 원본·사전·기존 의미역과 대조한 판정입니다. 적용과 보존 근거는 공통 기준 적용 문서에 기록합니다.",
-          "changed_tokens": 16,
+          "changed_tokens": 14,
           "changed_sentences": 7,
           "example_ids": [
             "transfer-title_delimiters-320005-fid-utf8-s00041"
@@ -565,16 +565,16 @@
       "id": "detached-function",
       "label": "분리 형식형태소와 대응 논항",
       "description": "문장부호 뒤의 일반 조사·격기능 지표를 대표 핵으로 두고 체언과의 case 및 외부 문법 기능을 구별합니다.",
-      "changed_tokens": 1558,
-      "changed_sentences": 684,
+      "changed_tokens": 1525,
+      "changed_sentences": 683,
       "subtypes": [
         {
           "id": "detached-case_marker_head",
           "group": "detached-function",
           "label": "분리 조사의 외부 관계",
           "description": "사전·Penn 원본·기존 의미역과 대조한 분리 지표 및 대응 항 판정입니다.",
-          "changed_tokens": 760,
-          "changed_sentences": 653,
+          "changed_tokens": 757,
+          "changed_sentences": 652,
           "example_ids": [
             "detached-case_marker_head-310004-fid-utf8-s00001"
           ]
@@ -584,8 +584,8 @@
           "group": "detached-function",
           "label": "조사가 지배하는 체언",
           "description": "사전·Penn 원본·기존 의미역과 대조한 분리 지표 및 대응 항 판정입니다.",
-          "changed_tokens": 760,
-          "changed_sentences": 653,
+          "changed_tokens": 732,
+          "changed_sentences": 634,
           "example_ids": [
             "detached-case_content-310004-fid-utf8-s00001"
           ]
@@ -595,8 +595,8 @@
           "group": "detached-function",
           "label": "기존 기능핵 내부 case",
           "description": "사전·Penn 원본·기존 의미역과 대조한 분리 지표 및 대응 항 판정입니다.",
-          "changed_tokens": 34,
-          "changed_sentences": 34,
+          "changed_tokens": 32,
+          "changed_sentences": 32,
           "example_ids": [
             "detached-existing_case_content-302002-fid-utf8-s00029"
           ]
@@ -618,18 +618,93 @@
       "id": "coordination-star",
       "label": "마지막 접속항 직접 연결",
       "description": "앞선 접속항을 마지막 접속항의 현재 핵에 직접 연결하며 쉼표는 바로 뒤 접속항을 따른다.",
-      "changed_tokens": 842,
-      "changed_sentences": 556,
+      "changed_tokens": 819,
+      "changed_sentences": 543,
       "subtypes": [
         {
           "id": "coordination-star",
           "group": "coordination-star",
           "label": "접속항의 직접 conj 연결",
           "description": "중간 접속항을 우회하여 마지막 핵에 직접 연결한다. 논항·수식과 문장부호는 보존한다.",
-          "changed_tokens": 842,
-          "changed_sentences": 556,
+          "changed_tokens": 819,
+          "changed_sentences": 543,
           "example_ids": [
             "coordination-star-302005-fid-utf8-s00004"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "name-parenthetical",
+      "label": "개체명과 괄호 설명",
+      "description": "개체명 첫 성분과 선행 표현의 핵을 구별하여 이름·직함·약칭을 연결한다.",
+      "changed_tokens": 2741,
+      "changed_sentences": 1187,
+      "subtypes": [
+        {
+          "id": "nameparen-entity_representative",
+          "group": "name-parenthetical",
+          "label": "개체명의 첫 성분 대표",
+          "description": "실제 이름·설명 범위와 원본 문맥을 대조한 판정이다.",
+          "changed_tokens": 477,
+          "changed_sentences": 406,
+          "example_ids": [
+            "nameparen-entity_representative-306007-fid-utf8-s00028"
+          ]
+        },
+        {
+          "id": "nameparen-entity_internal",
+          "group": "name-parenthetical",
+          "label": "개체명 내부 flat",
+          "description": "실제 이름·설명 범위와 원본 문맥을 대조한 판정이다.",
+          "changed_tokens": 1293,
+          "changed_sentences": 918,
+          "example_ids": [
+            "nameparen-entity_internal-310011-fid-utf8-s00002"
+          ]
+        },
+        {
+          "id": "nameparen-entity_dependent",
+          "group": "name-parenthetical",
+          "label": "개체명 전체의 의존소",
+          "description": "실제 이름·설명 범위와 원본 문맥을 대조한 판정이다.",
+          "changed_tokens": 511,
+          "changed_sentences": 239,
+          "example_ids": [
+            "nameparen-entity_dependent-306007-fid-utf8-s00028"
+          ]
+        },
+        {
+          "id": "nameparen-parenthetical_content",
+          "group": "name-parenthetical",
+          "label": "선행 표현의 괄호 설명",
+          "description": "실제 이름·설명 범위와 원본 문맥을 대조한 판정이다.",
+          "changed_tokens": 451,
+          "changed_sentences": 375,
+          "example_ids": [
+            "nameparen-parenthetical_content-310011-fid-utf8-s00002"
+          ]
+        },
+        {
+          "id": "nameparen-parenthetical_antecedent",
+          "group": "name-parenthetical",
+          "label": "선행 표현의 외부 기능",
+          "description": "실제 이름·설명 범위와 원본 문맥을 대조한 판정이다.",
+          "changed_tokens": 3,
+          "changed_sentences": 2,
+          "example_ids": [
+            "nameparen-parenthetical_antecedent-308009-fid-utf8-s00025"
+          ]
+        },
+        {
+          "id": "nameparen-parenthetical_external",
+          "group": "name-parenthetical",
+          "label": "설명 구성의 외부 연결",
+          "description": "실제 이름·설명 범위와 원본 문맥을 대조한 판정이다.",
+          "changed_tokens": 6,
+          "changed_sentences": 2,
+          "example_ids": [
+            "nameparen-parenthetical_external-308009-fid-utf8-s00025"
           ]
         }
       ]
@@ -639,25 +714,25 @@
     "train": {
       "sentences": 3877,
       "tokens": 102613,
-      "changed_tokens": 12805
+      "changed_tokens": 14803
     },
     "test": {
       "sentences": 685,
       "tokens": 17354,
-      "changed_tokens": 2170
+      "changed_tokens": 2603
     },
     "dev": {
       "sentences": 428,
       "tokens": 11435,
-      "changed_tokens": 1512
+      "changed_tokens": 1706
     },
     "additional": {
       "sentences": 20,
       "tokens": 639,
-      "changed_tokens": 97
+      "changed_tokens": 106
     }
   },
-  "examples": 52,
+  "examples": 58,
   "preserved_fields": [
     "original HEAD",
     "UPOS",

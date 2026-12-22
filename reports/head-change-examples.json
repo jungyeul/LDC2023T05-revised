@@ -825,15 +825,6 @@
     "text": "`도이체 방크 AG'란 이름으로 새출발하는 새 은행의 지분은 독일 최대 개인은행인 도이체 방크가 60-64 퍼센트를 갖게 되고 제 3 위 은행인 드레스드너는 나머지를 보유하게 된다.",
     "changes": [
       {
-        "token_id": 4,
-        "form": "AG",
-        "original_head": 7,
-        "original_governor": "이름으로 (7)",
-        "revised_head": 6,
-        "revised_governor": "란 (6)",
-        "subtype": "quote-name"
-      },
-      {
         "token_id": 6,
         "form": "란",
         "original_head": 4,
@@ -2502,10 +2493,10 @@
     "text": "한국을 비롯해 금융 위기를 겪은 아시아 5 개국은 올해 확고한 경제 회복세를 보이며 내년에도 그 추세가 유지될 것이라고 휴버트 나이스 전 국제통화기금(IMF) 아시아, 태평양국장이 16 일 전망했다.",
     "changes": [
       {
-        "token_id": 20,
-        "form": "나이스",
-        "original_head": 21,
-        "original_governor": "전 (21)",
+        "token_id": 21,
+        "form": "전",
+        "original_head": 22,
+        "original_governor": "국제통화기금 (22)",
         "revised_head": 28,
         "revised_governor": "태평양국장이 (28)",
         "subtype": "reviewed-name_scope"
@@ -2533,7 +2524,7 @@
         }
       ],
       "recorded_reasons": [
-        "원본 NP-SBJ의 휴버트 나이스는 한 인명이고 전 IMF 아시아·태평양국장은 그 직함이다. 인명을 관형사 전에 붙이지 않고 현재 직함 핵 태평양국장이에 flat으로 연결한다."
+        "전은 기관 자체가 아니라 과거의 직함을 한정한다. 태평양국장이에 관형 한정을 연결한다."
       ]
     },
     "original_cycle": [],
@@ -3412,5 +3403,285 @@
     "original_cycle": [],
     "original_diagram": "assets/changes/coordination-star-302005-fid-utf8-s00004-original.svg",
     "revised_diagram": "assets/changes/coordination-star-302005-fid-utf8-s00004-revised.svg"
+  },
+  {
+    "id": "nameparen-entity_representative-306007-fid-utf8-s00028",
+    "subtype": "nameparen-entity_representative",
+    "source_sent_id": "306007.fid.utf8-s00028",
+    "sent_id": "penn-train-s956",
+    "source_file": "306007.fid.conllu",
+    "split": "train",
+    "text": "한보철강이 이번주중에 미국 네이버스 컨소시엄에 팔릴 전망이다.",
+    "changes": [
+      {
+        "token_id": 4,
+        "form": "네이버스",
+        "original_head": 5,
+        "original_governor": "컨소시엄에 (5)",
+        "revised_head": 6,
+        "revised_governor": "팔릴 (6)",
+        "subtype": "nameparen-entity_representative"
+      }
+    ],
+    "evidence": {
+      "constituency": [],
+      "dictionary": [
+        {
+          "lemma": "팔리다",
+          "statuses": [
+            "entry_with_frames"
+          ],
+          "candidate_count": 5,
+          "example_frame_candidates": [
+            {
+              "frame_id": "vv:팔리다:1.1.1.1",
+              "pattern": "X=N0-이 Y=N1-에게|에 Z=N2-에 V"
+            },
+            {
+              "frame_id": "vv:팔리다:1.2.1.1",
+              "pattern": "X=N0-이 Y=N1-에게|에 Z=N2-에 V"
+            }
+          ]
+        }
+      ],
+      "recorded_reasons": [
+        "원본의 한 개체명 범위를 첫 성분의 기술적 핵과 내부 flat으로 표현한다. 국가·기관 소속 및 직함은 명칭 내부와 구별하고 외부 문법 기능을 유지한다."
+      ]
+    },
+    "original_cycle": [],
+    "original_diagram": "assets/changes/nameparen-entity_representative-306007-fid-utf8-s00028-original.svg",
+    "revised_diagram": "assets/changes/nameparen-entity_representative-306007-fid-utf8-s00028-revised.svg"
+  },
+  {
+    "id": "nameparen-entity_internal-310011-fid-utf8-s00002",
+    "subtype": "nameparen-entity_internal",
+    "source_sent_id": "310011.fid.utf8-s00002",
+    "sent_id": "penn-train-s2649",
+    "source_file": "310011.fid.conllu",
+    "split": "train",
+    "text": "너멀 앤드루스 UNEP 아태국장은 금주 초 약 1 천 200 군데의 산불이 수마트라와 보르네오의 칼리만탄에서 발견됐다고 말하고 이들 지역의 오염은 건강에 위험한 수준인 오염기준지수(PSI) 300을 넘었다고 지적했다.",
+    "changes": [
+      {
+        "token_id": 2,
+        "form": "앤드루스",
+        "original_head": 4,
+        "original_governor": "아태국장은 (4)",
+        "revised_head": 1,
+        "revised_governor": "너멀 (1)",
+        "subtype": "nameparen-entity_internal"
+      }
+    ],
+    "evidence": {
+      "constituency": [],
+      "dictionary": [
+        {
+          "lemma": "지적하다",
+          "statuses": [
+            "entry_with_frames"
+          ],
+          "candidate_count": 3,
+          "example_frame_candidates": [
+            {
+              "frame_id": "vv:지적하다:1.1.1.1",
+              "pattern": "X=N0-이 Y=N1-을 Z=N2-로 V"
+            },
+            {
+              "frame_id": "vv:지적하다:1.1.2.1",
+              "pattern": "X=N0-이 Y=S1-고 V"
+            }
+          ]
+        }
+      ],
+      "recorded_reasons": [
+        "원본의 한 개체명 범위를 첫 성분의 기술적 핵과 내부 flat으로 표현한다. 국가·기관 소속 및 직함은 명칭 내부와 구별하고 외부 문법 기능을 유지한다."
+      ]
+    },
+    "original_cycle": [],
+    "original_diagram": "assets/changes/nameparen-entity_internal-310011-fid-utf8-s00002-original.svg",
+    "revised_diagram": "assets/changes/nameparen-entity_internal-310011-fid-utf8-s00002-revised.svg"
+  },
+  {
+    "id": "nameparen-entity_dependent-306007-fid-utf8-s00028",
+    "subtype": "nameparen-entity_dependent",
+    "source_sent_id": "306007.fid.utf8-s00028",
+    "sent_id": "penn-train-s956",
+    "source_file": "306007.fid.conllu",
+    "split": "train",
+    "text": "한보철강이 이번주중에 미국 네이버스 컨소시엄에 팔릴 전망이다.",
+    "changes": [
+      {
+        "token_id": 3,
+        "form": "미국",
+        "original_head": 5,
+        "original_governor": "컨소시엄에 (5)",
+        "revised_head": 4,
+        "revised_governor": "네이버스 (4)",
+        "subtype": "nameparen-entity_dependent"
+      }
+    ],
+    "evidence": {
+      "constituency": [],
+      "dictionary": [
+        {
+          "lemma": "팔리다",
+          "statuses": [
+            "entry_with_frames"
+          ],
+          "candidate_count": 5,
+          "example_frame_candidates": [
+            {
+              "frame_id": "vv:팔리다:1.1.1.1",
+              "pattern": "X=N0-이 Y=N1-에게|에 Z=N2-에 V"
+            },
+            {
+              "frame_id": "vv:팔리다:1.2.1.1",
+              "pattern": "X=N0-이 Y=N1-에게|에 Z=N2-에 V"
+            }
+          ]
+        }
+      ],
+      "recorded_reasons": [
+        "원본의 한 개체명 범위를 첫 성분의 기술적 핵과 내부 flat으로 표현한다. 국가·기관 소속 및 직함은 명칭 내부와 구별하고 외부 문법 기능을 유지한다."
+      ]
+    },
+    "original_cycle": [],
+    "original_diagram": "assets/changes/nameparen-entity_dependent-306007-fid-utf8-s00028-original.svg",
+    "revised_diagram": "assets/changes/nameparen-entity_dependent-306007-fid-utf8-s00028-revised.svg"
+  },
+  {
+    "id": "nameparen-parenthetical_content-310011-fid-utf8-s00002",
+    "subtype": "nameparen-parenthetical_content",
+    "source_sent_id": "310011.fid.utf8-s00002",
+    "sent_id": "penn-train-s2649",
+    "source_file": "310011.fid.conllu",
+    "split": "train",
+    "text": "너멀 앤드루스 UNEP 아태국장은 금주 초 약 1 천 200 군데의 산불이 수마트라와 보르네오의 칼리만탄에서 발견됐다고 말하고 이들 지역의 오염은 건강에 위험한 수준인 오염기준지수(PSI) 300을 넘었다고 지적했다.",
+    "changes": [
+      {
+        "token_id": 26,
+        "form": "PSI",
+        "original_head": 28,
+        "original_governor": "300을 (28)",
+        "revised_head": 24,
+        "revised_governor": "오염기준지수 (24)",
+        "subtype": "nameparen-parenthetical_content"
+      }
+    ],
+    "evidence": {
+      "constituency": [],
+      "dictionary": [
+        {
+          "lemma": "넘다",
+          "statuses": [
+            "entry_with_frames"
+          ],
+          "candidate_count": 12,
+          "example_frame_candidates": [
+            {
+              "frame_id": "vv:넘다:1.1.1.1",
+              "pattern": "X=N0-이 Y=N1-을 V"
+            },
+            {
+              "frame_id": "vv:넘다:1.2.1.1",
+              "pattern": "X=N0-이 Y=N1-을 V"
+            }
+          ]
+        }
+      ],
+      "recorded_reasons": [
+        "원본에서 확인한 괄호 안 명사 설명·약칭을 바로 앞 표현의 실제 핵에 연결한다. 괄호 내부 핵과 짝 부호, 외부 논항 기능을 구별한다."
+      ]
+    },
+    "original_cycle": [],
+    "original_diagram": "assets/changes/nameparen-parenthetical_content-310011-fid-utf8-s00002-original.svg",
+    "revised_diagram": "assets/changes/nameparen-parenthetical_content-310011-fid-utf8-s00002-revised.svg"
+  },
+  {
+    "id": "nameparen-parenthetical_antecedent-308009-fid-utf8-s00025",
+    "subtype": "nameparen-parenthetical_antecedent",
+    "source_sent_id": "308009.fid.utf8-s00025",
+    "sent_id": "penn-dev-s139",
+    "source_file": "308009.fid.conllu",
+    "split": "dev",
+    "text": "중국은 뇌물수수 혐의 등으로 사형이 선고됐던 후창칭(호장청) 장시(강서)성 전 부성장을 8 일 처형했다고 관영 신화 통신이 보도했다.",
+    "changes": [
+      {
+        "token_id": 11,
+        "form": "장시",
+        "original_head": 13,
+        "original_governor": "강서 (13)",
+        "revised_head": 17,
+        "revised_governor": "부성장을 (17)",
+        "subtype": "nameparen-parenthetical_antecedent"
+      }
+    ],
+    "evidence": {
+      "constituency": [],
+      "dictionary": [
+        {
+          "lemma": "처형하다",
+          "statuses": [
+            "entry_with_frames"
+          ],
+          "candidate_count": 1,
+          "example_frame_candidates": [
+            {
+              "frame_id": "vv:처형하다:1.1.1.1",
+              "pattern": "X=N0-이 Y=N1-을 V"
+            }
+          ]
+        }
+      ],
+      "recorded_reasons": [
+        "원본에서 확인한 괄호 안 명사 설명·약칭을 바로 앞 표현의 실제 핵에 연결한다. 괄호 내부 핵과 짝 부호, 외부 논항 기능을 구별한다."
+      ]
+    },
+    "original_cycle": [],
+    "original_diagram": "assets/changes/nameparen-parenthetical_antecedent-308009-fid-utf8-s00025-original.svg",
+    "revised_diagram": "assets/changes/nameparen-parenthetical_antecedent-308009-fid-utf8-s00025-revised.svg"
+  },
+  {
+    "id": "nameparen-parenthetical_external-308009-fid-utf8-s00025",
+    "subtype": "nameparen-parenthetical_external",
+    "source_sent_id": "308009.fid.utf8-s00025",
+    "sent_id": "penn-dev-s139",
+    "source_file": "308009.fid.conllu",
+    "split": "dev",
+    "text": "중국은 뇌물수수 혐의 등으로 사형이 선고됐던 후창칭(호장청) 장시(강서)성 전 부성장을 8 일 처형했다고 관영 신화 통신이 보도했다.",
+    "changes": [
+      {
+        "token_id": 15,
+        "form": "성",
+        "original_head": 13,
+        "original_governor": "강서 (13)",
+        "revised_head": 11,
+        "revised_governor": "장시 (11)",
+        "subtype": "nameparen-parenthetical_external"
+      }
+    ],
+    "evidence": {
+      "constituency": [],
+      "dictionary": [
+        {
+          "lemma": "처형하다",
+          "statuses": [
+            "entry_with_frames"
+          ],
+          "candidate_count": 1,
+          "example_frame_candidates": [
+            {
+              "frame_id": "vv:처형하다:1.1.1.1",
+              "pattern": "X=N0-이 Y=N1-을 V"
+            }
+          ]
+        }
+      ],
+      "recorded_reasons": [
+        "원본에서 확인한 괄호 안 명사 설명·약칭을 바로 앞 표현의 실제 핵에 연결한다. 괄호 내부 핵과 짝 부호, 외부 논항 기능을 구별한다."
+      ]
+    },
+    "original_cycle": [],
+    "original_diagram": "assets/changes/nameparen-parenthetical_external-308009-fid-utf8-s00025-original.svg",
+    "revised_diagram": "assets/changes/nameparen-parenthetical_external-308009-fid-utf8-s00025-revised.svg"
   }
 ]

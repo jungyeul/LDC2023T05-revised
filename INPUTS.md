@@ -1,5 +1,9 @@
 # 자료와 재현
 
+## 배포 패치만 적용할 경우
+
+원래 LDC2023T05의 `.conllu` 파일만 있으면 최상위 패치로 현재 12열 수정본 또는 표준 10열 CoNLL-U를 복원할 수 있습니다. [패치 적용 방법](https://github.com/jungyeul/LDC2023T05-revised/blob/main/PATCH.md)을 참고하세요. 아래의 사전·PropBank·구구조 입력은 전체 판정 과정을 다시 수행할 때 필요하며 패치 적용에는 필요하지 않습니다.
+
 ## 필요한 입력 자료
 
 | 환경 변수 | 내용 |
@@ -497,3 +501,38 @@ python3 scripts/publish_coordination_stars.py --result output/penn-dependency-de
 ```
 
 작업 폴더의 `stdict/entries.json`에는 실제 조회한 표준국어대사전 근거가 필요합니다. 전체 자료와 원장은 Git에 포함하지 않습니다.
+
+## 개체명 내부와 괄호 설명
+
+`resources/name-parenthetical-adjudications.json`은 수정 전 셀을 검사한 뒤 승인된 이름·설명 범위에 적용합니다. 원래10열·토큰·source ID·split·원본 구구조·의미역을 보존합니다.
+
+```sh
+python3 scripts/revise_name_parentheticals.py --plan --apply \
+  --result output/penn-dependency-deprel --heads output/penn-dependency-heads \
+  --work output/penn-name-parenthetical-audit --dictionary "$SEJONG_DICTIONARY" \
+  --propbank "$PENN_PROPBANK" --harmonised "$PENN_HARMONISED"
+python3 scripts/link_deprel_dictionary.py \
+  --source output/penn-dependency-heads/sejong-valency-with-penn-dependency-examples.sqlite \
+  --result output/penn-dependency-deprel
+python3 scripts/revise_name_parentheticals.py --validate \
+  --result output/penn-dependency-deprel --heads output/penn-dependency-heads
+python3 scripts/publish_name_parentheticals.py --result output/penn-dependency-deprel
+```
+
+계획 생성에는 작업 폴더의 `stdict/entries.json`에 실제 사전 확인 근거가 필요합니다. 전체 자료·사전·판정 원장은 Git에 포함하지 않습니다.
+
+## 파일별 의존관계 변경 Beamer
+
+다음 명령은 자료를 수정하지 않고, 원래7·8열과 수정11·12열 중 HEAD 또는 DEPREL이 다른 토큰만 그림으로 표시합니다. 파일별 독립 TeX를 생성하며 이전 간선은 위쪽 copper, 수정 간선은 아래쪽 grassy입니다. 긴 문장은 원래 문장 ID를 유지한 채 여러 장으로 나눕니다. 전체 자료와 발표 파일은 Git 제외 경로에 보관합니다.
+
+```sh
+python3 scripts/build_penn_change_beamers.py \
+  --source output/penn-dependency-deprel/data \
+  --out output/pdf/penn-files-ending-1 \
+  --pattern '*1.fid.conllu' --compile
+python3 scripts/validate_penn_change_beamers.py \
+  --source output/penn-dependency-deprel/data \
+  --out output/pdf/penn-files-ending-1 --pdf
+```
+
+기존310011.fid의 수동 배치를 그대로 쓰려면 해당 TeX가 있는 폴더를 `--reference`로 지정합니다. 컴파일은 한글 LaTeX–DVI–dvipdfmx 방식이며 각 TeX는 외부 자료 없이 독립적으로 컴파일됩니다.
