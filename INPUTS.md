@@ -42,7 +42,7 @@
 
 ## 변환과 검증
 
-[README.md](https://github.com/jungyeul/LDC2023T05-revised/blob/main/README.md)의 명령을 순서대로 실행합니다. 변환 뒤 문장부호·인용 표지 검사를 수행하고, 원본 Penn 파일을 포함한 전체 검증을 통과한 자료로 문서를 생성합니다.
+[한국어 상세 README의 재현 절](https://github.com/jungyeul/LDC2023T05-revised/blob/main/README.ko.md#재현)의 명령을 순서대로 실행합니다. 변환 뒤 문장부호·인용 표지 검사를 수행하고, 원본 Penn 파일을 포함한 전체 검증을 통과한 자료로 문서를 생성합니다.
 
 판정 근거는 `resources/`의 원본 그래프 오류, 논항, 문장부호, 명사적 내용 인용, 명명·평가 보어, 이름·제목 인용 파일에 기록합니다. 예상 원본 HEAD·토큰·범위를 확인하고 적용하므로 다른 문장에 조용히 덮어쓰지 않습니다.
 

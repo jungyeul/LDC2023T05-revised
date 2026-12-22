@@ -1,5 +1,7 @@
 # Penn Korean 의존구조 패치
 
+[English patch guide](https://github.com/jungyeul/LDC2023T05-revised/blob/main/README.md) · [한국어 배경 및 상세 설명](https://github.com/jungyeul/LDC2023T05-revised/blob/main/README.ko.md)
+
 원래 **Penn Korean Universal Dependency Treebank (LDC2023T05)**의 파일별 `.conllu`를 현재 수정본으로 변환합니다. 원본 자료는 [LDC](https://catalog.ldc.upenn.edu/LDC2023T05)에서 별도로 확보해야 합니다. 패치에는 전체 코퍼스나 원문 문장 목록을 포함하지 않습니다.
 
 ## 다운로드와 적용
